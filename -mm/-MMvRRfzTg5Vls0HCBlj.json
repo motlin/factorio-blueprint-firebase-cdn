@@ -27,6 +27,6 @@
 	"createdDate": 1606241340206,
 	"descriptionMarkdown": "This refinery has the following property.\n1. Efficient beacon usage: Each beacon effects as many refinery/chemical plant as possible. Center row beacon should be first priority if you're starting out.\n2. Tileable: It can be tiled left and right, the tiling step is 30.\n3. Self Balancing: The individual pump near the bottom is setup to send fluid to cracker if they're imbalanced (right one send heavy oil to light oil to crack, left one send light to petro gas).\n4. Tuned for Petro gas: capable of sustaining 46k per minute petro gas, require 31k crude and 51k water per minute input.",
 	"fileName": "TileableBeaconedRefinery.PNG",
-	"lastUpdatedDate": 1606241340206,
+	"lastUpdatedDate": 1606241340391,
 	"title": "Tileable Beaconed Refinery"
 }

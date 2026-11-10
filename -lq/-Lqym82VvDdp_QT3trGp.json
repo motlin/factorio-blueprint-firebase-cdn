@@ -17,7 +17,7 @@
 	"descriptionMarkdown": "The requester circuit is connected to all the storage chests within the area that this station will serve. You can customize it to only request items you need and discarding rest.\n\nThe trick is each item is assigned a weight, the station is enabled only when a certain weight threshold is reached, by default it is set to 3 and the most important items like bullets, turrets they are assigned the highest value 3 to enable the station immediately if their stored numbers falls below threshold. \n\nYou can change the threshold values of each item from the bottom decider combinator row. If you want to remove items from the equation, remove the column containing both decider combinators.",
 	"createdDate": 1570863878838,
 	"fileName": "2019-10-12_12-54-46.jpg",
-	"lastUpdatedDate": 1570863878838,
+	"lastUpdatedDate": 1570863879483,
 	"title": "Wall Defense Requester Station",
 	"author": {
 		"userId": "WIfDCLfGnFWLfMEZCMx0lREyVSE2"

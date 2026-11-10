@@ -1,6 +1,6 @@
 {
 	"descriptionMarkdown": "## Intro\n\nthis powerplant respect the following requirements :\n\n1. It is a stackable design.\n2. It has no inputs (except water).\n3. It is fail safe (you will never have to fix it).\n4. It should be as compact as possible.\n5. It's almost red science only. For earlier construction you may feed the boiler with charcoal.\n6. It has to maximize the tiers 1 belt capacity (7.5 item/s)\n\n## Fail safe system\n\nIn order to make the powerplant completely fale safe I splitted the steam engine into to different grid.\n* 4 of them are isolated from the main grid and an overflow valve ensure that steam is send to those first.\n* the others are part of the main grid.\n\nIf you run the numbers you'll see that my design requires 7 steam engine mk2<br>\nIn theory 3 should be enough to provide the 4.7 MW required (when ignoring the inserters).<br>\nIn reality the electricity need may spike a little bit over 5.4 MW when running at full capacity. The mean consumption at full capacity is 5.1MW.<br><br>\nThis explain why there is a 4th one.\n\n## Power generation\n\nThis powerplant produces 11.2 MW at full capacity (consumption of a cellulose tiers 1 full belt).<br>\nThis will let you enjoy **6.1 MW** for your factory at the cost of single water pump.<br><br>\n\nThis design is an improvement of another one found on [reddit !](https://www.reddit.com/r/Seablock/comments/ffbukn/seablock_early_game_power_setup/)",
-	"lastUpdatedDate": 1584917181873,
+	"lastUpdatedDate": 1584917183206,
 	"tags": [
 		"/version/0,18/",
 		"/mods/angels/",

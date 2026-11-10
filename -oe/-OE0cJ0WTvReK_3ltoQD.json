@@ -7,7 +7,6 @@
 	"createdDate": 1734120390792,
 	"descriptionMarkdown": "This ship will fly between Gleba and Vulcanus gathering and reprocessing asteroids into legendary calcite.\n\nEverything in this blueprint is normal quality, but it would greatly benefit from upgraded collectors, modules, etc.\n\nFluoroketone unbarreler and the pipe connecting directly to it can be removed once the fusion reactor has been primed with cold fluoroketone. Initial fuel and oxide production can take a while, but can be sped up by manually feeding the fuel and oxide chemical plants with calcite from planet-side. \n\nDesign is based on Nilaus' legendary coal ship and uses this counter: https://factorioprints.com/view/-OC2R31gd5xN7K0f3y4a\n\nFeedback appreciated.\n\nUpdates:\n- Removed empty barrel deleter recyclers (remove empties by hand)\n- Removed laser turrets from sides and back of ship.",
 	"favorites": {
-		"xsgANniFt0XomK4rBH91A4ce7cX2": true,
 		"UDw04hZFcLTmKWZ2Dfl18tCTSZ22": true,
 		"23WCcSYBpuZ1XBIqplqsIZXdSso1": true,
 		"qzRQfIhHssOzpJIX4t8LCPxGolP2": true,
@@ -44,7 +43,7 @@
 	},
 	"imageUrl": "https://imgur.com/JlTkvG5",
 	"lastUpdatedDate": 1734133697386,
-	"numberOfFavorites": 30,
+	"numberOfFavorites": 29,
 	"tags": [
 		"/planets/space-platform/",
 		"/version/2,0/"

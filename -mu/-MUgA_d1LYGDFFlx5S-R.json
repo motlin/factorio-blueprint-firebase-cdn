@@ -21,5 +21,5 @@
 		"OE8NlGYZQhPvbpeKigYueTNctsY2": true
 	},
 	"descriptionMarkdown": "Robot network distribution system, with small networks that share resources out from supply ordering stations for the wall. Designed to keep large defence lines stocked automatically by train, with separate small logistic networks to keep bots stationed properly along the wall.\n\nConnect pickup and drop offs with green and red wire and add at least one logistic robot to each sector. The system will distribute supplies and stock itself with bots, and funnel trash items back to the pick up station.\n\nNote: train may break if artillery shell request exceeds train capacity.\n\nInstructions for setup are in the blueprint descriptions",
-	"lastUpdatedDate": 1614575196814
+	"lastUpdatedDate": 1614575197019
 }

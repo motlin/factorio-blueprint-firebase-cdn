@@ -1,7 +1,7 @@
 {
 	"createdDate": 1553370070910,
 	"descriptionMarkdown": "First In Last Out Memory Cells.\n\nCapable of storing integer on the b input.\n\nInputs:\n* d = Data to read into memory. You must pulse it in.\n* r = Reset pulse to currently outputted memory. You must pulse it in.\n\nOutput: \n* d = Constant data signal. You can read from any of the final Decider Combinators on the right. They are all wired together.\n\nI tried to make it so that it is easily expandable to however many memory cells you need. If you expand it, you will need to check the following:\n* First column of Decider Combinators are wired to the previous memory cell row\n* First Arithmetic Combinator on the first row and first column is different than the other rows. `a xor 0` instead of `0 xor 1`.\n* Final column of Arithmetic Combinators are wired to the next memory cell row\n* Final Arithmetic Combinator of the last row is wired to a single Constant Combinator (0)\n\nLights\n* First column of lights will be lit if memory is being stored.\n* Last column of lights will be lit if it is output\n\n\n\nMisc Constant Combinators\n* a = not really necessary since it is set to 0 which in turn doesn't actually get outputted. But it is there so there is no confusion.\n* 0 = necessary to calculate the 8th memory cell",
-	"lastUpdatedDate": 1553370070910,
+	"lastUpdatedDate": 1553370071950,
 	"title": "FILO 8x Memory Cells",
 	"favorites": {
 		"nszw3Ylw5ChXAr074ok7ie1KLgr1": true,

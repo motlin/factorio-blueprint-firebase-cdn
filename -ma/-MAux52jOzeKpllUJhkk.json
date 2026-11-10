@@ -15,7 +15,7 @@
 	"createdDate": 1593348219242,
 	"descriptionMarkdown": "System designed to restart power plant by supplying some energy to it, in the event that power plant ran out of energy. It will provide energy to start the inserters, but will still require supply of standard fuel. Will keep power plant out of grid until backup recharges.\n\nSee the image for power connection details. Active accumulator on the screenshot has to be connected to the power plant grid [and ONLY that accumulator can be connected to any grid outside of the control system].\n\nLarger version with pre-linked power systems can be provided on request, This module was designed to be small.",
 	"fileName": "power control.jpg",
-	"lastUpdatedDate": 1593348219242,
+	"lastUpdatedDate": 1593348219734,
 	"tags": [
 		"/power/accumulator/",
 		"/mods/vanilla/",

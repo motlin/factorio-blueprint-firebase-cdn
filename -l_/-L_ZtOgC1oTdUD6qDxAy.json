@@ -21,6 +21,6 @@
 	},
 	"createdDate": 1552175963028,
 	"descriptionMarkdown": "- Update the constant combinator to contain a \"manifest\" of what you want loaded into your vehicle.\n- Place a handgun in the chest connected to the input of the topmost decider (the one with the condition `handgun = 0`)\n- Park the vehicle on the belt section\n- Pray it works\n\nKnown issues:\n- the process is very slow, since the vehicle has to be fully unloaded and reloaded each time\n- not tested on car\n- if the vehicle is still moving relative to the normal belt movement, it will not function correctly\n- pulled from an old savegame, not really sure how it works anymore",
-	"lastUpdatedDate": 1552175963028,
+	"lastUpdatedDate": 1552175964020,
 	"authorId": "ue1BYZ1x8wgr9oecKNAafENo4Wt2"
 }

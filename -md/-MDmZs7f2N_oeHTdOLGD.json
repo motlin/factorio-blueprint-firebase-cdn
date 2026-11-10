@@ -18,5 +18,5 @@
 		"userId": "R9ZsyPz2WvYjoQPalzMCeHBn9Sg2"
 	},
 	"descriptionMarkdown": "Simple extensible train loader.\n\nTo extend set up inserters and chests and then connect the blue inserters to existing inserters, and chests in series with green wires, and blue inserters to their chest with red wires.\n\nSet the combinator to have a condition of -N where n is the number of boxes in the loading bay.\n\nThis will guarantee that each box will recieve the same number of items. Works best when you have one belt per set of boxes",
-	"lastUpdatedDate": 1596428878644
+	"lastUpdatedDate": 1596428879063
 }
