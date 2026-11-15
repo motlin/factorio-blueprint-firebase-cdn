@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "P7RQiD7jPuWcmPzojqslZC1Dp2Q2"
 	},
 	"authorId": "P7RQiD7jPuWcmPzojqslZC1Dp2Q2",
@@ -7,21 +8,23 @@
 	"createdDate": 1700445953189,
 	"descriptionMarkdown": "Follows the ratios from factoriocheatsheet.com, and as far as I can tell it works well. It is highly symmetric, fits within 4 chunks, and has some space for extra things like radars or a recycling centrifuge.",
 	"fileName": "screenshot-tick-2202798.png",
-	"image": {
+	"image":
+	{
 		"height": 1199,
 		"id": "7gCtJnW",
 		"type": "image/jpeg",
 		"width": 1237
 	},
 	"lastUpdatedDate": 1700445953320,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/nuclear/",
 		"/version/1,1/",
 		"/mods/vanilla/"
 	],
 	"title": "2x3 Nuclear (800MW)",
-	"favorites": {
+	"favorites":
+	{
 		"XBYfT4aHG3SI5BdFwc502l0dRy13": true,
 		"FRCaETjyxeTtATHVVGP9r1KleMy2": true
 	}

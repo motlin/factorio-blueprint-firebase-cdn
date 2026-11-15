@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaZ1ea2pkxNvbJJlZDH0C6TBvnM2"
 	},
 	"authorId": "VaZ1ea2pkxNvbJJlZDH0C6TBvnM2",
@@ -7,7 +8,8 @@
 	"createdDate": 1688925479701,
 	"descriptionMarkdown": "Direct Insertion Rail production using cargo wagons to unload and store all 3 needed materials. Use at your own peril. \n\nHook up the input and output tracks correctly and it should be fairly resilient to running out of any resource. Stone enters from the bottom and leaves from the top, same with the Rails trains, iron and steel enter from the top and leave from the bottom. ",
 	"fileName": "dawgrails.png",
-	"image": {
+	"image":
+	{
 		"height": 715,
 		"id": "XOR11ha",
 		"type": "image/jpeg",

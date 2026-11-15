@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Can be placed and repeated along a straight rail. Includes unloading for early, mid, and late game",
-	"image": {
+	"image":
+	{
 		"height": 1040,
 		"id": "eTOEUEM",
 		"type": "image/png",
@@ -17,7 +18,8 @@
 		"/train/stacker/",
 		"/train/unloading station/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"NBDWFj9AClPZh8J9sOsdgUBu9Ba2": true,
 		"qkeFa1DV9BS4lrpu3kRWxrIj2kh2": true,
 		"7vTV4Qik4lgHhPJJO8Rli0Ub9Y82": true,
@@ -27,7 +29,8 @@
 		"H7qmT6ebR5NfOrAk4EtA5QLr3nw1": true,
 		"zXdjlFX9vohzp9XKFWp3mrfOXvv1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "TdqreZK5JyP2rMJ8WBy6z3yOuUg2"
 	}
 }

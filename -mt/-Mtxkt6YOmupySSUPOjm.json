@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "U536EkASo4gHoCBcVkm6VX0sIno1"
 	},
 	"authorId": "U536EkASo4gHoCBcVkm6VX0sIno1",
@@ -7,7 +8,8 @@
 	"createdDate": 1642787475994,
 	"descriptionMarkdown": "32 solar panels mounted on medium power poles.",
 	"fileName": "solar 1.png",
-	"image": {
+	"image":
+	{
 		"height": 586,
 		"id": "izrdjm3",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Solar - Stage 1",
-	"favorites": {
+	"favorites":
+	{
 		"iFEWQUrR3OQRCyvkoLYLde8hblT2": true
 	}
 }

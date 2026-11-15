@@ -8,7 +8,8 @@
 	"createdDate": 1610029401912,
 	"descriptionMarkdown": "Timer to track how long you've been playing and remind you to take a break every so often. If you are not back in the middle when the timer goes off, then it sounds an alarm.\n\nTriggering the middle gate resets the timer.\n\nSet the values in the left combinator to set the time limit:  \nH: Hours  \nM: Minutes  \nS: Seconds  \nT: Ticks  ",
 	"fileName": "play timer.png",
-	"image": {
+	"image":
+	{
 		"width": 927,
 		"height": 864,
 		"id": "CLG91T6",
@@ -16,7 +17,8 @@
 	},
 	"lastUpdatedDate": 1610029402058,
 	"title": "Play Timer",
-	"author": {
+	"author":
+	{
 		"userId": "3dAngwpFnsQexB4wpbsmpTtZP4J3"
 	},
 	"authorId": "3dAngwpFnsQexB4wpbsmpTtZP4J3"

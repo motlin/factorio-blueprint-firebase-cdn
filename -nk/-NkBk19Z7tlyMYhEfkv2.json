@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2"
 	},
 	"authorId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2",
@@ -7,7 +8,8 @@
 	"createdDate": 1701020967719,
 	"descriptionMarkdown": "This creates 1 belt of 1 Advanced Circuit\n\nRequires 3 belts of Copper\nRequires 3 belts of 1/2 Electronic Circuit and 1/2 Plastic Bar",
 	"fileName": "image_2023-11-26_174904236.png",
-	"image": {
+	"image":
+	{
 		"height": 919,
 		"id": "NuvBIfq",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/advanced circuit (red)/"
 	],
 	"title": "Advanced Circuit array",
-	"favorites": {
+	"favorites":
+	{
 		"FRCaETjyxeTtATHVVGP9r1KleMy2": true
 	}
 }

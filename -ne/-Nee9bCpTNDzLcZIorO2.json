@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IAY1pGGgU4VVEmtLVis8PdNQX6A3"
 	},
 	"authorId": "IAY1pGGgU4VVEmtLVis8PdNQX6A3",
@@ -7,7 +8,8 @@
 	"createdDate": 1695072023493,
 	"descriptionMarkdown": "A train-based outpost for artillery, ideally suited for deathworld settings. ",
 	"fileName": "ArtilleryBaseWithResupply.png",
-	"image": {
+	"image":
+	{
 		"height": 954,
 		"id": "0kpO9GY",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/other/"
 	],
 	"title": "Artillery Base with Resupply",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,
 		"CecXIOU2i2gSXCYXadeY3yiwWo03": true
 	}

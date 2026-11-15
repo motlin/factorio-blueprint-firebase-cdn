@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "AlQYmiAvw4e8vtkdoCRiUZTC2vg2"
 	},
 	"authorId": "AlQYmiAvw4e8vtkdoCRiUZTC2vg2",
@@ -7,7 +8,8 @@
 	"createdDate": 1674412033894,
 	"descriptionMarkdown": "This is an ancient knowledge of using a simple logic gate that has a powerful ability to separate or isolate a group of signals into individual indexes. Thank you Jjeffess for your great discovery. More of this design feature can be explained on Reddit \n\n https://www.reddit.com/r/factorio/comments/l358wc/i_found_a_use_for_the_new_combinator_ability_in/\n\nHere it has the example of Signal Iron and Copper = [Iron, Copper]\nit has 2 indexes. By connecting this contraption, you then have the ability to separate index A and B from [A,B].\n\nThis has very powerful properties and it has crucial usage for automated production with Crafting Combinator mod. ",
 	"fileName": "EaseUS_2023_01_23_01_25_57.png",
-	"image": {
+	"image":
+	{
 		"height": 468,
 		"id": "9D3EiJE",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "Signal Prism ",
-	"favorites": {
+	"favorites":
+	{
 		"PuElJsUlrbVfeRMLi3Qxa8sum7X2": true
 	}
 }

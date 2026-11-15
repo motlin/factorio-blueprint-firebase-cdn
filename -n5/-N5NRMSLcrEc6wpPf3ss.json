@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HEKlWEIDDyaUhiJlG5NK8sMor6l2"
 	},
 	"authorId": "HEKlWEIDDyaUhiJlG5NK8sMor6l2",
@@ -7,14 +8,15 @@
 	"createdDate": 1656119981939,
 	"descriptionMarkdown": "Tilable robo-driven smelters",
 	"fileName": "2022-06-24_20-18-robo-smelter.png",
-	"image": {
+	"image":
+	{
 		"height": 699,
 		"id": "rBM1p32",
 		"type": "image/png",
 		"width": 441
 	},
 	"lastUpdatedDate": 1656119982157,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "robo-smelter",
-	"favorites": {
+	"favorites":
+	{
 		"ZPyA1G5wKdYOk0IR50CMfknd3f82": true
 	}
 }

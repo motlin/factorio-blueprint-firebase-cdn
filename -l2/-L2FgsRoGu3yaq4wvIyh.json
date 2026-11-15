@@ -10,19 +10,22 @@
 	"title": "Yellow Belt Buffer",
 	"lastUpdatedDate": 1534493729611,
 	"numberOfFavorites": 4,
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"authorId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3",
 	"descriptionMarkdown": "Generally, it isn't good practice to overproduce things by buffering them. However recently I've started to try and win the 'speed run' \"There Is No Spoon\" achievement.\n\nA good way to win this achievement seems to be to buffer things when you start to make them, and avoid any backups on belts.\n\nSo this design takes a full belt entering from the South, and makes sure that there is a full belt leaving to the North. If the belt to the North backs up, then the chests start to buffer the items.\n\nI think the beauty of this design is that the items only get buffered when they aren't required upstream, thus avoiding any starvation where the things are needed.\n\nThe screenshot shows iron plate, but the design can be used for anything. It's built using low tech items so it can be used just as soon as logistics have been researched on a speed run. Later, when researched, steel power poles can be placed between the underground belt sections. No advantage to doing this, especially in a speedrun, but it just looks nicer. :)",
 	"fileName": "yellowbeltbuffer.PNG",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 521,
 		"height": 1032,
 		"id": "rCyZdCi"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"HMfglje5DUcQrucpQM5ALdPNwsB3": true,
 		"zVX8nJyh6QTIfqqVD6vB7YNqrv92": true,
 		"npEWq2Zh65dNbepCXyZ2VjhEMnO2": true,

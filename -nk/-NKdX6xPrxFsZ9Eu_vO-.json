@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "kjFeZufGe5PT2m07tSKNWYsLzEI2"
 	},
 	"authorId": "kjFeZufGe5PT2m07tSKNWYsLzEI2",
@@ -7,20 +8,22 @@
 	"createdDate": 1672512831487,
 	"descriptionMarkdown": "It's developed for storing input signals during long time processes. For example, you have fast changing input and you need to do some intensive task.\nWhen input signals have changed combinators stores it immediately and the memory becomes completely locked (red lamp) until it receives a reset signal.\nIt's thread safe - no unexpected values from output during input updating or calling reset.",
 	"fileName": "asddasdas.PNG",
-	"image": {
+	"image":
+	{
 		"height": 824,
 		"id": "uUbNPE8",
 		"type": "image/png",
 		"width": 946
 	},
 	"lastUpdatedDate": 1672778048847,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/circuit/counter/",
 		"/circuit/indicator/"
 	],
 	"title": "Multivalue thread safe memory-latch",
-	"favorites": {
+	"favorites":
+	{
 		"vuamgog1s6UjNSasMlc6iYYS9hZ2": true,
 		"0rdpwQPdhgc0RFaRpodeMug1JmO2": true,
 		"3JGJB5H5naMQ18RK5WtRT7hkAhs1": true

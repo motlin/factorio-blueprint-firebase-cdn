@@ -1,7 +1,8 @@
 {
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/railswitch.PNG?alt=media&token=ffd45964-f831-4aa0-af45-d3380f4db0d0",
 	"lastUpdatedDate": 1496153280610,
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"authorId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3",
@@ -9,7 +10,8 @@
 	"descriptionMarkdown": "Something you thought you'd never need until you discovered that on a multiplayer map, half the people had built LHD trains and the other half RHD.",
 	"fileName": "railswitch.PNG",
 	"createdDate": 1495444191035,
-	"image": {
+	"image":
+	{
 		"width": 323,
 		"height": 639,
 		"id": "a4CXMNB",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Train track switchover",
-	"favorites": {
+	"favorites":
+	{
 		"8SvcOpTf6kMx7i6DWwnHMSUco0l1": true,
 		"yKbkkhjhSeMtLXedtH1NKr4pkSC2": true,
 		"EYwG478ABjQ5WNfXb7BBEbrx2I23": true,

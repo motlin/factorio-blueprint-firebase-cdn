@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "bo8w9yArCOeivvRHQShW30EiZmy2"
 	},
 	"authorId": "bo8w9yArCOeivvRHQShW30EiZmy2",
@@ -7,7 +8,8 @@
 	"createdDate": 1678969169058,
 	"descriptionMarkdown": "This Smelting array is fully tileable, so that you can make your own smelting chess board. ",
 	"fileName": "Tileable Smelting checkered.png",
-	"image": {
+	"image":
+	{
 		"height": 822,
 		"id": "Y0gFSEp",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/tileable/"
 	],
 	"title": "Tileable Smelting array chess board",
-	"favorites": {
+	"favorites":
+	{
 		"IqA7mqeukEdkGP4JOxzRRq7jxGs1": true
 	}
 }

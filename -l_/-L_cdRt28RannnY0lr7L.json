@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1904,
 		"height": 1224,
@@ -13,13 +14,15 @@
 	"descriptionMarkdown": "Train and bot based lab setup that consumes 1000 science packs per minute.\n(Excluding Military science)\n\nNeeds ~250 logistic robots to function. And has a very low buffer.",
 	"fileName": "FSEh2u7.png",
 	"title": "1k SP/M Train/Bot Based (Beaconed)",
-	"favorites": {
+	"favorites":
+	{
 		"UxzvgfID8xSPwgoewV2eVGeBeUJ3": true,
 		"RNWu1DSA3abT2VdQVU0kFucssDw2": true,
 		"KsxlwwfGD9Zx7vEWOJKMFIxycet2": true,
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "lsDrNkYpLJbLlqRjk5Igk8AnD7z2"
 	},
 	"tags": [

@@ -1,6 +1,7 @@
 {
 	"title": "solar chunk block",
-	"author": {
+	"author":
+	{
 		"userId": "xT8JaGQy9MchluVOJsssRzE5q6J2"
 	},
 	"authorId": "xT8JaGQy9MchluVOJsssRzE5q6J2",
@@ -10,7 +11,8 @@
 	"createdDate": 1609297188259,
 	"descriptionMarkdown": "96x96 chunk-aligned solar block with roboports\nratio is very close, rounded slightly toward accumulators\n(not really a city block, as there's no \"street\")",
 	"fileName": "96solarblock.png",
-	"image": {
+	"image":
+	{
 		"height": 1882,
 		"id": "kbf2Ilq",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/",
 		"/power/solar/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"vjAa4xMgJNTHLUo8PKxe8WRldDU2": true
 	}
 }

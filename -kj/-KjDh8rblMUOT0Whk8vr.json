@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 812,
 		"id": "1xyzzkb",
 		"type": "image/jpeg",
@@ -8,7 +9,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/EC%20LTN.png?alt=media&token=664d4981-2c43-4ce5-b40e-bf5978bd244b",
 	"numberOfFavorites": 6,
 	"title": "Electronic Circuits for Logistic Train Network",
-	"favorites": {
+	"favorites":
+	{
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"1W7UveBgEsN574xSN5hcvszQSIn1": true,
@@ -21,7 +23,8 @@
 	"descriptionMarkdown": "This makes about 1.2k/min with max prod/speed and max stack inserters.  It is 5 units of my other EC blueprint.  It uses Wider Chests for balancing, express loaders to load and unload the 2-4-0 trains at max speed.  The loading side holds 2 trains worth of circuits.  There is a single train stacker and a by pass of the loading section.\n\nWhen it is first starting it might order too many trains from LTN and cause a slight back up, but after it is running at steady state there is no need for a stacker as it unloads so quickly.",
 	"fileName": "EC LTN.png",
 	"lastUpdatedDate": 1493821595324,
-	"author": {
+	"author":
+	{
 		"userId": "q4O7HqsaMTTYRSEdtZUd8kN4gIo1"
 	},
 	"authorId": "q4O7HqsaMTTYRSEdtZUd8kN4gIo1"

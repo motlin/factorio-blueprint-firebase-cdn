@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pmMuEQv364ZAwirJIZRmkNUnfar2"
 	},
 	"authorId": "pmMuEQv364ZAwirJIZRmkNUnfar2",
@@ -7,7 +8,8 @@
 	"createdDate": 1662908901040,
 	"descriptionMarkdown": "The Early Compact Robots blueprint makes 2 Cargo + 2 Logistic robots per minute.\n\nInput: \n* Coal\n* Iron Plate\n* Copper Plate\n* Crude Oil\n* Water\n\nDesigned by MassTransit.",
 	"fileName": "Early Compact Robots.png",
-	"image": {
+	"image":
+	{
 		"height": 1264,
 		"id": "cyC0hvS",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "Early Compact Robots - 2/min Cargo & Logistic",
-	"favorites": {
+	"favorites":
+	{
 		"onTjnzELAcTHkqZVNYmHghMxDWu2": true,
 		"571jqbJYqRbYscAsozUcmvVnZXz1": true,
 		"NUmZd3tNEDg5i8sLwcvngWoJnpX2": true

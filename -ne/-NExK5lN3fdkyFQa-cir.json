@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "UiDMTdGG7RecrnUOGUvzXQLN08l2"
 	},
 	"authorId": "UiDMTdGG7RecrnUOGUvzXQLN08l2",
@@ -7,19 +8,21 @@
 	"createdDate": 1666402512044,
 	"descriptionMarkdown": "Here is an LTN set-up with a multi-fluid Pick Up Station.  It uses the circuit network to turn all the pumps off except for the pump that pump the requested fluid.",
 	"fileName": "20221021213106_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "D3Z35kh",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1666402512394,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/ltn/"
 	],
 	"title": "LTN Multi-Fluid PU Station",
-	"favorites": {
+	"favorites":
+	{
 		"NccTZW4SjvhKiXQlfmazRXNa84h2": true,
 		"2ENtrtvG4CaaQrYDmQAgkSazQJ43": true,
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true

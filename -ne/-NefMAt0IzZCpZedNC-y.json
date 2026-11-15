@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7Or6PhZcbtV402VL4ihohHIXyHj2"
 	},
 	"authorId": "7Or6PhZcbtV402VL4ihohHIXyHj2",
@@ -7,21 +8,23 @@
 	"createdDate": 1695092096607,
 	"descriptionMarkdown": "Converts button presses to X, Y coordinates that can be used as the foundation for a self expanding base.\n\nBlueprint book contains a modded version, with [Pushbuttons](https://mods.factorio.com/mod/pushbutton), [Nixie Tubes](https://mods.factorio.com/mod/SantasNixieTubeDisplay), and [Text Plates](https://mods.factorio.com/mod/textplates), but I've also included a pure vanilla version, where buttons are replaced with monostable circuits hooked up to constant combinators.",
 	"fileName": "factorio_O4sW8p2JRn.png",
-	"image": {
+	"image":
+	{
 		"height": 906,
 		"id": "ADDnowp",
 		"type": "image/png",
 		"width": 1005
 	},
 	"lastUpdatedDate": 1695092096846,
-	"numberOfFavorites": -1,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/",
 		"/circuit/counter/",
 		"/mods/other/"
 	],
 	"title": "Spiral Generator - for self expanding factories",
-	"favorites": {
+	"favorites":
+	{
 		"esvNuxWxJlfpeJRdIUYJRq0Uiwa2": true
 	}
 }

@@ -1,8 +1,9 @@
 {
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"title": "Rocket Fuel Production (13.65/min, tileable)",
 	"descriptionMarkdown": "Compact tileable blueprint for Rocket Fuel production. Tiles can be placed in any direction (both vertical and horizontal)",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 806,
 		"height": 541,
@@ -17,12 +18,14 @@
 		"/version/1,0/",
 		"/production/rocket parts/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"WqSdkhME7GbpgB2ETn8Hiu2XWgA3": true,
 		"gPqFJsV9mQSCYnpDKYG5xqrrrT23": true,
 		"JhEKLcnYOHP5J5Pnyt8MAC4cuXx2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "Dv8dCfkRdoN0u6ulB8ux8orG5sx2"
 	},
 	"authorId": "Dv8dCfkRdoN0u6ulB8ux8orG5sx2",

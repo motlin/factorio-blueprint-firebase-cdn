@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Lin2b94CWpP6NmgOaZAQWxMTDDA2"
 	},
 	"authorId": "Lin2b94CWpP6NmgOaZAQWxMTDDA2",
@@ -7,7 +8,8 @@
 	"createdDate": 1678927544627,
 	"descriptionMarkdown": "This improves upon my previous builds for modules. This build was designed to be more cost efficient and uses about 300 less modules. Overall it takes about 30k less iron and 15k less copper to build (about 14% less). To build different types of modules just change the assemblers to the one you desire. Takes in raw resources.",
 	"fileName": "Screenshot 2023-03-15 194443.png",
-	"image": {
+	"image":
+	{
 		"height": 288,
 		"id": "hN5lees",
 		"type": "image/png",

@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Part 4 of 4: A set for an initial base.  This section builds construction bots and roboports.\n\nNote: This base is not efficient, fast, or optimized - nor is it intended to be.  The goal is to get started, then remove this later.\n\nI use this set of blueprints at the beginning of a map, then progress to a 'Starter' base which can build anything.\n\n* Part 1: Smelting: Basic\n* Part 2: Production: Basic\n* Part 3: Smelting: Oil & Bots\n* Part 4: Production: Oil & Bots\n",
-	"image": {
+	"image":
+	{
 		"height": 1995,
 		"id": "LLIjXdI",
 		"type": "image/jpeg",
@@ -18,7 +19,8 @@
 		"/production/robots/",
 		"/production/other/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "Wq3hD250rZff59zIuGT692xi9L82"
 	}
 }

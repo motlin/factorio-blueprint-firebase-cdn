@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "FQpa5xXtbvUyILo1TU3MIpPNJds2"
 	},
 	"authorId": "FQpa5xXtbvUyILo1TU3MIpPNJds2",
@@ -7,7 +8,8 @@
 	"createdDate": 1652348485901,
 	"descriptionMarkdown": "Compact fully beaconed Kovarex setup with limited uranium input.\nTop belt is for U-238, bottom belt is for U-235.\n\n**WARNING** stack size of at least 10 is required for this blueprint to work.",
 	"fileName": "Screenshot_20220512_113648.png",
-	"image": {
+	"image":
+	{
 		"height": 566,
 		"id": "LS2AEbt",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 		"/general/compact/"
 	],
 	"title": "Compact Kovarex",
-	"favorites": {
+	"favorites":
+	{
 		"lTGBGm4oeqd3DmDDKoN2WTFba0f2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

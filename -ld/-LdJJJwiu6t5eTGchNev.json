@@ -1,6 +1,7 @@
 {
 	"numberOfFavorites": 7,
-	"favorites": {
+	"favorites":
+	{
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
 		"wYexbdihmdg9U8DOP5G0yV7HpHj2": true,
 		"IU70TmR7MzeyPUOBwAqJSQ0hKpN2": true,
@@ -9,7 +10,8 @@
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true,
 		"uxeyNFOLRpeAxlH5GMZ5xIezw0S2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "5vIicesU8vPlTOBqxf6Zf5Z0H6a2"
 	},
 	"authorId": "5vIicesU8vPlTOBqxf6Zf5Z0H6a2",
@@ -17,7 +19,8 @@
 	"createdDate": 1556192776381,
 	"descriptionMarkdown": "City Block found in a Let's Play",
 	"fileName": "cityblock0.jpg",
-	"image": {
+	"image":
+	{
 		"height": 770,
 		"id": "vTROFwz",
 		"type": "image/jpeg",

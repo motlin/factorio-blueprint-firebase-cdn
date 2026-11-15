@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Cq0Hkc8P5VgPdifaLVb6sE8brgz2"
 	},
 	"authorId": "Cq0Hkc8P5VgPdifaLVb6sE8brgz2",
@@ -7,7 +8,8 @@
 	"createdDate": 1693417092054,
 	"descriptionMarkdown": "My 100% efficient tileable nuclear recator I've spent 50h designig and testing. It's capable of starting and continues operation under constant load, but due to the water requirement requires pumps evey 6 pipes to keep it fully operational. (built in and tested in Blueprint Snadboxes mod) Single module of the reactor produces 1,12GW. The blueprint is horizortaly tlieable without changes but for vertical tileing requires 180° rotation and acomodation of the water supply to the reactor.",
 	"fileName": "20230830183903_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "EIRVLQH",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/general/compact/"
 	],
 	"title": "Nuclear reactor setup for megabases.",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true
 	}
 }

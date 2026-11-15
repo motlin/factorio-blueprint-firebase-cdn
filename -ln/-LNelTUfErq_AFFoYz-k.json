@@ -5,11 +5,13 @@
 	"fileName": "20180930153226_1.jpg",
 	"numberOfFavorites": 3,
 	"title": "Productivity Modules Factory",
-	"author": {
+	"author":
+	{
 		"userId": "GKHy6bHjyGa9ZU2rV4wXZd3Ovr23"
 	},
 	"descriptionMarkdown": "Bot-based compact factory for making modules. Outputs 12 tier3 modules per minute. Ratios are close with green circuits overbuild. Needs iron, copper, plastic and sulfuric acid as inputs. Give it about 1200 bots, should be ample.",
-	"image": {
+	"image":
+	{
 		"height": 707,
 		"id": "PPYu2Wa",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/general/beaconized/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"rsWbW9i1CsfvS09MmjZm2faUs1a2": true,
 		"VWLRKEAf5rXYUs57cbHpV5OtIWq1": true,
 		"x737lAhQ3Fcc8KAF6f2NLu8kWlm2": true

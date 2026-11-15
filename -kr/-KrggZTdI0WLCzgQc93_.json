@@ -1,7 +1,8 @@
 {
-	"numberOfFavorites": 13,
+	"numberOfFavorites": 12,
 	"title": "4-12 Train/Bot MegaSmelter w/Beacons",
-	"author": {
+	"author":
+	{
 		"userId": "nhVaNpyaYZhDaMwT16ocG0VRD122"
 	},
 	"authorId": "nhVaNpyaYZhDaMwT16ocG0VRD122",
@@ -10,7 +11,8 @@
 	"descriptionMarkdown": "Bot Based smelter pulling from and pushing directly to 4-12 trains. 8 beacon effects to each smelter, tier 3 modules in every machine. Tileable along one axis, without connecting logic networks. Pretty electric network, OCD friendly.",
 	"lastUpdatedDate": 1504702331505,
 	"fileName": "Charlemagne's TrainBotSmelter.PNG",
-	"image": {
+	"image":
+	{
 		"height": 785,
 		"id": "VPNLEve",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/production/smelting/",
 		"/general/beaconized/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"PggW5XEILMNmeAoNMVIB7slcHyl2": true,
 		"1sPvUkBfeLRMHhLyEjzZHtILxGt2": true,
 		"H9Pn15jYm0VDB1a8FXBsjnaNnKO2": true,

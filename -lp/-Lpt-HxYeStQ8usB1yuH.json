@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "Just a 3x9 Kovarex Enrichment blueprint. Steel chest must be filled with 40 x U235 to start it up. Fill lower Belt with U238. Upper Belt is Output. ",
 	"fileName": "Anmerkung 2019-09-28 194251.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 291,
 		"height": 625,
@@ -20,7 +21,8 @@
 		"/version/0,15/"
 	],
 	"title": "Kovarex 3x9",
-	"author": {
+	"author":
+	{
 		"userId": "oMDvg2kOdEYh3ydv8N31faq27f22"
 	}
 }

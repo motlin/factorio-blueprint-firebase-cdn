@@ -1,6 +1,7 @@
 {
 	"numberOfFavorites": 2,
-	"author": {
+	"author":
+	{
 		"userId": "GhQ0teFwKjeKTgm59og7zWdAudt1"
 	},
 	"authorId": "GhQ0teFwKjeKTgm59og7zWdAudt1",
@@ -8,7 +9,8 @@
 	"createdDate": 1543803287496,
 	"descriptionMarkdown": "Out: 12/s\nIn: 24/s-green 24/s-plastic 24/s-copper\n\n\n\nBased on https://factorioprints.com/view/-L9pvCtup893cbKALoM4",
 	"fileName": "Безымянный.bmp",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1423,
 		"height": 581,
@@ -20,7 +22,8 @@
 	],
 	"lastUpdatedDate": 1543809511268,
 	"title": "Red Circuit Production - 12/s",
-	"favorites": {
+	"favorites":
+	{
 		"WOxfQOzEsPf8xQjCmfRDM2q0Pda2": true,
 		"bFjMzKzgPrR5ouWM2aw1HLcA5n83": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "M5S8ojXhXYVAO6dUcc3r0hHBCy72"
 	},
 	"authorId": "M5S8ojXhXYVAO6dUcc3r0hHBCy72",
@@ -7,19 +8,21 @@
 	"createdDate": 1654755429878,
 	"descriptionMarkdown": "Compares an two inputs and displays the \"fullness\" of the first input to the second (i.e. if the first input is 10 iron plates and the second input is 100 iron plates, the first row of lights will light up indicating that the first input only satisfies 10% of the second input.)",
 	"fileName": "customer-satisfaction-meter-vector-17800377.jpeg",
-	"image": {
+	"image":
+	{
 		"height": 780,
 		"id": "EDdbcij",
 		"type": "image/jpeg",
 		"width": 1000
 	},
 	"lastUpdatedDate": 1654755430199,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/circuit/indicator/"
 	],
 	"title": "Simple Meter",
-	"favorites": {
+	"favorites":
+	{
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,
 		"n49OsUi6BZVUbLaiQubPLHcKhx42": true,
 		"iDqA4HYvTlPQUWXb1m9413PY2kv2": true,

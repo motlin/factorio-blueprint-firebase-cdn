@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xRB2aDKxjrUKYuonqMj6EULeXnU2"
 	},
 	"authorId": "xRB2aDKxjrUKYuonqMj6EULeXnU2",
@@ -7,14 +8,15 @@
 	"createdDate": 1678464187494,
 	"descriptionMarkdown": "Complete Plant w/ modules and Tiles. Attach power to Big Electric Pole [item=big-electric-pole]. Stackable twice. Additional plants require the injection add-on blueprint.\n\n[font=default-large-bold]Features[/font]:\n* Tileable\n* Concurrent execution priority\n* Zero-Maintenance (recycle excess uranium)\n* Power Shutoff during recycling stage\n* LED indicators\n* All uranium products\n* Belt Based (minimal reliance on logistic robots)",
 	"fileName": "Capture d’écran 2023-03-10 170232.png",
-	"image": {
+	"image":
+	{
 		"height": 531,
 		"id": "gTJG0Pi",
 		"type": "image/jpeg",
 		"width": 1063
 	},
 	"lastUpdatedDate": 1678464187774,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/production/uranium/",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Uranium Production",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true
 	}
 }

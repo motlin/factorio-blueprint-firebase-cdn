@@ -2,7 +2,8 @@
 	"createdDate": 1605601964288,
 	"descriptionMarkdown": "Just a couple of logic gates without combinators, and a 4-bit adder. How it works: https://www.youtube.com/watch?v=soG9Hft5I3Q",
 	"fileName": "Screenshot_2020-11-17_09-32-00.png",
-	"image": {
+	"image":
+	{
 		"width": 1297,
 		"height": 538,
 		"id": "E4a6tgu",
@@ -17,7 +18,8 @@
 		"/mods/vanilla/",
 		"/version/1,0/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "xDs25X4GaCTeYJDlAoZOP8JZvy52"
 	}
 }

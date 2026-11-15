@@ -8,11 +8,13 @@
 		"/version/1,0/",
 		"/mods/aai/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "SDCROwoCG5ZPK4PqAvIRRL3vnTp2"
 	},
 	"descriptionMarkdown": "Move haulers between depots automatically. When placing a depot, place a Position Beacon in the middle of the depot. Then, set your hauler's drop-off depot to the Position Beacon ID by using the Star signal. The pick-up depot is set with the Mine signal. The value should be the ID of the beacon you want to go to. Also supports a fueling station to interrupt the normal process when low on fuel.",
-	"image": {
+	"image":
+	{
 		"height": 297,
 		"id": "6hi8Dpb",
 		"type": "image/png",

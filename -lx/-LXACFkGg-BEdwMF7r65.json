@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KHiVNgd8hhOuc9SwS2OqGYE00JA3"
 	},
 	"authorId": "KHiVNgd8hhOuc9SwS2OqGYE00JA3",
@@ -9,7 +10,8 @@
 	"title": "Tileable purple science production",
 	"createdDate": 1548523736226,
 	"descriptionMarkdown": "**Technology requirements:**\n\n* Maximum output with **Inserters capacity bonus 2**\n\n**Stats:**\n\nRatio|Input / min|Output / min\n---| ------------|---\nIron plate|90|\nLubricant|337.5|\nSteel plate|247.5|\nStone brick|225|\nGreen circuit|45|\nRed circuit|112.5|\nPurple science||45\n\n**Links:**\n\n* [Blueprint ratio calculations using Kirk McDonald's Factorio Calculator ](https://kirkmcdonald.github.io/calc.html#tab=graph&min=2&items=production-science-pack:f:7&ignore=steel-plate,advanced-circuit,iron-plate,electronic-circuit,stone-brick,lubricant)",
-	"image": {
+	"image":
+	{
 		"height": 984,
 		"id": "sByIJsI",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/production/belt based/",
 		"/production/science/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Qa5GcHTn3ZPfmddjLhmJmbIinwK2": true,
 		"whNKaKR5Y3eeKnguw3GUGeGRzgJ3": true,
 		"Vdfyg4Lk98QAUnrC2jpl5De4uFw1": true

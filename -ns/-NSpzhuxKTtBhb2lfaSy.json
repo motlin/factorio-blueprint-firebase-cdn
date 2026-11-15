@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ktjztAPqtYXHyHjy539P1klFB2b2"
 	},
 	"authorId": "ktjztAPqtYXHyHjy539P1klFB2b2",
@@ -7,20 +8,22 @@
 	"createdDate": 1681311850225,
 	"descriptionMarkdown": "7x this blueprint = 1960 / 1929 rocket fuel per minute required for 1 compressed express belt of space science\n\nIn: -310.8 Light oil\nIn: -0.741 Solid fuel\nOut: 0.802 Solid fuel\nOut: 0.104 Rocket fuel",
 	"fileName": "rocket fuelzz.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1056,
 		"id": "L4jFNj4",
 		"type": "image/png",
 		"width": 329
 	},
 	"lastUpdatedDate": 1681311850358,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/late game (megabase)/",
 		"/general/beaconized/"
 	],
 	"title": "UPS Optimized Rocket Fuel",
-	"favorites": {
+	"favorites":
+	{
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true
 	}
 }

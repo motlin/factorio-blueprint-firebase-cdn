@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BZ9BryyW62NeLfWDGZGlmP3sAHj1"
 	},
 	"authorId": "BZ9BryyW62NeLfWDGZGlmP3sAHj1",
@@ -7,19 +8,21 @@
 	"createdDate": 1674078844828,
 	"descriptionMarkdown": "Created and Modified From Reddit Post: https://www.reddit.com/r/factorio/comments/4qzn7m/my_blueprint_for_manufacturing_inserters/\n\n2 Stages of Production. First part can be done with simply Iron and Copper Inputs. Second stage requires a Red Circuit line to be added for the Stack and Stack Filter Inserters.\n\nAll chests are either passive or long term storage logistic network containers, so you can utilize them in your builds to auto-populate via worker robots.\n\nI recommend you put limits in the chests of say 1 slot for stack filters, maybe 2 for stack inserters, and the rest would be your preference, but it will run low on green circuits if you do not put chest limits. At least put them to 1 stack until the system has caught up with a full inventory, then adjust from there.",
 	"fileName": "CompactInserterMall_screenshot.jpg",
-	"image": {
+	"image":
+	{
 		"height": 709,
 		"id": "dg2Hyz1",
 		"type": "image/jpeg",
 		"width": 652
 	},
 	"lastUpdatedDate": 1674080156603,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/inserters/"
 	],
 	"title": "Compact Inserter Mall",
-	"favorites": {
+	"favorites":
+	{
 		"WRHArC9HWPejoXLRTWuU42CiQgn2": true
 	}
 }

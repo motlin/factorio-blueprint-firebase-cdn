@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yZw6udPel9c07oSAMXjyAqtlI0x2"
 	},
 	"authorId": "yZw6udPel9c07oSAMXjyAqtlI0x2",
@@ -7,7 +8,8 @@
 	"createdDate": 1707043065802,
 	"descriptionMarkdown": "Artillery on water. Broadcasts a message when it fires and when it's almost empty",
 	"fileName": "waterarty.png",
-	"image": {
+	"image":
+	{
 		"height": 344,
 		"id": "cbNIBCS",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/combat/defense/"
 	],
 	"title": "Artillery on water",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"ojjy6M90aTbRQa5WeKMShJwRrvQ2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true

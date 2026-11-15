@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "maU7je24W6cqfu9R5pdiHbhkmHA3"
 	},
 	"authorId": "maU7je24W6cqfu9R5pdiHbhkmHA3",
@@ -7,7 +8,8 @@
 	"createdDate": 1657542086396,
 	"descriptionMarkdown": "Tileable beaconed kovarex. 8.04 235-U per min",
 	"fileName": "Снимок экрана (1013).png",
-	"image": {
+	"image":
+	{
 		"height": 412,
 		"id": "Vm4Sbct",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Bot-based kovarex",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}
 }

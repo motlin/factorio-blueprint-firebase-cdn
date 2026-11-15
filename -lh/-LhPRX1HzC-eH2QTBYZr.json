@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Easy make items for early play game",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "ZQKfCc1",
 		"type": "image/jpeg",
@@ -8,7 +9,8 @@
 	},
 	"lastUpdatedDate": 1560590554945,
 	"numberOfFavorites": 2,
-	"favorites": {
+	"favorites":
+	{
 		"1kDqXPoJ1jUhzksyQvg6543EC183": true,
 		"KLzUEpfH4KT3peMgxlEQUUKvbJY2": true
 	},
@@ -21,7 +23,8 @@
 		"/production/other/"
 	],
 	"title": "Basic Items",
-	"author": {
+	"author":
+	{
 		"userId": "xoDzH3jhkBQi2ECUoYxMiR0eUYh1"
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03"
 	},
 	"authorId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03",
@@ -7,7 +8,8 @@
 	"createdDate": 1637838586045,
 	"descriptionMarkdown": "物流ロボットのお試しモールです。\n緑モジュールを活用して省エネ設計です。\n鉄、銅など各資源を赤箱に詰めておくだけで、工場の拡張に必要なモノが作成されます。\n",
 	"fileName": "mall with robot.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "pKSuliS",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/robots/"
 	],
 	"title": "mall with Logistic robot",
-	"favorites": {
+	"favorites":
+	{
 		"d9UKmb2bWSc4DhSOGd58H1CDRn22": true,
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true
 	}

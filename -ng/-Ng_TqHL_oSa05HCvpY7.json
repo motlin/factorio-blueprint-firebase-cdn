@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "f2hEkBPArJS1lapkOTOoP4AR2Js2"
 	},
 	"authorId": "f2hEkBPArJS1lapkOTOoP4AR2Js2",
@@ -7,19 +8,21 @@
 	"createdDate": 1697140925711,
 	"descriptionMarkdown": "The CME will last for 120 sec, the battery should last for 138 sec\n\n25000 500ºC steam in tank / 3 turbines / 60 steam per sec = 138 sec\n\n138 sec x 5.8MW (MJ/s) x 600 turbines = 480GJ\n\nCME will total 182 GJ\n\nSTEAM MUST BE AT LEAST 500ºC",
 	"fileName": "Screen Shot 2023-10-12 at 13.28.47.png",
-	"image": {
+	"image":
+	{
 		"height": 1248,
 		"id": "6ieIEnI",
 		"type": "image/jpeg",
 		"width": 2276
 	},
 	"lastUpdatedDate": 1697140925828,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Umbrella Coronal Mass Ejection defense Steam Battery Space Exploration",
-	"favorites": {
+	"favorites":
+	{
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true,
 		"tHmMdZr98kMW0nUBFVNJhrOhmKd2": true,
 		"GNbsWDnsFZXKep3FNDDr43QdULx2": true,

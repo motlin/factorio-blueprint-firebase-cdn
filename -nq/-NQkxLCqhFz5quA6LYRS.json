@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,7 +8,8 @@
 	"createdDate": 1679079859489,
 	"descriptionMarkdown": "This factory can create modules with smelting plates and crude oil.\n\nIn the middle to late game you will need a module to create a beacon factory.\n\nFor example ”there is no clothes to go buy clothes! ”\n\nSo I designed a factory that doesn't use modules.\nIt's slow, but if you leave it alone, it will accumulate.\n\n[input]\n\nCopper plate: 55/s\n\nIron plate: 30/s\n\nCoal: 5/s\n\nCrude oil: 140/s\n\nWater: 305/s\n\n[output] \n\nSpeedModule3: 1.5/min\n\n[power consumption]\n\n48MW\n\nYou can make 1.5 modules3 in 1 minute with perfect ratio\n\nAdding options such as Efficiency and ProductivityModule\nOf course it will be slower.\n\n@Design by cowzy\n\nFor the time being, I designed it to input smelting metals, but\n\nI would also like to design a coal liquefaction version, as well as being able to burn ore.\n\n*last up date 3/18 2023*\n",
 	"fileName": "スクリーンショット 2023-03-18 033701.png",
-	"image": {
+	"image":
+	{
 		"height": 892,
 		"id": "TTmpAdT",
 		"type": "image/jpeg",

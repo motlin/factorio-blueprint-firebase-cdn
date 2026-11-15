@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hxjwCoibyxR4kJV1cHoR9dGbFYk2"
 	},
 	"authorId": "hxjwCoibyxR4kJV1cHoR9dGbFYk2",
@@ -7,21 +8,23 @@
 	"createdDate": 1684934653852,
 	"descriptionMarkdown": "Uses combinator trickery to make what a buffer should really be.\nMaintains a cache of items set in combinator for drones to pull from.\n\nSet what item(s) to pull in Constant Combinator\nSet amount of all items to pull in Arrhythmic Combinator\n\nNumber of items set in Arrhythmic Combinator will apply to all items set in Constant combinator. It's not possible to set amount individually for each item.",
 	"fileName": "True buffer chest.png",
-	"image": {
+	"image":
+	{
 		"height": 524,
 		"id": "VWV0Lxn",
 		"type": "image/png",
 		"width": 776
 	},
 	"lastUpdatedDate": 1684937625649,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/logistic (bot) based/",
 		"/mods/vanilla/",
 		"/general/storage/"
 	],
 	"title": "True buffer chest (Combinators)",
-	"favorites": {
+	"favorites":
+	{
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true
 	}
 }

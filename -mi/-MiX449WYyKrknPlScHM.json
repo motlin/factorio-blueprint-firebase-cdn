@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qSWd9DHmXVSbDBWCViHyR3ywvkB2"
 	},
 	"authorId": "qSWd9DHmXVSbDBWCViHyR3ywvkB2",
@@ -7,7 +8,8 @@
 	"createdDate": 1630511846213,
 	"descriptionMarkdown": "Should be enough for 60Spm ",
 	"fileName": "PM T2 Oil.png",
-	"image": {
+	"image":
+	{
 		"height": 1171,
 		"id": "eXTWwPa",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "T2 Oil Refinery [Experimental]",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

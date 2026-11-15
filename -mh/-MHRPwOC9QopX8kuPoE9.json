@@ -1,6 +1,7 @@
 {
-	"numberOfFavorites": 11,
-	"favorites": {
+	"numberOfFavorites": 10,
+	"favorites":
+	{
 		"ST2GJsNSStd3jPhlubAB1r2ebMY2": true,
 		"bSR62l1hWgcut8QnfXXNYczqB053": true,
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,
@@ -12,13 +13,15 @@
 		"6WiS6bbUZoNf7D8RwtL0Ah0cjyp2": true,
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "aWll9Y9cTyWZx7KCVkFcCsJr0442"
 	},
 	"authorId": "aWll9Y9cTyWZx7KCVkFcCsJr0442",
 	"createdDate": 1600352143128,
 	"descriptionMarkdown": "- Compact, no space wasted\n- Robot based\n- Beaconized, each type of level 3 module's production rate is 15/m/type, tile it if you need more.\n- Tileable and expandable\n- Easy control - Change the desire production quantity in 2 Arithmetic Combinators and Buffer Chests (Sum of 2 Buffer Chests = the number input to the 2 Arithmetic Combinators)\n- Indicator - know the storage level easily",
-	"image": {
+	"image":
+	{
 		"height": 1856,
 		"id": "214qROf",
 		"type": "image/jpeg",

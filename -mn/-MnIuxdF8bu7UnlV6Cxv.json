@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",
@@ -7,14 +8,15 @@
 	"createdDate": 1635643021981,
 	"descriptionMarkdown": "Some blueprints to help build out a rail network. All LHD. Snapped to the global grid at 48 tile intervals (max 6 car trains).\n\nThey are designed to upgraded in place - the multilane junctions will fit directly on top of each other and the 2 lane junctions without any deconstruction.\n\nRemember to always leave 1 full straight section between junctions.\n\nv2- changed design of the terminus to support 4 lane overlay.\n\nv3 - added optimized signals for several junctions.",
 	"fileName": "48gridrailsv1.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1263,
 		"id": "o9SVDsr",
 		"type": "image/jpeg",
 		"width": 1261
 	},
 	"lastUpdatedDate": 1635648689669,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/train/junction/",
 		"/mods/vanilla/",
@@ -23,7 +25,8 @@
 		"/train/left-hand-drive/"
 	],
 	"title": "48 Grid Rails LHD (for 6 car trains) v3",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true

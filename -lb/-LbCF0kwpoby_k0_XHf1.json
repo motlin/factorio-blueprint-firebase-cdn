@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "e03tHkqC5ka0V6BMCrN4OcUcyuH3"
 	},
 	"authorId": "e03tHkqC5ka0V6BMCrN4OcUcyuH3",
@@ -12,7 +13,8 @@
 		"/circuit/indicator/",
 		"/version/0,17/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"9fK5t2HPmLPyeMee8Zei2dM3Zv03": true,
 		"AHDdzEFoXcgJl1atSHNVbiGcmi53": true,
 		"j49Pn7VTRlWJs1bOjo6im2EEnpC3": true,
@@ -34,7 +36,8 @@
 	"createdDate": 1553926724520,
 	"descriptionMarkdown": "This is meant to be used in conjunction with my mining train wait station blueprint: https://factorioprints.com/view/-LbFY01vbgNk_tHyEbbv\n\nSpecial thanks to Teoxoy and his superb blueprint editor: https://teoxoy.github.io/factorio-blueprint-editor/\n\n**WHY**\n\nBefore I started using this setup, my trains were sent to mining stations to load up with resources, only to be closed before it arrives and then would go to it's drop-off empty-handed.  This is one part of a train control system that helps prevent sending trains to mining stations that don't have enough resources to fill them right away and to send only enough trains to the same number of open stations.\n\nEssentially I have trains stack to a single 'Wait' station, unique to the type of resource they're acquiring.  One at a time they enter this wait station and they see over the circuit network how many stations are open of their resource type and how many trains are already en-route to them.  As they leave, a **1-tick/+1** pulse is sent over the same network to a memory cell that counts the number of trains en-route to a mining station.  When the train arrives at a mining station (like the ones in this blueprint), a **1-tick/-1** pulse is sent, negating 1 from the memory cell.  So, using the memory cell and number of open stations, trains are only sent when there is more open stations than trains en-route.\n\n**HOW IT WORKS**\n1.  Train stations are closed by default.\n\n2. Mining resource is balanced/fed from the left to the first train station and inserted in chests evenly.\n\n3.  Once the quantity of the chests in the station exceeds 8000:\n - Train station opens\n - Belt is split and starts feeding in to the next station in the same way\n - A 1-value signal of the resource type is broadcast on the green circuit wire (the one attached to the big electric pole on the bottom).  \n *Example:* If mining iron, the signal will be Iron(1).  If another station of the same type opens, the signal will be Iron(2)\n\n\n4. When a train arrives at an open station:\n\n - Train station closes (don't worry, train will not leave until it's full)\n - A 1-tick pulse of C(-1) is broadcast on the green circuit wire (same one that broadcasts the resource type).  \n - Train gets loaded from chests.  Because they've been fed from the mine equally, all inserters will be loading the train at max speed.\n\n\n5. When train leaves, station will re-open and output it's resource signal if there are still more than 8000 items in the chests.  A pulse signal is **NOT** sent when train leaves.\n**SETUP**\n1. Give all stations the same name (i.e. Copper Mine).\n\n2.  Input 4 or 8 balanced belts from mining resource on the left (ensure it is only **ONE** type of mining resource).\n\n3.  Change the 'train arrival' pulse signal:\n - open the GUI for a decider combinator that is directly to the left of the train station and above the big electric pole (the ones with a C signal in the blueprint)\n - GUI will be showing *T > 0; C(1)*\n - Change signal C to a different signal that corresponds to it's resource type.  Make sure that it's a signal that won't be duplicated over the train circuit network, except at other mining stations of it's resource type and the corresponding wait station. I'd recommend:\n\n     * C - Copper\n     * I - Iron\n     * U - Uranium\n     * S - Stone\n     * L - Coal\n\n - Copy and paste settings from the combinator to the others in each station.\n\n\n4. Entrance/Exit for trains are on the lower right of the blueprint.\n\n5. Attach green wire on bottom to train-controlling circuit network.\n\nFeel free to post comments!  I love feedback!!!",
 	"fileName": "Stacking mining station with arrival pulse.png",
-	"image": {
+	"image":
+	{
 		"id": "OP5S3Lg",
 		"type": "image/jpeg",
 		"width": 2099,

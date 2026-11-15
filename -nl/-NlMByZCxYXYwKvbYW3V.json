@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5e26ZR7CHOPArU1qh3YCqqt1nJ23"
 	},
 	"authorId": "5e26ZR7CHOPArU1qh3YCqqt1nJ23",
@@ -7,7 +8,8 @@
 	"createdDate": 1702270069053,
 	"descriptionMarkdown": "Racetrack timer.\n\nThe constant combinator with the red square is the reset button. Turn it on then off to reset the timer, (while the combinator is on it will reset the timer every frame).\n\nThe combinator with the label \"C\" is how many laps the timer runs for. it can be any value up to 2 Billion, but the timer will overflow after 414 days.\n\nThe timer starts the race when the gate is crossed at the start of the first lap.",
 	"fileName": "Factorio 1.1.94 12_10_2023 9_46_16 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 287,
 		"id": "kTrDo5b",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Racetrack Timer",
-	"favorites": {
+	"favorites":
+	{
 		"xeF5fi8sHXSjDZCyLjO61JOwOnm2": true
 	}
 }

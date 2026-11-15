@@ -1,23 +1,26 @@
 {
-	"numberOfFavorites": 12,
+	"numberOfFavorites": 13,
 	"tags": [
 		"/train/junction/",
 		"/train/left-hand-drive/"
 	],
 	"title": "Foundation Rail Set LHD",
-	"author": {
+	"author":
+	{
 		"userId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2"
 	},
 	"authorId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2",
 	"blueprintString": "0eNpNjk9rg0AQxb/KMue11tQ/yV49BA+BFgqllFLUTHRAd2V3kkbE795VIfT4Zt77vTdB1V1xsKQZ1ARUG+1AfU3gqNFlt9x4HBAUEGMPEnTZL8qW1MEsgfQZ76Ci+VsCaiYm3PKrGH/0ta/QesMj6dhnm5aDFSFhMM6njF6qPOllf5Awggp2mcefyWK9fXdLxTpC/dssoSsr9DvhaMS7ES3z4FQYXsqajSWzutxTbfrwRvgbBqe8CO7J60f+WeRFY5PTWywuxgpuUTywznNvaN1WvI/iLD5kaRY9p0k6z39q0WXV",
 	"createdDate": 1594828587970,
-	"image": {
+	"image":
+	{
 		"height": 1025,
 		"id": "nZyrNC2",
 		"type": "image/jpeg",
 		"width": 1040
 	},
-	"favorites": {
+	"favorites":
+	{
 		"JOk9LdcYJbX1SgIjK9FuW4c8bHn1": true,
 		"6OlFyLaJT8XRwiietdrQ8om9r5g2": true,
 		"DwoXmgirtUTrvZHrlP34wENIfol1": true,

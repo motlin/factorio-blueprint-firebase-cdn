@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",
@@ -7,14 +8,15 @@
 	"createdDate": 1624306917475,
 	"descriptionMarkdown": "Super pasta intersection. It supports at least 11 car trains, I dunno what the max is. It is signaled for lhd. The main feature is that it's somewhat square and fat instead of long. Every intersection is buffered.",
 	"fileName": "spaghetv1.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1275,
 		"id": "XzBmW51",
 		"type": "image/jpeg",
 		"width": 1362
 	},
 	"lastUpdatedDate": 1624311310655,
-	"numberOfFavorites": 8,
+	"numberOfFavorites": 9,
 	"tags": [
 		"/train/track/",
 		"/train/junction/",
@@ -23,7 +25,8 @@
 		"/train/left-hand-drive/"
 	],
 	"title": "4 Way Spaghetti Monster v1",
-	"favorites": {
+	"favorites":
+	{
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,
 		"YI4Qs2SJ7XfyN9BNIFPSvWehYDz1": true,
 		"TdskFTIO3jZnvVunkJr5g90OCTw1": true,

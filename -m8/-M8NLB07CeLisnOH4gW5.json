@@ -6,7 +6,8 @@
 		"/version/0,18/"
 	],
 	"title": "Artillery Outpost",
-	"favorites": {
+	"favorites":
+	{
 		"vaADgqXNc6ZFFhGqWdEODhAGNgp1": true,
 		"UQJD7Zd3nChS589kuPwvOhFocQn2": true,
 		"V0Q4SJK58phP2jEreBbaRbNCWi92": true,
@@ -18,17 +19,19 @@
 		"SIune8tADRd1TGwhaXws0F3x1J32": true,
 		"dbWPj87zZGZM3V75swq79RcFkXD3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2"
 	},
 	"descriptionMarkdown": "This a small cheap and efficient artillery outpost. It features it's own supply train, effective turret placement and an attack detection system that minimizes robot casualties by removing mines and repairpacks from the logistic network during attacks. The small size also means that all laser turrets can reach every side of the outpost and help in defense.\n\nSee it in action here: ",
 	"fileName": "factorio_2020-05-27_22-12-42.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "csDggWj",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1590620112642,
-	"numberOfFavorites": 9
+	"numberOfFavorites": 10
 }

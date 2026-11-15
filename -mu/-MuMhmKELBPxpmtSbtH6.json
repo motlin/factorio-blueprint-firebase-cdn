@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1643222869494,
 	"descriptionMarkdown": "https://youtu.be/-HXrhyvPr70\n\n313 ticks loading or 5,21 secs for 50 stack items (ore,etc.). Uses a second line of long inserters to increase the loading speed.\n\nCloser to 20 full blue belts of continuous input or 5 belts per wagon. Therefore optimal operation is with 20+ belts (i would suggest using four 5 to 6 belt balancers if you use 20), the extra belts help with balancing and having extra production while an ore patch is drying of resources can be useful so that you won't fall in a sub-optimal operation immediately.\n\nThis is if not the fastest definitely among the fastest belt based loading you can get in vanilla factorio.",
 	"fileName": "Factorio Screenshot 2022.01.26 - 19.54.29.18.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "K7BXfDi",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/train/loading station/"
 	],
 	"title": "1-4 loading station, 24 blue belts input",
-	"favorites": {
+	"favorites":
+	{
 		"dKODuSYcovXizxj35jj50cbJWlz2": true
 	}
 }

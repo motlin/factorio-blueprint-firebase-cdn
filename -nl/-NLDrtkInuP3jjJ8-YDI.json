@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mCGrL6v5hINTBSy9VZzAR8FuZhh2"
 	},
 	"authorId": "mCGrL6v5hINTBSy9VZzAR8FuZhh2",
@@ -7,14 +8,15 @@
 	"createdDate": 1673139298287,
 	"descriptionMarkdown": "Riped from nilaus mega base in a book and made simple with no video needed. all things auto train in one spot. RED = DEMAND. GREEN = SUPLY. only hook up the wires to main power network it you want to use the Dashboard. making this so I don't have to dig around when making more stops or lose my BP files.",
 	"fileName": "fact auto trains nilaus.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "N0ePK5I",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1673139298291,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/circuit/indicator/",
 		"/general/mid game/",
@@ -26,7 +28,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Nilaus auto trains in a book",
-	"favorites": {
+	"favorites":
+	{
 		"kvJZURi1TcU1e34TaMupVk0CIWh2": true,
 		"kzhckKh394R4w81HUF2qkc3exd92": true
 	}

@@ -2,7 +2,8 @@
 	"lastUpdatedDate": 1498822160522,
 	"numberOfFavorites": 7,
 	"title": "Advanced Circuits, max beacons",
-	"author": {
+	"author":
+	{
 		"userId": "q4O7HqsaMTTYRSEdtZUd8kN4gIo1"
 	},
 	"authorId": "q4O7HqsaMTTYRSEdtZUd8kN4gIo1",
@@ -10,7 +11,8 @@
 	"createdDate": 1490978282571,
 	"fileName": "red circuits.png",
 	"descriptionMarkdown": "It makes 10 red circuits per second, 600/m with max production.  It inputs on belts and outputs with bots.\n\nTop is copper, middle is iron and bottom is plastic.  It's setup to belt the plastic from the network, or take in by belt.\n\nThe decider in the middle limits output to only work when there is less then 500 available in network.",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1585,
 		"height": 371,
@@ -23,7 +25,8 @@
 		"/version/0,14/",
 		"/production/advanced circuit (red)/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"5bXrHpG7GBTvxFV8pPNsFrrrVID3": true,
 		"m5GzoWSNudNt6hpl5Izq38mqYns1": true,
 		"2z4vj2FhY4RrKPREe6dtzGKUfMs2": true,

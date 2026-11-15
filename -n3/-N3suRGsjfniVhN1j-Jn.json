@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,20 +8,22 @@
 	"createdDate": 1654517253454,
 	"descriptionMarkdown": "Spaceship using set requests buffer chests to deliver and receive items.\nLogistic network contents minus contents of specific chests = contents of ship.",
 	"fileName": "image_2022-06-06_220547449.png",
-	"image": {
+	"image":
+	{
 		"height": 776,
 		"id": "QUYtTxN",
 		"type": "image/jpeg",
 		"width": 1180
 	},
 	"lastUpdatedDate": 1654517254456,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/circuit/counter/",
 		"/mods/other/"
 	],
 	"title": "Set requests ship example",
-	"favorites": {
+	"favorites":
+	{
 		"u87RAeLIkFfiWxLfvxnIbcRBCDA3": true,
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true
 	}

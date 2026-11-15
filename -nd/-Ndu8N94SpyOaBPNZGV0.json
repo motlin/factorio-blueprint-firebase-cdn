@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7Or6PhZcbtV402VL4ihohHIXyHj2"
 	},
 	"authorId": "7Or6PhZcbtV402VL4ihohHIXyHj2",
@@ -7,7 +8,8 @@
 	"createdDate": 1694266393225,
 	"descriptionMarkdown": "Takes in any number of positive-value signals, and cycles through them, outputting one type of signal at a time. Pairs well as input to my [Item Name Display](https://factorioprints.com/view/-NdrrEySAZYPqqK03n5K) circuit, which will take each cycled signal and display its name.\n\nThis can be useful to, for example, cycle through showing how many trains of each type are in your network, or the quantities of different items in your logistics network.\n\nBy default, this blueprint is configured to switch to a new signal every 2 seconds, or 120 ticks, and it will spend one cycle length with no signals being output. Both of these can easily be changed via the bottom right two decider combinators. More info about this is in the description of the blueprint.",
 	"fileName": "factorio_5l4HWO9Kpn.png",
-	"image": {
+	"image":
+	{
 		"height": 935,
 		"id": "gQI4TCU",
 		"type": "image/png",

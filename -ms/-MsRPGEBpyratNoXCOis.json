@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2"
 	},
 	"authorId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2",
@@ -7,7 +8,8 @@
 	"createdDate": 1641154156148,
 	"descriptionMarkdown": "The Outpost Walls book from the [Made to Measure](https://youtube.com/playlist?list=PLT-wONWTI6U_rLaVxqAShuphqmc0MNKVk \"Videoseries using the blueprints\") Blueprint books.\n\n[Album](https://imgur.com/a/CH93VcX),\n[Reddit Post with explenation](https://www.reddit.com/r/factorio/comments/rujrzs/factorio_made_to_measure_blueprints/)\n\nThe Outpost Walls book contains blueprints for modular walls defending outposts. The modules cover a straight wall, an inner corner and an outer corner. The technology used for defending from the biters is tiered in 5 tiers:\n1.\tWalls: Plain walls with medium power poles for guidance.\n2.\tTurrets: Adds belt fed gun turrets.\n3.\tLaser: Adds laser turrets.\n4.\tRequests Ammo: Replaces the belt with requester chests requesting piercing ammunition.\n5.\tUranium: Replaces the piercing ammunition with uranium ammunition.\n",
 	"fileName": "Outpost Walls_anrond.png",
-	"image": {
+	"image":
+	{
 		"height": 1152,
 		"id": "NJi8h5c",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/version/1,0/"
 	],
 	"title": "Factorio Made to Measure Outpost Walls",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

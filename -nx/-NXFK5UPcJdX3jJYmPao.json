@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HXPl0knGe1Yeb7NqC9osXzmtTp32"
 	},
 	"authorId": "HXPl0knGe1Yeb7NqC9osXzmtTp32",
@@ -7,7 +8,8 @@
 	"createdDate": 1686048630868,
 	"descriptionMarkdown": "A loop for creating U-235 using the Kovarex process. This requires (at least) the centrifuge, the purple filter inserter, the decider- and arithmetic combinators and the red and green wires. It also requires at least 41 U-235 and some U-238 to start the loop.",
 	"fileName": "Kovarex-loop.png",
-	"image": {
+	"image":
+	{
 		"height": 292,
 		"id": "JE08FsK",
 		"type": "image/png",

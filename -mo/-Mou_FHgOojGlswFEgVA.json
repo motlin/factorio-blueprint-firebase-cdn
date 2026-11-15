@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "knHtxh4wDXaumqgful47NygduO93"
 	},
 	"authorId": "knHtxh4wDXaumqgful47NygduO93",
@@ -7,14 +8,15 @@
 	"createdDate": 1637365384488,
 	"descriptionMarkdown": "# Sandbox kickstarter\nThis blueprint is for you, blueprint designer. Plonk it down in a sandbox game and fill the first 3 rows  to make each and every item available to build your blueprints with.\n\n## Features\n- Contains every item in the game[^1] and makes them available for building and logistic requests\n- Builds itself after a small [kickstart](#how-to-setup).\n- Has a garbage bin\n- Has infinite[^2] power\n- uses the _mysterious_ `Infinity chest`. Check inside to also find normal-, fast- and express `Loaders`.\n\n## How to setup\n[watch a small demo here ](https://imgur.com/a/nHFrTSg)\n\n1. Plonk down the blueprint\n2. Start filling the blueprint using the pipette tool (`Q` key by default[^3]) from the top-right to left.\n3. Enjoy.\n\nmake sure  that cheat-mode is on with  ```/c game.player.cheat_mode=true``` or by starting a sandbox game and enabling cheat mode. Otherwise, the `Electric energy interface` and `infinity chest` won't be available.\n\n#### Notes\n- Still needs `/cheatmode`  or `/sandbox`  tag of some sorts.\n\n#### predecessor\n- [sandbox compendium](https://www.factorio.school/view/-L7BnkM6kTxgOFpMWU6b)\n\n[^1] : Only some items are left out because they don't really make sense to obtain. You can check them out for yourself.  \n[^2]: the `electric energy interface` is set to produce `8333333333` units  of power.    \n[^3]: You can set custom keybinds in `Settings>Controls`>`Basic interaction`>`pipette tool`. It is useful not only to pick items you see that exist, but also to select from [ghosts](https://wiki.factorio.com/Ghost). \n\n",
 	"fileName": "hg438f8347gf83tf78634t23.png",
-	"image": {
+	"image":
+	{
 		"height": 1372,
 		"id": "ZJmCXrT",
 		"type": "image/png",
 		"width": 1482
 	},
 	"lastUpdatedDate": 1654591806456,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/mods/vanilla/",
 		"/production/mall (make everything)/",
@@ -24,7 +26,8 @@
 		"/general/compact/"
 	],
 	"title": "Sandbox kickstarter blueprint (vanilla)",
-	"favorites": {
+	"favorites":
+	{
 		"zVVk7GVeblcAwWqO9OFmYlDiuh32": true,
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true,
 		"BR1wQJQElEdkY6uYh560VS9AYMf1": true,

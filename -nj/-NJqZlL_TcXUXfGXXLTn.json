@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WVQWOAef3VfVGQrTZdLVZ1oLcJB3"
 	},
 	"authorId": "WVQWOAef3VfVGQrTZdLVZ1oLcJB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1671657887559,
 	"descriptionMarkdown": "8x9.4 speed + 6x7.4 speed 120% production electric furnaces per line = 44.85 items/sec.\nCan be improved to above 45 items/sec with 1 or 2 more beacons/less prod modules.",
 	"fileName": "4 blue.png",
-	"image": {
+	"image":
+	{
 		"height": 650,
 		"id": "3SyZcF3",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/version/1,1/"
 	],
 	"title": "4 Blue Belt Compact Furnace Setup",
-	"favorites": {
+	"favorites":
+	{
 		"H0OVd48PdpR5tnvLJ9W33wNaN612": true
 	}
 }

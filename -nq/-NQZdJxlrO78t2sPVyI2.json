@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mgDrJAKj4Fc9sb83V0w8NFoC0JP2"
 	},
 	"authorId": "mgDrJAKj4Fc9sb83V0w8NFoC0JP2",
@@ -7,21 +8,23 @@
 	"createdDate": 1678873284828,
 	"descriptionMarkdown": "##### Shows the percentage of load on nuclear and steam power plants. Solar panels and batteries are not included!\n\n### How to use:\n1. Find a free place where it will be convenient to see the indicator of the load on the reactors;\n2. Build blueprint \"Wattmeter (2)\" at this location;\n3. Build blueprint \"Wattmeter (1)\" next to the indicator. **IMPORTANT: Make sure that the combinators are not enabled - otherwise their synchronization may break and the combinators will have to be deleted and reinstalled!**;\n4. Provide the reactor from blueprint \"Wattmeter (1)\" with water and fuel, then start it;\n5. Wait for the tanks to fill with steam;\n6. Connect the substation in blueprint \"Wattmeter (1)\" to any substation in blueprint \"Wattmeter (2)\" with a **RED** wire;\n7. **ENJOY!**\n\n*Problems: Sometimes the meter may fluctuate and the load percentage display will fluctuate. If someone finds a way to fix this, everyone will be better off.*",
 	"fileName": "001.png",
-	"image": {
+	"image":
+	{
 		"height": 401,
 		"id": "e6xyMTY",
 		"type": "image/png",
 		"width": 408
 	},
 	"lastUpdatedDate": 1678873285309,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/power/nuclear/",
 		"/circuit/indicator/",
 		"/mods/vanilla/"
 	],
 	"title": "Power Counter",
-	"favorites": {
+	"favorites":
+	{
 		"lEPYdC58rvhWCgVGvgeoUBREKXf2": true,
 		"yehzpASIvFUJtKwWUefYRuiJFfo2": true,
 		"HJf3XvBw1YcrswZK6GJg3AwKgCG3": true

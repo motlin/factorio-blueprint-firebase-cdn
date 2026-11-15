@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BLWsXbdAsAavsekBKUGIpxcjjDj1"
 	},
 	"authorId": "BLWsXbdAsAavsekBKUGIpxcjjDj1",
@@ -7,14 +8,15 @@
 	"createdDate": 1667373615948,
 	"descriptionMarkdown": "For when you just want a massive belt bus\n\nI wanted to make a main bus for all my ores where I could just dump the ores in and it would sort them out. This was the result. I tested it to make sure it was throughput unlimited, and it is. 16 full blue belts in, no slowdowns. \n\nIt is also modular, so if you add another ore type, just clone it and change the filter on the splitters to whatever you want filtered out. \n\nAfter each ore is sorted, it goes through a 16 lane TU balancer from Raynquist's Belt Balancers Pack, which you can find here. https://www.factorio.school/view/-ML5RsMXhj7tnbbzs02H\n\nTechnically you could use this to sort literally anything, I just use it for ores. It's the first BP I've made, so it probably has room for improvement, but I wanted to share it anyways since I haven't been able to find anything like it at a similar scale.\n\nWorks in both modded and Vanilla scenarios, and due to the modularity of it, you can sort literally any item that goes on a belt, and it can also be upgraded with modded belts.",
 	"fileName": "16LaneSorterBalancer.png",
-	"image": {
+	"image":
+	{
 		"height": 711,
 		"id": "RvQBeu1",
 		"type": "image/jpeg",
 		"width": 1339
 	},
 	"lastUpdatedDate": 1667373704951,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/",
 		"/belt/express transport belt (blue)/",
@@ -23,7 +25,8 @@
 		"/version/1,0/"
 	],
 	"title": "Modular 16 Lane TU Ore Sorter and Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"2rKFra4GkeewVKKlbifTzxGM2aA3": true
 	}
 }

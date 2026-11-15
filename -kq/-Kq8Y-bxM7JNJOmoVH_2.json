@@ -3,7 +3,8 @@
 	"createdDate": 1501251242935,
 	"descriptionMarkdown": "This Nuclear Power Plant not quite optimal for full used steam - 3 Steam Turbine (+15 MW) were excluded from blueprint because not critical for power. Without them, the project looks better. May be added in any place (as you want).\n\n1. Maximal compact - about 70x35 title\n2. All-in-one - input: water, uranium ore and steel plates\n3. No robot, only belt\n4. Control I/O u-235 from Kovarex Plant. From output 41 U-235 only 40 send to plant, one move  to chest. (idea from [Gepwin video](https://www.youtube.com/watch?v=4cYLF-RyHwg))\n5. Many other controls chests and belts.\n6. Modules may be changed (speed or efficiency).\n\nTested in Creative mode - full 465 MW (>650C in reactor, wait after start).",
 	"fileName": "465MW.jpg",
-	"image": {
+	"image":
+	{
 		"height": 924,
 		"id": "zLhfTX1",
 		"type": "image/jpeg",
@@ -18,10 +19,12 @@
 		"/version/0,15/"
 	],
 	"title": "465 MW Nuclear Power Plant with full recycling",
-	"author": {
+	"author":
+	{
 		"userId": "9wcCjjsyBfam4zyRXmax6ZDJ0Ci2"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"bUR6Q8EJ4VNTDs2Lhv88YAkzaHJ3": true,
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true,
 		"bJyuVONMkORJNOcN9P8uyCuL0Js2": true,

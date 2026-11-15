@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "az3Rha1ImzYOcDPuQpcN1BRIKPc2"
 	},
 	"authorId": "az3Rha1ImzYOcDPuQpcN1BRIKPc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1693671065216,
 	"descriptionMarkdown": "Patch for [rhizome](https://factorioprints.com/view/-NdLYGqTmRBCCk8ujps2). It is needed when normal cells cannot be built, or their building is avoided. There are several situations:\n\n1. It is desired that water remains a blocker for beetles.\n2. It is desired that forest remains at least partially.\n3. Designing new factory.\n4. Oil extraction is like new factory design every time.\n\nPatch does not contain roundabouts, so ore is not routed, but at least water and forest do not block ore flow completely. Also, electricity is delivered.\n\nThis blueprint contains artificial ground. To build on water, place blueprint with Shift, wait for artificial ground to appear, then build the rest. Underground belts are distributed roughly evenly so if water is completely filled with patches, spidertrons cross the water easily by straight line routes.\n\nThere is a single 4x4 free area to add bot station on demand.\n\nWhen designing new factory, first patch cells are being built, then they are tweaked to make free space where required. As soon as ore and liquid can flow through in all directions, this is fine. Border underground pipes and belts have to be checked against [default cell](https://factorioprints.com/view/-NdLYGqTmRBCCk8ujps2), if they are still compatible, if distance did not became too long. Other cells are more tolerating than default one.",
 	"fileName": "Rhizome patch.jpg",
-	"image": {
+	"image":
+	{
 		"height": 520,
 		"id": "TMtBBcB",
 		"type": "image/jpeg",

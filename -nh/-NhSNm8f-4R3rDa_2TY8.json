@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cCOADiTVkWR3tpdDoVdRUrkSE202"
 	},
 	"authorId": "cCOADiTVkWR3tpdDoVdRUrkSE202",
@@ -7,7 +8,8 @@
 	"createdDate": 1698078859995,
 	"descriptionMarkdown": "This is a variable truth table with circuits. it can be configured to have up to 62 different output scenarios(rows in the example below).\nAny number of inputs with any number of outputs work.\n\nThe configured blueprint contains the following truth table:\n\nA B C D -> A B C D\n\n1 1 1 1   -> 1 0 0 0\n\n1 1 1 0   -> 0 1 0 0\n\nx 0 1 1   -> 0 0 1 1\n\n1 1 0 1   -> 0 0 0 1\n\nThe left 2 constant combinators contain the input truth table.\nThe top constant combinator contains the output of the truth table. \nThe bottom constant combinator contains the input signals",
 	"fileName": "variable truth table.jpg",
-	"image": {
+	"image":
+	{
 		"height": 688,
 		"id": "AbI2Ree",
 		"type": "image/jpeg",

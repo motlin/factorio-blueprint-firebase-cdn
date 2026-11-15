@@ -3,13 +3,15 @@
 	"descriptionMarkdown": "This is a book of blueprints to be used with the Logistics Train Network (LTN) add on.    I'd call this mid-game, as it uses robots for loading/unloading and fueling.    All stations are designed for 1:3 trains, which I find is enough for my current base.  The blueprints have connectivity to a 2 lane RHD rail design, but you can easily remove this and connect this to your own rail design.  \n\nThere are four different blueprints in the book:\n\nUnloading Station - Fairly basic station designed for unloading.  It uses active provider chests, which unload into storage chests.     The circuit network is connected to the roboport to be able to read the inventory of the whole logistics network.     The station is configured with a very high provider threshold so it doesn't accidentally become a \"provider node\" which can happen if you have too much of a resource in the network.   One unloading station can request many products.    This unloading station design is NOT very \"wide\" to hold many trains.  It works fine for a small network, but when you get busier you probably want  to have more open track before the station itself to avoid train lockups.  \n\nLoading station - Relatively simple LTN station that has the proper combinators to ensure the train is only loaded to the expected amount.     The circuit network is NOT connected to the roboport, only the chests that are used for loading.   Again, not very wide - Make it bigger if you have problems.  \n\nLoad + Unload station - Combines loading and unloading together with the logic described above.   Again, same thing with width - Make it longer if you have lockup problems.  \n\nDepot stations - a stack of four depot stations, fed with nuclear fuel.  You can easily adjust the fueling as you see fit.  This station will support 12 trains in the depot.    If you need more depot space, I would add a stacker before the depot rather than adding more lanes with stations.    You will probably want several depots around on a big rail network.  Spread them far and wide! ",
 	"numberOfFavorites": 4,
 	"title": "LTN - Simple Stations",
-	"author": {
+	"author":
+	{
 		"userId": "msckiXGw6BhPE5nVxoXExQFig3D3"
 	},
 	"authorId": "msckiXGw6BhPE5nVxoXExQFig3D3",
 	"createdDate": 1590767520737,
 	"fileName": "LTN-Screenshot.jpg",
-	"image": {
+	"image":
+	{
 		"height": 479,
 		"id": "FVIFpo5",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/train/unloading station/",
 		"/train/loading station/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"3LQpMA9g8hXK3r2GuNMhFHa5gQd2": true,
 		"LH9ofZZu0DTAcwQ49fomgIq1j6Q2": true,
 		"RNWu1DSA3abT2VdQVU0kFucssDw2": true,

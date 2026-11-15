@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jv9Y59gk5KaHHQgmZsCzu3Z2nSk2"
 	},
 	"authorId": "jv9Y59gk5KaHHQgmZsCzu3Z2nSk2",
@@ -7,7 +8,8 @@
 	"createdDate": 1638973504191,
 	"descriptionMarkdown": "It displays the % amount of set item in storage\nthe arithmetic combintaor on the right is the input you set the item you want and divide it to get % (e.g for 20000 in storage you divide it by 200, 5000 divide by 50 etc etc) then you connect it to the chest the items are stored in or to a roboport to read from logistic storage\n\nthe attached screenshot is just 8 of them stacked together ",
 	"fileName": "Zrzut ekranu (768).png",
-	"image": {
+	"image":
+	{
 		"height": 1075,
 		"id": "14b77WB",
 		"type": "image/jpeg",

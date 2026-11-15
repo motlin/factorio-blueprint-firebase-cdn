@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DbVHbecFD1giGtQJX6IZdetrIgR2"
 	},
 	"authorId": "DbVHbecFD1giGtQJX6IZdetrIgR2",
@@ -7,19 +8,21 @@
 	"createdDate": 1679028600496,
 	"descriptionMarkdown": "Step 1: connect a cable from the station to the far left Arithmetic Combinator and set station to **Read train contents**  \nStep 2: inside the right combinator set the constant value to **a = 'wagon size' * '# of wagons' * 'item stack size'** (for example a train with 4 wagons holding iron ore would be a = 40 * 4 * 50 = 8,000)  \n  \nCounter reads from left to right going up in 25% increments.  \nNote. there are no mods in this blueprint  \n  \n```(Each*100)/(a)=x%, where 'a' = wagon size * # of wagons * item stack size```\n",
 	"fileName": "5d377158eeffe7e3d401b8fe62ddcc6c.png",
-	"image": {
+	"image":
+	{
 		"height": 498,
 		"id": "6IDp63c",
 		"type": "image/png",
 		"width": 136
 	},
 	"lastUpdatedDate": 1679030015438,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "Train Percentage Counter (Vanilla)",
-	"favorites": {
+	"favorites":
+	{
 		"IkyvZK1c3EXI8Rcav7GhNzohZka2": true,
 		"5h7kuFgvmvdLXeCJk64LGXZZkFx1": true
 	}

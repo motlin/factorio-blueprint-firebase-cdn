@@ -1,9 +1,11 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YYKfFeMBCAeKcZhFL4L65sw0NMz2"
 	},
 	"descriptionMarkdown": "Allows you to switch output between two unique signals (default set to red and green science packs). Can set the cycle length in ticks (default 60)(60 ticks = 1 second). All settings on top three constant combinators, output on bottom constant combinators.",
-	"image": {
+	"image":
+	{
 		"width": 1920,
 		"height": 1050,
 		"id": "Ftpjf9s",
@@ -20,7 +22,8 @@
 	"createdDate": 1537814550867,
 	"fileName": "Signal Alternator Mk2.PNG",
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"th9Wik5CEOdid6pTuddvUze7qAj1": true,
 		"SS0ivWSelScggoritSCjMW2VOo32": true,
 		"fOAsuJ9iFeVlEvb1TFUS8P8LOl93": true

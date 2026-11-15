@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qXLnzFtk2ceZEqYWoW5sczRqvcw1"
 	},
 	"authorId": "qXLnzFtk2ceZEqYWoW5sczRqvcw1",
@@ -7,19 +8,21 @@
 	"createdDate": 1688013602790,
 	"descriptionMarkdown": "Space Exploration Meteor Defense for non Nauvis planets\n\nTwo Part Blueprint\n\nMeteor Resupply is to be placed on Nauvis near your main factory so logistic bots can resupply the delivery cannon capsules with materials. Theses capsules then get launched over to the Meteor Defense Blueprint on another Planet.\n\nMeteor Defense will then make meteor defense installation ammo on site to defend your off world planets from Meteors. Circuits are setup so to not over supply materials.\n\nAll that is required is to connect power, align the delivery cannon to land in the delivery chest and adjust the Signal between the transmitter and reciever.\n\n1 Pair per each planet.",
 	"fileName": "Meteor Defense.png",
-	"image": {
+	"image":
+	{
 		"height": 1429,
 		"id": "m3TRBL7",
 		"type": "image/jpeg",
 		"width": 1941
 	},
 	"lastUpdatedDate": 1688013603499,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Space Exploration Meteor Defense",
-	"favorites": {
+	"favorites":
+	{
 		"AvgfLfpEHASioDLs7N95kY0V12i1": true,
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
 		"96scKksgGvSLlD12ApyoyA6CEFC3": true,

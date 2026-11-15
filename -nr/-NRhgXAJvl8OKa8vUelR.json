@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RagIosMBQDZroFFgRFm9VC4RV4f1"
 	},
 	"authorId": "RagIosMBQDZroFFgRFm9VC4RV4f1",
@@ -7,7 +8,8 @@
 	"createdDate": 1680098861906,
 	"descriptionMarkdown": "Balanced nuclear, route fuel yourself.",
 	"fileName": "factorio nuclear.png",
-	"image": {
+	"image":
+	{
 		"height": 1266,
 		"id": "HSU4s2W",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Factorio vanilla nuclear",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true
 	}
 }

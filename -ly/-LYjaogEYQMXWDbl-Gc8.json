@@ -2,7 +2,8 @@
 	"authorId": "cBljQ9df9GW7V9AliNfLOhPNBfL2",
 	"descriptionMarkdown": "This Particular Blueprint Auto Requests whatever AAI Programmable Vehicle you put in requester chest and Deploys it up to 5 of that unit Until the value of that particular unit is Greater then 4\nRequestor Chest = (UNIT)\nTop Right Combinator = (Quantity of type Signal < 4 OUTPUT 1 of whatever signal) this can be changed.\nsignal goes to inserter and configure inserter to activate until signal is cleared Reads Content of Vehicle Deployer chest\nThe Arithmetic combinator and Decider Combinator are looped thru unit scanner and you would configure what unit you want it to count there\nArithmetic Settings Unit ID signal + 1 OUTPUT Unit ID Input to Unit Scanner Outputs to Decider Combinator Unit ID < Quantity Of Type Signal Outputs UNIT ID to Arithmetic Combinator",
 	"fileName": "AutoVehicleDeployer.png",
-	"image": {
+	"image":
+	{
 		"height": 746,
 		"id": "Hnkb7wj",
 		"type": "image/png",
@@ -15,10 +16,12 @@
 		"/version/0,15/",
 		"/mods/other/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "cBljQ9df9GW7V9AliNfLOhPNBfL2"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"ISlIx598w0Y2bI6M6NKKdUzHONw2": true,
 		"kOht14bSMCc1Lz86TALpXSERIdV2": true,
 		"j099BfaxjlgSY5LxT4SGByYDH7J2": true,

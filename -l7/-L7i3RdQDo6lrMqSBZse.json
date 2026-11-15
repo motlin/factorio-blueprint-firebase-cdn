@@ -3,14 +3,16 @@
 	"createdDate": 1521191340806,
 	"numberOfFavorites": 2,
 	"title": "[Bob Angels] Oxygen, Hydrogen out of pumps v.1.0",
-	"favorites": {
+	"favorites":
+	{
 		"v7YEnQSxeYS0S7azulrYxKWsxZ32": true,
 		"wy1phRzu68NuP0ofN7tF8TtCdUJ2": true
 	},
 	"authorId": "BMbr3u14ITaxo16fWERJChsrR3f1",
 	"descriptionMarkdown": "Requires only power, produce Oxygen and Hydrogen. Excess vented so you can use only one of them without jams.",
 	"fileName": "Oxygen, Hydrogen v.1.0.png",
-	"image": {
+	"image":
+	{
 		"id": "F4PgEjC",
 		"type": "image/png",
 		"width": 754,
@@ -22,7 +24,8 @@
 		"/mods/angels/",
 		"/version/0,16/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "BMbr3u14ITaxo16fWERJChsrR3f1"
 	}
 }

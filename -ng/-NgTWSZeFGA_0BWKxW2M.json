@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "W1wV72eicphn7qX4nkLkrpV0b8s1"
 	},
 	"authorId": "W1wV72eicphn7qX4nkLkrpV0b8s1",
@@ -7,19 +8,21 @@
 	"createdDate": 1697024170437,
 	"descriptionMarkdown": "To Start: Green Line with all 8 Sphere Signals and M-Signal being the average of all Spheres (Sum(All Spheres) / 8).\n\nTo Stop: Precondition that stops all Signals, when your idle conditions are met (Delta(All Spheres) < 4).",
 	"fileName": "Screenshot 2023-10-11 at 13.35.20.png",
-	"image": {
+	"image":
+	{
 		"height": 1217,
 		"id": "89uXqSV",
 		"type": "image/jpeg",
 		"width": 1183
 	},
 	"lastUpdatedDate": 1697024170681,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Arcosphere Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"tHmMdZr98kMW0nUBFVNJhrOhmKd2": true
 	}
 }

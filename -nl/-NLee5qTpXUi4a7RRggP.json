@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,21 +8,23 @@
 	"createdDate": 1673605443116,
 	"descriptionMarkdown": "Includes two blueprints. One with the uranium processing and the other one with kovarex enrichment process, both are tileable.\n\nAll the access uranium-235 from the process will go on to the next unit after the belt is full. ",
 	"fileName": "Skärmavbild 2023-01-13 kl. 11.14.10.png",
-	"image": {
+	"image":
+	{
 		"height": 782,
 		"id": "eyt8tPH",
 		"type": "image/jpeg",
 		"width": 1395
 	},
 	"lastUpdatedDate": 1673605911928,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/production/uranium/",
 		"/general/beaconized/"
 	],
 	"title": "Kovarex Enrichment Process",
-	"favorites": {
+	"favorites":
+	{
 		"Pw7XXRu6AZfCwtNPUIE4KinjTax1": true,
 		"PIFRF84PU0auQQqp76rQPpCOIWk1": true,
 		"CCeilOffxwfpFvuqYCkabVjg91Y2": true,

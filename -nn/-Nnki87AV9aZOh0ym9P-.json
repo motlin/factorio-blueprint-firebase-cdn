@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VfECARH34rWS15uJHUDY0vRkdAO2"
 	},
 	"authorId": "VfECARH34rWS15uJHUDY0vRkdAO2",
@@ -7,19 +8,21 @@
 	"createdDate": 1704845677123,
 	"descriptionMarkdown": "My Little Red Circuit Block",
 	"fileName": "NinjamuffinsRedCircuits.PNG",
-	"image": {
+	"image":
+	{
 		"height": 646,
 		"id": "1WkTIhI",
 		"type": "image/jpeg",
 		"width": 1206
 	},
 	"lastUpdatedDate": 1704845677436,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/advanced circuit (red)/"
 	],
 	"title": "Ninjamuffin's Red Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"ArB5RhcbZWabHRzDsHIOtbuGxjF2": true
 	}
 }

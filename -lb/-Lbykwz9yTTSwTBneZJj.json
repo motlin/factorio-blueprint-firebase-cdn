@@ -9,7 +9,8 @@
 		"/production/smelting/"
 	],
 	"title": "Ore-to-steel (1 blue belt of ore, 13 steel/s)",
-	"favorites": {
+	"favorites":
+	{
 		"hd2q4QDHOoOmMuc7Sr9iHsPfrD02": true,
 		"Otz6FdnpdPRYzMVZLRV9qggGM5r1": true,
 		"ug9RkisASYXEXZ6cTFLKJ2cynUY2": true,
@@ -18,12 +19,14 @@
 		"78H2kadyj0cdigv7rjQFxXPbdXx1": true,
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "9ete97NrnqUwBnVIk31YwNHimCD3"
 	},
 	"authorId": "9ete97NrnqUwBnVIk31YwNHimCD3",
 	"descriptionMarkdown": "## Consumes\n\n- 1 blue belt of iron ore (45/s or 2700/min)\n- ~70 MW\n\n## Produces\n\n- 12.96 steel per second, or 777.6 per minute.\n\n## Notes\n\nhttps://kirkmcdonald.github.io/calc.html#data=0-17-1&belt=express-transport-belt&dm=p3&db=s3&dbc=16&items=steel-plate:r:3888/5\n\nTakes a while to stabilize, since the iron smelters slowly fill up.\nI decided _not_ to put circuit network conditions on the iron ore inserters to prevent this, since doing so hurt throughput.\n\nThe infinity chests etc. are for demonstration purposes only.\n\n## See also\n\n- Also 777 steel/min, but narrower design: https://factorioprints.com/view/-LNic1PpfBRaOBYlcpfs\n- Full blue belt of steel: https://factorioprints.com/view/-L5UUB8gGPHG7UZeZbdw",
-	"image": {
+	"image":
+	{
 		"height": 547,
 		"id": "hgpqS7I",
 		"type": "image/jpeg",

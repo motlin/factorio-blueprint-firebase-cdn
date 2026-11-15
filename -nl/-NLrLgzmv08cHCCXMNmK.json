@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jzHbTzgFlcRGwF9qeLR5mT5UkHA2"
 	},
 	"authorId": "jzHbTzgFlcRGwF9qeLR5mT5UkHA2",
@@ -7,7 +8,8 @@
 	"createdDate": 1673818460273,
 	"descriptionMarkdown": "Single Ore auto supply & build railhead outpost  \n  -Auto balance bulk rail loading 4x blue belt  \n  -Auto supply default maintainence (lasers, walls, air filters etc)  \n  -Auto request qty > 1 for ghost's for base build or repair  \n  -Auto dump qty > 100 to requestor chest for export  \n  \nMods:  \nBulk Rail Loader  \nKrashtorio2  \nInventory Sensor  \nGhost Sensor  (LTN mode [requests are negative] , no roboport report)\nLTN  \nLTN Combinator\n\nNotes:\nRobot count set to ~200 active each (construction / logistics) with ~400 in storage, most available for export to other outposts.  \n\nBasic Inventory is controlled by LTN combinator or additional constant combinators.  Ghost scanner lowers request threshold from 25 to 1 for individual parts request.  \n\nOutput station buffer chest stores excess inventory available for export to other stations.  ",
 	"fileName": "Screenshot 2023-01-15.png",
-	"image": {
+	"image":
+	{
 		"height": 1073,
 		"id": "8lnmRKg",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/mods/krastorio/"
 	],
 	"title": "Remote LTN rail outpost",
-	"favorites": {
+	"favorites":
+	{
 		"tpZavJv6AqMaFRuBFMG44wpJIYo1": true
 	}
 }

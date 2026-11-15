@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IfMLZK1RA0RtMl0y4pFbMyPlWRY2"
 	},
 	"authorId": "IfMLZK1RA0RtMl0y4pFbMyPlWRY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1560051119520,
 	"descriptionMarkdown": "This system has the typical control by steam. \nIn addition, the circuits control the usage of Turbines to 1% of available power.\nThe internal solar panels and accumulators is enough power to power the pumps, arms, and roboports.\nI also use a accumulators equaling the amount of power I am producing, this seems to even out the large fluctuations in Turbine usage.\n\n\nAdd-Ons:\n         I use the Wireless add-on to avoid stringing cable.\n         This system expects 3 constants.\n                        1.   S constant = 15k Steam in storage\n                        2.   Z constant = 100 (represents 100% of power)\n                        3.   A constant = accumulator charge \n          \n          Just attach a constant combinator with the above parameters to a radio transmitter.\n\nTo start, add 1, just 1 fuel cell to each Reactor, the robots will handle the rest.\n\nIn the .jpg file you can see that the reactor easily backs up to another\nI use 25 sets of this system totaling 27.5GW.\n",
 	"fileName": "1-1 gw.PNG",
-	"image": {
+	"image":
+	{
 		"height": 872,
 		"id": "l5aY0iE",
 		"type": "image/jpeg",

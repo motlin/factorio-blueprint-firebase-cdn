@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QLOKvd8BC2ewM7Fgd5aoCjCbKVd2"
 	},
 	"authorId": "QLOKvd8BC2ewM7Fgd5aoCjCbKVd2",
@@ -7,7 +8,8 @@
 	"createdDate": 1703707455972,
 	"descriptionMarkdown": "Couldnt find a good rocket science pack blueprint that fit a 100x100 grid.",
 	"fileName": "factorio_x7qIyZGDuv.png",
-	"image": {
+	"image":
+	{
 		"height": 669,
 		"id": "Lv7fcR6",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/science/"
 	],
 	"title": "Rocket Science Pack for Space Exploration",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true
 	}
 }

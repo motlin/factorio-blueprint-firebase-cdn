@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PoDE8zPhukWWXuwmAY3MZWDrkd03"
 	},
 	"authorId": "PoDE8zPhukWWXuwmAY3MZWDrkd03",
@@ -7,16 +8,18 @@
 	"createdDate": 1618846141126,
 	"descriptionMarkdown": "This is my first blueprint design.   Be nice haha!",
 	"fileName": "first BP.png",
-	"image": {
+	"image":
+	{
 		"height": 1861,
 		"id": "id395rg",
 		"type": "image/jpeg",
 		"width": 1657
 	},
 	"lastUpdatedDate": 1618846141551,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"title": "Red/Green/Black Research",
-	"favorites": {
+	"favorites":
+	{
 		"PHBztIRw7shzsnmtWg6Pe2SeWUD2": true
 	}
 }

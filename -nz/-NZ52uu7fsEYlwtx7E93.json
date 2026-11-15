@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "04OjVEyOKkbIGteQvufVHYieh5C2"
 	},
 	"authorId": "04OjVEyOKkbIGteQvufVHYieh5C2",
@@ -7,20 +8,22 @@
 	"createdDate": 1688023838396,
 	"descriptionMarkdown": "Within Factory",
 	"fileName": "facrord.png",
-	"image": {
+	"image":
+	{
 		"height": 1795,
 		"id": "9gcbVUC",
 		"type": "image/jpeg",
 		"width": 1903
 	},
 	"lastUpdatedDate": 1688023838590,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/factorissimo/",
 		"/mods/krastorio/"
 	],
 	"title": "30 x 30 factory",
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uD02ngWvQoPIQAIQfFCGhapf8xO2"
 	},
 	"authorId": "uD02ngWvQoPIQAIQfFCGhapf8xO2",
@@ -7,7 +8,8 @@
 	"createdDate": 1651234028392,
 	"descriptionMarkdown": "A world-aligned 128x128 city block blueprint for solar panels/accumulators. Has ideal ratio (25:21) with exactly 1,000 solar panels. Includes lights, does not include radar. \n\nEdge-tileable with other blueprints in this series. Outer ring can be supplemented with defensive structures or serve as a vehicle path (full system book will include blueprints for brick/concrete and defenses).",
 	"fileName": "Xerol Grid Solar.jpg",
-	"image": {
+	"image":
+	{
 		"height": 894,
 		"id": "YKYWcLY",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/tileable/"
 	],
 	"title": "Xerol's Grid System - Solar Power",
-	"favorites": {
+	"favorites":
+	{
 		"voX1hxLNkIaAwrgjhESB96guG1u2": true
 	}
 }

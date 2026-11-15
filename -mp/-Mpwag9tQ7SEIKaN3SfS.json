@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "a4K5AW7pF7SyM6gNhs8RTfG0pXz2"
 	},
 	"authorId": "a4K5AW7pF7SyM6gNhs8RTfG0pXz2",
@@ -7,7 +8,8 @@
 	"createdDate": 1638473057033,
 	"descriptionMarkdown": "*** The Dectorio mod was used for concrete, walls, and lights. ***\nSuper simple and safe train crossing\nWhen wanting to lock multiple gates on one track for a long stretch, just remove any rail signals inside of the stretch so it only has one entry and one exit signal per track.\n\nTop track: Right-to-left traffic\nbottom track: Left-to-right traffic",
 	"fileName": "Factorio train crossing.png",
-	"image": {
+	"image":
+	{
 		"height": 428,
 		"id": "gz7uCx3",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/mods/other/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"65G7YglwzVSj5xoD5ENsCQfEmf82": true,
 		"RftY0icQgLUu6yfkIZ8W4aZeEGf1": true,
 		"YdTlnCVfX2Qrj37yavtbSYm32Wy2": true,

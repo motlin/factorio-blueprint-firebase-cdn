@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pfKX1cBkeAReu3uz9eKJhUWkY332"
 	},
 	"authorId": "pfKX1cBkeAReu3uz9eKJhUWkY332",
@@ -7,7 +8,8 @@
 	"createdDate": 1665522258121,
 	"descriptionMarkdown": "Simple Modular plug & play Blueprints for LTN stations. \nBuild the Station out of various Parts.\n\nhttps://i.imgur.com/V3KoYyB.png\n\n\nContains: \n\nClean Bases. \nLTN Requester/Provider Station.\nVanilla Train Limit Station for Simple Ore (WIP).\nLiquid Storage In/Export.\nCargo In/Export.\nSome Premade Clean Bases to quickly plug in to the Rail.\n\nPlace the base down. Place Provider/Requester heads. Place Cargo/Liquid Storage In/Export. Rename the Station and turn of the X Combinator to enable the Station.",
 	"fileName": "factorio_GtlC2krb99.png",
-	"image": {
+	"image":
+	{
 		"height": 524,
 		"id": "4lGK9Ca",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/mods/other/"
 	],
 	"title": "Simple LTN Modular Stations",
-	"favorites": {
+	"favorites":
+	{
 		"1QnI3FxqTFX33pPsWbghmrQjrCd2": true
 	}
 }

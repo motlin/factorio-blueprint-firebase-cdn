@@ -3,13 +3,15 @@
 		"/production/inserters/",
 		"/production/belts/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "pFZ1bMRUikTLU72RLWH1w6Tkldz2"
 	},
 	"authorId": "pFZ1bMRUikTLU72RLWH1w6Tkldz2",
 	"createdDate": 1521151584056,
 	"descriptionMarkdown": "### You like pasta? - I have spaghetti\nCompact automated **inserters**, **belts** and **assembling machines** production. For the early game it is possible to replace the blue belts by yellow ones!\nGear production is included but not capable of handling full load!\n\nRequired inputs:\n* 2 x Iron Plates\n* 1 x Electronic Circuits\n* 1 x Advanced Circuits\n* 1 x Lubricant\n\nInserters produced and stored in a chest:\n* **Fast Inserter**\n* **Long Inserter**\n* **Stack Inserter**\n\n**All tiers of belts** and **all tiers of assembling machines**, but only tier 3 with storage chests.\n\nEDIT 2018-03-16: Added missing inserter between red (out) and blue (in) splitter.",
-	"image": {
+	"image":
+	{
 		"height": 843,
 		"id": "FIuwu8t",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 	"fileName": "inserter-and-belts.PNG",
 	"numberOfFavorites": 2,
 	"title": "Inserters, Belts and Assembling machines",
-	"favorites": {
+	"favorites":
+	{
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true,
 		"uV63PBn78nOAAHdOZnMutoMNK6H3": true
 	}

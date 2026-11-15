@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "UUYwY2Y1atMpjm7MauGpRp6BlP23"
 	},
 	"authorId": "UUYwY2Y1atMpjm7MauGpRp6BlP23",
@@ -7,7 +8,8 @@
 	"createdDate": 1667309476281,
 	"descriptionMarkdown": "АЭС-03 вариант постройки ",
 	"fileName": "Power.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1077,
 		"id": "dJJoIHR",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "АЭС-03 Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"AY4UJ5ppBvOnRWFH9kaXlpuYzvp1": true
 	}
 }

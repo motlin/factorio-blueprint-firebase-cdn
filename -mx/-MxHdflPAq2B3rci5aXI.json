@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "a0wuzY5lK0cpyKf4rA7ROaBTtns2"
 	},
 	"authorId": "a0wuzY5lK0cpyKf4rA7ROaBTtns2",
@@ -7,19 +8,21 @@
 	"createdDate": 1646359133314,
 	"descriptionMarkdown": "800 rocket fuel / minute from coal liquefaction",
 	"fileName": "CL.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1055,
 		"id": "eJlMb8a",
 		"type": "image/jpeg",
 		"width": 1539
 	},
 	"lastUpdatedDate": 1646359133618,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/rocket parts/"
 	],
 	"title": "Rocket Fuel from Coal",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sUWQ7vYSDZXIMqDCM8Wt1siy42r1"
 	},
 	"authorId": "sUWQ7vYSDZXIMqDCM8Wt1siy42r1",
@@ -7,19 +8,21 @@
 	"createdDate": 1678252840483,
 	"descriptionMarkdown": "tileable setup for making making underground belts.",
 	"fileName": "image_2023-03-07_232026952.png",
-	"image": {
+	"image":
+	{
 		"height": 1263,
 		"id": "nT5ogsm",
 		"type": "image/png",
 		"width": 268
 	},
 	"lastUpdatedDate": 1678252840589,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/belts/"
 	],
 	"title": "Fast Underground Maker",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true
 	}
 }

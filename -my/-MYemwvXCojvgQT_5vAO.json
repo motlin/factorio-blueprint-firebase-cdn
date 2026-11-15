@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QYtE3SyGX7UKDVqWC9LtLKfXb8I3"
 	},
 	"authorId": "QYtE3SyGX7UKDVqWC9LtLKfXb8I3",
@@ -7,20 +8,22 @@
 	"createdDate": 1618846928722,
 	"descriptionMarkdown": "When starting with Pyanodons, it is nice to have some degree of help in the form of Furnaces for copper en iron ore. There are 2 input belts and 1 output belt. Just connect a belt with (raw)coal and one belt with Iron- or Copper ore. ",
 	"fileName": "Burners for ore.png",
-	"image": {
+	"image":
+	{
 		"height": 445,
 		"id": "Is3QU1p",
 		"type": "image/png",
 		"width": 1053
 	},
 	"lastUpdatedDate": 1618846928951,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/smelting/",
 		"/version/1,0/"
 	],
 	"title": "Pyanodons Early game Furnace",
-	"favorites": {
+	"favorites":
+	{
 		"pmUKxGbhJQZckhG2WfhhKsj2CEj2": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true
 	}

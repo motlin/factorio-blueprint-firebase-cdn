@@ -4,11 +4,13 @@
 	"createdDate": 1597690158951,
 	"fileName": "Steel smelting with stone furnace.png",
 	"lastUpdatedDate": 1597690957811,
-	"author": {
+	"author":
+	{
 		"userId": "LR0iHzVIkVb9bIxx9DLDY8LNTt62"
 	},
 	"descriptionMarkdown": "For smelting steel from iron ore in two steps with stone furnaces. The smelting facility that is convertible into electric furnace smelting.\n\nTwo outer downward belts transport ore while the four inner downward belts transport coal. The middle upward belt transport steel.\n\nBy removing the coal belts, one gets space to upgrade to electric furnaces without moving the other belts.",
-	"image": {
+	"image":
+	{
 		"height": 576,
 		"id": "mjeiPIu",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "Steel smelting with stone furnace (convertible into electric furnace)",
-	"favorites": {
+	"favorites":
+	{
 		"r03tIibySrc7sEH7FHbWD8IoIRy1": true
 	}
 }

@@ -1,14 +1,16 @@
 {
 	"descriptionMarkdown": "4-Lane 4-Way Intersection :: Right Hand Drive",
 	"fileName": "Intersection.png",
-	"image": {
+	"image":
+	{
 		"height": 936,
 		"id": "0yCHri6",
 		"type": "image/jpeg",
 		"width": 932
 	},
-	"numberOfFavorites": 12,
-	"favorites": {
+	"numberOfFavorites": 13,
+	"favorites":
+	{
 		"2NrZXmaq9KaS3AYsOUaNvAgonL43": true,
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true,
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true,
@@ -32,7 +34,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "4-Lane 4-Way Intersection :: Right Hand Drive",
-	"author": {
+	"author":
+	{
 		"userId": "dkHFEDOa9LUVTsno65go26wzm5D2"
 	}
 }

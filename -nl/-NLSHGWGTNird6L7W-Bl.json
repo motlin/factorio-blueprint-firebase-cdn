@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YG6650IS4CWtG0d88Xm33ZjJAim1"
 	},
 	"authorId": "YG6650IS4CWtG0d88Xm33ZjJAim1",
@@ -7,7 +8,8 @@
 	"createdDate": 1673381091592,
 	"descriptionMarkdown": "A set of blueprints for left-hand-drive intersections.\n\n4 lane rails with 3-rail spaces between parallel rails.",
 	"fileName": "Screenshot 2023-01-10 210120.png",
-	"image": {
+	"image":
+	{
 		"height": 1097,
 		"id": "Jp1SDVF",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/train/roundabout/"
 	],
 	"title": "4 Lane LHD Rails (3s)",
-	"favorites": {
+	"favorites":
+	{
 		"v0iVqNiHSrd2IGQ7a2JNru0GEfy1": true,
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true
 	}

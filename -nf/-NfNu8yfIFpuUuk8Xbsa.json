@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OBjLIdIN39f1RC59dTfWZGsfQu43"
 	},
 	"authorId": "OBjLIdIN39f1RC59dTfWZGsfQu43",
@@ -7,20 +8,22 @@
 	"createdDate": 1695856238569,
 	"descriptionMarkdown": "Fortified wall for a city block",
 	"fileName": "Capture d’écran, le 2023-09-27 à 19.09.18.png",
-	"image": {
+	"image":
+	{
 		"height": 1890,
 		"id": "fmDcpdd",
 		"type": "image/png",
 		"width": 672
 	},
 	"lastUpdatedDate": 1695856238677,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/junction/",
 		"/mods/vanilla/"
 	],
 	"title": "City Wall for city block",
-	"favorites": {
+	"favorites":
+	{
 		"sc4QLETEUmP0F9pT4cLehtWVJaA3": true
 	}
 }

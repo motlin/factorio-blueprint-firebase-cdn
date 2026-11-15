@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BWyINOrZ9BbTEqRfujVo2THZCvO2"
 	},
 	"authorId": "BWyINOrZ9BbTEqRfujVo2THZCvO2",
@@ -7,14 +8,15 @@
 	"createdDate": 1701808258376,
 	"descriptionMarkdown": "Este libro de un centro de equipamiento modular permite fabricar armaduras, escudo, robopuerto personal, etc. del juego para la versión vainilla, incluida la mecanoaraña.\n\nCuenta con 10 planos numerados del 00 al 10 y se debe implementar al principio el plano 00 que indica los materiales que se deben proveer y a partir de ahí se pueden colocar hacia adelante cualquier otro plano del libro en cualquier orden dependiendo de las necesidades de la fábrica.\n\nTambién incluye un plano de mejora para las cintas, insertadores y máquinas ensambladoras para aumentar la rapidez de la entrada de recursos y mejorar el tiempo de fabricación. Nota: se debe aplicar una sola vez por plano colocado ya que contiene cintas subterráneas de diferente nivel que van en la misma línea.\n\nCada máquina ensambladora tiene una salida a un cofre de almacenamiento logístico con filtro para el elemento fabricado y para disposición de la red logística. Los insertadores cuentan con una condición para que sólo inserten cierta cantidad de elementos, la cual se puede modificar dependiendo de las necesidades.",
 	"fileName": "hub equipamiento.png",
-	"image": {
+	"image":
+	{
 		"height": 382,
 		"id": "ijqyBGx",
 		"type": "image/png",
 		"width": 969
 	},
 	"lastUpdatedDate": 1701887533004,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/vanilla/",
 		"/production/mall (make everything)/",
@@ -26,7 +28,8 @@
 		"/production/other/"
 	],
 	"title": "Centro de equipamiento modular para la versión vainilla",
-	"favorites": {
+	"favorites":
+	{
 		"NHOKwoBTRCPayuY4LuSXR3aUkih1": true,
 		"w5wGyj4IsRThVuIW2ogn8EG5teN2": true
 	}

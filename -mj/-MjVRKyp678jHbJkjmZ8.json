@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1"
 	},
 	"authorId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1",
@@ -7,20 +8,22 @@
 	"createdDate": 1631558131775,
 	"descriptionMarkdown": "Symmetric, elegant red circuit factory. Requires roboports and logistic robots, and expects 25/s copper plates, 10/s iron plates and 10/s plastic bars in any nearby provider chests. Circuits are output onto a belt exiting south.",
 	"fileName": "AdvCircuits.png",
-	"image": {
+	"image":
+	{
 		"height": 1787,
 		"id": "9rUEhLC",
 		"type": "image/jpeg",
 		"width": 1787
 	},
 	"lastUpdatedDate": 1631558375471,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/production/advanced circuit (red)/",
 		"/production/logistic (bot) based/"
 	],
 	"title": "Four Hexagons - 5/s Advanced Circuit Factory",
-	"favorites": {
+	"favorites":
+	{
 		"Fw8NDPYrPQgsDxrAoTzdVCIEBSj1": true,
 		"9mmqZcK11qUYo9LjCSW8TH5VPoZ2": true,
 		"uL7kL3p7n5gFkYfNav4FlZM7bWz2": true,

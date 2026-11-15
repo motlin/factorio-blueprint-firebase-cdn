@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "unWHWAerMhM8TEzDj0Ns3KuBrBj1"
 	},
 	"authorId": "unWHWAerMhM8TEzDj0Ns3KuBrBj1",
@@ -7,7 +8,8 @@
 	"createdDate": 1662331168322,
 	"descriptionMarkdown": "Configured for 48 chests with iron ore.\n\nFull Red: 25% or less.\nYellow: 50% and 75%\nFull Green: 100%\n\nTo change the item and the amount of chests just change the item in the arithmetic combiner and put 1% of the sum of all items in the chests..",
 	"fileName": "item indicator.jpg",
-	"image": {
+	"image":
+	{
 		"height": 361,
 		"id": "ERIS4kq",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 	],
 	"title": "Item Indicator",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/item%20indicator.jpg?alt=media&token=76cb294a-67d9-4f31-a3a4-ee276391f1c9",
-	"favorites": {
+	"favorites":
+	{
 		"5oPlaxYavoMSuOPvqBWhrsGAgYV2": true,
 		"hxTZuEEgETSkPjmuO9llg2T7bQe2": true,
 		"fgLllH7MuoZQVZ7Q6PVcSW38d9n1": true,

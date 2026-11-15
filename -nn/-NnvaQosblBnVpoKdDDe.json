@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "o70z2Y1QN8bbQHbsM06i66rOAA22"
 	},
 	"authorId": "o70z2Y1QN8bbQHbsM06i66rOAA22",
@@ -7,7 +8,8 @@
 	"createdDate": 1705028205901,
 	"descriptionMarkdown": "Every light indicates a 10% increase of your storage. When your storage is empty, a red flashing light will occur. The red wire is connected to your storage, and the green wire is connected to the colored lights logic. The constant combinator connects to the (=) decider combinator using a green wire to avoid mixing up the red signals. You can replace the constant combinator with any storage unit you want, just be sure to use (max storage)/y=100 to get your percentages.",
 	"fileName": "Colored LED.png",
-	"image": {
+	"image":
+	{
 		"height": 1342,
 		"id": "FY5F5vv",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "Colored LED Indicator For Storage",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TrwtE0C8rzR0iZrvgCbcrIoEb7B2"
 	},
 	"authorId": "TrwtE0C8rzR0iZrvgCbcrIoEb7B2",
@@ -7,7 +8,8 @@
 	"createdDate": 1677122524913,
 	"descriptionMarkdown": "This is arguably a perfect tileable reactor design. \n\nEach half-row has 16 exchangers and 32 turbines. This is because \"outer\" reactors (ones with 2 neighboring reactors) produce 120 MW of heat and so need 12 exchangers while \"inner\" reactors (ones with 3 neighboring reactors) produce 160 MW of heat and so need 16 exchangers.\n\nAn \"inner\" half-row consumes 16*103 = 1652 water per second, or 1.37 offshore pumps worth, so each row has 2 offshore pumps.\n\nA 1-wide row of heat pipes can supply at most 20 exchangers, so at 16 per row there is plenty of heat bandwidth.",
 	"fileName": "Screenshot 2023-02-22 at 7.11.26 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 962,
 		"id": "CyW9Fhw",
 		"type": "image/jpeg",

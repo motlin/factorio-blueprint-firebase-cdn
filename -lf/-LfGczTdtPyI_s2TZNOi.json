@@ -8,7 +8,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "RobotFactory",
-	"favorites": {
+	"favorites":
+	{
 		"0AR5hMVW69PvepTjdvhlp6ZM6U32": true,
 		"wDRA5pN0x8atGx4ehfkkf7Pq73Z2": true,
 		"Qlg4c53YtmYEqVSDjTYSmLkj0rv2": true,
@@ -23,13 +24,15 @@
 		"3pwy7S66Vbdjmd3GxDZojZdjIij1": true,
 		"QdRYQzOrABV0fRWezdMxH9Ebdti2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "G92tvCzm91NrcqWNorAV3XQxLPB2"
 	},
 	"createdDate": 1558295345118,
 	"descriptionMarkdown": "An early-mid game blueprint for quickly getting some robots going. Built in 0.17\n\nInputs: \n\n- Copper plate\n- Iron plate\n- Steel Plate\n- Lubricant\n- Sulfuric acid\n- Plastic bars\n\nOutputs: \n\nWithout modules/beacons\n\n- about 2/min each of logistic and construction robots, and a little less than 1/min roboport.\n\nWith modules/beacons\n\n- up to 6/min of each robot, and 1/min roboport.\n",
 	"fileName": "robot factory.png",
-	"image": {
+	"image":
+	{
 		"height": 920,
 		"id": "rXnQd9T",
 		"type": "image/jpeg",

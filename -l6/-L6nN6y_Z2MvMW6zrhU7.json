@@ -1,6 +1,7 @@
 {
 	"fileName": "refined_concrete.png",
-	"image": {
+	"image":
+	{
 		"id": "QaCqkQU",
 		"type": "image/jpeg",
 		"width": 785,
@@ -9,7 +10,8 @@
 	"tags": [
 		"/general/compact/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Otz6FdnpdPRYzMVZLRV9qggGM5r1": true,
 		"DjYNvGesC5N1c9aGVkw7uZSZIcn1": true,
 		"fZcqlQRI7wbMDzewMJyIFmGc9iR2": true,
@@ -56,7 +58,8 @@
 		"k23EXV6CQNP76hEWfyLAcWwqOsl2": true
 	},
 	"title": "Compact Refined Concrete setup",
-	"author": {
+	"author":
+	{
 		"userId": "wB2EdKUDHBY0WyNWDXVeAuANzBO2"
 	},
 	"authorId": "wB2EdKUDHBY0WyNWDXVeAuANzBO2",
@@ -64,5 +67,5 @@
 	"createdDate": 1520206643163,
 	"descriptionMarkdown": "A compact base that takes only water iron ore and stone as input, and outputs refined concrete.",
 	"lastUpdatedDate": 1520206643163,
-	"numberOfFavorites": 38
+	"numberOfFavorites": 44
 }

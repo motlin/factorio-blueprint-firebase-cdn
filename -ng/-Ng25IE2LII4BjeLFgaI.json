@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "3Uyv3gT9TGglBpLG1gmnATKH0od2"
 	},
 	"authorId": "3Uyv3gT9TGglBpLG1gmnATKH0od2",
@@ -7,7 +8,8 @@
 	"createdDate": 1696564065369,
 	"descriptionMarkdown": "This setup allows reading multiple addresses.\n\nThere are two prints: the main clock, which polls addresses, and outpost radio.\n\nIn the main clock set C=number of cycles per one address, N=number of addresses, and in each row set A=address and T=time of polling.\n\nIn the outpost, set A=address",
 	"fileName": "Screenshot 2023-10-06 at 06.47.28.png",
-	"image": {
+	"image":
+	{
 		"height": 474,
 		"id": "7bCd758",
 		"type": "image/png",

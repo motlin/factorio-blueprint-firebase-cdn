@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "LPQZ48T2MTe9U1ahxnnuFPNyzy73"
 	},
 	"authorId": "LPQZ48T2MTe9U1ahxnnuFPNyzy73",
@@ -7,21 +8,23 @@
 	"createdDate": 1665951685683,
 	"descriptionMarkdown": "Factory layout for creating logistic and constructions robots. Output averages at roughly 190 robots/m (each).\n\nInputs:\n* Iron Plates\n* Steel\n* Lubricant\n* Batteries\n* Green Circuits\n* Red Circuits",
 	"fileName": "robots_production.png",
-	"image": {
+	"image":
+	{
 		"height": 970,
 		"id": "vmVExb4",
 		"type": "image/jpeg",
 		"width": 995
 	},
 	"lastUpdatedDate": 1665952357943,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/robots/",
 		"/mods/vanilla/",
 		"/general/beaconized/"
 	],
 	"title": "Robots Production",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"NccTZW4SjvhKiXQlfmazRXNa84h2": true,
 		"o87zD9kBpAagaCDS0eHOr6xX8Mb2": true

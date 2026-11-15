@@ -1,7 +1,8 @@
 {
 	"createdDate": 1593094132910,
 	"descriptionMarkdown": "***\nEng - The station generates about 480 mW. ***To enable it, you need to enable the constant combinator.*** It was ported from krastorio 2 to vanilla. The original was created by a person under the nickname *fed1sPlay*. \n\n***\n\nRus - Станция генерирует около 480 мВт. ***Чтобы её включить нужно включить постоянный комбинатор.*** Она была портирована с krastorio 2 на ваниллу. Оригинал был создан человеком под ником *fed1sPlay*. \n***\n",
-	"image": {
+	"image":
+	{
 		"height": 552,
 		"id": "QKtRwvu",
 		"type": "image/png",
@@ -15,11 +16,13 @@
 		"/general/mid game/"
 	],
 	"title": "2x2 Vanilla nuclear plant \"The SNEJINKA\"",
-	"favorites": {
+	"favorites":
+	{
 		"rbPyJKUVm0MITtMrWfEKfs6Pvj93": true,
 		"yRRWYmFTu1RB25NWs12qdVhw9Gx1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "42ByMqdogaYhkBy3BvRMOftZDxW2"
 	},
 	"authorId": "42ByMqdogaYhkBy3BvRMOftZDxW2",

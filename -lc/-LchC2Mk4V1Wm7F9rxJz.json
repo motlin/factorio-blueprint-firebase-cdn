@@ -1,14 +1,17 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IY4VWFTuFefI3tuYZ2682nUnRld2"
 	},
-	"image": {
+	"image":
+	{
 		"id": "wFRSVbC",
 		"type": "image/jpeg",
 		"width": 717,
 		"height": 1002
 	},
-	"favorites": {
+	"favorites":
+	{
 		"xC3z9fPCQNVAGoYquNMfKkeSVgT2": true,
 		"15kIx0oGGTaDL8hsyhiDi7WFR402": true,
 		"G4ArQDmnOWhgV23j8M41eU3aX7C2": true,
@@ -29,6 +32,6 @@
 	"descriptionMarkdown": "A setup I use for my 235 production. An easily tilealbe 4x6 design.\n\nEach run the inserter's will re-circulate the 2 units of 238 and 40 units of 235.\nThe extra unit of 235 is removed from the system and can be placed on a belt or chest as required.\nA buffer of 238 is held by the requester chest to continue the process.\n\nThe decider combinator settings are shown on the image for your convenience.\nThis system runs without any intervention, I have not had any issues since 0.16.\nPotentially with low power, the system could lock due to inserter speed however; I am yet to see this happen. \n\n",
 	"fileName": "Kovarex Processing.jpg",
 	"lastUpdatedDate": 1555537250113,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 7,
 	"title": "Kovarex Processing"
 }

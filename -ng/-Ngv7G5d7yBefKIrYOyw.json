@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7YKvm6vgHoV4nrxg2hi47sGXvaN2"
 	},
 	"authorId": "7YKvm6vgHoV4nrxg2hi47sGXvaN2",
@@ -7,7 +8,8 @@
 	"createdDate": 1697504104917,
 	"descriptionMarkdown": "Requires Stack Combinator mod.",
 	"fileName": "96x96MYWHW.png",
-	"image": {
+	"image":
+	{
 		"height": 480,
 		"id": "cpbsaNv",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 		"/general/late game (megabase)/"
 	],
 	"title": "96x96 CB with basic 1-in/out train stations w/ custom train limit logic for pickups",
-	"favorites": {
+	"favorites":
+	{
 		"s0XdHneqOXUB3RmDmxfBAnC41af2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "dSuYXRN5eMgFiFr43YR11FGh1ug2"
 	},
 	"authorId": "dSuYXRN5eMgFiFr43YR11FGh1ug2",
@@ -7,7 +8,8 @@
 	"createdDate": 1661515282556,
 	"descriptionMarkdown": "Nicely tileable smelting stack, designed to share a belt for fuel between two stacks. No need to split fuel and ore onto the same belt.",
 	"fileName": "FULL BELT YELLOW (15:S).png",
-	"image": {
+	"image":
+	{
 		"height": 2088,
 		"id": "Ii5hj8Q",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 		"/general/tileable/"
 	],
 	"title": "FULL BELT YELLOW (15/S)",
-	"favorites": {
+	"favorites":
+	{
 		"t17Xg52hPfZef4jy7Gp0R73wtdg1": true
 	}
 }

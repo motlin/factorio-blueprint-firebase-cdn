@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"QIE2KWG9txYWeZcZtcboDUSME8G2": true,
 		"mgzaB559GKQRL7QtiME6MluIubD2": true,
 		"PMSzTNnoEZY1rtMLsgTzlFRiuY82": true,
@@ -14,7 +15,7 @@
 	"descriptionMarkdown": "Produces one Spidertron per minute, with a one minute startup lag, without over-producing expensive intermediates or hogging expensive resources.\n\nThis system will not over produce any modules, fusion reactors, or exoskeleton legs, and will not buffer low density structures, rocket control units, or blue circuits in the assembling machines, except for a small amount of blue circuits in the fusion reactor assembler.\n\nA requester chest can be used to remove any items in the buffer chests. This pauses the order without disrupting it.\n\nTo reduce material cost only tier 2 modules were used in the design.\n\nBe careful not to order too many Spidertrons as there is no easy way to stop an ongoing order. If you find yourself in this situation I recommend cutting and pasting the system.",
 	"title": "On Demand Spidertron production",
 	"lastUpdatedDate": 1615601273670,
-	"numberOfFavorites": 5,
+	"numberOfFavorites": 8,
 	"tags": [
 		"/production/other/",
 		"/circuit/counter/",
@@ -23,12 +24,14 @@
 		"/general/late game (megabase)/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "u8fWVwvKXKXv15yU76ZVWr5jfE13"
 	},
 	"authorId": "u8fWVwvKXKXv15yU76ZVWr5jfE13",
 	"fileName": "Spidertron1638765167562756.png",
-	"image": {
+	"image":
+	{
 		"height": 893,
 		"id": "RdGmblP",
 		"type": "image/jpeg",

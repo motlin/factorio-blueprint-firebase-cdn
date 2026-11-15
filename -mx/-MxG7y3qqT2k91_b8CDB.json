@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pP3p8sMzfoSxh5LJgqBiAFqJ4SE3"
 	},
 	"authorId": "pP3p8sMzfoSxh5LJgqBiAFqJ4SE3",
@@ -7,7 +8,8 @@
 	"createdDate": 1646333780385,
 	"descriptionMarkdown": "Simple Nuclear Power - 40 MW\n\nInputs:\n- 1x Water\n- 1x belt Uranium fuel cell\n\nOutput:\n- 1x belt Used up uranium fuel cell\n\nA solar panel is needed to start up the power plant (to power the inserters)",
 	"fileName": "Nuclear Power 40 MW.png",
-	"image": {
+	"image":
+	{
 		"height": 817,
 		"id": "ec2ccaV",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/version/1,0/"
 	],
 	"title": "Simple Nuclear Power - 40 MW",
-	"favorites": {
+	"favorites":
+	{
 		"N6P0MWM3mfPF87ahiPeLJcKiJIt2": true,
 		"YY7MjrW8UKewDHdc9kQ1McG9dq23": true,
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true

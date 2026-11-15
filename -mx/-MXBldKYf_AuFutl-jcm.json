@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ptmVpuGKtsWcX2KNMqdppVVuOUJ3"
 	},
 	"authorId": "ptmVpuGKtsWcX2KNMqdppVVuOUJ3",
@@ -7,7 +8,8 @@
 	"createdDate": 1617269527973,
 	"descriptionMarkdown": "Simple tileable red circuit factory;Decent for early game i guess\n\nInputs marked with constant combinator\n\nKnown issues:\n<p> -T1 belts might be too slow if tiling",
 	"fileName": "BasicRedCircuitFactory.png",
-	"image": {
+	"image":
+	{
 		"height": 822,
 		"id": "Dzl3mAB",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Basic red circuit factory",
-	"favorites": {
+	"favorites":
+	{
 		"OkAcs00iftUnlcGpDhErwNyyOmf2": true
 	}
 }

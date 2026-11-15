@@ -4,11 +4,13 @@
 	"fileName": "factorio_2020-08-11_11-52-32.jpg",
 	"lastUpdatedDate": 1604623089841,
 	"title": "FlipReactorV3",
-	"author": {
+	"author":
+	{
 		"userId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2"
 	},
 	"descriptionMarkdown": "The blueprint must be rotated 180 degrees to tile properly, hence the name.\n\nThis is a tileable 2x2 nuclear reactor. It can output the max of 640MW when tiled between two other prints. Any type of fuel insertion control is not included. Offshore pumps are as close as possible to the center to allow placement on small lakes. Landfill is ofc also included. There are no pumps in the blueprint, meaning it doesn't need any electricity to start up.\n",
-	"image": {
+	"image":
+	{
 		"height": 1030,
 		"id": "ifoa0uB",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/",
 		"/version/0,18/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"K3nP6pRRpggda3eQgF2dLPjwT4g1": true,
 		"blkLw9R2vPSZ0ajgnDfTI0Lskkg2": true,
 		"i3tuKk4UukVWjIFlGXzeO8RTwmf1": true,

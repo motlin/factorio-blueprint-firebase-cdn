@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "FjqLmnpWvkQAHXTMzyNuAr4p82J2"
 	},
 	"authorId": "FjqLmnpWvkQAHXTMzyNuAr4p82J2",
@@ -7,14 +8,15 @@
 	"createdDate": 1671738508163,
 	"descriptionMarkdown": "##### Stamp down first blueprint, connect to your science. Constant combinator here sets the \"L (Limit)\" signal for how many science packs of each kind has to be on a belt. Use extension to append new blocks.\n\nThis build is my guess for how it is build in [this video](https://www.youtube.com/watch?v=fnijhEAFBSE).",
 	"fileName": "Sushi.png",
-	"image": {
+	"image":
+	{
 		"height": 1313,
 		"id": "8a15QBZ",
 		"type": "image/png",
 		"width": 288
 	},
 	"lastUpdatedDate": 1671739245602,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 10,
 	"tags": [
 		"/production/research (labs)/",
 		"/general/tileable/",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "Tileable Sushi Science",
-	"favorites": {
+	"favorites":
+	{
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true,
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true,
 		"CL9H3AtAEAfAongJ8uPTl7RdcE22": true,

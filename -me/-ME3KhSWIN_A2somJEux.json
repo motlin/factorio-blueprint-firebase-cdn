@@ -1,6 +1,7 @@
 {
 	"authorId": "HCiGlzK6kWRZQAFzca2eIqSKXxI2",
-	"image": {
+	"image":
+	{
 		"width": 960,
 		"height": 918,
 		"id": "qKcTL4d",
@@ -11,15 +12,17 @@
 		"/mods/seablock/"
 	],
 	"title": "Vertically tileable mid game mineral sludge factory for braver new world",
-	"author": {
+	"author":
+	{
 		"userId": "HCiGlzK6kWRZQAFzca2eIqSKXxI2"
 	},
 	"createdDate": 1596726893629,
 	"descriptionMarkdown": "This factory is using the dirt water electrolysis receipe with electrode in order to generate mineral sludge and mineralized water as it's main byproduct.The design is constrained by water pump extraction rate. The electrolysers are consuming 1155 water/s out of the maximum 1200/s.\n\ni've included a liquid/gas pipe bus for convenience.\nThis big boy is outputing :\n\n- 105 mineral sludge/s\n- 118 mineralized water/s\n- Way too much oxygen/hydrogen\n- some residual sulfur dioxide and saline water\n\nI see to main usage for the mineralized water :\n\n- charchoal production through green algae in order to use all the wood production into wooden board facilities\n- convert it to mineral sludge through geode processing.",
 	"fileName": "slagFactoryV2.png",
 	"lastUpdatedDate": 1596796777909,
-	"numberOfFavorites": 6,
-	"favorites": {
+	"numberOfFavorites": 5,
+	"favorites":
+	{
 		"0xkjCPRtKAMFNPnQYxtJlTsnUkg1": true,
 		"074jey9nB3bn2gyavqoBL2in5Sz2": true,
 		"B4VkEnok1JQDl7GRX91r0kBOcav2": true,

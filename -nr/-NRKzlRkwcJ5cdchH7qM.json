@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "bHrfIDimz2PQmmqR1p7vOl3DJjU2"
 	},
 	"authorId": "bHrfIDimz2PQmmqR1p7vOl3DJjU2",
@@ -7,20 +8,22 @@
 	"createdDate": 1679701252059,
 	"descriptionMarkdown": "48 Labs with 7 Lane insert",
 	"fileName": "48_labs_7_lanes.jpg",
-	"image": {
+	"image":
+	{
 		"height": 724,
 		"id": "uoYebDO",
 		"type": "image/jpeg",
 		"width": 1304
 	},
 	"lastUpdatedDate": 1680057486156,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/research (labs)/"
 	],
 	"title": "48 Labs with 7 Lane insert",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/48_labs_7_lanes.jpg?alt=media&token=0ff995bb-9e10-4099-a469-e7d4cb181fd0",
-	"favorites": {
+	"favorites":
+	{
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true
 	}
 }

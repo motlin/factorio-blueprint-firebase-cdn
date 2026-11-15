@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1U9wVZJ7s1RGMUZraMbOy4F1EKL2"
 	},
 	"authorId": "1U9wVZJ7s1RGMUZraMbOy4F1EKL2",
@@ -7,14 +8,15 @@
 	"createdDate": 1646974558143,
 	"descriptionMarkdown": "12 Lab science with beacons. Tileable so that as your SPM production increases you can expand easily\n- Red science is nearest the lab, white science is furthest",
 	"fileName": "IFLS.png",
-	"image": {
+	"image":
+	{
 		"height": 940,
 		"id": "Qn5reRN",
 		"type": "image/jpeg",
 		"width": 2304
 	},
 	"lastUpdatedDate": 1647326501016,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/general/tileable/",
 		"/production/research (labs)/",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "IFLS - Science - 12 Labs with controlled delivery - Tileable",
-	"favorites": {
+	"favorites":
+	{
 		"PhX25s1CD6VRwRZxRNqdd3anLAl2": true,
 		"SlieFY3Yvtdtcb1iS3wLsYwr5Bz2": true,
 		"LWO8IRtIHOaCG9Wg963hPUAtObt1": true

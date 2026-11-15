@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "H3QlaVpvadfVuTpGGxs7016oR2K3"
 	},
 	"authorId": "H3QlaVpvadfVuTpGGxs7016oR2K3",
@@ -7,20 +8,22 @@
 	"createdDate": 1687041383675,
 	"descriptionMarkdown": "Based on one of the auto power switches in https://www.factorio.school/view/-LBmXdOjVpK1gtDRK85T\n\nPre-configured to 80% instead of 20% so that it reacts more quickly to power dips. Removed the tiles.",
 	"fileName": "80% Power Switch [item=power_switch].png",
-	"image": {
+	"image":
+	{
 		"height": 224,
 		"id": "86AzEBZ",
 		"type": "image/png",
 		"width": 416
 	},
 	"lastUpdatedDate": 1687041383895,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/mods/vanilla/",
 		"/circuit/indicator/"
 	],
 	"title": "80% Power Switch",
-	"favorites": {
+	"favorites":
+	{
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,
 		"PimQSYKY0XNh5S1DjZ5qXN6SHB72": true,
 		"RGcy9OtUrZMEodlGTupgOCchNDp1": true,

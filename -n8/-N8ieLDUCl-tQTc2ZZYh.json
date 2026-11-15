@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "dgLFip2NjoT1NDK2izlC6IghoDw1"
 	},
 	"authorId": "dgLFip2NjoT1NDK2izlC6IghoDw1",
@@ -7,14 +8,15 @@
 	"createdDate": 1659713971335,
 	"descriptionMarkdown": "This book contains core pieces and concepts for Sushi design's.\n\nThe Red wire is measuring the contents of the Sushi.\nThe Green Wire carries the negative value of the red wire (1 attached combinator with settings *.* x (-2) \n\nAdding to the Sushi\nHard coded early Red Sushi:  Connect belt or inserter with RED wire, and hard code the wanted item on it with Item < desired number on belt. \nAdvanced circuit Sushi.\nYou can use the red belt connection on this as well.\nUse filter inserters with \"Set filter\" connecting the Green wire to the Sushi it is inserting to, and Connecting a Signal generator with Red wire to the filter setting the desired items on it with the number. \nNOTE: 1 filter inserter should not have more than 5+ different (+ signal) on it. In case it does, the 6th item won't be picked up until something is already filled on the belt.\n\nRemoving from the belt require nothin, you can use long inserters in comnbination with the Red wire, and undergrounds for direct feed.\nAs long you keep the basic balance and have all cables connected with the Combinator the Sushi should always balance itself to the desired contents, even if player picks up items from the belt.",
 	"fileName": "image_2022-08-05_173845768.png",
-	"image": {
+	"image":
+	{
 		"height": 934,
 		"id": "NkMFGb8",
 		"type": "image/jpeg",
 		"width": 948
 	},
 	"lastUpdatedDate": 1659717355483,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 0,
 	"tags": [
 		"/general/tileable/",
 		"/general/compact/"

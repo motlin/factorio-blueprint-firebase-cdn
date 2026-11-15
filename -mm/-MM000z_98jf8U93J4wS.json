@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"3XiOM36Qe8T1SSMWv1XVwtIOdS62": true,
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
@@ -24,12 +25,14 @@
 		"/production/rocket parts/",
 		"/general/beaconized/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "QIE2KWG9txYWeZcZtcboDUSME8G2"
 	},
 	"authorId": "QIE2KWG9txYWeZcZtcboDUSME8G2",
 	"descriptionMarkdown": "Coal Liquefaction + Solid Fuel + Rocket Fuel\n\ncalc\nhttps://kirkmcdonald.github.io/calc.html#data=1-0-0&rate=s&min=3&fuel=solid-fuel&p=coal&dm=p3&db=s3&dbc=16&vis=box&items=rocket-fuel:f:12&modules=heavy-oil-cracking:;s3:8,solid-fuel-from-light-oil:;s3:14",
-	"image": {
+	"image":
+	{
 		"height": 1712,
 		"id": "MEGw3C1",
 		"type": "image/jpeg",

@@ -1,14 +1,16 @@
 {
 	"descriptionMarkdown": "This is a 2xN repeatable nuclear reactor setup can be expanded in blocks of 2x6 reactors forever. Best built over water, and in conjunction with the mods Platforms and Landfill Everything:\n\nhttps://mods.factorio.com/mod/platforms\nhttps://mods.factorio.com/mod/LandfillEverything\n\nCan be flipped to be expanded either to the left or right.\n\nIMPORTANT\nFor the beginning block, 16 heat exchangers and 27 steam turbines will need to be deleted to get the proper ratios, but after that, the full blueprint should be used.",
 	"fileName": "repeatableNuclearReactors.png",
-	"image": {
+	"image":
+	{
 		"width": 507,
 		"height": 919,
 		"id": "0SsZF3d",
 		"type": "image/jpeg"
 	},
 	"title": "Perfectly Repeatable Nuclear Reactor",
-	"author": {
+	"author":
+	{
 		"userId": "rPP2DdCJlmPvBwT44FZUwaEAevE3"
 	},
 	"authorId": "rPP2DdCJlmPvBwT44FZUwaEAevE3",
@@ -21,7 +23,8 @@
 		"/version/0,17/",
 		"/mods/other/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"UJdpKFeJ66bz11iHHUGjMVcZ8It2": true,
 		"XYxF6dLBPTR40dQ5jfEQJP9Vpbj1": true,
 		"KsxlwwfGD9Zx7vEWOJKMFIxycet2": true,

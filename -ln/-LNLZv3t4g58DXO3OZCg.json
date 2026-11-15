@@ -4,12 +4,14 @@
 	"descriptionMarkdown": "This build takes 1 electric miner per second, 1 engine per second, and 1 Advanced circuit per second to produce 1 Science pack 3 per second.\n\nAlthough it is part of my new [EXPENSIVE] recipe blueprint collection, it will also work in normal recipe mode.",
 	"lastUpdatedDate": 1537977434103,
 	"title": "1 Science pack 3 per second [blueprint]",
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"authorId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3",
 	"fileName": "expensive blue science.PNG",
-	"image": {
+	"image":
+	{
 		"width": 1412,
 		"height": 599,
 		"id": "h2BFGPd",
@@ -21,7 +23,8 @@
 		"/version/0,16/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"ZSnsZCTyfhNEYQDD7RFeWKP11Bs2": true
 	}
 }

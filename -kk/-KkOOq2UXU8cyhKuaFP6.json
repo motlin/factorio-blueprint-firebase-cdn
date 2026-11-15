@@ -9,12 +9,14 @@
 		"/power/solar/"
 	],
 	"title": "Tile-able solar + accumulator array",
-	"author": {
+	"author":
+	{
 		"userId": "CEwbYiSA70Qv7soQUYVOVk1nVqY2"
 	},
 	"authorId": "CEwbYiSA70Qv7soQUYVOVk1nVqY2",
 	"descriptionMarkdown": "land = electricity :)",
-	"image": {
+	"image":
+	{
 		"height": 916,
 		"id": "jyYEmsQ",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/solar.tiff?alt=media&token=2a156ca0-a352-40a3-9cd4-de690eaa82a0",
 	"lastUpdatedDate": 1499428992775,
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"rsWbW9i1CsfvS09MmjZm2faUs1a2": true,
 		"ygy5eZhPs0ZSDVSPsscMyG4NipB2": true,
 		"3jp4k3KUARWmg2JSgFXwsiV6YqL2": true

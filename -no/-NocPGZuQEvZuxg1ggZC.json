@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Y7xl8AIeIUhbVXpOUFj6Jm95Vkh1"
 	},
 	"authorId": "Y7xl8AIeIUhbVXpOUFj6Jm95Vkh1",
@@ -7,20 +8,22 @@
 	"createdDate": 1705779993056,
 	"descriptionMarkdown": "Uranium enrichment process",
 	"fileName": "111222333111.jpg",
-	"image": {
+	"image":
+	{
 		"height": 758,
 		"id": "cvJVBTV",
 		"type": "image/jpeg",
 		"width": 756
 	},
 	"lastUpdatedDate": 1705779993568,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/uranium/",
 		"/power/kovarex enrichment/"
 	],
 	"title": "Uranium enrichment process",
-	"favorites": {
+	"favorites":
+	{
 		"GNbsWDnsFZXKep3FNDDr43QdULx2": true
 	}
 }

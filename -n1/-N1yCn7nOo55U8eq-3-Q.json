@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "opiIMljI3tbtknRhHbBJrITKMoP2"
 	},
 	"authorId": "opiIMljI3tbtknRhHbBJrITKMoP2",
@@ -7,7 +8,8 @@
 	"createdDate": 1652458730086,
 	"descriptionMarkdown": "The purpose of this interchange is to provide both \"local\" (low speed) and \"interstate\" (high speed) railways.\n\nThe outer lines are the local ones, where trains are about to depart/enter the railway system to obtain/drop off resources. They are slower as trains enter/exit the railway.\n\nThe inner lines are the interstate lines, intended to be direct transit from one interchange to another. They are more full-speed, as once a train is on this line it cannot leave it until the next interchange. Since this interchange is the only place where a train can transition between the local and interstate lines.\n\nThe seemingly superfluous train stations are there for the pathfinding algorithm. As a train decides which rail line to take, it will count the path through the train station as more expensive than the path without it. Thus, as a train goes from A to B, it will favor the high-speed rail line instead of the low-speed line, unless the destination is only accessible by the low-speed line.\n\nThe net effect of this interchange, then, is that trains going long distances will favor the high speed rail lines, and once they're on the lines they'll be able to go full speed from interchange to interchange. When they arrive at the last interchange before their destination, they will switch to the low-speed rail line (because there's no other way to get to their destination).",
 	"fileName": "Screen Shot 2022-05-13 at 9.12.32 a.png",
-	"image": {
+	"image":
+	{
 		"height": 1864,
 		"id": "BVPOw4p",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Multi-speed Interchange",
-	"favorites": {
+	"favorites":
+	{
 		"lMPRklTqYjWsHuLAiXuT390ESuP2": true,
 		"OhuJKsSKwkgzVEZuqI9BEJ0By8r2": true,
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true

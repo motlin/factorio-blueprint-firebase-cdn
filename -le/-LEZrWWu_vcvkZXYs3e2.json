@@ -4,12 +4,14 @@
 	"descriptionMarkdown": "Extension for the \"In the Box Storage\" System",
 	"numberOfFavorites": 2,
 	"title": "Storage in the Box Extension",
-	"author": {
+	"author":
+	{
 		"userId": "MWzpGZWGajfkWrMR2jl85rAitaE3"
 	},
 	"authorId": "MWzpGZWGajfkWrMR2jl85rAitaE3",
 	"fileName": "1e.JPG",
-	"image": {
+	"image":
+	{
 		"height": 160,
 		"id": "K4moGqp",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/factorissimo/",
 		"/general/storage/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"4x3FiHGpbjOLt9JjvcIZrfgaO9i2": true,
 		"hTH69Bg7GUZ1ndPDOY3WH9ecARj2": true
 	}

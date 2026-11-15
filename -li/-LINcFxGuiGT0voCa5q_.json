@@ -1,15 +1,17 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cHk44dJ5G9NvUxauEKFhZpTkVNX2"
 	},
-	"numberOfFavorites": 20,
+	"numberOfFavorites": 22,
 	"tags": [
 		"/version/0,16/",
 		"/train/junction/",
 		"/train/roundabout/"
 	],
 	"title": "4-Lane City Block Celtic Knot RHD",
-	"favorites": {
+	"favorites":
+	{
 		"Xm1fKyqX6Neb5GzNlMfdeVF9M0w2": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"zuzzQ4UJUleX2sWuorCTBET66Tq1": true,
@@ -38,7 +40,8 @@
 	"createdDate": 1532642791476,
 	"descriptionMarkdown": "Celtic Knot intersection packed in a City Block including a internal roundabout\n\nIt includes the tiles, power poles and lights for the cityblock",
 	"fileName": "Knot.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1530,
 		"height": 1384,

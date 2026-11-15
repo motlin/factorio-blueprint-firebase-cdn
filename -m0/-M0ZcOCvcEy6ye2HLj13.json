@@ -1,10 +1,12 @@
 {
 	"title": "Boiler Power Plant",
-	"favorites": {
+	"favorites":
+	{
 		"VhintsYwQPf4MPhSr7EaHnm32eV2": true,
 		"RLfp1ZGf16RFT2MSXVzB9eGTtmC3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "sLrdkEHOJ4hZEMRkGNC1o5w3Ta63"
 	},
 	"authorId": "sLrdkEHOJ4hZEMRkGNC1o5w3Ta63",
@@ -19,7 +21,8 @@
 	"createdDate": 1582236275634,
 	"descriptionMarkdown": "​Standard boiler power plant. This one uses burner inserters and two offshore pumps worth of boilers, divided evenly on each side of the belt.",
 	"fileName": "Boiler Power Plant.png",
-	"image": {
+	"image":
+	{
 		"height": 979,
 		"id": "oG6dfus",
 		"type": "image/jpeg",

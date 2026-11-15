@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "M6acPpcrZEcHdIFj0q6jxQiN58v1"
 	},
 	"authorId": "M6acPpcrZEcHdIFj0q6jxQiN58v1",
@@ -7,20 +8,22 @@
 	"createdDate": 1645827303545,
 	"descriptionMarkdown": "Invade enemy territory! Destroy their bases! Survive their retaliatory strikes!\n\nThis set of blueprints adds self-building, self-repairing, self-recycling offensive military outposts that fit within the roundabouts at the corners of Brian's city blocks. Outpost construction components and ammo are supplied by a specialized supply station that is added to the Red Mall, and you can program your own ammo production blocks to supply ammo to the outposts as well.\n\nDO NOT PLACE OUTPOSTS NEAR OTHER ROBOPORTS. The rest of the instructions are in the blueprints.\n\nFeatures:\n* Outposts fit into the roundabouts in the corners of [Brian's Self-Building Mega-Factory](https://factorioprints.com/view/-MNZWdWosuqr3vtaC2hD) (SBF)\n* Handy rail blueprints extend the network in orthogonal and diagonal segments\n* Construction supply station fits into the SBF Red Mall / Blue Mall blocks\n* Outposts can build and maintain themselves after you build a minimal construction site\n* When it's time to decamp, outposts unload themselves and export everything to the SBF the recycling network\n* Deconstruction planners quickly reduce an outpost down to a bare recycling station, then all the way back down to infrastructure\n* Outposts request nothing until at least one resource is halfway down, reducing train traffic\n* In case the LTN station loses its wiring after being destroyed and rebuilt by bots, there is an alarm. Just place the BP again to fix the wires.",
 	"fileName": "defense.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1210,
 		"id": "VhENvOf",
 		"type": "image/jpeg",
 		"width": 1656
 	},
 	"lastUpdatedDate": 1651095064983,
-	"numberOfFavorites": 15,
+	"numberOfFavorites": 18,
 	"tags": [
 		"/mods/ltn/",
 		"/train/roundabout/"
 	],
 	"title": "Brian's Invasion",
-	"favorites": {
+	"favorites":
+	{
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"KAs9myDf7Ma0PR9rFZ004ovoaad2": true,
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true,

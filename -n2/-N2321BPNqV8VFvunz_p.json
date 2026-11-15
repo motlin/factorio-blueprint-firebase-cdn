@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KAiH3RRhk1QqwrcC2hbUjjqMF0a2"
 	},
 	"authorId": "KAiH3RRhk1QqwrcC2hbUjjqMF0a2",
@@ -7,21 +8,23 @@
 	"createdDate": 1652556571426,
 	"descriptionMarkdown": "Allows you to request items that will be delivered via cargo rocket. In order to optimize the number of rocket launches, the rocket will only launch if the cargo is full or all of the following conditions are met:\n - All requested items must be at least 80% satisfied.\n - The requesting station must be almost out of an item (less than 20%).\n - The rocket will only attempt to launch every 2 minutes.\n\nTo request items, set the constant combinators on the Request transmitter.",
 	"fileName": "Screen Shot 2022-05-14 at 3.26.32 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 850,
 		"id": "LhJmLHg",
 		"type": "image/png",
 		"width": 1124
 	},
 	"lastUpdatedDate": 1652556587368,
-	"numberOfFavorites": 7,
+	"numberOfFavorites": 8,
 	"tags": [
 		"/version/1,0/",
 		"/mods/other/",
 		"/production/logistic (bot) based/"
 	],
 	"title": "Space Exploration - Logistic Cargo Rocket",
-	"favorites": {
+	"favorites":
+	{
 		"nQfAZHqfdedgCdivt9okfzA4XZB2": true,
 		"OhuJKsSKwkgzVEZuqI9BEJ0By8r2": true,
 		"huDOztq95nZubGY7FPHbMXrqt8e2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "h9LdwDEg48OxbJrlt4ADMsLj8L62"
 	},
 	"authorId": "h9LdwDEg48OxbJrlt4ADMsLj8L62",
@@ -7,7 +8,8 @@
 	"createdDate": 1696643512395,
 	"descriptionMarkdown": "Hex-based, infinitely tilable solar array. Contains a bot network. Sub-optimal ratio, biased towards accumulators (0.86 accumulators per solar panel) ",
 	"fileName": "BBB.png",
-	"image": {
+	"image":
+	{
 		"height": 923,
 		"id": "c418Aep",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/general/tileable/"
 	],
 	"title": "Hexagonal Solar Tile ",
-	"favorites": {
+	"favorites":
+	{
 		"61c4iW1tz1ZTv7VumqllnHHhJR73": true,
 		"0rMsuAL6vLYe2yAjcPakJDecSUv1": true,
 		"Qc3XOXem4ZQ0hXdjuT2mLCDnNKn1": true,

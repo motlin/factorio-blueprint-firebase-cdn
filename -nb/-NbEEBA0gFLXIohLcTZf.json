@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6XiLM2Wj16VaVGO1cDqAvkUrGR72"
 	},
 	"authorId": "6XiLM2Wj16VaVGO1cDqAvkUrGR72",
@@ -7,7 +8,8 @@
 	"createdDate": 1691399013921,
 	"descriptionMarkdown": "Plant directly on coal patch, expand as necessary",
 	"fileName": "civ_SE_fuelelec.png",
-	"image": {
+	"image":
+	{
 		"height": 389,
 		"id": "tPCPFs6",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "SE - Starter electricity",
-	"favorites": {
+	"favorites":
+	{
 		"SuM4t2pLv2RHPSQs87MKMbEfRAx1": true
 	}
 }

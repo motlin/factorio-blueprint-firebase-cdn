@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RNQKhmN5VtPYk5nmq6lhpXah09q2"
 	},
 	"authorId": "RNQKhmN5VtPYk5nmq6lhpXah09q2",
@@ -7,7 +8,8 @@
 	"createdDate": 1620704105535,
 	"descriptionMarkdown": "## 積み込み駅\n\n- 回路による、チェストの平均化\n- 待機線を考慮した信号\n- 駅の名前「**入れ」になっているので適宜変更すべし\n- Itemの個数による駅の無効化\n- 上下に繰り返し可能",
 	"fileName": "factorio_loading_station.png",
-	"image": {
+	"image":
+	{
 		"height": 971,
 		"id": "XTqf1OM",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lOWjLWRFmyUPIpDeBqzJahZmsky1"
 	},
 	"authorId": "lOWjLWRFmyUPIpDeBqzJahZmsky1",
@@ -7,19 +8,21 @@
 	"createdDate": 1698306099826,
 	"descriptionMarkdown": "simple and functional",
 	"fileName": "artilleria.PNG",
-	"image": {
+	"image":
+	{
 		"height": 408,
 		"id": "08EMdOL",
 		"type": "image/png",
 		"width": 562
 	},
 	"lastUpdatedDate": 1698306100340,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/guns and ammo/"
 	],
 	"title": "artillery bullets",
-	"favorites": {
+	"favorites":
+	{
 		"eNQYJc3lHSXbMUiL3upBwXgnvmi2": true
 	}
 }

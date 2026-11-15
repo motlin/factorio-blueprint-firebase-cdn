@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "rIf4THumjrUinLpOoIZ7ZWyM0tC2"
 	},
 	"authorId": "rIf4THumjrUinLpOoIZ7ZWyM0tC2",
@@ -7,14 +8,15 @@
 	"createdDate": 1637353876118,
 	"descriptionMarkdown": "I wanted to make a lab setup that would be both compact and 12 beaconed, and the closest I found existing so far though was one that only worked for three belts. The next constraint I wanted was for it to be tile-able and use medium power poles to power everything, though I have included a blueprint that uses a substation instead. I feel like without getting a sushi belt system this is as compact as I can make it while still being tile-able.\n\nEdit: Decided to do some belt weaving, which cut out the single belt running across the middle, however the individual tiles encompass multiple labs to be tile-able.",
 	"fileName": "12 Beacon Lab.jpg",
-	"image": {
+	"image":
+	{
 		"height": 784,
 		"id": "xTQd1wz",
 		"type": "image/jpeg",
 		"width": 795
 	},
 	"lastUpdatedDate": 1637383354952,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/research (labs)/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/general/compact/"
 	],
 	"title": "Compact 12 Beacon Research Labs",
-	"favorites": {
+	"favorites":
+	{
 		"3kOljLXzQ4UiOGRyNojqbMn5CVy2": true,
 		"YNeXjXDB8LNm7iyvBWTzJUuwJkC2": true,
 		"YMklQJLVcigIf9PXjg7lSfrps883": true

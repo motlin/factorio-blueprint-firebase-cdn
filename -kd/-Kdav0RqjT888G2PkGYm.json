@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "Less labs version of my Bobs_Red_Green_Science blueprint.  Needs a iron, copper, and raw wood source.  Also again, the lighted electric poles mod is used. Ratios should be optimal without modules.  Cheers",
 	"fileName": "bobs_RG_science_small.PNG",
-	"image": {
+	"image":
+	{
 		"height": 521,
 		"id": "ACIbkP6",
 		"type": "image/png",
@@ -10,7 +11,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/bobs_RG_science_small.PNG?alt=media&token=761a9433-7883-4e53-8225-0492fe715218",
 	"lastUpdatedDate": 1499992487528,
 	"title": "Compact: Bobs Red_Green Science_small",
-	"favorites": {
+	"favorites":
+	{
 		"bzzly50eNscivwW2TTJaJm5zo393": true,
 		"nJoIIVaSsjbGo1YvhNeiOxYre3k1": true,
 		"bxvS1IOPanY65I2Ofsy41OZHl5L2": true,
@@ -33,7 +35,8 @@
 		"/mods/lighted-electric-poles/",
 		"/version/0,14/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "UlXf1N8EXUfddHj3a5NChfy0ssN2"
 	}
 }

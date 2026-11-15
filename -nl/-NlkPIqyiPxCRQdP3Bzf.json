@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vyfSVhHbhrPPmmHXTei8ed68bIX2"
 	},
 	"authorId": "vyfSVhHbhrPPmmHXTei8ed68bIX2",
@@ -7,21 +8,23 @@
 	"createdDate": 1702692994622,
 	"descriptionMarkdown": "Whenever a player enters it blocks trains from going across. \n\nWhenever a train is approaching it blocks players from entering.\n\nClearly shows whenever trains or players are being blocked.\n\nNo electricity needed, no wasted space, can be placed on any straight track you already have without issue.",
 	"fileName": "izzyscrossing.png",
-	"image": {
+	"image":
+	{
 		"height": 1442,
 		"id": "ulZsoFv",
 		"type": "image/jpeg",
 		"width": 1799
 	},
 	"lastUpdatedDate": 1702692994879,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/crossing/",
 		"/train/right-hand-drive/",
 		"/train/left-hand-drive/"
 	],
 	"title": "Izzy's Train Track Crossing",
-	"favorites": {
+	"favorites":
+	{
 		"RftY0icQgLUu6yfkIZ8W4aZeEGf1": true,
 		"0N1Rcyg4GGdzUKSIMZZDbzhzuiH2": true
 	}

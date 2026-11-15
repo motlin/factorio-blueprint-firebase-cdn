@@ -1,10 +1,12 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"qJP1Pt2LIgOfWGVKnTNSRmOeeX42": true,
 		"khLPe6WmLRMQMcimI8nXXVibBe63": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "5vIicesU8vPlTOBqxf6Zf5Z0H6a2"
 	},
 	"authorId": "5vIicesU8vPlTOBqxf6Zf5Z0H6a2",
@@ -13,7 +15,8 @@
 	"descriptionMarkdown": "Testing LTN Mod with minimal settings\n- 1x Train\n- 2x Depot\n- 1x Providing Station\n- 1x Requesting Station\n- 1x Unused/Empty Station",
 	"fileName": "ltn.jpg",
 	"title": "Bazinga Blueprint - LTN Test",
-	"image": {
+	"image":
+	{
 		"width": 785,
 		"height": 860,
 		"id": "pRVeQpN",

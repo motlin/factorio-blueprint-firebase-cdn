@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qL1BdS5UyvT3Fe8UjlxCpQpgQXW2"
 	},
 	"authorId": "qL1BdS5UyvT3Fe8UjlxCpQpgQXW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1676047964676,
 	"descriptionMarkdown": "Decider combinator outputs black=1 when a solar panel output falls below 40±2kW\nAssuming default day cycle, combinators should stay powered despite fully discharged accumulator.",
 	"fileName": "FFDASdd.png",
-	"image": {
+	"image":
+	{
 		"height": 398,
 		"id": "Z0yYp7c",
 		"type": "image/png",

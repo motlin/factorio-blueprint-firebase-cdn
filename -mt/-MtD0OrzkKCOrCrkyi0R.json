@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sfafevy9pRVEsj1NOSJQx4rLMrf1"
 	},
 	"authorId": "sfafevy9pRVEsj1NOSJQx4rLMrf1",
@@ -7,7 +8,8 @@
 	"createdDate": 1641986498209,
 	"descriptionMarkdown": "Coal to petroleum ~500 petroleum/s\nconsumes 1 full express belt of coal and can be tiled up to 3 times.\nincludes: self fueling boiler system, self starting oil barreling logistics system which will shut itself off once the system has gathered enough heavy oil, when tiling the overlay removes the startup items so no wasted parts.\n\nI use the waterwell mod but this can be fed normally using 1 offshore pump/tile",
 	"fileName": "Screenshot 2022-01-12 at 10.59.46.png",
-	"image": {
+	"image":
+	{
 		"height": 900,
 		"id": "9blzLGM",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/coal liquification/"
 	],
 	"title": "Tileable coal liquefaction (beacon)",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

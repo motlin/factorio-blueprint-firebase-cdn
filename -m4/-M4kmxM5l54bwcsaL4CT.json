@@ -1,7 +1,8 @@
 {
 	"createdDate": 1586735338993,
 	"fileName": "screenshot-tick-13150100.png",
-	"image": {
+	"image":
+	{
 		"height": 1791,
 		"id": "m6jMjWo",
 		"type": "image/jpeg",
@@ -13,7 +14,8 @@
 		"/production/batteries/",
 		"/general/beaconized/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"PWBsM8evP5RqCv798JwkWwmExP73": true,
 		"UQJD7Zd3nChS589kuPwvOhFocQn2": true
 	},
@@ -22,7 +24,8 @@
 	"descriptionMarkdown": "Outputs:\nBattery\n\nInputs:\nIron Plates,\nCopper Plates,\nSulfuric Acid",
 	"title": "Battery Assembly for Blue Belt",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/screenshot-tick-13150100.png?alt=media&token=9ec44361-d4c3-47b1-8aaf-e85dd3e446c2",
-	"author": {
+	"author":
+	{
 		"userId": "ZzvKtPV3t4TBwDOFAIOTxUlXZ1C2"
 	}
 }

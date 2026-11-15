@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2"
 	},
 	"authorId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2",
@@ -7,14 +8,15 @@
 	"createdDate": 1687936517192,
 	"descriptionMarkdown": "Merge four for a full blue belt",
 	"fileName": "purple675pm.png",
-	"image": {
+	"image":
+	{
 		"height": 1222,
 		"id": "tJDbHji",
 		"type": "image/jpeg",
 		"width": 2094
 	},
 	"lastUpdatedDate": 1687936517366,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/science/",
 		"/general/beaconized/",
@@ -25,7 +27,8 @@
 		"/general/tileable/"
 	],
 	"title": "Purple Science - 2700 / min",
-	"favorites": {
+	"favorites":
+	{
 		"ywlOvhX2mZS8RgA8Ly0UN2c99tu2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jB4PDkolTsXxmHNwYtbbWygJpgX2"
 	},
 	"authorId": "jB4PDkolTsXxmHNwYtbbWygJpgX2",
@@ -7,7 +8,8 @@
 	"createdDate": 1654140537442,
 	"descriptionMarkdown": "Precisely and efficiently fill Space Exploration rockets from logistic network. Items to load can be specified via received signal, or with locally populated constant combinators. Displays fullness of the rocket as a percent from 0 to 99. Can be configured to launch automatically, or when a Green signal is received in the input.\n\nConfiguration options:\n* S: Set to current inserter stack size (based on current research level). Defaults to max.\n* R: Should one stack of every item type be cached locally? Warning: one warehouse would not be sufficient!\n* O: Turns \"on\" the circuit. (Could be toggled by received signal.)\n* U: Controls whether unloading extra items should be delayed after launch, or even happen at all.\n* L: Controls whether loading new items should be delayed after launch, or even happen at all.\n* D: Secs to delay (un)loading after launch.\n* M: Ticks to hold input signal to prevent rapid or continuous changes to requests.\n\nIn addition to (R), up to one stack of specified types can be cached locally via separate constant combinators.\n\nColors indicate whether the rocket is being loaded and/or unloaded.",
 	"fileName": "RocketRequester.png",
-	"image": {
+	"image":
+	{
 		"height": 789,
 		"id": "pZBYHEu",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "Rocket Requester",
-	"favorites": {
+	"favorites":
+	{
 		"NtqVQ4BkKjNPe5YOW5BM8KcarnA2": true,
 		"FOkeJ5l45uPJGFwA7revwCBouVP2": true
 	}

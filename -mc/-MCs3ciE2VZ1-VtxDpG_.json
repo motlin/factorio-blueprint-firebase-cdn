@@ -11,7 +11,8 @@
 		"/train/loading station/"
 	],
 	"title": "41 filtered train combinations (2-4)",
-	"favorites": {
+	"favorites":
+	{
 		"HpxwuRE9p0UvNEK2XcMFIXbvT8L2": true,
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
@@ -20,12 +21,14 @@
 		"QFPQJle6KveMndWikzAMKEeWZ3D2": true,
 		"aFgLBNaHGuUyHTL1QfsZAGhcz9y2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "pP3p8sMzfoSxh5LJgqBiAFqJ4SE3"
 	},
 	"descriptionMarkdown": "A book of 2-4 trains (2 locomotives, 4 wagons) with 41 combinations of filtered intermediate products (https://wiki.factorio.com/Category:Intermediate_products), to set up your train network a bit faster. If you need a smaller train, just remove some wagons or the first train).\n\n- No rails included in the blueprint, just drop the train on existing rails/stacker/station.\n\nCategorized by type and number, so it's easier to find your train while scrolling through the book.\n\n---\n\nFluids (fluid wagons can not be filtered, so just one fluid train is included)\n\n  * [1] Fluids\n\nResources:\n  * [2] Resource 1/7: Wood\n  * [2] Resource 2/7: Coal\n  * [2] Resource 3/7: Stone\n  * [2] Resource 4/7: Iron ore\n  * [2] Resource 5/7: Copper ore\n  * [2] Resource 6/7: Uranium ore\n  * [2] Resource 7/7: Raw fish\n\nMaterials:\n  * [3] Material 1/8: Iron plate\n  * [3] Material 2/8: Copper plate\n  * [3] Material 3/8: Solid fuel\n  * [3] Material 4/8: Steel plate\n  * [3] Material 5/8: Plastic bar\n  * [3] Material 6/8: Sulfur\n  * [3] Material 7/8: Battery\n  * [3] Material 8/8: Explosives\n\nComponents:\n  * [4] Component 1/18: Copper cable\n  * [4] Component 2/18: Iron stick\n  * [4] Component 3/18: Iron gear wheel\n  * [4] Component 4/18: Electronic circuit\n  * [4] Component 5/18: Advanced circuit\n  * [4] Component 6/18: Processing unit\n  * [4] Component 7/18: Engine unit\n  * [4] Component 8/18: Electric engine unit\n  * [4] Component 9/18: Flying robot frame\n  * [4] Component 10/18: Satellite\n  * [4] Component 11/18: Rocket control unit\n  * [4] Component 12/18: Low density structure\n  * [4] Component 13/18: Rocket fuel\n  * [4] Component 14/18: Nuclear fuel\n  * [4] Component 15/18: Uranium-235\n  * [4] Component 16/18: Uranium-238\n  * [4] Component 17/18: Uranium fuel cell\n  * [4] Component 18/18: Used up uranium fuel cell\n\nScience:\n  * [5] Science 1/7: Automation science pack\n  * [5] Science 2/7: Logistic science pack\n  * [5] Science 3/7: Military science pack\n  * [5] Science 4/7: Chemical science pack\n  * [5] Science 5/7: Production science pack\n  * [5] Science 6/7: Utility science pack\n  * [5] Science 7/7: Space science pack\n",
 	"fileName": "filtered_trains.png",
-	"image": {
+	"image":
+	{
 		"id": "5DLcjmK",
 		"type": "image/jpeg",
 		"width": 2013,

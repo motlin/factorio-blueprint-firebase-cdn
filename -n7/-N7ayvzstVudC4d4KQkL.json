@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "LNKQ8zW07vVyGj1dzzxjQ5afjRi2"
 	},
 	"authorId": "LNKQ8zW07vVyGj1dzzxjQ5afjRi2",
@@ -7,7 +8,8 @@
 	"createdDate": 1658511409264,
 	"descriptionMarkdown": "Balances Arcospheres. Got a failsave at the bottom.\nTakes some time to get all different spheres on the same level +-3.",
 	"fileName": "2022-07-22.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "gzBYTpF",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/version/0,15/"
 	],
 	"title": "Arcosphere Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"5oPlaxYavoMSuOPvqBWhrsGAgYV2": true
 	}
 }

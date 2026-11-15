@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QjEG5GM1trMzP5jd6wlr8kltIU73"
 	},
 	"authorId": "QjEG5GM1trMzP5jd6wlr8kltIU73",
@@ -7,7 +8,8 @@
 	"createdDate": 1644436946327,
 	"descriptionMarkdown": "Uses a mix of yellow and red belts to mix science evenly without the need for circuits.\nCan easily be expanded to allow for more items per side by adding more splitters afterwards, each addition 2 splitters divides the amount of an item on the belt by 2.",
 	"fileName": "Science Sushi.png",
-	"image": {
+	"image":
+	{
 		"height": 537,
 		"id": "KVPpWdT",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/production/science/"
 	],
 	"title": "Science Sushi (No Circuits)",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true
 	}
 }

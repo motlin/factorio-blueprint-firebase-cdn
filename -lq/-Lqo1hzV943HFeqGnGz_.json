@@ -1,6 +1,7 @@
 {
-	"numberOfFavorites": 40,
-	"author": {
+	"numberOfFavorites": 41,
+	"author":
+	{
 		"userId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2"
 	},
 	"authorId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2",
@@ -13,7 +14,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Compact Unloader",
-	"favorites": {
+	"favorites":
+	{
 		"6vF6OauWuVg82BqvPnxrgcxRrmr1": true,
 		"kBJivJzGdZdQzLmiijv1VeJOa732": true,
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
@@ -58,7 +60,8 @@
 	},
 	"descriptionMarkdown": "A compact LLCCCC train unloader. Can compress four blue belts and works with red belts/red undergrounds. Due to the compact nature, this is capable of creating a complete main bus (4LanesBelt-2LanesEmpty-4LanesBelt-...). It uses circuit conditions to achieve the full belt compression and keep the chest usage evenly. This is more ups intensive than using stack limits, so if that is a concern you'll have to change it.",
 	"fileName": "compactUnloader.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1920,
 		"height": 1080,

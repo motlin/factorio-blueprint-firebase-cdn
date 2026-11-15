@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1622823765404,
 	"descriptionMarkdown": "https://www.youtube.com/watch?v=ixMqxTt3kMk&lc=UgzHlYSUrvgYec7cNYp4AaABAg\n\nBeacon mining with vanilla Factorio is definitely not very popular.  And there is one big reason for that, the residue left in the end by the unmined tiles that the beacons occupy. With the most common beacon setups they take the form of stripes of material and you usually have to deconstruct and reconstruct the whole mining base.\n\nSo i tried to make a mining setup that will leave the least leftover residue in the end and take the least possible effort to scoop it up. The blueprint shown leaves the absolute minimum 1 tile per beacon or about 4% at most of the mining area left as dots instead of stripes ( the most common beacon setups leave at least 3x times as many tiles). And you don't have to deconstruct and reconstruct the whole base to scoop it up, you just have to replace the beacons with mining drills and you are good to go!\n\n The only con of this design is that it has a bit less overall throughput compared to other popular beacon designs, still better than without beacons though. Specifically it is a lot faster than using mining drills with productivity modules alone (about 2x+) and a bit faster than using mining drills with speed modules alone (about 10%).\n\nHopefully this makes beacon mining a bit more viable option in vanilla Factorio for anyone interested to try it! \n\n",
 	"fileName": "Factorio Screenshot 2021.06.04 - 19.09.09.43.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "RL7GoCA",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Beacon mining in vanilla, making it easier and more viable!",
-	"favorites": {
+	"favorites":
+	{
 		"GhZ6OynKe9dfqjprzvE8MEU2s0A2": true,
 		"PPZ3LAFehyN8eSL2L98RJvA4eem1": true,
 		"aSy5BUuG4vUeyv7CefOWhXv6Zdx2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Van39hhfMBewyp3OnNyYmLCzKGx2"
 	},
 	"authorId": "Van39hhfMBewyp3OnNyYmLCzKGx2",
@@ -7,7 +8,8 @@
 	"createdDate": 1644680978197,
 	"descriptionMarkdown": "Collapsible version of https://factorioprints.com/view/-LwNUKulPX0qx-HORanl\n\nOnly the 9 leftmost combinators are necessary after initializing the circuit.\n\nYou input item counts on the red wire at IN, the circuit outputs stack counts on both wires at OUT. e.g. put in 1250 iron plate and 7 locomotive, get out 13 iron plate and 2 locomotive (the number of stacks those items would make).\n\nSetup:\n\n0. Deploy the blueprint.\n1. Add a green wire where indicated. This will populate the memory combinator with all the constant combinator signals.\n2. Remove the indicated combinator. This will detach the memory combinator from the initialization circuit.\n3. Remove everything to the right. The initialization circuit is no longer needed.\n\nThis circuit will not survive copy/paste or blueprinting. The new memory combinator will be empty and need to be re-populated.",
 	"fileName": "counter_of_stacks_collapsible.png",
-	"image": {
+	"image":
+	{
 		"height": 130,
 		"id": "zJFv6nr",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Calculator of Stacks (collapsible)",
-	"favorites": {
+	"favorites":
+	{
 		"te3OrZw61WVrDgLQgyxVRmUnyKv1": true,
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true
 	}

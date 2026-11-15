@@ -9,7 +9,8 @@
 		"/production/science/"
 	],
 	"title": "Electric Engines and Purple Science",
-	"favorites": {
+	"favorites":
+	{
 		"Lk8RRaiKDiZX7DkHQEeotlcjCFs2": true,
 		"Q2kZ1qJB3taZcxNAPlHziox9wjJ2": true,
 		"rSZeaVZKEiRonclOgZbJdK77nwj2": true,
@@ -110,13 +111,15 @@
 		"dQ8VKo1Zo7XL1NtOHmIeGvRutk42": true,
 		"k23EXV6CQNP76hEWfyLAcWwqOsl2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "4POMqXHwmtatNNqubcNRuFoCYml2"
 	},
 	"createdDate": 1500588039573,
 	"descriptionMarkdown": "Blueprints for the creation of Purple Science and the components needed to build them. Designed for 2 Purple Science / second\n- Electric Engine\n- Electric Furnace\n- Assembling Machine\n- Purple Science\n\nThis blueprint is part of the \"Base-in-a-Book\" Tutorial series by Nilaus: https://goo.gl/rGdWWV",
 	"fileName": "14.PNG",
-	"image": {
+	"image":
+	{
 		"height": 843,
 		"id": "lcbCafN",
 		"type": "image/jpeg",

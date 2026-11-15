@@ -9,13 +9,15 @@
 		"/production/electronic circuit (green)/",
 		"/production/science/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"feWxZg3HDtaODY26QtniSAZSakY2": true,
 		"AceFxmBDkjZrGAUkXpwxMkkuvgc2": true,
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true
 	},
 	"descriptionMarkdown": "Produces: Gears, Pipes, Miners, Inserters, Belts, Underground Belts, Splitters, Assembly Machines, Green Circuits. And also 1 green and 1 red science pack per second. No chest has limits, they should have it. Science comes back to start but can be reversed.",
-	"image": {
+	"image":
+	{
 		"height": 2272,
 		"id": "ZJk5fY4",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 	},
 	"lastUpdatedDate": 1599208158458,
 	"title": "Starter Factory",
-	"author": {
+	"author":
+	{
 		"userId": "RITZxKmoKFbe9G1hYgi0MZFd0ap1"
 	},
 	"authorId": "RITZxKmoKFbe9G1hYgi0MZFd0ap1",

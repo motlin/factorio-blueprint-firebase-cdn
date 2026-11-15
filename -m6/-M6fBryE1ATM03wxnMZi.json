@@ -1,7 +1,8 @@
 {
-	"numberOfFavorites": 15,
+	"numberOfFavorites": 17,
 	"title": "2 Lane Balancer",
-	"author": {
+	"author":
+	{
 		"userId": "TPzkmVjnIiMlixomMAKVdlvs8Hq1"
 	},
 	"authorId": "TPzkmVjnIiMlixomMAKVdlvs8Hq1",
@@ -10,7 +11,8 @@
 	"lastUpdatedDate": 1588788954947,
 	"descriptionMarkdown": "Just a book to balance two lanes",
 	"fileName": "unknown (13).png",
-	"image": {
+	"image":
+	{
 		"height": 810,
 		"id": "yC37GG7",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/belt/express transport belt (blue)/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"9rq0ApnZNafVwZTpBlucmpn0y532": true,
 		"ug0yjkLSdHPZbIGkhQBnqEJk9ql2": true,
 		"u62gXRdkkqZDsp8l9Kz3fZvKyZa2": true,

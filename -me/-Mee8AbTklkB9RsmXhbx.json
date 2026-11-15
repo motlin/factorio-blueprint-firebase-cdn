@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "UpPG7mp1ZPZaofrZS6OyJX2PDnk1"
 	},
 	"authorId": "UpPG7mp1ZPZaofrZS6OyJX2PDnk1",
@@ -7,7 +8,8 @@
 	"createdDate": 1626352171663,
 	"descriptionMarkdown": "A neat-looking Kovarex loop inspired by designs in this thread: https://forums.factorio.com/viewtopic.php?f=202&t=45871\n\nThose designs had some issues which I have attempted to fix, namely: \n - Stalling if input chests are empty\n - Stalling (eventually, after a long time) if output buffer chests are full (+1 U-235 would build up in the centrifuges with each cycle)\n - Needs manual jumpstart (I wasn't able to fix this, but I've at least designed a jumpstart procedure)\n  \n&nbsp; \n\nFEATURES:\n - No waste. Output ingredients are cycled between centrifuges, and circuit logic ensures they take no more input than required.\n - Automatic stop if input chests have insufficient materials to start the next cycle, or if output chests have too much U-235\n - Adjustable output buffer (default: 100 per purple chest, change number at the bottom left constant combinator)\n - Automatic restart when the I/O chest situation improves.\n - Colored lights indicating whether the machine is running!\n  \n&nbsp; \n\nJUMPSTART INSTRUCTIONS:  \nA manual, synchronized jumpstart is necessary, after which it runs itself.  \n(These instructions are also included in the in-game blueprint description.)\n\nSteps: \n 1) Send a red color signal into the same wire as the lights. This will disable all inserters, ensuring you can place ingredients in peace. (Use a constant combinator with red signal output, attached with red wire to one of the corner lights, for example.)\n 2) In the OUTPUT fields of each centrifuge, place at least 41 U-235 & 2 U-238. Anything above will stay in the machines, but once they start you can manually remove the surplus if it bothers you.\n 3) Remove the red signal from step 1. The inserters will now be enabled again, moving ingredients and ensuring a synchronized start.",
 	"fileName": "Kovarex loop.png",
-	"image": {
+	"image":
+	{
 		"height": 1002,
 		"id": "vMxeMSJ",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "Kovarex loop, 8 centrifuges (Beaconed, /w combinators)",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true,
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,

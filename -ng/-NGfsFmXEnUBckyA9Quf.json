@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MV3BH45FIVRVK4J85HqEkC7p7pG3"
 	},
 	"authorId": "MV3BH45FIVRVK4J85HqEkC7p7pG3",
@@ -7,7 +8,8 @@
 	"createdDate": 1668257221920,
 	"descriptionMarkdown": "Input the desired number of science packs in orbit as the 'checkmark' signal, and the contents of the orbital logsitics network into the signal receiver, and this will calculate how much material is missing and pack that many basic science packs and the raw materials for that many space science packs into the rocket.\n\nThe constant combiners in the lower left are doing some math to get around the integer only restriction; the one with rocket fuel, processing units etc. shows how many of each thing you need per X space science packs, and the combiner with science packs sets X. You could change these to request materials for just about anything, but you have to do this math yourself. Personally, I used Factory Planner.\n\nOverfills a bit due to outstanding logistics requests. Doesn't launch automatically.",
 	"fileName": "science requester.png",
-	"image": {
+	"image":
+	{
 		"height": 1034,
 		"id": "xqC8dta",
 		"type": "image/png",
@@ -16,7 +18,8 @@
 	"lastUpdatedDate": 1668257771612,
 	"numberOfFavorites": 1,
 	"title": "[Space Exploration] Science requester [wip}",
-	"favorites": {
+	"favorites":
+	{
 		"00c8BwcMlla5WdiSbWmn98SAYDl2": true
 	}
 }

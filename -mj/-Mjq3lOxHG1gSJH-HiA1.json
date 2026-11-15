@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1"
 	},
 	"authorId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1",
@@ -7,7 +8,8 @@
 	"createdDate": 1631921051453,
 	"descriptionMarkdown": "Blueprint book with seven-segment numeric displays in three variants: small, large, and classic large (which resembles a typical LED 7-seg display). Displays the value of a signal (or the sum of multiple signals). The color of a display can be changed with a color signal through a separate input.\n\nEach blueprint consists of a single-digit display. Tile it to the left to display values with multiple digits. The tiled displays will connect automatically and form a multi-digit display.\n\nFor better legibility during the day, place on refined concrete. Any mod that makes unlit lamps darker is also recommended.",
 	"fileName": "7segment3.png",
-	"image": {
+	"image":
+	{
 		"height": 1255,
 		"id": "ISIJHnU",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	],
 	"title": "7-segment displays (tileable)",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/7segment3.png?alt=media&token=74a8c32c-a052-40fe-a02f-3c5495550c99",
-	"favorites": {
+	"favorites":
+	{
 		"XezoVYwdUlf1Zpocjeu4Lfxqmg73": true,
 		"B13g775iW3Xr3BUc3kLg2juZFxD3": true,
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,

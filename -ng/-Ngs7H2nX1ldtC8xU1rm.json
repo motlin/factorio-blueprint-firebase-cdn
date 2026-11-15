@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xyt0PVSwbAccwvGiT47jFmRUsc33"
 	},
 	"authorId": "xyt0PVSwbAccwvGiT47jFmRUsc33",
@@ -7,7 +8,8 @@
 	"createdDate": 1697453777356,
 	"descriptionMarkdown": "グリッド、デポット、積み下ろし駅。\n読み込むと日本語で表記されます。",
 	"fileName": "グリッド.png",
-	"image": {
+	"image":
+	{
 		"height": 1500,
 		"id": "3EOdr3q",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/ltn/"
 	],
 	"title": "LTN用グリッドとデポット",
-	"favorites": {
+	"favorites":
+	{
 		"rOWXx6EqJGcQh0aOa4wH7I4WBRD2": true
 	}
 }

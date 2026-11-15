@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uHf85IrLIjTs4sq74gXyDbxnYHG3"
 	},
 	"authorId": "uHf85IrLIjTs4sq74gXyDbxnYHG3",
@@ -7,14 +8,15 @@
 	"createdDate": 1695481100254,
 	"descriptionMarkdown": "Compact train book. Inspired by several blueprints.\nSmart trains with vanilla combinators. \nI can write a guide if someone is interested.",
 	"fileName": "Bildschirmfoto 2023-09-23 um 16.57.05.png",
-	"image": {
+	"image":
+	{
 		"height": 1490,
 		"id": "xwq8u33",
 		"type": "image/jpeg",
 		"width": 2410
 	},
 	"lastUpdatedDate": 1695481100663,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/loading station/",
 		"/train/unloading station/",
@@ -22,7 +24,8 @@
 		"/general/compact/"
 	],
 	"title": "Smol trains",
-	"favorites": {
+	"favorites":
+	{
 		"PlWMNWnq9SW3pLmNVkpJaOxVOmU2": true
 	}
 }

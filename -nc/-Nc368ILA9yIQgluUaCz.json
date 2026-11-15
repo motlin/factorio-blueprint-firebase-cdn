@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "h02dvQVukpYWoSM8wP5wOSqfZbq1"
 	},
 	"authorId": "h02dvQVukpYWoSM8wP5wOSqfZbq1",
@@ -7,14 +8,15 @@
 	"createdDate": 1692286096683,
 	"descriptionMarkdown": "Requires 8 electrolyers to produce 1.875 slag per second.\n\nRequires 2 crushers to turn into 3.75 crushed stone per second.\n\nRequires 1 liquifier which turns into 37.5 mineral water per second.\n\nRequires 1 liquifier to produce 37.5 carbon dioxide per second (consumes 0.75 charcoal per second)\n\nAlgae farms produces 23.44 green aglae per second.\n\nRequires 10 factories to turn into cellulose fiber (produce 11.72 cellulose fiber).\n\nRequires 6 factories to turn into pellets (produces 1.953 pellets).\n\nRequires 1 factory to turn into blocks (produces 0.9765).\n\nRequires making 4 furnaces (Produces 4.8 charcoal).\n\nCarbon dioxide takes 0.75, therefore profit of 4.05, which is turned into 10.46 MW of power with 9 boilers, 18 steam engines.\n~~~\n\nSize: 19x121, can be placed right next each other.",
 	"fileName": "seablockearly power.png",
-	"image": {
+	"image":
+	{
 		"height": 1141,
 		"id": "5BXlFT8",
 		"type": "image/jpeg",
 		"width": 517
 	},
 	"lastUpdatedDate": 1692286096994,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/steam/",
 		"/mods/angels/",
@@ -22,7 +24,8 @@
 		"/mods/seablock/"
 	],
 	"title": "Tilable Seablock Early Game Algae Power (Ratioed)",
-	"favorites": {
+	"favorites":
+	{
 		"ItpfwZnxmWTyGXT9pQorNFgTMPI2": true
 	}
 }

@@ -1,6 +1,7 @@
 {
 	"createdDate": 1528717748044,
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 868,
 		"height": 658,
@@ -10,7 +11,8 @@
 		"/power/kovarex enrichment/"
 	],
 	"title": "Kovarex enrichment, compact automatic setup.",
-	"author": {
+	"author":
+	{
 		"userId": "oGS6uVXLqyWW0PvfOIMM0U956le2"
 	},
 	"authorId": "oGS6uVXLqyWW0PvfOIMM0U956le2",
@@ -18,8 +20,9 @@
 	"descriptionMarkdown": "By Aladrius\n\nhttps://forums.factorio.com/viewtopic.php?p=276679#p276679\n\nThis setup is pretty small time, but gets the job done while keeping a minimum of U-235 in the cycle.\n\nBottom purple inserter has stack size 1, runs when more than 40 U-235 is in the lower box. This is where the setup requires manual priming with 41 or more U-235. I run down the line throwing a half stack in each one, the purple inserter trims it down to 40.\n\nTop set of combinators is a S/R latch, set to trigger on U-235 > 40, and reset at U-235 = 0.\n\nBottom set of combinators evaluates the two part condition for the center recycling filter stack inserter. Left combinator evaluates if latch is set (green > 0). Middle is set to U-235 less than 41. Right side one evaluates true if both conditions are met, outputs 1 U-235 signal to the filter inserter to start moving the 235 back to the input. Constant combinator gives the recycling inserter a 238 signal as well so it'll recycle the 238 back into the process as well.\n\nTop right inserter just runs to keep 5 U-238 in the input box.\n\nMore combinator heavy than some setups, but it tiles well and has a simple input/output setup with pure 238/235 after being primed.\n\n\n ",
 	"fileName": "Screen Shot 2017-05-18 at 9.04.22 AM.png",
 	"lastUpdatedDate": 1528717748044,
-	"numberOfFavorites": 1,
-	"favorites": {
+	"numberOfFavorites": 2,
+	"favorites":
+	{
 		"WRHArC9HWPejoXLRTWuU42CiQgn2": true,
 		"vu9x82xA5HaId4IpOEpJvnbOHDz2": true
 	}

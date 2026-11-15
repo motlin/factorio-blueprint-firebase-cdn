@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ysJJdUHD5VQ3RlsPBLOayz3BWYA3"
 	},
 	"authorId": "ysJJdUHD5VQ3RlsPBLOayz3BWYA3",
@@ -7,7 +8,8 @@
 	"createdDate": 1693126955026,
 	"descriptionMarkdown": "Power station for seablock, it is using advanced fluid handling mod but should be easy to modify to work without that mod.\n\n264 MW of liquid fuel must be provided and it provides 18MW of power (in addition to the 360 MW for the factory) for fuel production",
 	"fileName": "360MW.png",
-	"image": {
+	"image":
+	{
 		"height": 873,
 		"id": "3EkWQKM",
 		"type": "image/jpeg",

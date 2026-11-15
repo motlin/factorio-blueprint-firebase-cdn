@@ -7,21 +7,24 @@
 		"/train/roundabout/",
 		"/version/0,15/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "Le8Gvqg1qBYrHuDvlX8yhke32Za2"
 	},
 	"authorId": "Le8Gvqg1qBYrHuDvlX8yhke32Za2",
 	"createdDate": 1513574671630,
 	"descriptionMarkdown": "Saving this so I can link it to others for debugging. Takes one lane in each direction (and a station in each direction), with a single lane connecting everything.",
 	"fileName": "FactorioTrainIntersectionOld.png",
-	"image": {
+	"image":
+	{
 		"height": 703,
 		"id": "Ku409Xa",
 		"type": "image/jpeg",
 		"width": 763
 	},
 	"title": "First-Draft Single-Line Roundabout",
-	"favorites": {
+	"favorites":
+	{
 		"UIwQ3grohRcZqU0jJ99MzXfY6Ad2": true
 	}
 }

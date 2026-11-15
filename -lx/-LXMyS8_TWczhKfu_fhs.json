@@ -3,7 +3,8 @@
 	"createdDate": 1548737958542,
 	"descriptionMarkdown": "This beaconed setup should out put a full 0.17 full blue belt (45/s or 2700/min) of processing units.\n\nNeeds:\n - 15 full blue belts of Green Chips\n - 1.5 full blue belts of Red Chips\n - ~2 barrels of Sulfuric Acid a second\n",
 	"fileName": "Blue Chips.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1331,
 		"height": 1269,
@@ -16,7 +17,8 @@
 		"/mods/vanilla/",
 		"/version/0,17/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"mrc2AeDExTQtRXSRqzqmYSzRsxB2": true,
 		"KUafRsGImnQqqGD9L0EM5Lcn5CC2": true,
 		"bXMw3msRIXRzN4APJkZQT2IzmET2": true,
@@ -74,10 +76,11 @@
 		"KHiVNgd8hhOuc9SwS2OqGYE00JA3": true,
 		"zC5MyQdIwueOWJM5obOWpBTTEW83": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "qnLza72YfkMHhdl2kahASUkTfgG3"
 	},
 	"authorId": "qnLza72YfkMHhdl2kahASUkTfgG3",
-	"numberOfFavorites": 52,
+	"numberOfFavorites": 56,
 	"title": "Beaconed Blue Chips (45/s)"
 }

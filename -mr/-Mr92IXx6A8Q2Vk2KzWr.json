@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "e7sMfIqIovgjcun74Pj1hDGSUJy1"
 	},
 	"authorId": "e7sMfIqIovgjcun74Pj1hDGSUJy1",
@@ -7,7 +8,8 @@
 	"createdDate": 1639772404038,
 	"descriptionMarkdown": "YT: https://www.youtube.com/watch?v=40I3IBrV2ac\n\nPole connecting to circuits MUST have connection to train station. Train station must read train ID and send it to system.\n\nPole connecting to circuits MUST (also) have connection to belts that output stuff (BP has some things set up, (it was copied after youtube recording, so things are set up as on YT) so it should be easy to see how it looks, guess how it works and adapt to your needs)\n\nBlueprint selection is exactly the same as on screenshot. Look at screenshot to see what needs to be where, if some structures are missing because of mod incompatibility.\n\nReddit thread (if got questions) : \nhttps://www.reddit.com/r/Factoriohno/comments/ripmp2/multipurpose_train_station/",
 	"fileName": "BP screenshot.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "0vd6wD0",
 		"type": "image/jpeg",

@@ -1,12 +1,14 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 1536,
 		"id": "wc604mp",
 		"type": "image/jpeg",
 		"width": 2240
 	},
 	"lastUpdatedDate": 1557150830878,
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"ye5gtruRXrYNm1cCzc4mUNfb6gW2": true,
 		"PFSltFZfeSUyighFCrcKp703tsr1": true,
@@ -26,13 +28,14 @@
 		"EtByybUWN9SnmOLAFVAYTTHXxl62": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "dAsAIbRNRxR117sDvToXK5FbSMh1"
 	},
 	"authorId": "dAsAIbRNRxR117sDvToXK5FbSMh1",
 	"descriptionMarkdown": "Smelting array for Iron ore and/or Copper ore. 4+4 lanes divided by 2 tile median",
 	"fileName": "Smelting Array (Main Bus) [Early] (1).png",
-	"numberOfFavorites": 16,
+	"numberOfFavorites": 18,
 	"tags": [
 		"/production/smelting/",
 		"/general/early game/",

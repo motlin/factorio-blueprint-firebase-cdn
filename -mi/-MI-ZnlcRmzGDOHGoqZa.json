@@ -11,19 +11,22 @@
 	"createdDate": 1600958709012,
 	"descriptionMarkdown": "My version of green and red circuit 2 to 20 mixing on one belt. I made it for general usage, not just for circuits. One can customize it by changing the outputs in the Decider Combinator (have to be negated, as in 20 -> -20) and the input item types on the blocking belts.\n\nThe design is not perfect. Even after the system stabilizes an item can still slip through every couple hours or so. Seems quite random, would be glad if someone pointed out some flaw in the design.\n\nNot power loss safe.",
 	"fileName": "mixer2.jpg",
-	"image": {
+	"image":
+	{
 		"width": 365,
 		"height": 260,
 		"id": "sH2x1oF",
 		"type": "image/jpeg"
 	},
-	"author": {
+	"author":
+	{
 		"userId": "0gMzicZ6LcOmpRbw335WlncftZr1"
 	},
 	"lastUpdatedDate": 1600958824648,
 	"title": "Green Red 1 Belt Circuit Mixer",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/mixer2.jpg?alt=media&token=6a2a8685-f6fd-4016-a190-d37fca19d938",
-	"favorites": {
+	"favorites":
+	{
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true
 	}
 }

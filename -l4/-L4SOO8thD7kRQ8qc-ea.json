@@ -1,13 +1,15 @@
 {
 	"fileName": "01Steam.jpg",
-	"image": {
+	"image":
+	{
 		"width": 1078,
 		"height": 691,
 		"id": "bUu7g4U",
 		"type": "image/jpeg"
 	},
 	"lastUpdatedDate": 1517690393439,
-	"favorites": {
+	"favorites":
+	{
 		"0fhM74QFcEhauQvZnqERgot7RRL2": true,
 		"KJJqsDJgSUTWxLhZfyUFSjeOiHy2": true
 	},
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Steam Engines",
-	"author": {
+	"author":
+	{
 		"userId": "RH7RoeOheFOdEtadnZRDFOCLnOR2"
 	}
 }

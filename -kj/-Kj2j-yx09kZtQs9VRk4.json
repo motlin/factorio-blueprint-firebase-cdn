@@ -7,11 +7,13 @@
 		"/general/tileable/"
 	],
 	"title": "0.15.7 early game tileable science for beginners",
-	"author": {
+	"author":
+	{
 		"userId": "SwconDvNRLbDs227pUglG1G4ZVU2"
 	},
 	"descriptionMarkdown": "EDITED to work with Factorio version **0.15.7**. I also corrected the backwards underground belt in the purple science blueprint.\n\n&nbsp;\n\nReddit thread [here](https://www.reddit.com/r/factorio/comments/68952n/0153_tileable_science_setups_for_beginners_low/); I also want to thank [Factorio Planner](https://dwahler.github.io/factorio/) for being a great tool to calculate ratios with.\n\n* [Red science](http://i.imgur.com/zWDqYiG.jpg); max output is 0.1 red pack per second (6 per minute).\n* [Green science](http://i.imgur.com/kQQ7QbA.jpg); max output is 0.125 green pack per second (7.5 per minute).\n* [Gray science](http://i.imgur.com/MIiqHU6.jpg); max output is 0.125 gray pack per second (maximum consecutive tileability is 3 with yellow belts, 7 with red belts and 11 with blue belts).\n* [Blue science](http://i.imgur.com/x5XpW2m.jpg); max output is 0.125 blue pack per second (maximum consecutive tileability is 3 with yellow belts, 6 with red belts and 9 with blue belts). (little sidenote for one little mistake of mine: electrical furnaces aren't available without blue science, so you'll need to use two steel furnaces with a coal chest between them untill you research electric furnaces).\n* [Purple science](http://i.imgur.com/WIkdXSN.jpg); max output is 0.1 purple pack per second (maximum consecutive tileability is 2 with yellow belts, 5 with red belts and 8 with blue belts).\n* [Yellow science](http://i.imgur.com/EOJ7mb7.jpg); max output is 0.1 yellow pack per second (maximum consecutive tileability is 3 with red belts and 4 with blue belts).\n* [Rocket components for white science](http://i.imgur.com/zbL160E.jpg); max output is 0.1 of each component for the rocket part per second and this is equivalent to 0.1 white pack per second (maximum consecutive tileability is 2 with red belts and 4 with blue belts)(i suggest to use construction robots with this one).\n* [Satellite for white science](http://i.imgur.com/qt13L5K.jpg); max output is 0.0005 satellites per second (the parts still need to be assembled) which is equivalent to 0.5 white pack per second (maximum consecutive tileability is 1 with yellow belts, 3 with red belts and 5 with blue belts).\n\n&nbsp;\n\nAll these factories have been succesfully tested in sandbox mode with all inserters being able to pick up only one item at a time (2 items at a time for yellow and white science).\n\nThe blueprint string works only in 0.15 and gives you the entire science book with all the blueprints for the science setups; there are also two extras for beginners.\n\nIf you're looking for more throughput and/or compactness you might consider these two [different](https://www.reddit.com/r/factorio/comments/67wber/015_science_setup_all_6_types_1_pack_per_second/) [threads](https://www.reddit.com/r/factorio/comments/686637/compact_16_by_x_science_setups_for_all_tiers/).",
-	"image": {
+	"image":
+	{
 		"height": 2173,
 		"id": "y6sCh21",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/sciences.jpg?alt=media&token=9096c9e9-1ac0-45a9-83d3-00e1e63c1d8f",
 	"lastUpdatedDate": 1496161861043,
 	"numberOfFavorites": 72,
-	"favorites": {
+	"favorites":
+	{
 		"ptKtFSotf8XQ6j0ezmeBW5bv5y53": true,
 		"Lfpy05C7AaccITL3Rkd8NClrGW82": true,
 		"t41bCKGsWTdXhZzNGxuc82Zj1fF3": true,

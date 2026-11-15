@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03"
 	},
 	"authorId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03",
@@ -7,19 +8,21 @@
 	"createdDate": 1662994047896,
 	"descriptionMarkdown": "発展的な石油加工で固形燃料のみを生産して発電する状況を想定し、最大効率を目指して作成しました。\n\n固形燃料を使用した発電時の電力は、86.4MW。\n\nこの設備自体が消費する電力は、5.5MW。差分は、80.9MWです。\n\n原油は毎秒「80」必要になります。",
 	"fileName": "固形燃料.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "VFBUrop",
 		"type": "image/png",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1662994132217,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/oil processing/"
 	],
 	"title": "固形燃料で発電しましょう。",
-	"favorites": {
+	"favorites":
+	{
 		"JGVPh4xXyHe2UML97XlHykt8YLV2": true
 	}
 }

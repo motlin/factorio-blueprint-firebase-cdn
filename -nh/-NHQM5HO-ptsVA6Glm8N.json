@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "3mUmNIlJKzY1tMv2jihpV9iFJer2"
 	},
 	"authorId": "3mUmNIlJKzY1tMv2jihpV9iFJer2",
@@ -7,7 +8,8 @@
 	"createdDate": 1669053834529,
 	"descriptionMarkdown": "Smelts 32 blue belts of ore into 4 train stations. Train stations use dynamic train limits. Includes a rocket fuel station, also needs logistic bots in the train. Built on a 3x3 chunk grid. Non aligned blueprint.\n\nOutputs resources on the green wire from the combinator. Default set to pink square, change that and train station names.",
 	"fileName": "sldfjko9i234.png",
-	"image": {
+	"image":
+	{
 		"height": 1858,
 		"id": "tXY7sMy",
 		"type": "image/jpeg",

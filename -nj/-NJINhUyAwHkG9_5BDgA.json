@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2"
 	},
 	"authorId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2",
@@ -7,19 +8,21 @@
 	"createdDate": 1671067523184,
 	"descriptionMarkdown": "Decodes a 32-bit number to a human-readable base 10 number. Uses dectorio for black concrete and color signal",
 	"fileName": "32-bit-decoder-urko.png",
-	"image": {
+	"image":
+	{
 		"height": 906,
 		"id": "wyyM4DE",
 		"type": "image/jpeg",
 		"width": 3062
 	},
 	"lastUpdatedDate": 1671067523362,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/circuit/indicator/"
 	],
 	"title": "32-Bit Decoder",
-	"favorites": {
+	"favorites":
+	{
 		"GBZ2ove6fCZIdwnZFn0cxIEniBh2": true,
 		"hgWBHVLsWjOWQfgG5mJjioaokb32": true,
 		"iK2kVinIQQP3vx2H1Q2yKX62JEB2": true,

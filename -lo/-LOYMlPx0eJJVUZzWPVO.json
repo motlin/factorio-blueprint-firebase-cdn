@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"mfUaOi3cQ7gRPUL5raCfdewGzMe2": true,
 		"uZTsZ2txX2WV85XB6I3183ocAsw2": true,
 		"SpZQMBCZeBOdOjFgQD79f5fjGSc2": true,
@@ -17,7 +18,8 @@
 		"l6WKtZme53bY3IZTZCcP9cctiqi1": true,
 		"SiBwPDX9c4UnjoGIxmQJELwsmU63": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "HhNNj9FmXleSuiXToxrNgInQQIr1"
 	},
 	"descriptionMarkdown": "For those wanting to minimise active chunks caused by trains.\n\nThis BP book contains:\n* Chunk aligned 4-lane track segments\n* Various 2-track exit plans\n* T junctions\n* 90 degree corners\n* **Uses Substations not large poles** for the use of adding solar/accumulators to the mainline.\n\nThis book is far from complete but is a good starting point for any main-line construction projects.\n\nI should also thank ***MojoD_*** for the base book I used (stole) as the basic starting point for this one. \n ",
@@ -30,7 +32,8 @@
 		"/general/chunk aligned/",
 		"/version/0,15/"
 	],
-	"image": {
+	"image":
+	{
 		"height": 1057,
 		"id": "RefU6zq",
 		"type": "image/jpeg",

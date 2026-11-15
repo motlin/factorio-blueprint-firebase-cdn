@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "Inputs from top to bottom:\n\n* Petroleum Gas\n\n* Water\n\n* Iron Plates",
 	"fileName": "sulacid.png",
-	"image": {
+	"image":
+	{
 		"width": 640,
 		"height": 520,
 		"id": "mo0pNda",
@@ -14,14 +15,16 @@
 		"/general/tileable/",
 		"/general/mid game/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "W3atpS5vPoVNP1naowoijLDr3Sb2"
 	},
 	"authorId": "W3atpS5vPoVNP1naowoijLDr3Sb2",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/sulacid.png?alt=media&token=bed07854-b992-4cda-876d-ef3325b15752",
 	"lastUpdatedDate": 1534761111408,
 	"title": "Tilable Sulphuric Acid",
-	"favorites": {
+	"favorites":
+	{
 		"Pnr0XdDT4RdqO5AoJkjBfvqgmKC3": true,
 		"Usv28d3YpMYemN69vWiJOUvI2qg2": true,
 		"f7bfRsB74adtYqgZ4lIZbOOQtf52": true,

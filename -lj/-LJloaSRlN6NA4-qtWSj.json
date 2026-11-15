@@ -9,19 +9,22 @@
 		"/belt/express transport belt (blue)/"
 	],
 	"title": "8 Belt Ore Sorter (Blue)",
-	"author": {
+	"author":
+	{
 		"userId": "b1E2T6w2XSWHqUC3CrrEN8RT9I53"
 	},
 	"authorId": "b1E2T6w2XSWHqUC3CrrEN8RT9I53",
 	"createdDate": 1534139197333,
 	"descriptionMarkdown": "Takes 8 belts of mixed ore and outputs 4 pairs of belts sorted by ore type. Pattern is 8x10 and entirely inline. Note that the screenshot includes a belt balancer as a test case, but that is not included in the pattern.",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1920,
 		"height": 1080,
 		"id": "iJWa1GZ"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true,
 		"rsWbW9i1CsfvS09MmjZm2faUs1a2": true,
 		"VWLRKEAf5rXYUs57cbHpV5OtIWq1": true,

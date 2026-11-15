@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OOfRPGHpDINM5RtrGBWBl4Ev75H2"
 	},
 	"authorId": "OOfRPGHpDINM5RtrGBWBl4Ev75H2",
@@ -7,14 +8,15 @@
 	"createdDate": 1664867778639,
 	"descriptionMarkdown": "ORIGINAL CREATOR HERE: https://www.reddit.com/r/factorio/comments/xu70a4/cursed_infinite_science/\n\nProducing 1.5 science per minute using one furnace.\n\nThe input filter inserters calculate demand for ore based on the amount of plates/bricks in the system. The output filter inserter prevents iron plate output if the input buffer is not full.\n\n50 hour production graph: https://davemcw.com/factorio/cursed_production_graph.png\n\nSave file: https://davemcw.com/factorio/cursed_infinite_science.zip\n\nORIGINAL CREATOR HERE: https://www.reddit.com/r/factorio/comments/xu70a4/cursed_infinite_science/",
 	"fileName": "cursed_science.png",
-	"image": {
+	"image":
+	{
 		"height": 1032,
 		"id": "xdruP6O",
 		"type": "image/jpeg",
 		"width": 1036
 	},
 	"lastUpdatedDate": 1664867779112,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/science/",
 		"/production/rocket parts/",
@@ -25,7 +27,8 @@
 		"/version/0,15/"
 	],
 	"title": "All Science Using 1 Electric Furnace",
-	"favorites": {
+	"favorites":
+	{
 		"IdRjsxNg6xXRbO4wFEmGC9asZVa2": true,
 		"GBZ2ove6fCZIdwnZFn0cxIEniBh2": true
 	}

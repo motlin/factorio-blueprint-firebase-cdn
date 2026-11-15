@@ -2,7 +2,8 @@
 	"tags": [
 		"/mods/aai/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "k2SqTMgD2aR00akVJqFZlLDce0g2"
 	},
 	"authorId": "k2SqTMgD2aR00akVJqFZlLDce0g2",
@@ -12,14 +13,16 @@
 	"lastUpdatedDate": 1582320199302,
 	"numberOfFavorites": 4,
 	"descriptionMarkdown": "A fast tile scanner that scans around the last placed red open circle zone.\nUsed to get quick but random scan around the zone.\n\nScan distance will be stored in a memory cell (signals I,M and R) and slowly increased up to 20. Scanner will randomly choose a tile within that distance.\n\nIt will skip any marked areas.",
-	"image": {
+	"image":
+	{
 		"width": 1107,
 		"height": 722,
 		"id": "50ewunb",
 		"type": "image/jpeg"
 	},
 	"title": "Sloppy tile scanner",
-	"favorites": {
+	"favorites":
+	{
 		"ISlIx598w0Y2bI6M6NKKdUzHONw2": true,
 		"l54evwpJDXTXCGw3zbdZyuIHSTS2": true,
 		"GXGsziPDIFSKVR2cd7YLJFXFiqN2": true,

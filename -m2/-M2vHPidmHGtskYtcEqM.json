@@ -1,8 +1,9 @@
 {
 	"lastUpdatedDate": 1597781254788,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"title": "Early Red Circuits v2",
-	"favorites": {
+	"favorites":
+	{
 		"hK4MnGxWDjQDdr8RNorhyet95S33": true,
 		"iRecFWInI6cOf0AtZ21UCoLweeJ2": true,
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true,
@@ -10,13 +11,15 @@
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/earlyredsv2.PNG?alt=media&token=79895a29-e74a-4e0f-9405-e4f8547b8c01",
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"createdDate": 1584763874269,
 	"descriptionMarkdown": "Basic layout for red circuits that is easy to hand build. You can later extend the lines with red and blue belts.",
 	"fileName": "earlyredsv2.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1247,
 		"id": "bOeBV2q",
 		"type": "image/png",

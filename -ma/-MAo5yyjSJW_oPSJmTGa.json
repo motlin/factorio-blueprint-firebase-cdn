@@ -8,19 +8,22 @@
 		"/version/0,17/"
 	],
 	"title": "Refinery (Adaptable Output)",
-	"favorites": {
+	"favorites":
+	{
 		"TO9F2VuZSpNbC7CdnrdbGPm0d0r2": true,
 		"myKkEdt0hhOHWsNcLz8YB00q37B2": true,
 		"AqmwX0N6McbIKCeR8aM0LTTF1wR2": true,
 		"m83kx0kZ4Qhf0VtRj6iHhJTCkFw1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "NakWn0HsWLMY3ZLlCsIhfO5d3Bk1"
 	},
 	"descriptionMarkdown": "Input: about 1400 oil/s.\nOutput: any ratio of heavy/light/petro possible with cracking. E.g. it can output all three fluids with no cracking, or it can output 100% petro if the oils are backed up.\n\nBeacons in the corner are not used, but are present in the blueprint for tiling. Remove if energy is a concern.\n\nThis isn't the most space-efficient design if you know exactly which ratio of oils you want, but it is space-efficient if you want a dynamic ratio.",
 	"createdDate": 1593233371169,
 	"fileName": "AdaptableRefining.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1769,
 		"height": 484,

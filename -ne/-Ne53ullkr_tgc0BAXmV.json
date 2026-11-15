@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "knHtxh4wDXaumqgful47NygduO93"
 	},
 	"authorId": "knHtxh4wDXaumqgful47NygduO93",
@@ -7,7 +8,8 @@
 	"createdDate": 1694466551014,
 	"descriptionMarkdown": "# Simple usage example of a counter.\n\nAssume that the value of \"C\" in the second arithmetic combinator is set to 0 by default. I abbreviate \"copper plate\" as \"copper\"\n\n1. the incoming items on the belt (copper) are read. For each incoming copper, a pulse with the value  \"1 copper\" is sent to the arithmetic combinator  \n2. this value is multiplied by 2 to get a value of \"2 copper\" for each copper   \n3. In the next arithmetic combinator, the value of \"C\" is increased by the value of the copper signal, \"-2\"  \nso we get  C  = C - 2 for each copper entering the belt\n4. The copper passes through the machine (at a really bad ratio), gets used up and converted into 2 copper wires for each copper plate.   \n5. In the next belt-scanner, the copper wire value \"1 copper wire\" is multiplied by -1 to get \"-1 copper wire\" for each copper wire. We output this new value under the label \"C\" to get \"-1 C\". This signal gets combined into the input to the 2nd arithmetic combinator to lower the value of C by 1 for each copper wire.    \n6.  The inserter adds copper to the belt (stacksize overridden to 1), and stops when the value of \"C\" reaches 10.  \n\nThe goal is to pass 1 copper plate into the system for every 2 copper wires coming out, with a maximum total of 5 copper plates in the system.",
 	"fileName": "cntr.png",
-	"image": {
+	"image":
+	{
 		"height": 180,
 		"id": "FDXcKtv",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Counter Example : limiting input based on output",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}
 }

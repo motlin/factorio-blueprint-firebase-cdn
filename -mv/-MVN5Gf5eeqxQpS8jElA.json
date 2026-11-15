@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Features:\\\nNear max throughput - 28items/s per red belt from testing (assuming unload station buffer chests can remain saturated)\\\nCompact - Station only takes up 5 tiles width of real estate\\\nBalanced - Top and bottom buffer chests remain balanced at all times so we don't get input blocked.\n\nContains mid and end game cargo and fluid wagon LTN station blueprints for requester / provider.",
-	"image": {
+	"image":
+	{
 		"width": 1578,
 		"height": 963,
 		"id": "w15qAY2",
@@ -17,11 +18,13 @@
 		"/train/loading station/"
 	],
 	"title": "Angels bobs LTN station blueprints",
-	"author": {
+	"author":
+	{
 		"userId": "fAx4NflVBiYV5eF2ud0b2XwhVkp2"
 	},
 	"authorId": "fAx4NflVBiYV5eF2ud0b2XwhVkp2",
-	"favorites": {
+	"favorites":
+	{
 		"9rHsoMr2E3htFHLsPNzORgx5R603": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"i8fKg0kPRoOQUZULMoJJPSh433m1": true

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "L6aNesGuSOOvZu4ZNcLfSEuXN492"
 	},
 	"authorId": "L6aNesGuSOOvZu4ZNcLfSEuXN492",
@@ -7,19 +8,21 @@
 	"createdDate": 1680054511617,
 	"descriptionMarkdown": "Display the number of input to lights LCD like display",
 	"fileName": "sample.png",
-	"image": {
+	"image":
+	{
 		"height": 556,
 		"id": "5e6umwa",
 		"type": "image/jpeg",
 		"width": 1081
 	},
 	"lastUpdatedDate": 1680054512122,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "LCD Display",
-	"favorites": {
+	"favorites":
+	{
 		"EjSHhVgEQqXSW0Gzsop0tOowR153": true
 	}
 }

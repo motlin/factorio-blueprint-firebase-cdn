@@ -2,11 +2,13 @@
 	"descriptionMarkdown": "Array designed to produce 1 Flying Robot Frame per second (actually slightly higher, about 70 per minute) for use in robot construction or yellow science.  \n\nThe design is tileable - align tile on the top row electric poles.  As published, it includes 14 tiles, but it should be able to go to around 90 frames per minute by adding 6 more tiles.  After that, you'd need to add more gear/pipe assemblers.  Likewise, you can delete tiles if you don't need this much output.",
 	"fileName": "Flying Robot Frames Array.png",
 	"lastUpdatedDate": 1553281454995,
-	"author": {
+	"author":
+	{
 		"userId": "WCNCC2ZqEcWZw0O2r9zVvfVo3Ff1"
 	},
 	"authorId": "WCNCC2ZqEcWZw0O2r9zVvfVo3Ff1",
-	"image": {
+	"image":
+	{
 		"height": 612,
 		"id": "XTMqhd2",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/version/0,17/"
 	],
 	"title": "Flying Robot Frame Array for 0.17 - 1ps and tileable",
-	"favorites": {
+	"favorites":
+	{
 		"Tth007EbJBNSWlITH00gVnEqSPR2": true,
 		"N4DYD8higBTOlCgZXMLjaLcrgSw2": true,
 		"JCDu19n05zTsCABLNroLXCi7gtv2": true,

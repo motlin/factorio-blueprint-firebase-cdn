@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Z78en283UtTVotdSEiO9tIW9oqm2"
 	},
 	"authorId": "Z78en283UtTVotdSEiO9tIW9oqm2",
@@ -7,20 +8,22 @@
 	"createdDate": 1679364643122,
 	"descriptionMarkdown": "Short curve for the street segment (brakes strongly encouraged)",
 	"fileName": "20230321025023_1 - Kopie (2).jpg",
-	"image": {
+	"image":
+	{
 		"height": 312,
 		"id": "YsgSass",
 		"type": "image/jpeg",
 		"width": 317
 	},
 	"lastUpdatedDate": 1679364643397,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/vanilla/",
 		"/general/tileable/"
 	],
 	"title": "Street - 90° curve",
-	"favorites": {
+	"favorites":
+	{
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true
 	}
 }

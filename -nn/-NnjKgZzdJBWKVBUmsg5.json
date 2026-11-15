@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qLRGg9cCOrWsxbi1PEN34uP5MdF2"
 	},
 	"authorId": "qLRGg9cCOrWsxbi1PEN34uP5MdF2",
@@ -7,7 +8,8 @@
 	"createdDate": 1704822491597,
 	"descriptionMarkdown": "Given a set of red signals on the top pole, returns the signal with the maximum value on the bottom pole as a red signal\n\nI.e. the maximum operation across all signals.\n",
 	"fileName": "max123.png",
-	"image": {
+	"image":
+	{
 		"height": 345,
 		"id": "Dq6v6vc",
 		"type": "image/png",

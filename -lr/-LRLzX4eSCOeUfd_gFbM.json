@@ -4,7 +4,8 @@
 	"createdDate": 1542279012887,
 	"descriptionMarkdown": "T2 Science",
 	"fileName": "t2science.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 663,
 		"height": 566,
@@ -17,11 +18,13 @@
 		"/version/0,16/"
 	],
 	"title": "T2 Science",
-	"author": {
+	"author":
+	{
 		"userId": "7CPZbN6gwgSBBRhKprTEfictr8k1"
 	},
 	"authorId": "7CPZbN6gwgSBBRhKprTEfictr8k1",
-	"favorites": {
+	"favorites":
+	{
 		"RlNF3yCHPZO4jn8yUmTaziuQwqY2": true
 	}
 }

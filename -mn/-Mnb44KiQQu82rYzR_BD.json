@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WcfhgK3006WvDbABxcXegBS03nQ2"
 	},
 	"authorId": "WcfhgK3006WvDbABxcXegBS03nQ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1635964441999,
 	"descriptionMarkdown": "Tick based digital display of Hours : Minutes : Seconds : Milliseconds",
 	"fileName": "Test.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "6j99DVc",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Stopwatch with Display v2",
-	"favorites": {
+	"favorites":
+	{
 		"qJP1Pt2LIgOfWGVKnTNSRmOeeX42": true,
 		"0rdpwQPdhgc0RFaRpodeMug1JmO2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RJKwaaGyEhONoW71jAz17XKUyUm2"
 	},
 	"authorId": "RJKwaaGyEhONoW71jAz17XKUyUm2",
@@ -7,7 +8,8 @@
 	"createdDate": 1643620943613,
 	"descriptionMarkdown": "A device that counts every train that goes past it. Hover over substation to view the count.",
 	"fileName": "Screenshot (494).png",
-	"image": {
+	"image":
+	{
 		"height": 179,
 		"id": "teH1bfa",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Train Counter (Single Straight Rail)",
-	"favorites": {
+	"favorites":
+	{
 		"mY4UhbPxldfjSGTg70yCTiAtu383": true,
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"940Wj2CFqXf6OeJaMYazkMC7Q0Z2": true,

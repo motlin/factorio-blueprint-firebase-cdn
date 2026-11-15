@@ -1,6 +1,7 @@
 {
 	"createdDate": 1525090564469,
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "FFOxIhe",
 		"type": "image/jpeg",
@@ -8,7 +9,8 @@
 	},
 	"numberOfFavorites": 8,
 	"title": "My Convenience Store",
-	"author": {
+	"author":
+	{
 		"userId": "pDIRGl03s6Zi41HMaYETPtRMBV63"
 	},
 	"authorId": "pDIRGl03s6Zi41HMaYETPtRMBV63",
@@ -20,7 +22,8 @@
 	"descriptionMarkdown": "My first store.",
 	"fileName": "20180430210702_1.jpg",
 	"lastUpdatedDate": 1525090564469,
-	"favorites": {
+	"favorites":
+	{
 		"esfltOaBosc6y52j0lE06bYSfaz1": true,
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true,
 		"pg7aBzKVjSOLm2IHQjpagBTw6OL2": true,

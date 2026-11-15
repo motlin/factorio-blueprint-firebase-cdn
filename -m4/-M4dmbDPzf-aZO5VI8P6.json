@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "f5P1k4SXd9VHTcFnGP0xqk9uAIk2"
 	},
 	"lastUpdatedDate": 1586617808386,
 	"numberOfFavorites": 12,
-	"favorites": {
+	"favorites":
+	{
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true,
 		"7OQyPW4YAAQbcfXnZ1xNF5ncPOv1": true,
 		"w0Ce9dFrlnVxDADCb49BTBNSlN43": true,
@@ -30,7 +32,8 @@
 	"createdDate": 1586617807881,
 	"descriptionMarkdown": "OUTPUT: Yello, Red and Blue Belts, Underground Belt and Splitters </br>\nINPUT: Iron plates (2 belts)</br>\nINPUT: Green & Red Circuits (on one belt)\n\nMade this Blueprint because I couldn't find a beginner bp for belts and those I found did not have the assembling machine bp named with the belts. It's based on another bp I found online but I don't remember, who it was. \n\nReplace Medium electric pole with small ones if you don't have them yet.\n\n",
 	"fileName": "Anmerkung 2020-04-11 165231.png",
-	"image": {
+	"image":
+	{
 		"height": 459,
 		"id": "ZSCmBBC",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "h6CpoH9ieFRBFuF2QU4C4KA6rXt1"
 	},
 	"authorId": "h6CpoH9ieFRBFuF2QU4C4KA6rXt1",
@@ -7,14 +8,15 @@
 	"createdDate": 1690065436869,
 	"descriptionMarkdown": "Most optimal, tileable and compact water production station for engineers who love to overflow their train networks with water trains. The production fast enough to max out the containers before another train can pull into the station, so you probably won't have to make multiple of these. I don't know if this is the definitive best, just that it would be impractical to produce more water than this (unless your using super-sonic trains mod, in which case go nuts).",
 	"fileName": "OverEngineeredWaterLoader.png",
-	"image": {
+	"image":
+	{
 		"height": 912,
 		"id": "EJuhmaT",
 		"type": "image/jpeg",
 		"width": 712
 	},
 	"lastUpdatedDate": 1690065437400,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/compact/",
 		"/general/tileable/",
@@ -23,7 +25,8 @@
 		"/train/loading station/"
 	],
 	"title": "I Over-Engineered Water",
-	"favorites": {
+	"favorites":
+	{
 		"j8NvLLIRxQSpVWqlw2gArsCigZO2": true,
 		"G8a1gDMx5dRj7rOJ1MMa9EYvIz33": true
 	}

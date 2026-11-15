@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zdjhHgZmgeQ6wLRzoPqSh5Mf53d2"
 	},
 	"authorId": "zdjhHgZmgeQ6wLRzoPqSh5Mf53d2",
@@ -7,7 +8,8 @@
 	"createdDate": 1708098807428,
 	"descriptionMarkdown": "Displays information about the items passing over the belts.\nThis blueprint tells you:\nhow many items are passing over all the belts, average amount passing over the belts, & how many belts are being used/would be used if they were all that type. to use connect to the lamp above the main components. on either red or green wire (in case you want to separate the stored info but still want to read it together)\nread the blueprint description for modifying the blueprint. you can send the information along a green wire down to your main area although filtering out some junk signals is recommended as to not interfere.",
 	"fileName": "284981y89481248912414902.PNG",
-	"image": {
+	"image":
+	{
 		"height": 527,
 		"id": "Jyn9LlV",
 		"type": "image/png",

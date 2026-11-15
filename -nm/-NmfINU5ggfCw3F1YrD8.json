@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "I6YX1Ar1cWUwhbQgMcW4nyZkDs52"
 	},
 	"authorId": "I6YX1Ar1cWUwhbQgMcW4nyZkDs52",
@@ -7,7 +8,8 @@
 	"createdDate": 1703681034371,
 	"descriptionMarkdown": "My blueprints for \"Power Armor MK3\" mod - https://mods.factorio.com/mod/Power%20Armor%20MK3\n\nBlueprints in this book:\n1. Fusion batteries (Bus)\n2. Energy shield MK3 (Bus)\n3. Shielded Singularity (Bots)\n\nThe idea is not to create the perfect-ratios blueprints but to create something that is fast enough for practical uses and won't starve the bus",
 	"fileName": "modsbook.png",
-	"image": {
+	"image":
+	{
 		"height": 164,
 		"id": "vU3mA2l",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/mods/other/"
 	],
 	"title": "Power Armor MK3 Blueprints",
-	"favorites": {
+	"favorites":
+	{
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,
 		"TJbdXdUBz6g1okgZXBqJfPNhTe43": true,
 		"GNbsWDnsFZXKep3FNDDr43QdULx2": true,

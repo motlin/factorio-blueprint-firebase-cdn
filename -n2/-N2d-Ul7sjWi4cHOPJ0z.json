@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "XXSPTQufveS9aignnK3sKRvhWZ33"
 	},
 	"authorId": "XXSPTQufveS9aignnK3sKRvhWZ33",
@@ -7,7 +8,8 @@
 	"createdDate": 1653176663158,
 	"descriptionMarkdown": "I couldn't find a normal blueprint for Bob's logistic science pack, so here we are.\nCompact and speed-optimized logistic science manufacturing plant. Produces Logistic science pack from Bob's Technology mod. You can use fully loaded belts or half-loaded belts, it will work best when both copper and iron plates are fully loaded.\n\nInputs from left to right: Sulfuric acid, plastic, lubricant, full belt of copper, full belt of iron, steel.\n\n\"half\" or \"full\" belts mean whether the belt has material on only one or both sides.",
 	"fileName": "Screenshot 2022-05-21 183920.png",
-	"image": {
+	"image":
+	{
 		"height": 969,
 		"id": "akblBQr",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/production/science/"
 	],
 	"title": "Bob's Logistic Science Pack",
-	"favorites": {
+	"favorites":
+	{
 		"wrr4phwMn9UDZU9J8cn8mX8GN0A3": true
 	}
 }

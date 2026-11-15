@@ -8,21 +8,24 @@
 		"/general/tileable/",
 		"/general/late game (megabase)/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "ipR52h6MD9XiCyERsQaUTE8ftWv1"
 	},
 	"authorId": "ipR52h6MD9XiCyERsQaUTE8ftWv1",
 	"createdDate": 1525134427170,
 	"descriptionMarkdown": "Late-game beaconed science lab blueprint that loads the belt in a consistent rainbow pattern.\n\nConsumes a little under 300 science per minute per tile with full lab speed research (for 60 second / 6 pack research). Two combinator \"latches\" are used to synchronize the release of packs - if you're feeding in less types of packs than all 7, adjust the combinator set to `N >= 28` to 4x the number of packs you're feeding it (`N >= 24` if you're feeding it 6 types but no space science, etc).\n\nTilable (overlap the power poles and beacons with the next row, see image below) - 9 copies should be deep enough to consume a full blue belt of every type of science (2400 SPM).\n\n![tiling](https://i.imgur.com/L4NLkpx.jpg)",
 	"fileName": "198104144391700490440671221537964042.png",
-	"image": {
+	"image":
+	{
 		"width": 1088,
 		"height": 1800,
 		"id": "OfXzEfm",
 		"type": "image/jpeg"
 	},
 	"title": "Rainbow Sushi Science",
-	"favorites": {
+	"favorites":
+	{
 		"3W81lziJULPXcOPam3x4pANeE7g2": true,
 		"b42oWhtuPmSaYmIONil4FiGtmn12": true,
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true,

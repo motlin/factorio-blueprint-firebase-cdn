@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BhJfK5NsXpN4dI1RabwLuo1xcNG3"
 	},
 	"authorId": "BhJfK5NsXpN4dI1RabwLuo1xcNG3",
@@ -7,7 +8,8 @@
 	"createdDate": 1699554354400,
 	"descriptionMarkdown": "Load in U238 through the bottom belt, and U235 will come out of the top belt. This takes advantage of differences in belt speeds to not clog the main belt.",
 	"fileName": "kovarex_small.png",
-	"image": {
+	"image":
+	{
 		"height": 374,
 		"id": "JAs1fPo",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Simple kovarex enrichment (no bots, no circuits, no dedicated lanes) (small)",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}

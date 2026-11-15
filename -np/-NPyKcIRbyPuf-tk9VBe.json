@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "R5nhpj1digSBC2PgrN65MGyiFPQ2"
 	},
 	"authorId": "R5nhpj1digSBC2PgrN65MGyiFPQ2",
@@ -7,19 +8,21 @@
 	"createdDate": 1678230586811,
 	"descriptionMarkdown": "UPS based loading station that approximates balanced loading by limiting stack inserters to 6",
 	"fileName": "loader223421315.jpg",
-	"image": {
+	"image":
+	{
 		"height": 523,
 		"id": "1tgGhl3",
 		"type": "image/jpeg",
 		"width": 1083
 	},
 	"lastUpdatedDate": 1678230587246,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/"
 	],
 	"title": "Loader Station",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true
 	}
 }

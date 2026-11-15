@@ -5,15 +5,18 @@
 		"/mods/vanilla/"
 	],
 	"title": "2x2 Minimal Nuclear Plant",
-	"favorites": {
+	"favorites":
+	{
 		"eIyj5ZIPw1e437TbNXf2m56kwLr2": true,
 		"etnjWyJhgBPpWti8xS0wmqZdKvq2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "swwDFHhqziTJnRpnKa5BPYd1GiC3"
 	},
 	"descriptionMarkdown": "Since fluid handling is computationally challenging, this plant is designed to minimize the number of fluid elements per megawatt generated while still maintaining the ability to walk through the plant. The ratios of heat exchangers to turbines and pumps is intentionally wrong to avoid any extra pipes.\n- Tileable\n- Generates just over 2 MW per fluid element. \n- Designed to be placed over water\n- Includes roboports and radar for remote construction",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "ln3ZoFA",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eCqvDn9XWcQcaGpyt3XUCYitxdE2"
 	},
 	"authorId": "eCqvDn9XWcQcaGpyt3XUCYitxdE2",
@@ -7,7 +8,8 @@
 	"createdDate": 1672635703345,
 	"descriptionMarkdown": "Load a cargo train with 4 wagons",
 	"fileName": "trainload.png",
-	"image": {
+	"image":
+	{
 		"height": 904,
 		"id": "884UUJX",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/train/loading station/"
 	],
 	"title": "Cargo Train [4] Load x1",
-	"favorites": {
+	"favorites":
+	{
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true
 	}
 }

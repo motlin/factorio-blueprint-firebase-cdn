@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EIY8AKqZzcN2vnosJAAY29f20kO2"
 	},
 	"authorId": "EIY8AKqZzcN2vnosJAAY29f20kO2",
@@ -7,21 +8,23 @@
 	"createdDate": 1680040448422,
 	"descriptionMarkdown": "Power during initial startup.  Once smelting has started and is producing stone, this plant will power itself.  It may need to be connected to the grid during extended shutdowns.",
 	"fileName": "SPSA.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1264,
 		"id": "hq072rP",
 		"type": "image/jpeg",
 		"width": 1583
 	},
 	"lastUpdatedDate": 1680040749130,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/smelting/",
 		"/mods/krastorio/",
 		"/general/early game/"
 	],
 	"title": "Self Powered Enriching Smelter Array (K2/SpX)",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,
 		"IFpVIpvhMaaLWG6REfVu3t6Atf12": true,
 		"wIjBeadBAtPRXoHmFf9ZofxOJUE2": true

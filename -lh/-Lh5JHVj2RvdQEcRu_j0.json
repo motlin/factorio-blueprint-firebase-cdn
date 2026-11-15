@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Factory to craft Belts, Splitters and Underground Belts.\n\nExpand your production by stages by applying each blueprint over what you built in previous stage, from yellow to blue, and ready to add beacons and modules.\n\nBefore applying the 4th blueprint over previous built, use upgrade planner or manually build over to switch Wooden Boxes into Buffer Chests (green), to recycle older belts from deconstruction by bots as ingredients to produce higher tier ones (you also can upgrade belts from yellow to blue when you get enough).",
-	"image": {
+	"image":
+	{
 		"height": 523,
 		"id": "uYiVjoa",
 		"type": "image/jpeg",
@@ -13,13 +14,15 @@
 		"/mods/space-exploration/"
 	],
 	"title": "[Space Exploration] Belts - expandable by stages (v1) by Abarel",
-	"author": {
+	"author":
+	{
 		"userId": "WlRsC37F0MVvcNjEyfILjo4EcRp2"
 	},
 	"authorId": "WlRsC37F0MVvcNjEyfILjo4EcRp2",
 	"fileName": "Space.Exploration_Belts.png",
 	"numberOfFavorites": 17,
-	"favorites": {
+	"favorites":
+	{
 		"5gDW4XcEo6aVX5oqXAE1uP8H3mC2": true,
 		"etpwQHKQ0ZP5HzlTEpS4AGQjjHD3": true,
 		"Pnr0XdDT4RdqO5AoJkjBfvqgmKC3": true,

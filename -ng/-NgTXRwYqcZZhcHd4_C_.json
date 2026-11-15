@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "W1wV72eicphn7qX4nkLkrpV0b8s1"
 	},
 	"authorId": "W1wV72eicphn7qX4nkLkrpV0b8s1",
@@ -7,19 +8,21 @@
 	"createdDate": 1697024429994,
 	"descriptionMarkdown": "Place in Arco-Network together with my Balancer.",
 	"fileName": "Screenshot 2023-10-11 at 13.38.16.png",
-	"image": {
+	"image":
+	{
 		"height": 994,
 		"id": "GqAqKkI",
 		"type": "image/jpeg",
 		"width": 998
 	},
 	"lastUpdatedDate": 1697024430403,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Arcosphere Controller",
-	"favorites": {
+	"favorites":
+	{
 		"f6v9U7fV7ker5fErsyVpjIDIQSJ3": true
 	}
 }

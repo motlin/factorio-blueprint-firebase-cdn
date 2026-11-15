@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "NPYC1aSrx1g95hB7WPyhfW8T05z1"
 	},
 	"authorId": "NPYC1aSrx1g95hB7WPyhfW8T05z1",
@@ -7,14 +8,15 @@
 	"createdDate": 1701543183295,
 	"descriptionMarkdown": "The top lane is for iron, the second lane is for copper, the third is for crushed stone, and the fourth is for charcoal",
 	"fileName": "Screenshot (138).png",
-	"image": {
+	"image":
+	{
 		"height": 883,
 		"id": "zsy4N0u",
 		"type": "image/png",
 		"width": 206
 	},
 	"lastUpdatedDate": 1701543183816,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/early game/",
 		"/general/tileable/",
@@ -26,7 +28,8 @@
 		"/version/0,15/"
 	],
 	"title": "Tileable Sludge Stack",
-	"favorites": {
+	"favorites":
+	{
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true
 	}
 }

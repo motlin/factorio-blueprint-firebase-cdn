@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4dtW8SlV70Mj7i0XSYlCS3vF6nP2"
 	},
 	"authorId": "4dtW8SlV70Mj7i0XSYlCS3vF6nP2",
@@ -7,7 +8,8 @@
 	"createdDate": 1653296679538,
 	"descriptionMarkdown": "Late game compact beaconized nuclear processing.\n\n* Uses robotic logistic network, with buffer & requester chests.\n* Takes raw unprocessed uranium ore input from belts/train.\n* Makes available uranium-235, uranium-238, uranium fuel cell.\n* Recycles uranium-235, uranium-238, used uranium fuel cells.\n\nVersion 2, created by [AdventuresOfCarl](https://adventuresofcarl.live) a.k.a. [Caaaaarrrrlll](https://github.com/carlbennett)\n",
 	"fileName": "Screenshot 2022-05-24 135029.png",
-	"image": {
+	"image":
+	{
 		"height": 1273,
 		"id": "NLTfzP5",
 		"type": "image/jpeg",
@@ -25,7 +27,8 @@
 	],
 	"title": "Late Uranium Processing v2",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screenshot%202022-05-24%20135029.png?alt=media&token=350b7656-16a8-468e-a4bc-3f481e573386",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"qTPHEehZxVd75yPR3mz7UOmRUGc2": true,
 		"nDbXSZ0ZBEOYUsryUakZHolRS7g1": true,

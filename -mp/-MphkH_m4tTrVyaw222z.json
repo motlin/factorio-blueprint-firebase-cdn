@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KnIf9Z301XTRBUAiBLqYjrClgaM2"
 	},
 	"authorId": "KnIf9Z301XTRBUAiBLqYjrClgaM2",
@@ -7,14 +8,15 @@
 	"createdDate": 1638223915526,
 	"descriptionMarkdown": "Clean chunk-snap railroad. 32x32 tiles to match radar chunks.\n\nAll intersections are made so they can be built on top of each other to create more variants.\n\n",
 	"fileName": "railroad.png",
-	"image": {
+	"image":
+	{
 		"height": 1871,
 		"id": "doMRB6D",
 		"type": "image/jpeg",
 		"width": 2313
 	},
 	"lastUpdatedDate": 1638224068921,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 8,
 	"tags": [
 		"/train/track/",
 		"/train/roundabout/",
@@ -25,7 +27,8 @@
 		"/train/unloading station/"
 	],
 	"title": "CLEAN Railroad",
-	"favorites": {
+	"favorites":
+	{
 		"CqAPgYa7FgfC5s7PMS942Vq58nG3": true,
 		"PzGzosjPBZSr5GBUGvcfYXvDjjx2": true,
 		"ECJfbfVvnTM1vdsM1MrRzaqT88t2": true,

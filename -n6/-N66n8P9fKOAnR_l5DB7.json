@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "aGQY4xUGIcXKzLK3WSoDXt3Tpmv1"
 	},
 	"authorId": "aGQY4xUGIcXKzLK3WSoDXt3Tpmv1",
@@ -7,7 +8,8 @@
 	"createdDate": 1656914482928,
 	"descriptionMarkdown": "This was an exercise in Factorio SAT. The belt balancer generator\nhttps://github.com/R-O-C-K-E-T/Factorio-SAT",
 	"fileName": "screenshot_40325358_2368x2048.png",
-	"image": {
+	"image":
+	{
 		"height": 1638,
 		"id": "SQB6WJ5",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/belt/transport belt (yellow)/"
 	],
 	"title": "A bunch of 5x5 balancers that fit in a 20x10 area",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true
 	}
 }

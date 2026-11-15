@@ -1,13 +1,15 @@
 {
 	"descriptionMarkdown": "Remix of: https://factorioprints.com/view/-L0AA-VH9GlXbgWAffhU for red belts and wooden poles",
-	"image": {
+	"image":
+	{
 		"height": 1515,
 		"id": "Wh9hkhM",
 		"type": "image/jpeg",
 		"width": 1446
 	},
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"TO9F2VuZSpNbC7CdnrdbGPm0d0r2": true,
 		"8h4IJgxNSReiCyoWDH6XzBe1GcQ2": true,
 		"qsruVCsFsRRvO7Ztm77TbZPCiRz2": true
@@ -23,7 +25,8 @@
 		"/version/0,15/"
 	],
 	"title": "Red Belt Tiled Miner",
-	"author": {
+	"author":
+	{
 		"userId": "qJGCoQZXkyVxhuAZhOjrLydU1f23"
 	}
 }

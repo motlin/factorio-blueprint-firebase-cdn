@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Kf8G7LMebleTxSgPDAvd12DHVCg2"
 	},
 	"authorId": "Kf8G7LMebleTxSgPDAvd12DHVCg2",
@@ -7,7 +8,8 @@
 	"createdDate": 1636809388606,
 	"descriptionMarkdown": "The production line is full set up. Just refill the left centrifuges with enough 235. If you hit the 40 with 235, it will refill itself, until the machine is full. After this step, the belt take the excess.\nThe right side is the normal uran production. Everything is set up. 235 and 238 going through the belts to the left side. You can connect after this, everything you wanted.\nBoth sides can be easily expand by making a new blueprint bei the basis set up. Just choose the last buildungs (left COPY A or right COPY B) to copy it. Screenshot to explain.\nOne centrifuge is for old fuel rods. Uran 238 from old fuel rods and 235-production insert first at the 238 belts. If these ones are empty, the system take it from normal production 238.",
 	"fileName": "Uran+Covarex.JPG",
-	"image": {
+	"image":
+	{
 		"height": 730,
 		"id": "36kz5qN",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/power/kovarex enrichment/"
 	],
 	"title": "Uran production - Infinite 235",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

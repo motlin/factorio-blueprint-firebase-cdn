@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BGiZRgazC0YG7344OQJffdngbOm1"
 	},
 	"authorId": "BGiZRgazC0YG7344OQJffdngbOm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1640828902672,
 	"descriptionMarkdown": "<h3>~~ Required: Miniloader Mod by Therax (v1.14.6+) ~~</h3>\n<h3>~~ Optional: God Module Mod by No0Vad (v01.1+) ~~</h3></br>\n\nAdd U-238 to the right belt input.</br>\nAdd at least 40 U-235 to the first chest directly below the first Centrifuge.</br></br>\nThat's all it takes to start the process.  It'll begin filling the U-235 belt on the left.</br>\nThe more U-235 you add to that chest, the faster the belt fills up.</br></br>\nThe miniloader will feed U-235 into and out of the chest at the bottom left.</br>\nOnce the belt is full of U-235, the Centrifuges will attempt to add more, slowing the output from the chest, and allowing the chest to fill up.</br>\nWhen the chest has at least 20 U-235, it will grab any excess from that chest and move it to the Passive Provider chest.</br></br>\nThis should never fail, halt, or need mending, providing it has a steady flow of U-238.</br></br>\nEnjoy!",
 	"fileName": "kovarex12292021848p.png",
-	"image": {
+	"image":
+	{
 		"height": 1887,
 		"id": "Ah563xk",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 		"/version/0,18/"
 	],
 	"title": "Tileable Kovarex (150+ per minute)",
-	"favorites": {
+	"favorites":
+	{
 		"kbIjGogiCYOsk86Vl5GJCTRBJ8r2": true,
 		"3kOljLXzQ4UiOGRyNojqbMn5CVy2": true,
 		"DDATVObozBOtqtSn2YDdDJPDogJ2": true,

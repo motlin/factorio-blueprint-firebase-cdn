@@ -1,8 +1,9 @@
 {
 	"lastUpdatedDate": 1602612657041,
-	"numberOfFavorites": 16,
+	"numberOfFavorites": 17,
 	"title": "Kovarex Enrichment from uranium ore",
-	"favorites": {
+	"favorites":
+	{
 		"w7xcx8QWxjYgvqHWjPsRBn3n8Qp2": true,
 		"obYsbBKeRuT8aPg5E1igJQkXnve2": true,
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,
@@ -21,7 +22,8 @@
 		"FgXOManp7FNKzAnxETfZQcO4OWu2": true,
 		"K3XcjznpFzP1KsTxYXdQxrhuTvT2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "V0NEhOtS6tONPN5fM0HaGnZMIgp2"
 	},
 	"authorId": "V0NEhOtS6tONPN5fM0HaGnZMIgp2",
@@ -30,7 +32,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/20201004202542_1.jpg?alt=media&token=d9656da0-6e9d-45a0-9f5a-ab5536074ba8",
 	"createdDate": 1601199446906,
 	"fileName": "20201004202542_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 431,
 		"id": "9877SXb",
 		"type": "image/jpeg",

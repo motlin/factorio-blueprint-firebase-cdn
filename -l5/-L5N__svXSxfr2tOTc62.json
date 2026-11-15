@@ -8,20 +8,23 @@
 	"descriptionMarkdown": "Two Gate Locks to temporarily confuse your friends until they break down the gate with a pickaxe or tank, a simple, small variant, and a much more secure larger variant. The constant combinators are turned on and off to give different codes to the combinator on the other side of the wall. It works like binary, so turning on the first three combinators will output 11100, or 7. If that happens to be the right number, the door will open.\n\nThe default password will be 11011, or 27. To change the password, open the bottom combinator and change the 27 to anything between 0 - 31 for the small lock, and 0 - 16385 for the large lock.\n\nIf you still need help, leave a comment below and I'll try to explain better.",
 	"lastUpdatedDate": 1518683447114,
 	"numberOfFavorites": 2,
-	"image": {
+	"image":
+	{
 		"height": 362,
 		"id": "mAjc0bP",
 		"type": "image/png",
 		"width": 455
 	},
 	"title": "Gate Locks",
-	"author": {
+	"author":
+	{
 		"userId": "LGdMzML8OXXsWtC7uhwPjaV9crI2"
 	},
 	"authorId": "LGdMzML8OXXsWtC7uhwPjaV9crI2",
 	"createdDate": 1518683447114,
 	"fileName": "Gate Lock.png",
-	"favorites": {
+	"favorites":
+	{
 		"a4yUn9TrwpeNaNLrWpVbMmMLpOi2": true,
 		"fhhLAVugqpW8nWg5eW2pL1U7YsD2": true
 	}

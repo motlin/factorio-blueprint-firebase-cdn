@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "### **What is this?**\nA cute little timer. It \"holds\" a signal for an amount of time and can be reset while it's counting.  \nIt uses lamps to display how much time has passed, and all within reach of a single medium pole!  \n\n*There is also a video demonstration/guide here:* https://youtu.be/bZyit7cScHQ\n___\n### **Operation guide**\nThere are two versions, \"Opposite inputs\" and \"Same side inputs\", they are essentially the same circuit rearranged.  \nThe two external lamps and constant combinators can be used for testing or just deleted.  \n\n#### **Setting the time**\nTime is set via the *Constant Combinator* that reads \"T I M E\", by modifying the **White** variable.  \nIt represents _time in ticks_. (1 second = 60 ticks) By default, it's set to 240. (aka 4 seconds)  \nYou can set the **White** variable to any positive integer. (but below 10 ticks some lamps might misbehave...)\n\n#### **Inputs and outputs**\nThere are two inputs (**S** and **R**) and two copies of the same output (**Red**/**Cyan**)\n- **S** will _start_ the timer. \nWhen S is detected, a pulse is sent to the timer and it will start counting up until the White value is matched. The timer will then reset itself.\n- **R** will _reset_ the timer prematurely. \nWhen R is detected, a pulse is sent to the timer that will immediately reset it. \n- The deciders that output **Red** or **Cyan** are your final output.  \nIf you don't need both just delete the superfluous one.\n\nEach of these variables (S, R, Red, Cyan) can be changed to suit your needs.\n#### **Advanced settings**\nBy default, pulses are generated when a signal (S or R) goes from 0 to 1.  \nIf you want a pulse to be generated when a signal goes from 1 to 0 instead, do this:  \nFor the S, locate the combinator with a Yellow and a Grey variable, and change its sign to \"<\"  \nFor the R, locate the combinator with a Black and a Grey variable, and change its sign to \"<\"  \nIf you want a pulse to be generated _whenever the signal changes state_, do the same but with a \"≠\"\n___\ni promise to add pictures someday, but a vid guide will probably come first.  \ni came up with this timer design while working on something bigger... which i hope to be able to share soon.  \nin the meantime gl and hf ; )",
 	"fileName": "TYMRcropped_web.jpg",
-	"image": {
+	"image":
+	{
 		"id": "q8zwuRp",
 		"type": "image/jpeg",
 		"width": 747,
@@ -15,7 +16,8 @@
 		"/general/compact/"
 	],
 	"title": "Tymr (aka: a timer)",
-	"favorites": {
+	"favorites":
+	{
 		"Lfpy05C7AaccITL3Rkd8NClrGW82": true,
 		"v8QzMbISDUX0MxQythhI7KvishF3": true,
 		"uCYgkdC5Txb7C5dgX0Cki37l2xh2": true,
@@ -28,7 +30,8 @@
 		"IFeEXDG62tW2X55Qo6xVMEFBOtL2": true,
 		"qnKwOwRiDmOZUxTwfdPnP4ZdGc32": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "fOAsuJ9iFeVlEvb1TFUS8P8LOl93"
 	},
 	"authorId": "fOAsuJ9iFeVlEvb1TFUS8P8LOl93",

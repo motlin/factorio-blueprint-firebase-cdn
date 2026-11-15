@@ -8,16 +8,19 @@
 	],
 	"lastUpdatedDate": 1558298757921,
 	"numberOfFavorites": 2,
-	"favorites": {
+	"favorites":
+	{
 		"Zn1IsnOO7YR4k6G4b1aMmM9vToQ2": true,
 		"yEkV5AJi4TdlypuvUIb1yqbiznG3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "kxFsItHQfkRQRwdKGhw50UGHc1h2"
 	},
 	"createdDate": 1558295099278,
 	"descriptionMarkdown": "For times you want to separate logistics networks but still need to easily stock some supplies from the main network to the segregated network.  I use these for stocking my defenses around my base without having bots trying to fly all the way across the base to repair or replace walls and turrets.\nThe constant combinators with “names” (SPLT and REQ) are not needed.\nThe constant combinator under “REQ” is the setting for what the receiver logistic networks will maintain, asking for anything that is missing.  If you have more things to request than will fit on one combinator you can add more constant combinators and connect them to the same decider combinator and they will be all be requested.\nThere are 3 configurations that do the same thing in the book.  The only difference is the distance between the logistics networks.  The distance can be extended as far as you want, but you will get more product that you request, and a longer belt makes that worse.\nThe “sender” and “receiver” versions allow you to move and place them as needed.  You need to connect the green wire from the combinators to the requestor chest on the sender side.\nTips\n-\tThere are two roboports on the receiving side.  One reports supply levels in the logistics network, the other reports bot levels.  \n-\tKeep the bot requests very low on the constant combinator – this is for the # of bots in storage.  Set the # of active bots on the two inserters inserting into the roboport.\n-\tThe receiving chest is an active provider chest – this makes sure that it doesn’t fill up and cause a blockage – if you don’t have active provider chests you can replace it with a storage or passive provider chest but not a non-logistic chest.   \n-\tYou can have multiple sets of these going in both directions if you want.\n",
-	"image": {
+	"image":
+	{
 		"height": 382,
 		"id": "NYHjhk2",
 		"type": "image/jpeg",

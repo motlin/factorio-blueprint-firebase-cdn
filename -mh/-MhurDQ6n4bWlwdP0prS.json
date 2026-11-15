@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "j84pj6NJuVTpEZzzwwRXHmlNmRB3"
 	},
 	"authorId": "j84pj6NJuVTpEZzzwwRXHmlNmRB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1629853902678,
 	"descriptionMarkdown": "This setup produces lubricant until the threshold of 20k is reached. If 20k lubricant are stored in the tank, crack heavy oil instead of producing more lubricant. This ensures, that lubricant is replaced upon dipping below 20k. Outputs are only petroleum and lubricant.\n",
 	"fileName": "e9644f99b01dab76935a1bd230e78538.png",
-	"image": {
+	"image":
+	{
 		"height": 940,
 		"id": "f6HypW1",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Lubricant and Petroleum Production (Advanced Oil Processing)",
-	"favorites": {
+	"favorites":
+	{
 		"JVPcNM1FJ4akyJG50PC6cKfQdPw1": true,
 		"bDJMmaOFWifCciP1nFzKHWhjDIb2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true,

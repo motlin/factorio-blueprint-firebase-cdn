@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tnzGQppZxaf9Ob4BGrGVB6XeipS2"
 	},
 	"authorId": "tnzGQppZxaf9Ob4BGrGVB6XeipS2",
@@ -7,20 +8,22 @@
 	"createdDate": 1628618701393,
 	"descriptionMarkdown": "APLS Farm v1.0\n-----------------------\n\t\nTUTORIAL\n\nBefore getting started:\n+ Note that there are 2 seperate systems on the left and on the right that are just mirrored, if you need to you can remove one of the halfs.\n+ The explanation bellow if explaining only on how to activate one side of the blueprint\n\nHow to start it:\n1. Import nessesary liquids/gasses to the top of the blueprint\n2. Choose which garden type you want to use by changing the recipe in the farms and seed extractors\n3. Change the value of the Temperate Garden in COUNT combinator for how much gardens you will put in to the farms (DON'T CHANGE THE GARDEN TYPE, JUST THE NUMBER)\n4. Place 1x DECONSTRUCTION PLANNER on the circular belt next to the circuits (ALT+D then Z on to the belt)\n5. Place a single garden in to a single farm (if you have 1 garden place it in to the farm NUMBER 1, if you have 2 NUMBER 1 and 2, if 3 number 3, 2 and 1, ect.)\n6. Place an EVEN number of Alien Plant Life Samples in to the chest in the middle of the farms (30 is a minimum to start it)\n\t\n\nIf you did everything correctly the farm should work on it's own until it's full\n\n------------------------\n\nNotes:\n- If you need to get one garden out of the system use the inserters with a chest on the side of seed extractors\n- If the system dosn't work you can always reset it by turning RESET combinators on and off and then go thru the tutorial again.\n",
 	"fileName": "apls farm.png",
-	"image": {
+	"image":
+	{
 		"height": 939,
 		"id": "Rm9BtCf",
 		"type": "image/jpeg",
 		"width": 813
 	},
 	"lastUpdatedDate": 1628618702008,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/version/1,0/",
 		"/mods/seablock/"
 	],
 	"title": "Alien Plant Life Sample Farm [Seablock]",
-	"favorites": {
+	"favorites":
+	{
 		"ukhnjD4Ms9RKJheRaJ8zi6Y9jQG3": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true,
 		"1JnuGI3XcYdMdQcvXLZGXuNqbDm1": true,

@@ -1,7 +1,8 @@
 {
 	"numberOfFavorites": 3,
 	"title": "Rocket Fuel (full yellow belt output)",
-	"favorites": {
+	"favorites":
+	{
 		"mcyMzwlINoP5fNNMnM3ckAl5kr52": true,
 		"df4DK44IhNZxZ4r9kaizBVwhamD2": true,
 		"2uw37Wd8hfSMCLzSgmcqoNNwsKz1": true
@@ -9,14 +10,16 @@
 	"createdDate": 1603554591445,
 	"descriptionMarkdown": "To create this BluePrint I used (and slightly modified) the oil processing system by Nilaus.\n\nInput: Water and Oil\n\nOutput: Rocket Fuel",
 	"fileName": "Captura de pantalla 2020-10-24 174923.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1205,
 		"id": "NvLWbP0",
 		"type": "image/jpeg",
 		"width": 973
 	},
 	"lastUpdatedDate": 1603554591934,
-	"author": {
+	"author":
+	{
 		"userId": "TBZDP7Kd7rVHxPbDoJ0NyY4Jp3n2"
 	},
 	"authorId": "TBZDP7Kd7rVHxPbDoJ0NyY4Jp3n2",

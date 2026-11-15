@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "d0TX1a13GWXLXn01HanG926nbMD3"
 	},
 	"authorId": "d0TX1a13GWXLXn01HanG926nbMD3",
@@ -7,7 +8,8 @@
 	"createdDate": 1661950745068,
 	"descriptionMarkdown": "Распределяет жидкости между цистернами в равном соотношении для удобной загрузки поездов",
 	"fileName": "FSqo6AQ86EE.jpg",
-	"image": {
+	"image":
+	{
 		"height": 382,
 		"id": "NRffRWf",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/version/1,0/"
 	],
 	"title": "Распределение жидкостей",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6GZuPw6JUhdbz3u7G9fQtwS9W2g1"
 	},
 	"authorId": "6GZuPw6JUhdbz3u7G9fQtwS9W2g1",
@@ -7,20 +8,22 @@
 	"createdDate": 1691785380004,
 	"descriptionMarkdown": "a book where there are many useful demolition plans",
 	"fileName": "ScreenShot_20230811232052.jpeg",
-	"image": {
+	"image":
+	{
 		"height": 218,
 		"id": "50Zkrk3",
 		"type": "image/jpeg",
 		"width": 499
 	},
 	"lastUpdatedDate": 1691785380483,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/other/",
 		"/version/0,15/"
 	],
 	"title": "book with demolition plans",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,
 		"jn6hw84msxZzReQZU52ox8nmAyg1": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1639582762971,
 	"descriptionMarkdown": "https://youtu.be/KmE27AY5Q0A\n\nMakes half the pollution of a setup with miners filled with Efficiency 1 modules (no beacons) due to half the number of miners used, while having exactly the same output. Makes 10x less pollution than miners without modules and 31x less than with speed 3 modules.\n\nNevertheless it holds no other benefit, it needs a lot of power due to the amount of beacons used and therefore you should have solar or nuclear power production to have less pollution overall as well. It's recommended use is only in very late game for distant outposts from your main base, that you want them to have minimal pollution while not caring about expenses or power usage any more. \n\nTLDR if your only care in the (factorio) world is pollution, this is for you...\n",
 	"fileName": "Factorio Screenshot 2021.12.15 - 17.19.36.03.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "DVaxLmE",
 		"type": "image/jpeg",

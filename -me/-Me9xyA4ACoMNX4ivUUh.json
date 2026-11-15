@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WN7p3MQ2wkaVWF3jHMIT9NqEdSu2"
 	},
 	"authorId": "WN7p3MQ2wkaVWF3jHMIT9NqEdSu2",
@@ -7,14 +8,15 @@
 	"createdDate": 1625829139309,
 	"descriptionMarkdown": "exact spm: 1000.28\n\npower usage: 139 MW",
 	"fileName": "labs-1kspm.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "AeUFELC",
 		"type": "image/jpeg",
 		"width": 1245
 	},
 	"lastUpdatedDate": 1625829251443,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/research (labs)/",
 		"/general/beaconized/",
@@ -24,7 +26,8 @@
 		"/production/belt based/"
 	],
 	"title": "Beaconed labs 1k spm",
-	"favorites": {
+	"favorites":
+	{
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true
 	}
 }

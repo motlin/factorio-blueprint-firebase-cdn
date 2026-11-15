@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1i6GZj2WfWbWg4vecl2lkaHOAC12"
 	},
 	"authorId": "1i6GZj2WfWbWg4vecl2lkaHOAC12",
@@ -7,7 +8,8 @@
 	"createdDate": 1616198211679,
 	"descriptionMarkdown": "A nice compact and efficent nuclear powerplant.\n\nIt runs of 3 Fuel for each cycle and use all steam before another cycle starts.\n\nSuper efficent Fuel Consumption.",
 	"fileName": "gadsgdsaga2.PNG",
-	"image": {
+	"image":
+	{
 		"height": 889,
 		"id": "n4w1ekf",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Nuclear Powerplant",
-	"favorites": {
+	"favorites":
+	{
 		"CL9H3AtAEAfAongJ8uPTl7RdcE22": true
 	}
 }

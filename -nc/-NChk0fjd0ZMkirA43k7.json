@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lzDHITOePVTuCFATo9eObtz4o223"
 	},
 	"authorId": "lzDHITOePVTuCFATo9eObtz4o223",
@@ -7,14 +8,15 @@
 	"createdDate": 1663993649940,
 	"descriptionMarkdown": "It's a mall, but with *bots!*\n\n**Yeah.**\n\nIt's designed to have its inputs come in from a main bus. Inputs are marked with constant combinators, which include:\n\nMixed Stone/Stone brick belt, Mixed Copper/Steel belt, 2 Full Iron belts, Mixed Red/Green Circuit belt, a Full Battery Belt, and a lubricant pipe.\n\nI'm pretty proud of it, it's super compact, and easily expandable should you want to add anything else yourself. Main reason I am posting it is because it was really tedious to mark all the requester/buffer chests and inserters and stuff, and I do not want anyone else to go through that.\n\n⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠿⠿⠿⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿                 \n⣿⣿⣿⣿⣿⣿⣿⣿⠟⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿               \n⣿⣿⣿⣿⣿⣿⣿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢺⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿               \n⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠆⠜⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿                 \n⣿⣿⣿⣿⠿⠿⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣿⣿⣿⣿⣿                    \n⣿⣿⡏⠁⠀⠀⠀⠀⠀⣀⣠⣤⣤⣶⣶⣶⣶⣶⣦⣤⡄⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿                  \n⣿⣿⣷⣄⠀⠀⠀⢠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢿⡧⠇⢀⣤⣶⣿⣿⣿⣿⣿⣿⣿                 \n⣿⣿⣿⣿⣿⣿⣾⣮⣭⣿⡻⣽⣒⠀⣤⣜⣭⠐⢐⣒⠢⢰⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿                 \n⣿⣿⣿⣿⣿⣿⣿⣏⣿⣿⣿⣿⣿⣿⡟⣾⣿⠂⢈⢿⣷⣞⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿                 \n⣿⣿⣿⣿⣿⣿⣿⣿⣽⣿⣿⣷⣶⣾⡿⠿⣿⠗⠈⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿                  \n⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠻⠋⠉⠑⠀⠀⢘⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿              \n⣿⣿⣿⣿⣿⣿⣿⡿⠟⢹⣿⣿⡇⢀⣶⣶⠴⠶⠀⠀⢽⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿               \n⣿⣿⣿⣿⣿⣿⡿⠀⠀⢸⣿⣿⠀⠀⠣⠀⠀⠀⠀⠀⡟⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿                 \n⣿⣿⣿⡿⠟⠋⠀⠀⠀⠀⠹⣿⣧⣀⠀⠀⠀⠀⡀⣴⠁⢘⡙⢿⣿⣿⣿⣿⣿⣿⣿⣿                      \n⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⢿⠗⠂⠄⠀⣴⡟⠀⠀⡃⠀⠉⠉⠟⡿⣿⣿⣿⣿                          \n⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢷⠾⠛⠂⢹⠀⠀⠀⢡⠀⠀⠀⠀⠀⠙⠛⠿⢿                      ",
 	"fileName": "fat_torio.png",
-	"image": {
+	"image":
+	{
 		"height": 801,
 		"id": "n9kWfug",
 		"type": "image/png",
 		"width": 259
 	},
 	"lastUpdatedDate": 1664346260534,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 10,
 	"tags": [
 		"/production/mall (make everything)/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "Bot-based Mall",
-	"favorites": {
+	"favorites":
+	{
 		"iGOaQ1jd6Za9H8DUyhMwfabIA4s1": true,
 		"iK2kVinIQQP3vx2H1Q2yKX62JEB2": true,
 		"vonVq87pkvTjUK4Z0tZdaTKW1AS2": true,

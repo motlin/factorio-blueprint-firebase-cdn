@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mIfgz5e5TIaCCAP9RXHwR3ZLKi03"
 	},
 	"authorId": "mIfgz5e5TIaCCAP9RXHwR3ZLKi03",
@@ -7,14 +8,15 @@
 	"createdDate": 1631040058939,
 	"descriptionMarkdown": "Produces 175 accu/mn and 210 solar panels/mn, quite at the 0.84 ratio.\nThis will allow you to build a 500 MW solar array every hour.\nNeeds 2 full blue belts of copper, 2 belts of iron, a 1/2 belt of steel, petroleum gas and water",
 	"fileName": "Capture d’écran 2021-09-08 115211.png",
-	"image": {
+	"image":
+	{
 		"height": 706,
 		"id": "CEiuxvc",
 		"type": "image/jpeg",
 		"width": 1436
 	},
 	"lastUpdatedDate": 1631094809053,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/solar/",
 		"/general/beaconized/",
@@ -24,7 +26,8 @@
 	],
 	"title": "Endgame solar panels + accu production",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Capture%20d%E2%80%99%C3%A9cran%202021-09-08%20115211.png?alt=media&token=5369d370-49da-48e8-8ce3-10290eda4008",
-	"favorites": {
+	"favorites":
+	{
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true,
 		"x2SrPL39URS9VezHDBO14XHZW6r1": true
 	}

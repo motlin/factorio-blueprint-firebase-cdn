@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8ajpIPBQoTT0x7qcCHLIRL3WnfP2"
 	},
 	"authorId": "8ajpIPBQoTT0x7qcCHLIRL3WnfP2",
@@ -7,7 +8,8 @@
 	"createdDate": 1707273780870,
 	"descriptionMarkdown": "Self-Contained liquid display cell with 6 intermingled liquids. Takes in a signal S and applies modulo 7 - 0 is empty, 1 - 6 cause the 6 different fluids to be displayed in the cell. Recommend using the related template to place fluid filled steel pipe segments before placing this blueprint  - https://factorioprints.com/view/-Nq0PlRmzXq7qjdIBwM2\n\nRelies on Krastorio 2 entities and liquids",
 	"fileName": "20240206183821_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "5QYsQA6",
 		"type": "image/jpeg",

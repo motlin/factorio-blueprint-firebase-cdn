@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1"
 	},
 	"authorId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1",
@@ -7,20 +8,22 @@
 	"createdDate": 1632153488791,
 	"descriptionMarkdown": "Blueprint book with 14-segment alphanumeric displays in two variants: small (actually 35-segmented for better legibility) and classic large (which resembles a typical LED 14-seg display). Displays messages consisting of letter and number signals. The color of a display can be changed with a color signal through a separate input.\n\nEach blueprint consists of a single-character display. Tile it to the right to display words and messages of up to 32 characters. The tiled displays will connect automatically and form a multi-character display.\n\nA message consists of letter and number signals whose values are successive powers of 2, starting with 1. The value corresponds to the character's position in the message. For example, to display 'FACTORIO' using a constant combinator, add F=1, A=2, C=4, T=8, O=16, R=32, I=64 and O=128 as output signals in your constant combinator and connect it to the input combinator of the first display. Since 'O' occurs twice, it will output as one 'O' signal with value 16+128 = 144 (you may need to do this yourself if you want to display messages dynamically in some other way).\n\nAll 32 character values for reference (note that the 32nd value is negative - this is because signal values are _signed_ 32-bit integers):\n1. 1\n1. 2\n1. 4\n1. 8\n1. 16\n1. 32\n1. 64\n1. 128\n1. 256\n1. 512\n1. 1024\n1. 2048\n1. 4096\n1. 8192\n1. 16384\n1. 32768\n1. 65536\n1. 131072\n1. 262144\n1. 524288\n1. 1048576\n1. 2097152\n1. 4194304\n1. 8388608\n1. 16777216\n1. 33554432\n1. 67108864\n1. 134217728\n1. 268435456\n1. 536870912\n1. 1073741824\n1. -2147483648\n\nFor better legibility during the day, place on refined concrete. Any mod that makes unlit lamps darker is also recommended.",
 	"fileName": "14segment.png",
-	"image": {
+	"image":
+	{
 		"height": 1901,
 		"id": "VlNtepq",
 		"type": "image/jpeg",
 		"width": 2774
 	},
 	"lastUpdatedDate": 1632153489586,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/general/tileable/",
 		"/circuit/indicator/"
 	],
 	"title": "14-segment message displays (tileable)",
-	"favorites": {
+	"favorites":
+	{
 		"B13g775iW3Xr3BUc3kLg2juZFxD3": true,
 		"RoJE2O397gZ3ShXLSECFtln0OuM2": true,
 		"qMKPon7laohAF9mYmWZtFK8ZbU32": true

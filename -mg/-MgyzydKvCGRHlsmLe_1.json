@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "w24VoiSFaEbwnIj3yFs3lxnKC4p1"
 	},
 	"authorId": "w24VoiSFaEbwnIj3yFs3lxnKC4p1",
@@ -7,7 +8,8 @@
 	"createdDate": 1628849564530,
 	"descriptionMarkdown": "Statistics:\n  Stable production: 2.2324 GW\n  Peak production: 2.2504 GW\n  Width: 101\n  Height: 101\n  Steam storage: 400k\n\nNotes:\n  Rotationally symmetrical\n  Bot based\n\nBy Salty Legume",
 	"fileName": "2.2GW.PNG",
-	"image": {
+	"image":
+	{
 		"height": 850,
 		"id": "8nb5bgO",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Huge Nuclear Reactor (2.2 GW)",
-	"favorites": {
+	"favorites":
+	{
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true,
 		"o6UgGcujguUYbgyWMkTMt3uxUi93": true
 	}

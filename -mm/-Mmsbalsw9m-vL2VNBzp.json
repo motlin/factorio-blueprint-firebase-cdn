@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xuQLWemQP9SUQvUtWJmfSW5LUKo2"
 	},
 	"authorId": "xuQLWemQP9SUQvUtWJmfSW5LUKo2",
@@ -7,20 +8,22 @@
 	"createdDate": 1635184962742,
 	"descriptionMarkdown": "I've been working on some subfactory designs for a supercompact factory project in progress - I wanted some subcomponent blueprints that were as small as possible in a beaconed design format, while being well-behaved, high-throughput and tileable. These are the smallest designs I've been able to come up with for 5-tile and 7-tile beacon separations, respectively. Each variant has a mirrored variant available as well.",
 	"fileName": "gc1.png",
-	"image": {
+	"image":
+	{
 		"height": 498,
 		"id": "iH2wRNS",
 		"type": "image/png",
 		"width": 1434
 	},
 	"lastUpdatedDate": 1635184963319,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/electronic circuit (green)/",
 		"/general/beaconized/"
 	],
 	"title": "Small, Efficient & Tileable Beaconed GC Subfactories - 45/s",
-	"favorites": {
+	"favorites":
+	{
 		"tSW38thseyOUr6RfVl9yMfeXcH62": true,
 		"1v6Ja7M59KORPB8z6APCENuYJ982": true
 	}

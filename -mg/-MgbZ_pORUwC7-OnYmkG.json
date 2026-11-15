@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fYaaZMOYhgRUx9tFf9JGNC41JlO2"
 	},
 	"authorId": "fYaaZMOYhgRUx9tFf9JGNC41JlO2",
@@ -7,7 +8,8 @@
 	"createdDate": 1628456508875,
 	"descriptionMarkdown": "Tillable Compact Refinery",
 	"fileName": "compactRefinery.png",
-	"image": {
+	"image":
+	{
 		"height": 579,
 		"id": "2gzYRby",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/production/oil processing/"
 	],
 	"title": "Tillable Compact Refinery",
-	"favorites": {
+	"favorites":
+	{
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true
 	}
 }

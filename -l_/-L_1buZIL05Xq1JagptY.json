@@ -4,16 +4,19 @@
 	"createdDate": 1551600953760,
 	"fileName": "PowerMeter with Alarm.png",
 	"title": "PowerMeter W/Alarm 0.17",
-	"favorites": {
+	"favorites":
+	{
 		"MXIOcYIy4QfEUs8KHPkqx1gJ8C12": true,
 		"6qMGOony8zUmpYDuOCSBqFxqhkm2": true,
 		"V7baK30sx3QMhbxUF6YxypFdWDC3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "cBljQ9df9GW7V9AliNfLOhPNBfL2"
 	},
 	"descriptionMarkdown": "Step One connect Accumulator to your Power Grid.\nStep Two Let Accumulator Charge Signal \"A\" Output\nThe Arithmetic Deciders Measure the Accumulator Charge And Pass it on to The Decider Combinators\nCurrent Settings \"A\" > 0 Send out Red Signal Turn on Red Section of lights \"A\" > 50 Send Out Yellow Signal Turn On Yellow Section of Lights \"A\"> 75 Send Out Green Signal Turn on Green Section of Lights \nProgrammable Speaker Settings if \"A\" < 50 Sound a Global Siren \n\nStep Three Hook Up Power Switch between Your Primary and Back Up power systems Power Switch will automatically close when \"A\" < 50 to add extra power to your Primary Power Grid then once the Accumulator charges up past 50 then it will Automatically Open Breaking the Connection Between Primary And Backup Systems.\n\nSignals Used A =Accumulator Red = Red Lamps Yellow = Yellow Lamps Green = Green Lamps",
-	"image": {
+	"image":
+	{
 		"height": 509,
 		"id": "4gVUiBQ",
 		"type": "image/jpeg",

@@ -1,12 +1,14 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lNnOGyboF2fNJmtrQHoNXKNPRRk1"
 	},
 	"authorId": "lNnOGyboF2fNJmtrQHoNXKNPRRk1",
 	"createdDate": 1553818116308,
 	"descriptionMarkdown": "Fast nuclear start for mid game. Set it and forget it. \n\nv1.3\n\n**Features**\n- Produces U-238, U-235 and uranium fule cells. \n- Good starting size for medium/big base and can easily be expanded.\n- Each centrifuge for kovarex enrichment process only holds 40 uranium-235 (less waste).\n- Approximately 1 hour 20 min startup time with 42 Speed module 2 or 5 hour with no modules.\n- Building it without covarex enrichment from the research will store the U-235 until the recipe is activated. \n\n**Input**\n\n- Uranium ore: 0.68 red belt\n- Iron plate: 1 steel chest or 0.23/s\n\n**Output**\n\n- Uranium fule cell: 0.23/s\n- Uranium-235: 0.07/s\n- Uranium-238: 5700 pieces from the startup + 0.58/s \n\n**Background** \n\nThe problem with the covarex enrichment process is that it happily gobbles up over 80 U-235 and just holds it. That U-235 would be better placed in an empty centrifuge or turned to fule/nukes. This blueprint limits the input to the centrifuge to reduce this waste. \n\n**Layout notes** \n\n- Empty space at the top for quick expansion. \n- The upper right part with the assembly machine 2 can safely be removed for expansion or to change the ratios. \n- Red wire is to sync the inserters to take one U-235 from each covarex cycle and to read one box content.\n- Green wire to measure the content in all the upper boxes. \n- The upper boxes will not be completely emptied to measure the production process. \n- The U-238 loop is used to empty the inner lane of the belt so the centrifuges can always be emptied. \n- Two Steel chests in upper left is used to store the first 5700 U-238 so they will not stop the initial U-235.\n- Speed module 3 is an is a viable upgrade path. Productivity modules are recommended after the initial startup.",
 	"fileName": "Uranium starter1.png",
-	"image": {
+	"image":
+	{
 		"id": "Qn6oR0C",
 		"type": "image/jpeg",
 		"width": 1145,
@@ -24,7 +26,8 @@
 		"/power/kovarex enrichment/"
 	],
 	"title": "Uranium startup",
-	"favorites": {
+	"favorites":
+	{
 		"189yZkTrakUxkuUIs1bFXgyrba62": true,
 		"26i54FAUW4SeMyjvmHoPjGUBCnE2": true,
 		"S0KmMcAdVlVjo89tnquIHZdSQAo2": true,

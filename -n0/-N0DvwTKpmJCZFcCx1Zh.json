@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9LSmltTd9rYNGkbahYkkkweG35Q2"
 	},
 	"authorId": "9LSmltTd9rYNGkbahYkkkweG35Q2",
@@ -7,20 +8,22 @@
 	"createdDate": 1650591778885,
 	"descriptionMarkdown": "# Automatic PAX System - by: u/DaviAMSilva\nA simple to configure and use PAX systems that allows you to easily and quickly move between predefined locations.\n\nPlace a station in every location you with to be able to visit via train, and build a train from the blueprint. Then in the constant combinator next to the station set any signal of value 1. That signal is the one you will use to go to that station. You can set multiple signals for the same station. There should always be the same number of stations and trains.\n\nWhen you want to visit another station, get in a train in any PAX station, then set the signal for that station in the other constant combinator (the one in the middle). If the combinator already has the signal you want you can just turn the combinator on and off.\n\nThis system should work with multiple people at the same, if any problem occurs the trains will simply go back to the default state, one in each station. You can also manually drive the train, as long as you set it to automatic afterwards.",
 	"fileName": "screenshot_33730004_1152x1280.png",
-	"image": {
+	"image":
+	{
 		"height": 1280,
 		"id": "QNlmnKP",
 		"type": "image/png",
 		"width": 1152
 	},
 	"lastUpdatedDate": 1650591968077,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/train/pax/",
 		"/version/1,0/"
 	],
 	"title": "Automatic PAX System by u/DaviAMSilva",
-	"favorites": {
+	"favorites":
+	{
 		"iGOaQ1jd6Za9H8DUyhMwfabIA4s1": true,
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"FZBtFEpS13N87hKr26AjNJlgda92": true

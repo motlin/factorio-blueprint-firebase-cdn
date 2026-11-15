@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "VWYvB7r",
 		"type": "image/jpeg",
@@ -12,14 +13,16 @@
 		"/version/0,17/",
 		"/belt/express transport belt (blue)/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "cpU5IbRZcIXLjizTof662wuNixJ3"
 	},
 	"authorId": "cpU5IbRZcIXLjizTof662wuNixJ3",
 	"createdDate": 1578233799578,
 	"descriptionMarkdown": "Ore optimised to achieve 19.79 blue belts (train limits).\n\nUtilising overflow, can achieve 20.76 blue belts of plates.\n\nSlight issue with compression, causes plates to run at 19.994 blue belts only, due to stack inserter mis-timing.\n\nBalancing is only minor issue - causes uneven buffer (1/3 chests) to build when stacks back, but no throughput losses.\n\nTrains should be maximum throughput possible (or at least extremely close) - and are the limiting factor for ore throughput.",
 	"fileName": "Train-Unloading-Test_LLCCCC_20-Blue-Belts_Ore-Final.png",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"vMdd9uhEVzMDCmpM5Gdta01H3ar1": true
 	},

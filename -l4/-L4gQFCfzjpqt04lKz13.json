@@ -3,7 +3,8 @@
 	"createdDate": 1517942539158,
 	"fileName": "Factorio High Volume Robot Production..JPG",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Factorio%20High%20Volume%20Robot%20Production..JPG?alt=media&token=9209aa6f-3d0b-414a-9b89-33a42ca9a052",
-	"favorites": {
+	"favorites":
+	{
 		"EQRlv3yDGNdlZQIIu1Ex1eLZmTp2": true,
 		"oRpOZd5PidTawPXtCj9MG4h5gJj2": true,
 		"g8o55DPaO9dAlffyJBSOVZ4krbQ2": true,
@@ -97,19 +98,21 @@
 		"0J1H7a9Nvua0Worw7LoHEMsWSK22": true,
 		"v3CsApIT2ZMnrrZkn7KArqg4sSv1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "H21LF3r3zcc1CZEgx6MZvmCfF9u2"
 	},
 	"authorId": "H21LF3r3zcc1CZEgx6MZvmCfF9u2",
 	"lastUpdatedDate": 1518464530721,
-	"numberOfFavorites": 47,
+	"numberOfFavorites": 92,
 	"tags": [
 		"/production/robots/",
 		"/version/0,16/"
 	],
 	"title": "High Volume Robot Production",
 	"descriptionMarkdown": "This is a nice high volume, compact robot production facility, Producing approximately 1 robot every 2 seconds. (because of the design, it slightly favors producing logistics robots (About 10%)). I am 100% always at my max usable robots, and when I need more, it'll always be in a hurry to max out again.\n\nP.S. To have a complete 50/50 production, let the factory fill up the robot frame belt before turning on the logistics and construction factories.\n\nP.S.S. That's batteries next to the steel in the middle... was running a little low on production when I took the screenshot, you know how it is.",
-	"image": {
+	"image":
+	{
 		"height": 761,
 		"id": "FQWt3fO",
 		"type": "image/jpeg",

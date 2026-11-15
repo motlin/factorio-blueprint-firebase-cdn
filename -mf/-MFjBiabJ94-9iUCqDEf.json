@@ -8,8 +8,9 @@
 		"/general/tileable/"
 	],
 	"title": "tileable Circuit Factory (Green, Red, Blue)",
-	"numberOfFavorites": 9,
-	"favorites": {
+	"numberOfFavorites": 15,
+	"favorites":
+	{
 		"NzinW3ImrSOidr50COVDjViOqUk2": true,
 		"Ly06q37RBNhWD10e9Hf7Zeawkq73": true,
 		"7i9Oh5qiAvMdiy0Z1bGl97dTzG43": true,
@@ -26,14 +27,16 @@
 		"ZwSFkcGI1oUhyDWm22ojgkeYqXN2": true,
 		"DVtsnKPhCuMRJqI294AHo4xZztY2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "zXPNnj2sQ7byUKCIZnIpq8qE7cw1"
 	},
 	"authorId": "zXPNnj2sQ7byUKCIZnIpq8qE7cw1",
 	"createdDate": 1598519699871,
 	"descriptionMarkdown": "all circuits are tileable",
 	"fileName": "001239Screenshot_1.png",
-	"image": {
+	"image":
+	{
 		"height": 1006,
 		"id": "AnlwahD",
 		"type": "image/png",

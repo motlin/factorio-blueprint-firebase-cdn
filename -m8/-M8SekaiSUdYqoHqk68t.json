@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2rdmgZhMMBhPHsWlChJmZlQMNSt1"
 	},
 	"authorId": "2rdmgZhMMBhPHsWlChJmZlQMNSt1",
 	"descriptionMarkdown": "The system takes the input of Uranium 235 and makes stacks of 40 releasing them into the system for the centrifuges to pick up one at a time, after which the centrifuge starts its own cycle for producing 235. Once the stack for the last centrifuge enters the system the circuit sends a terminate signal that blocks the input of 235 into the system and redirects it for the fuelcell production to use.\nIt also has a 238 balancer to ensure every centrifuge has the same access to the Uranium 238.\n\nThe design consist of 5 independent circuits: \n1- The stacker -> Makes stack of 40 of 235 and release them in the system (Bottom left circuit). \n2- The input selector -> Counts the stacks that enter the system and allows the 235 inputs to pick up the items 1 centrifuge at a time. (Left side of the main belt). \n3- The balancer -> Balances the input of 238 for all the centrifuges to pick up (Right side of the main belt). \n4- Kovarex system -> Makes a Kovarex loop for 235 production (On every centrifuge).\n5- Terminate Signal -> Redirects the 235 out of the system for fuelcell production (Under the first yellow inserter).\n\nThe design is infinitely expandable as long as you change the dividing number in the 238 balancer and the cap number in the terminate signal.\n",
 	"fileName": "Kovarex Enrichment Setup2.png",
-	"image": {
+	"image":
+	{
 		"height": 796,
 		"id": "qK3YisA",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	"lastUpdatedDate": 1590714770904,
 	"title": "Kovarex Enrichment Setup",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Kovarex%20Enrichment%20Setup2.png?alt=media&token=c2baea38-6b60-4452-82f2-fad6f6e2a4c4",
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}
 }

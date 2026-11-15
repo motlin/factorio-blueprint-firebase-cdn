@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1630046414020,
 	"descriptionMarkdown": "South-East memory cell holds onto value pulsed into the circuit from the West constant combinator.\n\nAllow a few ticks to recover before inputting new value",
 	"fileName": "image_2021-08-27_164003.png",
-	"image": {
+	"image":
+	{
 		"height": 85,
 		"id": "gbjicPr",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Overwrite Memory Cell",
-	"favorites": {
+	"favorites":
+	{
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true
 	}
 }

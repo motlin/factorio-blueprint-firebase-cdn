@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wTS67bPz1NgMTpWpcaPIZSwjQzE3"
 	},
 	"authorId": "wTS67bPz1NgMTpWpcaPIZSwjQzE3",
@@ -7,21 +8,23 @@
 	"createdDate": 1701145648433,
 	"descriptionMarkdown": "Simple red science hub. Testing the service.",
 	"fileName": "Näyttökuva 2023-11-28 062659.png",
-	"image": {
+	"image":
+	{
 		"height": 958,
 		"id": "c6vxotD",
 		"type": "image/jpeg",
 		"width": 1501
 	},
 	"lastUpdatedDate": 1701145648887,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/science/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Hub: Red Science",
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true,
 		"fN2Z69RgYrQtuyO77qFnUVXN4fV2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "J9iWxWAs7IRnZgkCfvjw3C2WFhK2"
 	},
 	"authorId": "J9iWxWAs7IRnZgkCfvjw3C2WFhK2",
@@ -7,7 +8,8 @@
 	"createdDate": 1648416394243,
 	"descriptionMarkdown": "This 11x19 blueprint plays Megalovania by Toby Fox. Connect it to your base to play when the natives attack. Restart the song by rewiring the bottom-right combinator.",
 	"fileName": "Megalovania.png",
-	"image": {
+	"image":
+	{
 		"height": 955,
 		"id": "jIj6KVj",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "Megalovania (11x19)",
-	"favorites": {
+	"favorites":
+	{
 		"8HfhNghSe2gdhj2iiGJErAXyDZC2": true,
 		"IAJ9hnewZYRKgcaDUg8KYIKvU333": true
 	}

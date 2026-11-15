@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9gxBB4zmtqgUKPSyUESiAGWTkwk1"
 	},
 	"authorId": "9gxBB4zmtqgUKPSyUESiAGWTkwk1",
@@ -7,7 +8,8 @@
 	"createdDate": 1702158858921,
 	"descriptionMarkdown": "This is a modular factory plan for the production of red circuits in Krastorio 2.\nThis setup consumes 7.5 of each resource per second and also produces 7.5 red circuits per second.\n\nThe maximum production efficiency for green assembly lines is reached after 8 blueprints in a row!\n\nSide note: Only the stack inserters at the beginning of the assembly line need extra electric poles.",
 	"fileName": "Bild_2023-12-09_224952635.png",
-	"image": {
+	"image":
+	{
 		"height": 538,
 		"id": "vtWlpyW",
 		"type": "image/png",

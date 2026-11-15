@@ -1,14 +1,16 @@
 {
 	"descriptionMarkdown": "Compact refinery with full cracking to petroleum gas.\n- Uses 17 crude oil /sec\n- Produces 20.5 petroleum gas /sec\n- Its tileable in any direction, just overlap the modules \n- Production modules on the refinery/chemical plants and beacons with speed modules at the max number of beacons possible to each building.",
 	"fileName": "Refinery.jpg",
-	"image": {
+	"image":
+	{
 		"height": 542,
 		"id": "cD69YYN",
 		"type": "image/jpeg",
 		"width": 791
 	},
 	"lastUpdatedDate": 1483668581168,
-	"author": {
+	"author":
+	{
 		"userId": "9Vcme2lNwyfPkAnIR17g4Vm7K9o1"
 	},
 	"authorId": "9Vcme2lNwyfPkAnIR17g4Vm7K9o1",
@@ -17,7 +19,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Refinery.jpg?alt=media&token=4a58b287-c889-4114-accf-d6c136a520c6",
 	"numberOfFavorites": 2,
 	"title": "Tileable max-module Refinery",
-	"favorites": {
+	"favorites":
+	{
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true,
 		"m5jEjKKYhES47HpHy05ZGx0I8zW2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "X8GeSkMe04VBWJJwv8bCLQiL7003"
 	},
 	"authorId": "X8GeSkMe04VBWJJwv8bCLQiL7003",
@@ -7,20 +8,22 @@
 	"createdDate": 1680432511111,
 	"descriptionMarkdown": "Train tracks aligned to chunks! There are 4 basic versions of tracks:\n\nStraight\n\nCurved\n\n3-Way intersection\n\n4-Way intersection\n\nThose 4 are basic designs which have more variants. And those variants are with power poles, lamps or roboports!\nAlso for each of 4 basic version you can find solar upgrade!\n\nEnjoy!",
 	"fileName": "Snímek obrazovky (301).png",
-	"image": {
+	"image":
+	{
 		"height": 752,
 		"id": "CQTjAfL",
 		"type": "image/jpeg",
 		"width": 752
 	},
 	"lastUpdatedDate": 1680432511418,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/junction/",
 		"/train/track/"
 	],
 	"title": "Chunk Aligned train tracks",
-	"favorites": {
+	"favorites":
+	{
 		"fIhFuMlQoGXCMw3at0Qo94IZGHQ2": true
 	}
 }

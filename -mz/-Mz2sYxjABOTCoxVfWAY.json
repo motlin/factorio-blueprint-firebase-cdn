@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vOqPgMR55SfJ2JnvZDQ6PDbDnyi1"
 	},
 	"authorId": "vOqPgMR55SfJ2JnvZDQ6PDbDnyi1",
@@ -7,7 +8,8 @@
 	"createdDate": 1648258858933,
 	"descriptionMarkdown": "I've been using the 8-reactor design from Nilaus's masterclass for a long time, and it works great, but I'm kind of bored with it, and I'm using a slightly smaller 96x96 grid in my death world base, so I needed a design that fit. Each water line feeds it's own set of 12 heat exchangers, which in turn feed 22 turbines.\n\nThe extra turbine means steam never backs up under load, because it can all be converted into electricity, but the design does have some burst capacity beyond the 1.12 GW the reactors produce, because the heat pipes buffer enough heat for it to run at the full 1.2GW the heat exchangers allow for several minutes.\n\nOverall, i'm really happy with how it came out.",
 	"fileName": "20220325211148_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "N5o4gqi",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "8-Reactor Block - 1.2GW",
-	"favorites": {
+	"favorites":
+	{
 		"So4oBnyacgcph19IZ4MIrDWMg2l1": true,
 		"we7GMANN5SYFeddgkztRoERAX3n2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true

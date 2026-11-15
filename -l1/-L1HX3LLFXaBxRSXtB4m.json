@@ -1,9 +1,11 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RvEbG5NvyCTU7i46jXYURkkYjh23"
 	},
 	"createdDate": 1514286892603,
-	"image": {
+	"image":
+	{
 		"height": 1024,
 		"id": "68H838x",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 	"descriptionMarkdown": "These circuit contraptions split a belt into lanes and check whether each lane is perfectly compressed and moving at max speed (not backed up). A version for each belt color (yellow, red, and blue) is provided.\n\nFor each lane a lamp shows its current status: red if it's does not have max throughput (either backed up or not enough items), yellow if it currently achieves top throughput but there have been issues since the last reset, and green if throughput has been perfect since the last reset. To reset the setup, toggle the top left constant combinator. Doesn't matter if you toggle it on or off.\n\nWhen resetting multiple checkers, toggle one constant combinator by hand, copy its settings with `Shift + Right click`, then paste its settings to reset combinators in all the other checkers with `Shift + Left click`.\n\nHover over the arithmetic combinators in the middle to see for how many ticks throughput was imperfect since the last reset - it's the value of the yellow signal.\n",
 	"fileName": "screenshot.png",
 	"numberOfFavorites": 6,
-	"favorites": {
+	"favorites":
+	{
 		"7N2X7HnNLFhOMRi1F7Dyq0hnEDL2": true,
 		"oGS6uVXLqyWW0PvfOIMM0U956le2": true,
 		"PE2NuQvtQBZLoT00K9DSNCbbTKp1": true,

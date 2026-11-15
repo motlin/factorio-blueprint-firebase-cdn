@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fFh2ruC77uQBlY1RmK01YucIwAh2"
 	},
 	"authorId": "fFh2ruC77uQBlY1RmK01YucIwAh2",
@@ -7,14 +8,15 @@
 	"createdDate": 1705426743082,
 	"descriptionMarkdown": "Takes a blue and red belt of ore input, outputs 2 blue belts of plates",
 	"fileName": "smelter12beacon90platespersecond.PNG",
-	"image": {
+	"image":
+	{
 		"height": 197,
 		"id": "hoQ3cIm",
 		"type": "image/png",
 		"width": 1729
 	},
 	"lastUpdatedDate": 1705426743204,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "12 Beacon, 90 Plate/s Output Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"IRU7QeROU9TotND7H5KRe9na4gs2": true,
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"8VPwHnt9MBeqrji6rx32n61qnFt1": true

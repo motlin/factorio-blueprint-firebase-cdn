@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nOtB522MKDVT10igkxl9kwB9y8b2"
 	},
 	"authorId": "nOtB522MKDVT10igkxl9kwB9y8b2",
@@ -7,14 +8,15 @@
 	"createdDate": 1643594310698,
 	"descriptionMarkdown": "-no manual flushing of tanks required\n\n-buffer for lube and light oil\n\n-content can be read out coveniently\n\n-tilable upscaling\n\nPrint explained:\n\nHeavy oil gets fully consumed by Lube. Heavy oil only rises if lube is full.\n\nIf Heavy rises over 100 units, then water is supplied to heavy cracking.\n\nMax. 24k units of light oil are buffered for flamethrower or solid/rocket fuel.\n\nIf light oil is over 24k units, then water is supplied to light cracking.\n\nAfterthought:\nIf petroleum gas ever rises over storage limits, then the excess could be converted to solid fuel.\nThis petro solid fuel should be used with prority over light solid fuel for rocket fuel crafting to keep light oil flowing.",
 	"fileName": "factorio_rlReZTkrPg.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1387,
 		"id": "sr0WXNL",
 		"type": "image/jpeg",
 		"width": 687
 	},
 	"lastUpdatedDate": 1643594311357,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 9,
 	"tags": [
 		"/production/oil processing/",
 		"/general/tileable/",
@@ -23,7 +25,8 @@
 		"/version/1,0/"
 	],
 	"title": "Compact automated oil processing",
-	"favorites": {
+	"favorites":
+	{
 		"KzOVnEFPiwhORu35iQL21vNxhJd2": true,
 		"eOiJ1oAoeJRHRyPj8XotevxixQs2": true,
 		"sJXXbMLBU2NZwoY119QC2xf9IQF3": true,

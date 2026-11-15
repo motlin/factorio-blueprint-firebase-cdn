@@ -2,13 +2,15 @@
 	"createdDate": 1524644962992,
 	"descriptionMarkdown": "Asthetic safe rail crossing [LHD]. It give priority to the player and prevent crossing if the train can not stop in time before the crossing or is already inside the crossing. The player gate are normaly close to prevent biters crossing.\n\nThis build based on [Simple safe rail crossing](https://factorioprints.com/view/-LAtRrarWk37SrUSQLvM). How it basicly work in that page description. Here i am gonna describe the subtle changes with original but the function the same.\n\nFor RHD simple put rail signals on opposite side and green wire + copy the setting of the entry rail signal on the new entry side.\n\nThe circuit it selfcontained however you can link it with the same gate crossing if you wanna cross multiple rail at the same time. simply hook both system with a green wire. \n\nIt adds asthethic with lights indicator (red = player unable to cross, green = player allowed to cross, white = player is crossing + train traffic is on hold).\nspeaker give a local sound when train is inside crossing or is about to enter (you only need 1 per selfcontained system).\n\nrail signal (entry) has changed from outputting T signal to (red and yellow => output red color , green => output green color) this is for the light turning red/green and activating speakers when red.\n\nThere 1 (OR) arithmetic combinator it set when input red or green it will output signal T this restore the function to close the player gate by default and prevent crossing when it dangerous. (you only need 1 per selfcontained system).\n\n",
 	"fileName": "screenshot-tick-14569071.png",
-	"image": {
+	"image":
+	{
 		"height": 567,
 		"id": "iGdI999",
 		"type": "image/png",
 		"width": 558
 	},
-	"favorites": {
+	"favorites":
+	{
 		"xMUFINAX04XiVyHcTOFAdyrDlUt1": true,
 		"5uS9uacTm0h4TfXJRhXms4rut6S2": true,
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true,
@@ -24,7 +26,8 @@
 		"uYmjglKnNlMe0LcBNtAkVdJKb6x1": true,
 		"2SG1yUnBqNQnPLim6aXZAC87qfB2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "kVQTSNSajtRFQLrEZr4kMxTim8X2"
 	},
 	"authorId": "kVQTSNSajtRFQLrEZr4kMxTim8X2",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gU1AQHZW7mR9AeDgdMCxFcJGK4u1"
 	},
 	"authorId": "gU1AQHZW7mR9AeDgdMCxFcJGK4u1",
@@ -7,20 +8,22 @@
 	"createdDate": 1699302283844,
 	"descriptionMarkdown": "early mining with electric drills",
 	"fileName": "Screenshot 2023-11-06 142359.png",
-	"image": {
+	"image":
+	{
 		"height": 354,
 		"id": "jiZ3HHO",
 		"type": "image/png",
 		"width": 473
 	},
 	"lastUpdatedDate": 1699302284033,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/mining/",
 		"/general/early game/"
 	],
 	"title": "Early Mining",
-	"favorites": {
+	"favorites":
+	{
 		"lHiI9H0J8rMr6LuA1yF3eC06b1h2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2"
 	},
 	"authorId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1651447477747,
 	"descriptionMarkdown": "Uses LTN and LTN Combinator\n\nThis is a station blueprint for a peer-to-peer logistics network connection using LTN. All stations provide their contents to the LTN network with a reserve buffer of items that are set via the constant combinators next to the buffer chests. All items that are not part of the reserve buffer are available to send to another mesh node that is requesting those items as part of its own reserve buffer.\n\nBe careful about using this station in robo networks in production plants. You will need to either not have the items in a production block available on the network, or you will need to filter out the signal for that item to avoid this station becoming a station providing the production materials inadvertently.",
 	"fileName": "Screenshot 2022-05-01 162127.png",
-	"image": {
+	"image":
+	{
 		"height": 1418,
 		"id": "bawIPdu",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/ltn/"
 	],
 	"title": "[LTN] Logistics Mesh Node Station",
-	"favorites": {
+	"favorites":
+	{
 		"nbSJYLtHCIdztlxRhY1ksVY6jZB3": true,
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true
 	}

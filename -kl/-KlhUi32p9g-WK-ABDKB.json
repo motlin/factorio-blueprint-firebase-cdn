@@ -1,25 +1,28 @@
 {
-	"numberOfFavorites": 53,
+	"numberOfFavorites": 54,
 	"tags": [
 		"/version/0,15/",
 		"/production/modules/",
 		"/general/tileable/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"createdDate": 1496485650805,
 	"descriptionMarkdown": "Update 13-Jun-2017: Featured by XTerminator on Youtube https://www.youtube.com/watch?v=4vEoa_bzr5M\n\nThis is a blueprint to produce level 3 speed modules into passive provider chests.\n\n- The assemblers are fed by belts. The screenshot shows you what needs to be on each half belt\n- It is tileable vertically. However if you were to have 2 or 3 sets of these, one for each module type, you'd need to replace the yellow belt on the right hand side between the first 5 splitters, and the spillers) with their fast (red) equivalents.\n- It is perfect ratio. Now that in  v0.15, speed module ratios are the same as the productivity and efficiency modules, so you can use this blue print for all the module types by editing what the assemblers do.\n- You might like to limit the passive provider chests. They are unlimited in this build. Either hard limit the chests or put rules on the inserters based on how many modules you want in the network.\n\nPossible Enhancement\n\n- if you move the substations and lights one tile North, there are places that you could insert level 1 and level 2 modules into chests if you wish. This will though kill the perfect ratio and delay level 3 production.",
 	"fileName": "level 3 modules.PNG",
-	"image": {
+	"image":
+	{
 		"width": 684,
 		"height": 1020,
 		"id": "y9L7HQO",
 		"type": "image/jpeg"
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/level%203%20modules.PNG?alt=media&token=679f5ebc-126b-498f-8d43-b2e801df7133",
-	"favorites": {
+	"favorites":
+	{
 		"IbpV4kn3HjMWyjZU8KMvIGLIPRH2": true,
 		"qAjgnz93SrP0jkW7kWJcIprw3pm1": true,
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true,

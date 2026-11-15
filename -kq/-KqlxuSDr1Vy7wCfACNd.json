@@ -10,11 +10,13 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "dRdFwaGOGYbyNtQdJI1puym7Cgy1"
 	},
 	"authorId": "dRdFwaGOGYbyNtQdJI1puym7Cgy1",
-	"image": {
+	"image":
+	{
 		"width": 366,
 		"height": 333,
 		"id": "BLe4R2Z",
@@ -23,7 +25,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/laser%20fort.PNG?alt=media&token=86c00657-9727-4e8a-9f77-932f827005a0",
 	"lastUpdatedDate": 1501929383962,
 	"numberOfFavorites": 2,
-	"favorites": {
+	"favorites":
+	{
 		"UfQKF6ygRkahT3xNNXyLVpUqVn42": true,
 		"3KQFqJAwSWhbnDc9Ssa2Uw7XqiP2": true
 	}

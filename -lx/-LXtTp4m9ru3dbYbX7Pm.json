@@ -2,12 +2,14 @@
 	"tags": [
 		"/circuit/counter/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "IauqB6lyz5RKBqaYYMUj3j88msk2"
 	},
 	"authorId": "IauqB6lyz5RKBqaYYMUj3j88msk2",
 	"descriptionMarkdown": "Allows inserter swing cycle to be controlled. Drop size is limited by the \"override stack size\" option, time between swings is controlled by modifying the time value in the circuit conditions (set to 150 in the BP). Once running the constant combinator can be removed, it is needed to jump start the timer by setting an initial condition.\n\nI am certain this is not the optimal solution, but it does work with some limitations. I threw it together when someone asked the question on reddit, put it in here to make it easy to share (i.e. I'm not proud of it :) ). ",
-	"image": {
+	"image":
+	{
 		"height": 2160,
 		"id": "2Mc1Gk4",
 		"type": "image/jpeg",

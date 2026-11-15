@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ShHMAV0gzAY3Axpd659PpHIP7wu1"
 	},
 	"authorId": "ShHMAV0gzAY3Axpd659PpHIP7wu1",
@@ -7,7 +8,8 @@
 	"createdDate": 1659920413497,
 	"descriptionMarkdown": "This is my take on an artillery outpost. It has a steam tank in case the power gets cut. I added a few laser turrets because some spitters would randomly attack my walls while outside the range of my gun turrets.\nIt would have zero issues to run independently if I could completely avoid the use of laser turrets. It still works fine as it is but when the lasers are active, the other components won't sufficiently powered but the lasers aren't expected to run for an extend period of time so it shouldn't pose too much of an issue.",
 	"fileName": "IMG_20220808_014533_057_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1099,
 		"id": "cmX19AP",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/guns and ammo/"
 	],
 	"title": "Artillery outpost",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

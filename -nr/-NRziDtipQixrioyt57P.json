@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xWPFqsEuvZVKETBF1WqU9vP8tIP2"
 	},
 	"authorId": "xWPFqsEuvZVKETBF1WqU9vP8tIP2",
@@ -7,14 +8,15 @@
 	"createdDate": 1680401297202,
 	"descriptionMarkdown": "Mods used:\nSpace exploration,\nAdvacend fluid handeling,\nMiniloader,\nSide inserters,\nFactorissimo ",
 	"fileName": "screenshot_791748_4096x4160.png",
-	"image": {
+	"image":
+	{
 		"height": 1664,
 		"id": "XB3rC5O",
 		"type": "image/jpeg",
 		"width": 1638
 	},
 	"lastUpdatedDate": 1680401297798,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/compact/",
 		"/mods/space-exploration/",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Compact rocket fuel production design",
-	"favorites": {
+	"favorites":
+	{
 		"jD8YwrnFziUH7H5IqNV5KZV32Er2": true,
 		"f6v9U7fV7ker5fErsyVpjIDIQSJ3": true
 	}

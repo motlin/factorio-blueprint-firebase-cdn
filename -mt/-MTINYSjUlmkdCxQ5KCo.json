@@ -2,7 +2,8 @@
 	"lastUpdatedDate": 1624330284261,
 	"numberOfFavorites": 2,
 	"title": "Train Smelter v2",
-	"image": {
+	"image":
+	{
 		"height": 664,
 		"id": "E3fnk7t",
 		"type": "image/png",
@@ -20,10 +21,12 @@
 		"/train/loading station/",
 		"/train/unloading station/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"pmUKxGbhJQZckhG2WfhhKsj2CEj2": true,
 		"myKkEdt0hhOHWsNcLz8YB00q37B2": true
 	},

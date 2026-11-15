@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8uBueQdxuJfV8TEskIzFKGbEQKI3"
 	},
 	"authorId": "8uBueQdxuJfV8TEskIzFKGbEQKI3",
@@ -7,7 +8,8 @@
 	"createdDate": 1680714627451,
 	"descriptionMarkdown": "Just a nice reactor I made on my first playtrough. Has lights to signal charge and steam level. Just assign a train to supply the station and remove depleted nuclear fuel",
 	"fileName": "Untitled123123123.png",
-	"image": {
+	"image":
+	{
 		"height": 717,
 		"id": "lxR6O1V",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "2x2 reactor symmetric",
-	"favorites": {
+	"favorites":
+	{
 		"4kKW3vkrtzelzR7pLDPpJ8MSRfU2": true
 	}
 }

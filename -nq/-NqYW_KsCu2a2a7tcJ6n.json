@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "XuHSMrdY6RTgqMK6EBzh3THxwFj2"
 	},
 	"authorId": "XuHSMrdY6RTgqMK6EBzh3THxwFj2",
@@ -7,19 +8,21 @@
 	"createdDate": 1707845506589,
 	"descriptionMarkdown": "Storage System designed specifically for players who like their items to be well ordered and have no more than one type of item in a chest. \nAmount of chest for each item has been deliberately allocated. Chests that are likely or more likely to run out of space have been dedicated 2 lamps. The left Lamp glows when there is space left. It turns off once the chests are full and the right one glows red.\nExtra unfiltered chest have been allocated for this case.",
 	"fileName": "Storage System.PNG",
-	"image": {
+	"image":
+	{
 		"height": 618,
 		"id": "T1w8Q2b",
 		"type": "image/jpeg",
 		"width": 1059
 	},
 	"lastUpdatedDate": 1707845506965,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/storage/"
 	],
 	"title": "Comprehensive Filtered Storage System[item=logistic-chest-storage]",
-	"favorites": {
+	"favorites":
+	{
 		"zVVk7GVeblcAwWqO9OFmYlDiuh32": true,
 		"1LML7TCc7OeMr16aQJRbx2JTjwe2": true
 	}

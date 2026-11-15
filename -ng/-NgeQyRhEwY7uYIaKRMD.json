@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DSnYrrIbrweRslfMJ2co0hwaVWg1"
 	},
 	"authorId": "DSnYrrIbrweRslfMJ2co0hwaVWg1",
@@ -7,7 +8,8 @@
 	"createdDate": 1697224058812,
 	"descriptionMarkdown": "This fluid balancer allows for balancing fluids over long distances. originally fluid balancers had a tendency to switch direction very rapidly  which caused the system to start oscillating. To counteract this problem I added feedback via a requester (constant combinator) so that each balancer compares everything on the left vs everything on the right. Hence, if there is a request for liquid far along the line, all balancers will know instantly and act accordingly.\n\nThe design uses a additional signals mod, but it can work without. I just wanted an arrow icon for the signal to enable the pumps. \nmod: Schall Citcuit Group",
 	"fileName": "factorio_4cgMtaktNE.png",
-	"image": {
+	"image":
+	{
 		"height": 843,
 		"id": "zBk4bFd",
 		"type": "image/jpeg",

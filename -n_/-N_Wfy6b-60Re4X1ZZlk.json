@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YBLeegX852bB4RjPo4nRFa1iWPx2"
 	},
 	"authorId": "YBLeegX852bB4RjPo4nRFa1iWPx2",
@@ -7,7 +8,8 @@
 	"createdDate": 1689561064159,
 	"descriptionMarkdown": "The station is loaded through balancers.  Each of the outer boxes can only have one stack in them.  Only the inner boxes can be filled to capacity.\n\nThe station is metered so it will set the train limit based on the number of trainloads in the boxes.  You must adjust the first two arithmetic combinators (southern-most pair) according to the item and stack size of the item.  The number must match the total number of items that will fit into a single rail car.  Do not change the colors.",
 	"fileName": "Loading Station.png",
-	"image": {
+	"image":
+	{
 		"height": 1572,
 		"id": "vEpzJtp",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/general/late game (megabase)/"
 	],
 	"title": "Loading Station",
-	"favorites": {
+	"favorites":
+	{
 		"1VMlpKKB8rQxM8HQpwvpxNSCuib2": true
 	}
 }

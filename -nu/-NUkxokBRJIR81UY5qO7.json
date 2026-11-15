@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,14 +8,15 @@
 	"createdDate": 1683374951666,
 	"descriptionMarkdown": "#### Simple train delivery system\n\n##### How it works: \n\nSet the amount of any desired items in the constant combinators, the requester chest will request the items when the train is heading to the supply station, when the combinators is turned off or have zero requested items, all the left-over materials is delivered to the active provider chests and the trash station is turned off.  When the trash station is turned off two inserters will activate so any left-over materials in the wagon will also be brought back to active provider chests.\n\nThe constant combinators is pre set with some logistic and construction robots. \n\nThe outpost station can manually be turned on/off thru the constant combinators. It's by default turned on for both stations so the train can deliver items and after go to the outpost trash station for picking up all left-over materials. \n\n##### Tip: Before removing or abandon the outpost station, turn the station off first so the train will get all the left-over materials and then turn the outpost trash station off. \n",
 	"fileName": "Skärmavbild 2023-05-06 kl. 13.58.15.png",
-	"image": {
+	"image":
+	{
 		"height": 459,
 		"id": "q5PR5KR",
 		"type": "image/png",
 		"width": 747
 	},
 	"lastUpdatedDate": 1683375088807,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/circuit/indicator/",
 		"/version/0,15/",
@@ -23,7 +25,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "Simple smart supply system",
-	"favorites": {
+	"favorites":
+	{
 		"M21UtXSw6XdNg3d7FFZOeOBiRWn2": true,
 		"J1YmxExE0igEwNhaqD7cfLZXtW73": true,
 		"FZBtFEpS13N87hKr26AjNJlgda92": true,

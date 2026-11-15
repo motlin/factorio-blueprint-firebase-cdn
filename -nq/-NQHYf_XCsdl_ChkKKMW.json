@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MMK6sG2qM9hSNbQv4BzuyPFBbuw2"
 	},
 	"authorId": "MMK6sG2qM9hSNbQv4BzuyPFBbuw2",
@@ -7,7 +8,8 @@
 	"createdDate": 1678569814469,
 	"descriptionMarkdown": "It is time! we have found an answer, a circuit build that can calculate MAX() can recalculate whenever a higher value is put in, can ignore updates from anything under max being updated, and will clear itself when input is turned off, best of all it fits inside a 5x5.\n\nVanilla logic, input on the green wire coming out of the top left combinator which is only a place holder, all inputs you want to calculate with should be positive, but you can add on logic to manage other ways you could use this system. the main 5x5 is the looping logic that filters and then converges onto the final output, you can change inputs mid processing or after the final output, the red wire on the right going to the pole is your output. output does include the red signal which is used as temp var for holding max value during calculation, it can be useful to you later on but filter it out yourself if you dont want it, you can change the red signal to any other you want to use but just know it must not be a signal that is part of your input set.\n\nThis circuit runs in O(n) time (big O notation) at worst case, which means it takes 1 cycle per input signal, but using the \"anything\" wild card in the circuit actually made it faster and closer to O(logN) time, due to \"anything\" being \"random\" (based on signal priority used in menu generation, ie: the order signals appear in menus.\n\nEDIT had to add delay and thus no longer 5x5",
 	"fileName": "factorio_CRcwMFeIvh.png",
-	"image": {
+	"image":
+	{
 		"height": 417,
 		"id": "bdK9gfn",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/version/0,15/"
 	],
 	"title": "MAX() function perfected, in a 5x5 space",
-	"favorites": {
+	"favorites":
+	{
 		"z7mV7lh4PLggQPzJvQ1q3VgSKFT2": true,
 		"5TAgnTL0EMT3plX0s9WaLESGdJj2": true,
 		"NZtjs8uG73gWW6jkkFVphdw39sy1": true

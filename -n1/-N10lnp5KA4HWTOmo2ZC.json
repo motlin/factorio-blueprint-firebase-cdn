@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "kHtWdCzl5xRb8IHlFjRiPd54CJ23"
 	},
 	"authorId": "kHtWdCzl5xRb8IHlFjRiPd54CJ23",
@@ -7,21 +8,23 @@
 	"createdDate": 1651444760210,
 	"descriptionMarkdown": "[Closeup image](https://imgur.com/a/JyQWvUA)\n\nThis setup is guaranteed to fully protect Nauvis for the whole duration of the CME.\n\nPlop it down, hook it up to a water source and wait about an hour for it to charge. \n- **External power** required when charging: **43.3 MW** (49 steam engines = 44.1 MW)\n* Water imput required: 745/s (offshore pump = 1200/s)\n\nThe Umbrella & steam battery are on their own separate electric network to prevent draining the battery if base power isn't sufficient; meaning as long as it's off, the Umbrella's steam battery can only be filled and won't drain, even in case of total base blackout.\n\n- [6/6] (Full) Charging time: 81 minutes\n- [4/6] (Enough for CME) Charging time: 54 minutes\n\nFully protects Nauvis from 2nd yellow lamp gauge [4/6], but full capacity is recommended [6/6]\n##### ***!Switch Umbrella ON from Constant combinator before CME hit!***\n \n* Delivers **up to 2.79 GW for 125s** (348.75GJ)\n\nAll materials available from **chemical (blue) science**\n\n* Safety measures:\n   * Excess production:  **0.51GW**\n   * Excess charge:  **166.75GJ**\n   * Off-grid Umbrella\n   * Blackout-proof Radar\n   * Meteor defence\n\n7 day/night cycles are required to keep the umbrella & gauges fully powered at night from included solar array; after this time they will forever remain powered. \n* Core components:\n * 480 Steam turbines\n  * 144 Storage tanks\n  * 8 Electric boilers\n\nHook only the medium electric pole to base power (bottom middle) to keep the system isolated from base power\n\n\nHave fun :)\n\nNath",
 	"fileName": "Factorio Gauge.png",
-	"image": {
+	"image":
+	{
 		"height": 965,
 		"id": "rghjoT1",
 		"type": "image/jpeg",
 		"width": 1181
 	},
 	"lastUpdatedDate": 1651474061302,
-	"numberOfFavorites": 5,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/mods/other/",
 		"/version/0,15/",
 		"/power/steam/"
 	],
 	"title": "Space Exploration - Umbrella setup for CME (coronal mass ejection)",
-	"favorites": {
+	"favorites":
+	{
 		"OhuJKsSKwkgzVEZuqI9BEJ0By8r2": true,
 		"t6tItb0dPWTpaD4HEo9PODoDjIw2": true,
 		"umyRg5N97jM8Ja5FdwrVvcG6Phn2": true,

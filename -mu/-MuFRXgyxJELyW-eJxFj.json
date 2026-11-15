@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "y43FTkFWh7SMIWfE5x1sZKYOgA43"
 	},
 	"authorId": "y43FTkFWh7SMIWfE5x1sZKYOgA43",
@@ -7,7 +8,8 @@
 	"createdDate": 1643100908719,
 	"descriptionMarkdown": "trains take different destinations.\n\nSteps to reproduce:\n\nplace the blueprint in paused editor\n\nhead each train to the station where it currently stand (from top to bottom: +, -, -)\n\nunpause the editor\n\nResult: swapping trains will take different destinations",
 	"fileName": "screenshot-tick-244851.png",
-	"image": {
+	"image":
+	{
 		"height": 1024,
 		"id": "t6FPKqa",
 		"type": "image/jpeg",

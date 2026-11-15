@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "l3gDxmI8p8QSQIFHKemNC6tC9SC2"
 	},
 	"authorId": "l3gDxmI8p8QSQIFHKemNC6tC9SC2",
@@ -7,7 +8,8 @@
 	"createdDate": 1639938302677,
 	"descriptionMarkdown": "Expandable counter 1.1 with settable color",
 	"fileName": "expandable counter.png",
-	"image": {
+	"image":
+	{
 		"height": 456,
 		"id": "Wb8quJ7",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Expandable counter",
-	"favorites": {
+	"favorites":
+	{
 		"En3Yqr894WOE5iu2B5xSYlxriuG3": true
 	}
 }

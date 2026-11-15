@@ -8,7 +8,8 @@
 		"/version/0,15/"
 	],
 	"title": "Compact Modular Electric Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"jagPPcgsm0ar4vmWdS6WMOHRn393": true,
 		"xStgP860flPnVMGQmp2B6hW46Yy2": true,
 		"tXkqwrqISYOHqXDxqEIKl2pdFEI2": true,
@@ -22,13 +23,15 @@
 	"authorId": "0shHpQbWAdTCtoNzi6hvgSHiz6l2",
 	"createdDate": 1529868483395,
 	"descriptionMarkdown": "A revised version of another Electric Smelter I found on here.  I made blueprints for an input and output, as well as a modular piece that can be put in-between.  The smallest amount of furnaces you have to have with the design is 12, and you can add as many modules as you like.  I am unsure at what point the design would fail to feed furnaces, though.\n\nInput is in the center line, and there are two outputs\n\nOriginal: https://factorioprints.com/view/-L-AAXq7ipqWxC_bSSs7",
-	"image": {
+	"image":
+	{
 		"height": 706,
 		"id": "ghzSOSp",
 		"type": "image/jpeg",
 		"width": 1477
 	},
-	"author": {
+	"author":
+	{
 		"userId": "0shHpQbWAdTCtoNzi6hvgSHiz6l2"
 	}
 }

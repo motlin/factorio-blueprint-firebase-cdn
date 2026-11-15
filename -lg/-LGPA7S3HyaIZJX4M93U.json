@@ -4,14 +4,16 @@
 	"createdDate": 1530521225197,
 	"descriptionMarkdown": "<p>This is a RS-latch from classic electronics: **S** signal sets output as logical 1 and holds it until signal **R** become positive.<br>\nA signal's priority sets up in the latest decider combinator that outputs color.</p>\n<p>The universal input is an arithmetic combinator that outputs the signal **V**. Boundaries of the circuit are set in a constant combinator.</p><br>\n<p>For some reason popular blueprints and schemas doesn't work in my cases or were not suitable for some reasons. Feel free to criticize or propose changes aimed at optimizing the number of combinators used</p><br>\n<p>_a goal of this blueprint was to save as much place as possible. for those who isn't concerned about such problems or wants to understand how everything works here, there is a wider version:_ https://pastebin.com/6tenQu9Y</p>",
 	"fileName": "Screenshot_2018-07-02_11-45.png",
-	"image": {
+	"image":
+	{
 		"id": "F3Xu0nU",
 		"type": "image/png",
 		"width": 622,
 		"height": 445
 	},
 	"lastUpdatedDate": 1530539099210,
-	"author": {
+	"author":
+	{
 		"userId": "KASYIXAXD4SlsMSJ8HgWcDSF9yh2"
 	},
 	"tags": [
@@ -21,7 +23,8 @@
 	],
 	"title": "RS-Latch with Hysteresis",
 	"numberOfFavorites": 4,
-	"favorites": {
+	"favorites":
+	{
 		"oGS6uVXLqyWW0PvfOIMM0U956le2": true,
 		"crI6zzSiYqUk4Wfe0jYmQa3mYc52": true,
 		"Wq3hD250rZff59zIuGT692xi9L82": true,

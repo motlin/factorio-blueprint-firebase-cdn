@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WEiCSdvzyzbqxulPokkIMCTWWF32"
 	},
 	"authorId": "WEiCSdvzyzbqxulPokkIMCTWWF32",
@@ -7,7 +8,8 @@
 	"createdDate": 1691256945049,
 	"descriptionMarkdown": "Input materials from bottom, where marked with constant combinators. Only plastic needs to be made separately.\nIf missing, inputs are, from left to right:\n1. Copper plates\n2. Iron plates\n3. Plastic",
 	"fileName": "red cr.jpg",
-	"image": {
+	"image":
+	{
 		"height": 799,
 		"id": "6165c4K",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Red circuit",
-	"favorites": {
+	"favorites":
+	{
 		"n0bvWepKqcOnnzBhWwlOHpvq7y73": true,
 		"9PiewDGxAIahnwVaLrU20MgokAh1": true
 	}

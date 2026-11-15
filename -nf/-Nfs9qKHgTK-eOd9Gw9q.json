@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fYaaZMOYhgRUx9tFf9JGNC41JlO2"
 	},
 	"authorId": "fYaaZMOYhgRUx9tFf9JGNC41JlO2",
@@ -7,20 +8,22 @@
 	"createdDate": 1696380708208,
 	"descriptionMarkdown": "# Train Loading and Unloading Book with circuit condition\nUse \"Constant Combinator\" to set conditions\n## Train Loading/Pickup\n- Set min stack size before turning off station\n## Train Unloading/Dropoff\n- Set max stack size before turning off station\n- Set max train limit",
 	"fileName": "trains-asdhj3r3.png",
-	"image": {
+	"image":
+	{
 		"height": 546,
 		"id": "Gn78E7N",
 		"type": "image/png",
 		"width": 730
 	},
 	"lastUpdatedDate": 1696380708407,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/unloading station/",
 		"/train/loading station/"
 	],
 	"title": "Train Loading and Unloading Book with circuit condition",
-	"favorites": {
+	"favorites":
+	{
 		"2tCV5Tf1SBdfxoL8EBuMENQD9VC2": true
 	}
 }

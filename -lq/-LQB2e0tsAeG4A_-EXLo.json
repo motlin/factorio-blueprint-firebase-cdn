@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "A lab setup I made for when you need to get more than just a few. Can be used whenever, as long as you have the resources.\n\nThe 2 belts on top are for Science Pack 1 & 2 inputs.",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 1464,
 		"height": 551,
@@ -16,11 +17,13 @@
 	"fileName": "SimpleLabSetup.PNG",
 	"lastUpdatedDate": 1541021802691,
 	"numberOfFavorites": 2,
-	"author": {
+	"author":
+	{
 		"userId": "0mFMFSQyeXYRWvv676YNegV08Kz2"
 	},
 	"createdDate": 1541021802691,
-	"favorites": {
+	"favorites":
+	{
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true,
 		"tYGjEcSQzYRg7fG7j7lHU1ZtheK2": true
 	}

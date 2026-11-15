@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VatLZAzpqrU8UAfUuowoDP5Mz4R2"
 	},
 	"authorId": "VatLZAzpqrU8UAfUuowoDP5Mz4R2",
@@ -8,7 +9,8 @@
 	"descriptionMarkdown": "A provider and requester *LTN* train stations that allow you to request/load/unload more than one type of item per station. The most common use is to \"request any kind of fuel\".\n\n##### **Providers**\nYou need to set the constant **W** in the load station with the number of Wagons that will be loaded.\n\n##### **Requesters**\nYou need to set the constant **C** in the unload station with the number of Chests that will be used as buffers.\n\n##### **Dual Providers**\nThere's a special blueprint that allow you to set the provider as dual provider. Dual providers will act as a normal *LTN* provider station and as an *Any Kind Of* provider station.\n\nThe Dual Providers will be requested by any requester that needs the item (i.e. coal) and by any requester that needs fuel. Very useful for mines stations and factories stations that provides fuel. **In this case you can't mix items in the any kind of provider stations**.",
 	"numberOfFavorites": 4,
 	"fileName": "Screenshot from 2019-03-05 16-02-05.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1366,
 		"height": 768,
@@ -23,7 +25,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Any Kind Of (Fuel) LTN Station",
-	"favorites": {
+	"favorites":
+	{
 		"ccQqllOeBHcqR6xVw3CDAYmV67D3": true,
 		"jpsdgPRUJAcXGHSAHDGIm9qy1WL2": true,
 		"khLPe6WmLRMQMcimI8nXXVibBe63": true,

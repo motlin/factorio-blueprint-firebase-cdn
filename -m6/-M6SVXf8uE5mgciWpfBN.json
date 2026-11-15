@@ -1,11 +1,13 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"VFh1c0NEWmdA2t4uUPIXttfL8hF3": true,
 		"qkeFa1DV9BS4lrpu3kRWxrIj2kh2": true,
 		"mrsNJDv1mMcmVWduQAwUxdCzzX93": true,
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "W6wHwFgZT3MhyBFI45ciGGteQB73"
 	},
 	"authorId": "W6wHwFgZT3MhyBFI45ciGGteQB73",
@@ -14,13 +16,14 @@
 	"fileName": "K2 Matter.jpg",
 	"lastUpdatedDate": 1588559563492,
 	"createdDate": 1588559227633,
-	"image": {
+	"image":
+	{
 		"height": 796,
 		"id": "KQceDhR",
 		"type": "image/jpeg",
 		"width": 1025
 	},
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/general/beaconized/",
 		"/version/0,18/",

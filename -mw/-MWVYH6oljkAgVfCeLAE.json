@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "i2ukrR7eu5d1Z3KbCNNYx1UGfgl2"
 	},
 	"authorId": "i2ukrR7eu5d1Z3KbCNNYx1UGfgl2",
@@ -7,7 +8,8 @@
 	"createdDate": 1616527565464,
 	"descriptionMarkdown": "*Update 24.03.2021:* \n* Old screenshot, nevermind\n* Connected \"50\" combinator :) \n* On unload station you can easily delete upper row, without reassigning variables. Not lower one though.  \n* Changed variable to T on Load stations. \n\n#### Steps:\n1. Rename station as you want; \n2. Add any number of segments **overlapping first two segments.** Segment BPs with a relative grid, so just press LMB with shift, like [here](https://imgur.com/a/pq5l3GQ); \n3. Turn on one combinator 1\\10\\50\\100\\200 according to stack size;\n4. Profit! Youre the best!",
 	"fileName": "screenshotsmartstation.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "7KAth0X",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Universal modular loading\\unloading station",
-	"favorites": {
+	"favorites":
+	{
 		"ddEGs4a0W8PuSrEYSZJ35nkztvq2": true,
 		"MsvijdKJ6fWWBCx2JDxH6fVL4Kk2": true,
 		"BB63jHc00vgddEHoH9uhIrr3vSy2": true,

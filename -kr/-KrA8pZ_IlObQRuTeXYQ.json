@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "My [Balanced Liquefaction Refinery](https://factorioprints.com/view/-Kr03fSKDQqr6dK3e7xU) produces only gas, and my [solid fuel liquefaction plant](https://factorioprints.com/view/-Kr7zJE8fm_kUM2LzXY7) produces only solid fuel. But I need refineries that can make lube and flamethrower ammo too, from light and heavy oil. In addition, I don't necessarily want to take the gas away from the refinery to make acid and/or plastic, I might want to make it onsite.\n\nThis is a solution. A configurable build that will make lube, flame ammo, acid and plastic on demand (by combinator), and convert any excess products into gas so that unused heavy and/or light oil never causes backups in the refineries.\n\n**Production Rates (per minute) Examples**\n\n| Configuration |  Lube  | Acid  |  Ammo  |  Plastic  |  Gas  |\n| --- | --- | --- | --- | --- | --- |\n|All ON| 2.2K | 5.7K | 11 | 9 | 0 |\n|Acid OFF| 2.2K | - | 11 | 870 | 0 |\n|Lube OFF| - | 5.4K | 37 | 7 | 0 |\n|Lube and Ammo OFF| - | 6.8K | - | 26 | 0 |\n|Only Plastic ON| - | - | - | 1K | 0 |\n|All OFF| - | - | - | - | 10.5K |\n\n**Instructions for Use**\n\n- Place the Blueprint\n- Connect the build to water, coal and power in the North West corner. 3.1K of coal per minute is required. 1.5 blue belts is sufficient.\n- On the Western side of the build, connect half a yellow belt of iron, half a yellow belt of steel, and a full yellow belt of coal\n- Insert at least one barrel of heavy oil into the assembler at the North West\n- Watch how the refineries start working one by one\n- The refineries are now running in a closed loop, with (in priority order) lube, flamethrower ammo, acid, plastic and gas being made\n- All products (including gas) exit the build on the East South East side of the build\n- If you want to limit the refinery to a subset of the 4 products, switch the combinator(s) off for the products that you don't want\n- If all combinators are switched off, then gas is produced at a rate of 10.5K per minute\n- **IMPORTANT :** If you switch acid and plastic production OFF (or they back up), and you don't take the gas away from the refinery or store it in tanks, then lube and/or ammo production will stop\n\n**Notes**\n\n- After bootstrapping the build with at least 1 barrel of heavy oil, it is safe to remove the assembler\n- The concrete in the screenshot is not part of the blueprint\n- The hazard concrete is part of the blueprint. It marks the position of the on/off combinators\n- After switching combinators off for the acid and plastic, it will take a few minutes for production of those products to stop, until all the recipe ingredients inside the Chemical Plants are used up\n- The blueprint includes Creative Mode entities only to supply the coal, plates, water and power and to consume the gas. Without these entities, you can use the build in vanilla.\n",
-	"image": {
+	"image":
+	{
 		"height": 879,
 		"id": "5KnMvJR",
 		"type": "image/jpeg",
@@ -19,8 +20,9 @@
 	"createdDate": 1502351939930,
 	"fileName": "Mulipurpose.PNG",
 	"lastUpdatedDate": 1502431247166,
-	"numberOfFavorites": 23,
-	"favorites": {
+	"numberOfFavorites": 21,
+	"favorites":
+	{
 		"xY9rEKNEQMbXOOplxstm479GMBc2": true,
 		"DjYNvGesC5N1c9aGVkw7uZSZIcn1": true,
 		"EI18ukBCwARYCRYbxcloVpkq9Zd2": true,
@@ -43,7 +45,8 @@
 		"4MT7V13r61Pua3WS8GUBa13Qlo23": true,
 		"J1lFJ3vNJ4WduT9xNE0Tpv3WiOC3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	}
 }

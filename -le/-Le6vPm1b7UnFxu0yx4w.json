@@ -10,7 +10,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "512MW Belted Steam-Backup power plant",
-	"favorites": {
+	"favorites":
+	{
 		"Pnr0XdDT4RdqO5AoJkjBfvqgmKC3": true,
 		"GhZ6OynKe9dfqjprzvE8MEU2s0A2": true,
 		"etnjWyJhgBPpWti8xS0wmqZdKvq2": true,
@@ -20,12 +21,14 @@
 		"dr40v3OVGZfRXFrxeG2EB4p2C8y1": true,
 		"eHX2xXeeUDbkRsxdewQXlfaHpyn1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "20RNxUlisCfnXycwtx4fq9gsrZt1"
 	},
 	"createdDate": 1557058661731,
 	"descriptionMarkdown": "512 MW Power plant\n==\n\nThis power plant provides up to exactly 512MW (for the G33ks out there loving pow2). It is belted for input and output of Nuclear cells.\nAlarms tell you when steam or water is too low.\n\nWarning\n--\nBecause blueprints do not support to remember manual wire connections, you need to remove after build the copper wire that joins the wooden poles next to the steam generator otherwise it connects the steam engine to the Accumulators (batteries) directly and makes the RS latch pointless.\n\n",
-	"image": {
+	"image":
+	{
 		"height": 1696,
 		"id": "okrdE3H",
 		"type": "image/jpeg",

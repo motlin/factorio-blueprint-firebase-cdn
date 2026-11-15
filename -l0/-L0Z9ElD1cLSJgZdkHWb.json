@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Efficent and tileable layout for Rocket Control Units, each tile produces about 1 RCU per game second",
-	"image": {
+	"image":
+	{
 		"height": 1279,
 		"id": "lFMTmJq",
 		"type": "image/jpeg",
@@ -12,7 +13,8 @@
 		"/mods/bobs/",
 		"/production/rocket parts/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "Ws52SzFZEVU7X05S3GJaN3Y5JHx1"
 	},
 	"authorId": "Ws52SzFZEVU7X05S3GJaN3Y5JHx1",
@@ -21,7 +23,8 @@
 	"title": "Bob's Rocket Control Unit",
 	"fileName": "RCU.png",
 	"numberOfFavorites": 8,
-	"favorites": {
+	"favorites":
+	{
 		"v7YEnQSxeYS0S7azulrYxKWsxZ32": true,
 		"rsD3RssFJhVX3AQ14FJKgvidUeT2": true,
 		"qznsoKzpPLMm195XqWr912sGVuE3": true,

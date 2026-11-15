@@ -2,14 +2,16 @@
 	"authorId": "7UhVbeMgoJaMQJKP5W4Mudh4FQD2",
 	"createdDate": 1543113530993,
 	"fileName": "ArtilleryUpload.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1202,
 		"height": 1202,
 		"id": "5cCZ2qU"
 	},
 	"title": "Artillery Outpost",
-	"favorites": {
+	"favorites":
+	{
 		"nZx1MKqnQyetZ7N9N3FuyfaCrPo1": true,
 		"aWKmyQbHz1VKynFgzUYPcyq59B72": true,
 		"TyDDXUIOA2ZMiPNOU9ls00bBRmL2": true,
@@ -20,7 +22,8 @@
 		"IFeEXDG62tW2X55Qo6xVMEFBOtL2": true,
 		"PJ44lLtbQocuQ2vnGc3TN4AuSaz2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "7UhVbeMgoJaMQJKP5W4Mudh4FQD2"
 	},
 	"descriptionMarkdown": "This artillery outpost station turns on only when shells or repair packs are low. It's self-sustaining, but it's should be connected to the power grid, especially during the initial clearing stage.\n\nDesigned to work especially well with https://factorioprints.com/view/-Ko4Un71BhDDTUvorRv5\n\nUsed with a supply train which contains construction bots, repair packs, and artillery shells. Add a second artillery wagon to the supply train to increase the speed of clearing out a new outpost.\n\nThe station name should be set to something standard when the base is up. I set mine to \"Artillery Drop Off\" and then have an \"Artillery\" station that the refuel train runs between. The station name isn't set in the blueprint because you don't always want the train to come immediately. Sometimes I have to run back to base for supplies first, or let it clear out nearby bugs via laser.",

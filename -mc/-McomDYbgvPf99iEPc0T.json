@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1624383220019,
 	"descriptionMarkdown": "A small 4way junction with no buffers. Supports any length train. The intersection itself is not my design. Low throughput obviously, but it's better than a roundabout.\n\nLHD. Sized for 1 chunk (technically two turns are outside but it lines up with my other stuff) and snapped to global grid.\n\nI'm going to stop updating this individually. See my rail book for the most up to date version - https://factorioprints.com/view/-M8N1tC3nVdjiOLH_X0z",
 	"fileName": "4wayv3.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1270,
 		"id": "rTZjS4E",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 	],
 	"title": "4 Way Small Junction v3",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/4wayv3.PNG?alt=media&token=ad6d992d-6780-482f-a38e-0e7ddadd30f4",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true
 	}

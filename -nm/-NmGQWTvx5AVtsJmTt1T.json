@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xeF5fi8sHXSjDZCyLjO61JOwOnm2"
 	},
 	"authorId": "xeF5fi8sHXSjDZCyLjO61JOwOnm2",
@@ -7,7 +8,8 @@
 	"createdDate": 1703246960721,
 	"descriptionMarkdown": "A smart fluid unloading station that will only call trains when there is enough space for them to fully unload.\n\n### Features\n\n- Will output a fully compressed blue belt, if trains come in often enough.\n- Will call up to 3 trains if there is space for them all to unload (Can be modified to call up to 6 trains).\n- Will send away trains if chests get filled externally (This requires additional configuration on the trains witch you will have to figure out yourself).\n- Tillable design, can be tiled with itself with grid size of 6*22\n- Fuel refueling using bots, default fuel is nuclear fuel\n\nOutput is 1x blue belt at the splitter near the station entity. \n\nThis is a book containing 3 blueprints made for items with stack sizes of 50, 100 and 200.\n\nWill probably put these in a book when i upload more stations.",
 	"fileName": "Screenshot from 2023-12-22 12-58-18.png",
-	"image": {
+	"image":
+	{
 		"height": 1438,
 		"id": "B6LPzug",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "Smart item unloading station",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true,
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6zPlAFfbiBW8Ho7hO0COwMcIHXE2"
 	},
 	"authorId": "6zPlAFfbiBW8Ho7hO0COwMcIHXE2",
@@ -7,7 +8,8 @@
 	"createdDate": 1647027863664,
 	"descriptionMarkdown": "Rocket fuel production. There are probably better blueprints out there if you've happened upon this while searching for one, I'm just uploading this to show to someone.",
 	"fileName": "rocket fuel.png",
-	"image": {
+	"image":
+	{
 		"height": 944,
 		"id": "Uf3itWo",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Rocket Fuel Production",
-	"favorites": {
+	"favorites":
+	{
 		"YY7MjrW8UKewDHdc9kQ1McG9dq23": true
 	}
 }

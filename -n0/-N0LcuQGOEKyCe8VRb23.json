@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sJQsi7U2WNd2f2yFJXtrPSVWvuF2"
 	},
 	"authorId": "sJQsi7U2WNd2f2yFJXtrPSVWvuF2",
@@ -7,21 +8,23 @@
 	"createdDate": 1650721007446,
 	"descriptionMarkdown": "a big single row of steel smelteries that should be fed using processed fuel. Tileable, and uses bots to sort and decide when/where to smelt ores efficiently. Load up with about 750 mk.1 bots on both sides per row for max throughput during peak moments. else it'll take about 375 mk.1 bots. give or take a few.",
 	"fileName": "ggggdddgsgs.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "tWKL9gQ",
 		"type": "image/jpeg",
 		"width": 3840
 	},
 	"lastUpdatedDate": 1650721008025,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/",
 		"/mods/warehousing/",
 		"/production/logistic (bot) based/"
 	],
 	"title": "a big single row of steel smelteries that should be fed using processed fuel",
-	"favorites": {
+	"favorites":
+	{
 		"QdRYQzOrABV0fRWezdMxH9Ebdti2": true
 	}
 }

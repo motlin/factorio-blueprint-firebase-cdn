@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"gwKhsvFLfEf6mRjDQWa2B2eyD7q1": true,
 		"lyhBwScrmcTLsG3VC7AGsJI6OV03": true
 	},
@@ -14,12 +15,14 @@
 		"/mods/vanilla/"
 	],
 	"title": "Science Pack Chemical (blue) 0.18",
-	"author": {
+	"author":
+	{
 		"userId": "Y9pLrcdrVOV2v7nOPNsvZkfuC4k1"
 	},
 	"createdDate": 1587905376941,
 	"descriptionMarkdown": "My version of the blue science packs. Input is shown in the filter inserters.",
-	"image": {
+	"image":
+	{
 		"height": 828,
 		"id": "bu6JF8t",
 		"type": "image/png",

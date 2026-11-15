@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2"
 	},
 	"authorId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2",
@@ -7,19 +8,21 @@
 	"createdDate": 1661814815882,
 	"descriptionMarkdown": "Signal filters",
 	"fileName": "Screenshot 2022-08-29 161308.png",
-	"image": {
+	"image":
+	{
 		"height": 810,
 		"id": "ag7cd5I",
 		"type": "image/png",
 		"width": 774
 	},
 	"lastUpdatedDate": 1661814816244,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/"
 	],
 	"title": "Signal Filters",
-	"favorites": {
+	"favorites":
+	{
 		"3JGJB5H5naMQ18RK5WtRT7hkAhs1": true
 	}
 }

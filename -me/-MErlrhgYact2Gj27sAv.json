@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"id": "hoorNTu",
 		"type": "image/jpeg",
 		"width": 1825,
@@ -9,14 +10,16 @@
 		"/power/nuclear/"
 	],
 	"title": "auto magic nuclear x12",
-	"author": {
+	"author":
+	{
 		"userId": "pocQb1EV4IQsVPcxZE0apBAO1vj1"
 	},
 	"descriptionMarkdown": "Hey there,\nthis is my 12 X Nuclear Reactor Design for 1.0\n\ntl;dr: print blueprint, feed water. enjoy!\n\nIt's bot based, so you need fuel cells in your network. Input Water from 16 Offshore pumps, from one side or another.\nOptimal ratio and rather failsafe. Starts automatically after blueprint building, and won't leave you in a blackout if your whole network crashes. Circuit network, pumps, roboports, radar, inserters are all powered by its own.\nIt powers up as soon as your accumulators drop to 10% and give power until they hit 90%\n\n--\nv1.1 oops, quick day 1 update. was slightly unsymmetrical and water starving",
 	"fileName": "20200816164207_1.jpg",
 	"lastUpdatedDate": 1597590485562,
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"MwCaKU1Ik7Rb22PrsC6qHLeq2Io1": true,
 		"5AkltmmSoEd1rD9GgD8wNLZi4gG3": true,
 		"WBbQpHbV3IRsQc3tTnFd6PZ7YPc2": true

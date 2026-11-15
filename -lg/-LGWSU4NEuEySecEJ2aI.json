@@ -1,18 +1,21 @@
 {
 	"numberOfFavorites": 7,
-	"author": {
+	"author":
+	{
 		"userId": "qTyT3Vejb2RERY9xPQ63p4HQ6M23"
 	},
 	"authorId": "qTyT3Vejb2RERY9xPQ63p4HQ6M23",
 	"descriptionMarkdown": "Automatic radar",
 	"fileName": "radar.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "fN8X0Be",
 		"type": "image/jpeg",
 		"width": 1920
 	},
-	"favorites": {
+	"favorites":
+	{
 		"7zO9MrFEYLWgdg2DZQ77xb6HPNu1": true,
 		"IPDUyihGTtcOG0jjPNIAScEUQO83": true,
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true,

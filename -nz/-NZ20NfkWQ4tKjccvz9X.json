@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "LP2wYXVmGURIuQJDFOV9Drp1y9g2"
 	},
 	"authorId": "LP2wYXVmGURIuQJDFOV9Drp1y9g2",
@@ -7,7 +8,8 @@
 	"createdDate": 1687972842415,
 	"descriptionMarkdown": "Taken inspiration from here and there, but built this version myself.\n\nWorks on a 200sec timer to insert fuel, so it's a bit slow to react to power spikes, multiple reactors with timers started (it starts automatically with the constant and aritmetic combinators placed) at different times does help with them working for power spikes too. \n\nI've got 10 of those cells in a world, using maybe 50% of the power capacity and it's using less than 10 uranium fuel cells a minute.\n\nV2 at: https://factorioprints.com/view/-NZMTaUCRUVeTSNxqvdv",
 	"fileName": "Dark_2x5_Reactor.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1279,
 		"id": "aWHqIIU",
 		"type": "image/jpeg",

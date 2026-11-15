@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Blueprint is able to fast rebuild with updateplanner ingame\n  - Assembly maschine can convert to Furnace\n  - Blueprint is saved with fluids in other Blueprint but same space and connections",
-	"image": {
+	"image":
+	{
 		"height": 606,
 		"id": "22tLbnL",
 		"type": "image/jpeg",
@@ -8,11 +9,13 @@
 	},
 	"lastUpdatedDate": 1568189799974,
 	"title": "Multioptional Assembly BP",
-	"favorites": {
+	"favorites":
+	{
 		"sUJxDEQvaJUjQ5z1nT88FfcwBTA3": true,
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "bNNt1uynEdX9V6tTMtKuKurnyZZ2"
 	},
 	"authorId": "bNNt1uynEdX9V6tTMtKuKurnyZZ2",

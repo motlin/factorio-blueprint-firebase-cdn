@@ -8,17 +8,20 @@
 		"/power/nuclear/"
 	],
 	"title": "Tileable 6 x 4 reactor",
-	"favorites": {
+	"favorites":
+	{
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true,
 		"mcyMzwlINoP5fNNMnM3ckAl5kr52": true,
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "aTW9JdTcYoeDRahIGYSPhRCOT7Q2"
 	},
 	"authorId": "aTW9JdTcYoeDRahIGYSPhRCOT7Q2",
 	"descriptionMarkdown": "This reactor is the definition and baseline performance of a constraint to hopefully use people's ideas increasingly optimise heat pipe/pipe usage on reddit. This reactor generates approximately 1320MW.",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "oZakxxN",
 		"type": "image/jpeg",

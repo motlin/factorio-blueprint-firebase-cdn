@@ -2,7 +2,8 @@
 	"fileName": "Factorio 0.15.37_4.jpg",
 	"numberOfFavorites": 2,
 	"title": "Kovarex (don't spoil, and store U-235 sooner)",
-	"author": {
+	"author":
+	{
 		"userId": "sKMckK6Nc4evtrPCSCbMC5DKxVI2"
 	},
 	"authorId": "sKMckK6Nc4evtrPCSCbMC5DKxVI2",
@@ -16,13 +17,15 @@
 	],
 	"createdDate": 1508503546392,
 	"descriptionMarkdown": "*Many things to limit U-235 in machines and get them sooner*\n\n**1.** Each takes and keep only 40 U-235. Then, it allow the next machine to fill and do the same, etc.\n**2.** When all machines have 40, block the input belts and clear it\n**3.** Each machine takes 40 more (allows to craft immediately when it finished)\n**4.** All machines have 80, store U-235",
-	"image": {
+	"image":
+	{
 		"height": 499,
 		"id": "2cXCrxj",
 		"type": "image/jpeg",
 		"width": 1550
 	},
-	"favorites": {
+	"favorites":
+	{
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true,
 		"dGrfuhhZ07SfYGuetqJvBINJFlW2": true
 	}

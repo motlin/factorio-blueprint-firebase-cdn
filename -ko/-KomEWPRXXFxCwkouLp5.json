@@ -2,12 +2,14 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/imageedit_2_8223022881.png?alt=media&token=5a017e4a-8262-4c6c-aab9-c9f5a933951f",
 	"lastUpdatedDate": 1499823125934,
 	"numberOfFavorites": 28,
-	"author": {
+	"author":
+	{
 		"userId": "mfjD9XKdVDXq5squhB9fRgofvy82"
 	},
 	"createdDate": 1499786516358,
 	"descriptionMarkdown": "I couldn't find a blueprint that fit me for robot production so I took one and modified it and there it is :D",
-	"image": {
+	"image":
+	{
 		"height": 277,
 		"id": "yH6Y7Ht",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/version/0,15/"
 	],
 	"title": "Robot Factory",
-	"favorites": {
+	"favorites":
+	{
 		"6osX1HvO3BYI5KK5fvQA4e0ejVT2": true,
 		"rsD3RssFJhVX3AQ14FJKgvidUeT2": true,
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,

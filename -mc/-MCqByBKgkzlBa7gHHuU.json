@@ -1,11 +1,12 @@
 {
-	"numberOfFavorites": 8,
+	"numberOfFavorites": 11,
 	"tags": [
 		"/mods/vanilla/",
 		"/general/tileable/"
 	],
 	"title": "Small city block",
-	"image": {
+	"image":
+	{
 		"id": "5AtKW3f",
 		"type": "image/jpeg",
 		"width": 1316,
@@ -16,7 +17,8 @@
 	"createdDate": 1595415979044,
 	"descriptionMarkdown": "A pretty small vanilla city block blueprint suitable for 1-1 trains.\n\nIt worked pretty well for me, with a base of ~130 blocks and ~300 trains and a steady having ~200 spm.\nWhen using this make sure to\n* remove stations you don't need\n* add signal to add path finding penalties when there are not enough resources in a station (or use another method, like disabling stations)\n* add some chain signals for stations that are swamped with waiting trains (so they can 'abort' and find another station)\n\nSee [Reddit](https://www.reddit.com/r/factorio/comments/hvoy75/postmortem_of_my_medium_base/) for more information/a discussion on this design.",
 	"fileName": "screenshot-tick-15176890.png",
-	"favorites": {
+	"favorites":
+	{
 		"nXWEE1cr1paatsuIc6xPDCZg89s1": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"myKkEdt0hhOHWsNcLz8YB00q37B2": true,
@@ -29,7 +31,8 @@
 		"2IX5vEvTCIQx7ooOXW33Y4P81aq1": true,
 		"BnaTmQo1WhRJGkLAwecp0zOUjBc2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "s3qHLFmER6cL3voGiXHWxbPjjBi1"
 	},
 	"authorId": "s3qHLFmER6cL3voGiXHWxbPjjBi1"

@@ -1,7 +1,8 @@
 {
 	"lastUpdatedDate": 1511655686077,
 	"numberOfFavorites": 6,
-	"author": {
+	"author":
+	{
 		"userId": "uD02ngWvQoPIQAIQfFCGhapf8xO2"
 	},
 	"authorId": "uD02ngWvQoPIQAIQfFCGhapf8xO2",
@@ -11,7 +12,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/nuclear.jpg?alt=media&token=a1bfcff4-5739-4fb3-978b-2d9f48691283",
 	"title": "480MW Nuclear for Ribbon World",
 	"descriptionMarkdown": "Low on pipes for high UPS. Includes train station for 64-height ribbon world. Might be a little short on water at max capacity?",
-	"image": {
+	"image":
+	{
 		"height": 936,
 		"id": "Obbkrmx",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 	"tags": [
 		"/power/nuclear/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"VPgiyqWpIdNo9SDCebvwpqanFx42": true,
 		"q1l0G0yykhdOmYLYa4FtGZ8Gl222": true,
 		"3gNBZUAMeWgTQ1vNWiSHv38BJaC2": true,

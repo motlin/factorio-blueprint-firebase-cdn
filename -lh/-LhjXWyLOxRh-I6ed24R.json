@@ -4,16 +4,19 @@
 		"/production/mall (make everything)/"
 	],
 	"title": "My simple mall",
-	"favorites": {
+	"favorites":
+	{
 		"oeCySZbh5dMn9gybdf5flMO9puR2": true,
 		"KPAkasAdT9TxKr4L0TilQziQqC03": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "awDIn7FAWFgidff9NF4OvhOXboj2"
 	},
 	"createdDate": 1560944451740,
 	"descriptionMarkdown": "My mall, without trains, nuclear, military.",
-	"image": {
+	"image":
+	{
 		"height": 1686,
 		"id": "oGXpz8D",
 		"type": "image/jpeg",

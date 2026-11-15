@@ -1,12 +1,14 @@
 {
 	"numberOfFavorites": 1,
 	"title": "Omni-Iron Crystal Production Plant in a Box (Factorissimo).",
-	"author": {
+	"author":
+	{
 		"userId": "2cUC2fW2vVP7NwkgeQXRNVJfA9U2"
 	},
 	"authorId": "2cUC2fW2vVP7NwkgeQXRNVJfA9U2",
 	"fileName": "IronCrystals.jpg",
-	"image": {
+	"image":
+	{
 		"height": 943,
 		"id": "cwWJ0uE",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/mods/bobs/",
 		"/production/other/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"wy1phRzu68NuP0ofN7tF8TtCdUJ2": true
 	}
 }

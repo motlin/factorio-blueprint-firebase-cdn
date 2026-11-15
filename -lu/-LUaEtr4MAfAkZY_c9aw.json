@@ -1,13 +1,15 @@
 {
 	"descriptionMarkdown": "\nIn this picture we see:\n4 10x10 balancers\n2 20x20 balancers\n1 40x40 balancer\n\n\nThese balancers are set up as a x patteren meaning one half of the input has to be prebalanced if you want full throughput. So thats why i made it from 10 all the way to 40. \n\nIt all started when i was making my 2.4k megabase and i used a mainbus system that used 8 belts per material and i wanted every thing to be flowing well. Because i needed 16 belts  of steel i made 2 steel furnace setups that directly used 40 belts of iron ore to smelt to 8 belts of steel. No one made a 40x40 balancer neither a 20x20 or a 10x10 so i made my own. I also made them as ups friendly as i could so no worry about that.\n\nNote. \nThis setup need some sort of 5x5 balancer in front of the 10x10 balancer to get a perfect throughput. But it will work fine using something like a 8x8 balancer.  Hilariously Because of clearance issues i quit making a compact 5x5 balancer but maybe time will tell if any one want to have that\n\nSo well here is my blue print book then.\nenjoy building\n\n",
-	"image": {
+	"image":
+	{
 		"height": 1512,
 		"id": "uVzheRy",
 		"type": "image/jpeg",
 		"width": 2688
 	},
 	"numberOfFavorites": 6,
-	"favorites": {
+	"favorites":
+	{
 		"mrc2AeDExTQtRXSRqzqmYSzRsxB2": true,
 		"KUafRsGImnQqqGD9L0EM5Lcn5CC2": true,
 		"dOG2XXHyLLPtmxgp6MujJYvaIa32": true,
@@ -15,7 +17,8 @@
 		"NHwh9KAqTQWKyq9I2oizDWmofeH3": true,
 		"UqHMqzOMihb3x2psBJFnRO8neAw2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "uYWFOblAzeegwHaMMK05kR4mg2U2"
 	},
 	"authorId": "uYWFOblAzeegwHaMMK05kR4mg2U2",

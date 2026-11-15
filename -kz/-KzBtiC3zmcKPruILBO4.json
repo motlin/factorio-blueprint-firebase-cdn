@@ -1,6 +1,7 @@
 {
 	"fileName": "Yellow Science 1k min.png",
-	"author": {
+	"author":
+	{
 		"userId": "Qel6aRHwOWV46VFg7Ow5CprnbNH2"
 	},
 	"authorId": "Qel6aRHwOWV46VFg7Ow5CprnbNH2",
@@ -14,7 +15,8 @@
 		"/production/science/"
 	],
 	"title": "Beaconed High Tech (Yellow) Science 1k/min (Robo fed)",
-	"favorites": {
+	"favorites":
+	{
 		"qkeFa1DV9BS4lrpu3kRWxrIj2kh2": true,
 		"NpGG8P3qIjQvxgDkJYYMgkukM1B2": true,
 		"1sPvUkBfeLRMHhLyEjzZHtILxGt2": true,
@@ -43,7 +45,8 @@
 		"NZk28FkfK5eZSd6JyGupFsDe65k2": true
 	},
 	"descriptionMarkdown": "As the title says, a late-game setup for High Tech (Yellow) Science Science Packs. It produces steady 1k/min and is entirely fed with bots.\n\nIf you ship in all materials by train, you could easily set up train stations next to the roboports.\n\nIt needs to be provided with:\n\n\n~ 4.5k Copper Plates\n\n~ 2.2k Advanced Circuits\n\n~ 2.2k Basic Circuits\n\n~ 1.2k Processing Units\n\n~ 450 Batteries\n\n\nper minute, and needs ~300 bots to operate (@ worker robot speed 12).\n",
-	"image": {
+	"image":
+	{
 		"id": "V9m29CI",
 		"type": "image/jpeg",
 		"width": 1345,

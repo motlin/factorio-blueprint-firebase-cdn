@@ -1,13 +1,14 @@
 {
 	"lastUpdatedDate": 1571844104157,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/vanilla/",
 		"/version/0,17/"
 	],
 	"title": "Smart Dual Nuclear Reactor",
-	"author": {
+	"author":
+	{
 		"userId": "x3wC2LCmBOSicFs5bJepNzVFgdw1"
 	},
 	"authorId": "x3wC2LCmBOSicFs5bJepNzVFgdw1",
@@ -15,13 +16,15 @@
 	"createdDate": 1571843952687,
 	"descriptionMarkdown": "Designed right after the first nuclear reactor that I posted here. Sadly forgot to include this dual one.\n\nUnlike the single smart reactor that relies on switches to prevent any overflow and passively accommodate laser turrets via extra engines. Well, this one does exactly the same thing, with a minor difference to the circuits. The single reactor has a single control layer: inserting fuel and the dumping of used up fuel. This dual reactor needed an extra layer of control because we are now dealing with more than one reactor. That said, this control circuit supports multi reactor setup now so it can be used for quad reactors and so on so forth. Just need to add the inner layer of circuit to each reactor and hook them up to the outer layer. \n\nIn simple terms: the inner layer circuit exists for each reactor and passes data to the outer layer that makes ultimate decisions.\n\nI couldn't decide about the lights so I left them all in the centre. \n\nFrom inner to the outer light meaning and the steam meter...\n- inner (closest to the reactors)\n - green: the whole system is online and wants to produce energy)\n - blue: whole system sleeping, no new fuel will be inserted\n- centre, left or right reactor (tells if there is fuel inside the reactor regardless of the whole system state, if you put in fuel manually, no it wont know. put in the box instead. This is tracked for each reactor separately left and right)\n - green: there is fuel inside the reactor\n - blue: no fuel inside the reactor of what ever side the light is on\n- outer, farthest from reactor left or right respectfully\n - green: there is a fuel cell primed for insertion inside the box for this reactor\n - yellow: there is no fuel primed for insertion inside the box of the reactor\n\nThe steam meter is cyan when idling and purple when reactors are powered intentionally.\n\nthere is an alarm that will go off when the belt has less than 14 fuel on it. Because if set to 16, it will sound every time the inserter grabs 1 fuel.\n\n !!!!For delivery by bots: replace the belt with a requester chest, do not remove the steel chest!!!!\n\nRemove the steam engines past the steam tanks if you are not interested in overhead power production to accommodate power spikes from laser turrets.",
 	"fileName": "2reactorsmart.png",
-	"image": {
+	"image":
+	{
 		"height": 816,
 		"id": "0OtUBW6",
 		"type": "image/png",
 		"width": 1093
 	},
-	"favorites": {
+	"favorites":
+	{
 		"1MUdyzIDGBRnnZMrMnH17bZq6Yk2": true
 	}
 }

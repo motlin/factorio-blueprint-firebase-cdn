@@ -7,7 +7,8 @@
 		"/mods/vanilla/",
 		"/general/mid game/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "m2r4vRfXOgVu4hZB3iK98I35tDy2"
 	},
 	"authorId": "m2r4vRfXOgVu4hZB3iK98I35tDy2",
@@ -15,7 +16,8 @@
 	"fileName": "20200127150326_1.jpg",
 	"numberOfFavorites": 8,
 	"title": "Early game Advanced Circuit (red circuit) tile-able section",
-	"favorites": {
+	"favorites":
+	{
 		"YGqCItpBpUhT6KSAPc3asOIDQpQ2": true,
 		"pYTqkR6fA0NEWkC8VScluHMrxt62": true,
 		"clP32pQDHDZSHSHJnPNbZaCr6uU2": true,
@@ -27,7 +29,8 @@
 	},
 	"createdDate": 1580135211574,
 	"descriptionMarkdown": "This blueprint contains a compact tile-able factory section to produce red circuits. It needs a copper belt and a shared plastic/green circuit belt as input. It has room for substations (if desired to clean up the messy power line spaghetti) and a beacon so production can be ramped up even further in the late game with modules.\nOnly basic red/green technologies needed for base layout (no underground blue belts at max distance).\nThe screenshot shows 6 sections placed next to each other to have 36 assemblers worth of red circuit production.",
-	"image": {
+	"image":
+	{
 		"height": 1200,
 		"id": "eV7yCzV",
 		"type": "image/jpeg",

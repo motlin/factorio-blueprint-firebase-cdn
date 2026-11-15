@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nsNEXUdd9QMcmEfyOy5E4yTPJqy1"
 	},
 	"authorId": "nsNEXUdd9QMcmEfyOy5E4yTPJqy1",
@@ -7,19 +8,21 @@
 	"createdDate": 1688800418574,
 	"descriptionMarkdown": "Contains bluebripnts for automatin, logistic and chemical science to be automated at 60 SPM.\n-Willamyte",
 	"fileName": "60spmall.png",
-	"image": {
+	"image":
+	{
 		"height": 1084,
 		"id": "3A6RBYk",
 		"type": "image/jpeg",
 		"width": 2231
 	},
 	"lastUpdatedDate": 1688800418760,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/science/"
 	],
 	"title": "First 3 sciences at 60 SPM",
-	"favorites": {
+	"favorites":
+	{
 		"8GCiA8FuGJNknMWG9MK08gHkfMd2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TXdDbixczsPzQxhUKLR2YzoECFg2"
 	},
 	"authorId": "TXdDbixczsPzQxhUKLR2YzoECFg2",
@@ -7,19 +8,21 @@
 	"createdDate": 1671108432831,
 	"descriptionMarkdown": "Set up in a logistics network with some U-238 for the requester chests and put enough U-235 into the bottom-right Centrifuge to start it off. The centrifuges feed back into themselves to keep the reaction going and any excess will go into the red chests. Takes a while to get going fully as the centrifuges will pick up more U-235 than they need.",
 	"fileName": "2022-12-15 20_32_58-Factorio 1.1.72.png",
-	"image": {
+	"image":
+	{
 		"height": 1187,
 		"id": "CKBZ1Ko",
 		"type": "image/jpeg",
 		"width": 1059
 	},
 	"lastUpdatedDate": 1671108433302,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
 	"title": "Circuitless Kovarex setup with beacons",
-	"favorites": {
+	"favorites":
+	{
 		"dKODuSYcovXizxj35jj50cbJWlz2": true,
 		"gB7XXB6dxbTLpY8kciOqBnhhHaP2": true
 	}

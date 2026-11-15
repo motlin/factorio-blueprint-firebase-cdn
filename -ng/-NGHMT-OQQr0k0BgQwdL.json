@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JNKkt5rCF2RmPWKIz9tQIyctPU43"
 	},
 	"authorId": "JNKkt5rCF2RmPWKIz9tQIyctPU43",
@@ -7,19 +8,21 @@
 	"createdDate": 1667829195098,
 	"descriptionMarkdown": ".............................",
 	"fileName": "20221107145216_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "mplCvQt",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1667829195537,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/version/0,15/"
 	],
 	"title": "Solar tile",
-	"favorites": {
+	"favorites":
+	{
 		"WKetDrRpp2TsndKJQbrzeOMYmdR2": true
 	}
 }

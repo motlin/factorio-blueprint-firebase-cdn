@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,19 +8,21 @@
 	"createdDate": 1626335558267,
 	"descriptionMarkdown": "On and off conditions linked to a memory cell.\nNotice the third combinator's input is linked to it's own output.",
 	"fileName": "RS latch demo.png",
-	"image": {
+	"image":
+	{
 		"height": 274,
 		"id": "I5ZRulY",
 		"type": "image/png",
 		"width": 631
 	},
 	"lastUpdatedDate": 1626335559559,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "RS Latch demo",
-	"favorites": {
+	"favorites":
+	{
 		"GSMu5t5LmfZZhIDSVuNjN91r6pl2": true,
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true
 	}

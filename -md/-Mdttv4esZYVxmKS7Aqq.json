@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "dWDS6NEwpAdLurpeBt6knu7SZmh2"
 	},
 	"authorId": "dWDS6NEwpAdLurpeBt6knu7SZmh2",
@@ -7,7 +8,8 @@
 	"createdDate": 1625542865375,
 	"descriptionMarkdown": "Outputs a full belt from a bidirectional bus lane while balancing with the belt from the opposite direction.",
 	"fileName": "full belt bidirectional lane output tee.png",
-	"image": {
+	"image":
+	{
 		"height": 256,
 		"id": "D0sLXQM",
 		"type": "image/png",

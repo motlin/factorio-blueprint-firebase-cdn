@@ -1,6 +1,7 @@
 {
 	"fileName": "Trainstation ore and liquid.png",
-	"image": {
+	"image":
+	{
 		"id": "d1zI3nl",
 		"type": "image/jpeg",
 		"width": 1152,
@@ -17,12 +18,14 @@
 		"/version/0,15/"
 	],
 	"title": "Station for liquids and ores",
-	"author": {
+	"author":
+	{
 		"userId": "F4CnYtdFZFSgzGU6v0a1gEEGFi23"
 	},
 	"descriptionMarkdown": "This is a blueprint for a train station (2 actually) to which you can either transport liquids (if you slightly modify the BP you can transport up to 3 different liquids) and ores.",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Trainstation%20ore%20and%20liquid.png?alt=media&token=2a5939f3-6a08-451a-bea5-c1c0a82e67a3",
-	"favorites": {
+	"favorites":
+	{
 		"yUZBXmRSRlTxcEQADhr4Ygokpci2": true,
 		"j7Ep9QEpOhaBqhfLdJwR5h6qFWz1": true,
 		"Kiypl7W1mDOWxQtZWBLDgO67Hiv2": true,

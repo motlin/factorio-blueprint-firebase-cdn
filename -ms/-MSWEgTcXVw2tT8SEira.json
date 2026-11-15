@@ -1,6 +1,7 @@
 {
 	"fileName": "ALL-SCIENCE.PNG",
-	"image": {
+	"image":
+	{
 		"id": "mvatF12",
 		"type": "image/jpeg",
 		"width": 2551,
@@ -12,7 +13,8 @@
 		"/production/research (labs)/"
 	],
 	"title": "All Science - 90 per min",
-	"favorites": {
+	"favorites":
+	{
 		"IhPxWHWAzQMs2lIUGPaYWySVW2E2": true,
 		"r34kji8ybwXsV8n2l6JUncyThjD2": true,
 		"sslrTjk9LaOfba0lrNwEXUvLgkF3": true
@@ -23,7 +25,8 @@
 	"descriptionMarkdown": "Makes all science packs at 90 per minute. Use  combinator  to know what materials go where. Items are noted in items consumed per second (rounded up where needed)",
 	"lastUpdatedDate": 1612248125667,
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/ALL-SCIENCE.PNG?alt=media&token=e59f6558-a4e1-45e8-8c7e-451ae2272548",
-	"author": {
+	"author":
+	{
 		"userId": "K31B1C5PEMg28Nsh6kUZJLb9Ogf2"
 	}
 }

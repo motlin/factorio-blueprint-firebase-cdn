@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JNhrZSWMbMRNQq4ORDwdtD39HAu1"
 	},
 	"authorId": "JNhrZSWMbMRNQq4ORDwdtD39HAu1",
@@ -7,14 +8,15 @@
 	"createdDate": 1627819989573,
 	"descriptionMarkdown": "A simple tier 2 logistic blueprint for early game that builds yellow & red transport belts, underground belts and splitters.\n\nIt is obviously NOT a perfect ratio only a \"set-and-forget\" system to automate tier 1 logistics to grab as you need. There are limiters on the chests, check them if you wish to stack more items. Inputs lines are marked with combinators.\n\nYou should replace the wood chests with passive providers once you have a logistics network available. \n\nThis is compatible to upgrade directly with my other logistic blueprints and can be upgraded using the upgrade planner tool without any issues.\n",
 	"fileName": "davestier12.png",
-	"image": {
+	"image":
+	{
 		"height": 556,
 		"id": "UqqiiVk",
 		"type": "image/jpeg",
 		"width": 924
 	},
 	"lastUpdatedDate": 1627821513906,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 8,
 	"tags": [
 		"/belt/fast transport belt (red)/",
 		"/belt/transport belt (yellow)/",
@@ -26,7 +28,8 @@
 	],
 	"title": "[Belts] Dave's Logistics Tier 1+2",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/davestier12.png?alt=media&token=97a7b9a2-4d32-4627-ab42-e934b6e37985",
-	"favorites": {
+	"favorites":
+	{
 		"ijTFqoAMXJcqfqO4ccGPjExaLCE3": true,
 		"rT0sEouqMRf3QDsOB2Wy0E2EdRt2": true,
 		"8tGs26OaMYg7FE2hksvcqoOWe7o2": true,

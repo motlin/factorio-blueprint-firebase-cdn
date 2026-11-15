@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wVjaigRY6rZR9lnjwdjYELtqhvy1"
 	},
 	"authorId": "wVjaigRY6rZR9lnjwdjYELtqhvy1",
@@ -7,7 +8,8 @@
 	"createdDate": 1682713801516,
 	"descriptionMarkdown": "This is just a simple example of how to set up automated rocket silo loading. Some ingenuity is still required on the downloaders part but everything you need to get started is in the blueplueprint",
 	"fileName": "thankbob-space-ex-simple-silo.png",
-	"image": {
+	"image":
+	{
 		"height": 910,
 		"id": "jV4MVtl",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "Thankbob - simple space silo loading example",
-	"favorites": {
+	"favorites":
+	{
 		"8HfhNghSe2gdhj2iiGJErAXyDZC2": true,
 		"pk2kLfsGumPnobFb8J36ZPFPM7u1": true
 	}

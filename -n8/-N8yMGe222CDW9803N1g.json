@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PtbVwb9jtTeJvJo3iJI8jx3Oiw73"
 	},
 	"authorId": "PtbVwb9jtTeJvJo3iJI8jx3Oiw73",
@@ -7,7 +8,8 @@
 	"createdDate": 1659977407295,
 	"descriptionMarkdown": "So yeah, robot rush is a good thing. But doesn't it annoys you that to get that sweet-sweet early full robot experience you need a ton of stuff apart from just robots? Like actual armor, personal roboports/batteries, etc? Well this one-stop shop transform you from being completely robotless (in your early game armor) to maxing out the best robot experience you can get (with only blue science).\n\nFeatures:\n\n• No Red Underground Belts needed;\n\n• Roboport, Power Armor, Personal Roboport/Battery MK2/Solar Panel production, all unlockable with blue science;\n\n• The chests are set to store one Power Armor (with PA's factory shutting down as soon as one is made), 4 Roboports (that's 40 robots in your inventory), 3 Batteries MK2 and 27 Solar Panels (that's my personal preference for full PA's grid, you can change it to whatever you want) while counting(!) the number of items stored in factories (for example you'll get 4 Personal Roboports from 2 stored in the chest and 2 from the PB's factory itself). This is to ensure no excess of expensive items will be made;\n\n• All items listed above will be done crafting in about 20 minutes;\n\n• Dedicated LDS and Blue Circuit facilities with circuit conditions to stop working when no more of these expensive materials needed;\n\n• Additional circuit tweaks: Roboports won't be produced in large quantities (eating all Steel and Red Circuits) until everything with Blue Circuits won't be build; to make a logical production queue (first the Power Armor with Solar Panels will be built, then Batteries, then Personal Roboports, then Robots will be built in factory's full capacity);\n\n• Most of the factories for personal things are placed on the sides so you could deconstruct them once they fulfilled their purpose while leaving the robot factory continue working\n\nP.S. This blueprint is a heavily upgraded version of Nilaus' \"Robot Rush\" blueprint: https://youtu.be/MBJZgRoG2cQ",
 	"fileName": "Q2WT2PwivZ.jpg",
-	"image": {
+	"image":
+	{
 		"height": 940,
 		"id": "g2uDRJF",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	],
 	"title": "All-In-One Early-Game Robot Factory",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Q2WT2PwivZ.jpg?alt=media&token=0e534e58-0f72-4bbf-b5b8-cbdb9125db70",
-	"favorites": {
+	"favorites":
+	{
 		"9WV5duQ8gQdZdl9OvlglxF45fY42": true,
 		"gQIRImNRP8PeJ6xVejTRTB5mu3d2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true,

@@ -1,7 +1,8 @@
 {
 	"lastUpdatedDate": 1548343337983,
 	"numberOfFavorites": 8,
-	"favorites": {
+	"favorites":
+	{
 		"KUafRsGImnQqqGD9L0EM5Lcn5CC2": true,
 		"ZitjyEzMRLawAMlSQOUEVeNn6eH3": true,
 		"W25ff2P4fcRZOxuEjh0y4YNYuk12": true,
@@ -16,11 +17,13 @@
 	"createdDate": 1548343337983,
 	"fileName": "single-comb-crossing.png",
 	"title": "Safe Crossing (1 combinator, gate is up by default)",
-	"author": {
+	"author":
+	{
 		"userId": "1mWNpXvBKWel5dpejdaG7pdDQbs2"
 	},
 	"descriptionMarkdown": "# Safe crossing\n\n### The gate is up by default and takes 1 second to lower if there's nothing in sight. The countdown starts when the play approaches AND there's no train inside the gate.\n\n> If you don't mind having the gate lowered when not in use (and have it raise whenever a train passes by) check out [Rafael Mourão](https://factorioprints.com/view/-LRH4e5Gu0LkM8v4OACR)s work which is perfectly safe and well functioning and it's more compact (Doesn't use combinators). It's just I don't like having the gates constantly closing and opening, and also leaving it open.",
-	"image": {
+	"image":
+	{
 		"height": 1256,
 		"id": "yqqTaBk",
 		"type": "image/jpeg",

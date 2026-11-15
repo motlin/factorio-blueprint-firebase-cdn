@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CI3AUQ6pb4d3FK4YdG7MaEYWlSB2"
 	},
 	"authorId": "CI3AUQ6pb4d3FK4YdG7MaEYWlSB2",
@@ -7,14 +8,15 @@
 	"createdDate": 1627149721022,
 	"descriptionMarkdown": "sample text",
 	"fileName": "red_circuit.png",
-	"image": {
+	"image":
+	{
 		"height": 842,
 		"id": "4IT9UHX",
 		"type": "image/png",
 		"width": 248
 	},
 	"lastUpdatedDate": 1627149721953,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/production/advanced circuit (red)/",
 		"/general/beaconized/",
@@ -23,7 +25,8 @@
 		"/general/late game (megabase)/"
 	],
 	"title": "Red Circuits (30+/s)",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,
 		"DMcA8AeeETRkpTjW5pNqqsiiHGd2": true,

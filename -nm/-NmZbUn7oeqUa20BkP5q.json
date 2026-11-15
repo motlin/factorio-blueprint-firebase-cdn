@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cdzpUPRfqzMIicttdBVhiR8kfgm2"
 	},
 	"authorId": "cdzpUPRfqzMIicttdBVhiR8kfgm2",
@@ -7,20 +8,22 @@
 	"createdDate": 1703568866568,
 	"descriptionMarkdown": "Counts plates that pass on the belt, and can be manually reset by toggling the constant combinator. Can be adapted to count more/different item types by adding arithmetic combinators to the stack on the lower left.",
 	"fileName": "Screenshot 2023-12-25 213147.png",
-	"image": {
+	"image":
+	{
 		"height": 409,
 		"id": "UGnljsn",
 		"type": "image/png",
 		"width": 369
 	},
 	"lastUpdatedDate": 1703568866795,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/vanilla/",
 		"/circuit/counter/"
 	],
 	"title": "Item counter with manual reset",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true,
 		"0N1Rcyg4GGdzUKSIMZZDbzhzuiH2": true
 	}

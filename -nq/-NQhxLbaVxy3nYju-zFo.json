@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DbVHbecFD1giGtQJX6IZdetrIgR2"
 	},
 	"authorId": "DbVHbecFD1giGtQJX6IZdetrIgR2",
@@ -7,7 +8,8 @@
 	"createdDate": 1679029529162,
 	"descriptionMarkdown": "Step 1: connect a cable from the station to the far left Arithmetic Combinator and set station to **Read train contents**  \nStep 2: inside the right combinator set the constant value to **a = 'wagon size' * '# of wagons' * 'item stack size'** (for example a train with 4 wagons holding iron ore would be a = 40 * 4 * 50 = 8,000)  \n  \nCounter reads in digital display format, can work with other mods such as [Supersonic High Speed Train Mod](https://mods.factorio.com/mod/fast_trans).  \nMods: [SantasNixieTubeDisplay](https://mods.factorio.com/mod/SantasNixieTubeDisplay) & [Text Plates](https://mods.factorio.com/mod/textplates)  \n  \n```(Each*100)/(a)=x%, where 'a' = wagon size * # of wagons * item stack size```",
 	"fileName": "b6492f129b2c09dbc5b9b6da884744b1.png",
-	"image": {
+	"image":
+	{
 		"height": 95,
 		"id": "JTNpdZB",
 		"type": "image/png",

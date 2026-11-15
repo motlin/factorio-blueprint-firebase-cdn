@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YICuSuiPRjPAGkzuv8YruwOOp2Q2"
 	},
 	"authorId": "YICuSuiPRjPAGkzuv8YruwOOp2Q2",
@@ -7,7 +8,8 @@
 	"createdDate": 1633972323478,
 	"descriptionMarkdown": "Train stop that fills trains on ID. For any train at 1 station. Only 5 products per wagon, as many wagons as you want. \nthere is a sorting station so you get your stackers empty. No need for reservation in your wagons!!!!!!!!!!\n\nTo do your self:\n\n1. At train ID (dicider combinater, you get this from your train)\n2. at what product needs to be loaded (arithmetic combinator is 1 product)\n3. your train as many as you want",
 	"fileName": "loading on ID train.jpg",
-	"image": {
+	"image":
+	{
 		"height": 660,
 		"id": "ZybLSMx",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "loading trains on ID",
-	"favorites": {
+	"favorites":
+	{
 		"nXz8kWup0DX27Pt38nMMPLa42SC2": true
 	}
 }

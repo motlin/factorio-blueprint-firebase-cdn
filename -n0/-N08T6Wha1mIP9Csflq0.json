@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5b2ij8qt7Jhg8Xiqmdkl20p8Cfy1"
 	},
 	"authorId": "5b2ij8qt7Jhg8Xiqmdkl20p8Cfy1",
@@ -7,7 +8,8 @@
 	"createdDate": 1650500073647,
 	"descriptionMarkdown": "### Plastic Production from Coal Only\n- ~5.5k Plastic/min Production\n- ~6.2k Coal/min Consumption\n\n##### Usage\nThis build requires to be kick started.\n\nKickstarting Procedure as follows:\n1. ensure constant combinator in bottom left is off\n2. fill requestor chests with 10 heavy oil barrels\n3. turn on constant combinator\n4. once its running, the assemblers, inserters, and requester chests are no longer needed.\n\n##### Design Details\n- Kickstarter could be improved, but i couldn't find a better way without sacrificing how compact it is.\n- Without a buffer and circuits on the heavy oil, there's no guarantee the oil refinery will stay fed. But with the clever layout, once started it should never run into any issues.\n- i added an inserter clock which is not necessary. but i think its fun :) \n- More circuits and signaling could be added to the train station itself for better monitoring. I will leave that up to you.",
 	"fileName": "PlasticBPTrain2Train.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1145,
 		"id": "DHMauo6",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Coal to Plastic Train to Train",
-	"favorites": {
+	"favorites":
+	{
 		"caq3ZK9SsEdQrHOAi986sQoCnIX2": true,
 		"9v81AZLyW6Ux7gVWvz42bJRZMtp2": true,
 		"GBZ2ove6fCZIdwnZFn0cxIEniBh2": true

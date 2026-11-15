@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1637242061536,
 	"descriptionMarkdown": "This is a more symmetric version of:\n\nhttps://factorioprints.com/view/-MR70-b0lA1rDCwxCi4M\n\nUses:\n\n33 MW Power\n\n1.929 Iron-plate/min\n\n2.067 Copper-plate/min\n\nProvides:\n\n2.700 Electronic-circuit /min or 1 express-transport-belt of Electronic-circuit\n\nIron-plate Top left\n\nCopper-plate Bottom left\n\nElectronic-circuit Bottom right\n",
 	"fileName": "Factorio Screenshot 2021.11.18 - 14.42.08.79.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "q5KDgTH",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/general/compact/"
 	],
 	"title": "Electronic Circuits - Compact 2700/min.",
-	"favorites": {
+	"favorites":
+	{
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true,
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true
 	}

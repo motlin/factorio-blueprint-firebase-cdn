@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sgqjAriQ6KdI1lzeVDfNr2GmGHn1"
 	},
 	"authorId": "sgqjAriQ6KdI1lzeVDfNr2GmGHn1",
@@ -7,20 +8,22 @@
 	"createdDate": 1635440678858,
 	"descriptionMarkdown": "For personal use, but anyone can use it",
 	"fileName": "blueprint_rocket parts.png",
-	"image": {
+	"image":
+	{
 		"height": 709,
 		"id": "ooWwXRU",
 		"type": "image/png",
 		"width": 1918
 	},
 	"lastUpdatedDate": 1635440678982,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/version/1,0/",
 		"/mods/vanilla/"
 	],
 	"title": "Rocket parts",
-	"favorites": {
+	"favorites":
+	{
 		"jU4LREy6RqeaK0Koqgq4G37vwsp1": true
 	}
 }

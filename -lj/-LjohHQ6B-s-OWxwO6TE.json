@@ -4,18 +4,21 @@
 	"lastUpdatedDate": 1563200725200,
 	"numberOfFavorites": 2,
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/PicPick_20190715_162423.png?alt=media&token=923a72b7-d489-44e9-a1a6-c479efb2c0ee",
-	"favorites": {
+	"favorites":
+	{
 		"r4E1QDXMsJZqQMhRGkmmhOUWMGL2": true,
 		"khLPe6WmLRMQMcimI8nXXVibBe63": true
 	},
 	"title": "45/s Plastic Beaconed (full blue belt) via Coal Liquefaction",
-	"author": {
+	"author":
+	{
 		"userId": "56UU9mWfWEfe1xUvNFwd8BVMJir2"
 	},
 	"authorId": "56UU9mWfWEfe1xUvNFwd8BVMJir2",
 	"descriptionMarkdown": "This is an update for 0.17 of an older blueprint i found on [Reddit](https://www.reddit.com/r/factorio/comments/9jsjqr/40s_plastic_via_coal_liquefaction/).\n\n__Input rates:__\n\n   * Coal: 90/s (_2 blue belts_)\n\n__Output rate:__\n\n   * Plastic bar - 45/s (_1 blue belt_)\n\nTo start the process you have to put some Heavy Oil in the system at the bottom right side of the factory.",
 	"fileName": "PicPick_20190715_162423.png",
-	"image": {
+	"image":
+	{
 		"height": 878,
 		"id": "VRDuSqE",
 		"type": "image/jpeg",

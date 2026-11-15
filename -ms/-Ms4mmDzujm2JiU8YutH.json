@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "oPQt52HcjkapoEZezqtF0OohWmy2"
 	},
 	"authorId": "oPQt52HcjkapoEZezqtF0OohWmy2",
@@ -7,7 +8,8 @@
 	"createdDate": 1640774706240,
 	"descriptionMarkdown": "This is a tileable solar blueprint.\n\nIt contains \n- 171 Accumulators\n- 196 Solar Panels\nwhich makes a 0.87 ratio",
 	"fileName": "Raphiki_Solar_Panel.png",
-	"image": {
+	"image":
+	{
 		"height": 640,
 		"id": "Ub7HIy9",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Raphiki's Solar Blueprint",
-	"favorites": {
+	"favorites":
+	{
 		"hxT0z5l5qxTtC9LJiUj834Pogsy1": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "02Jw1PzUi1NtUpUf5v9ydZm077J3"
 	},
 	"authorId": "02Jw1PzUi1NtUpUf5v9ydZm077J3",
@@ -7,7 +8,8 @@
 	"createdDate": 1628445843492,
 	"descriptionMarkdown": "If you have a large base with a massive logistic network of roboports then this can cause many different problems such as:\n* Robots travelling shortest path across enemy territory\n* Resources concentrated in one area\n\nThis blueprint is made up of two roboports very near to each other but not connected.\n\nIn the centre there is a handover of certain resources from one network to the other.\nItems are requested and handed over to the other network so that the amount in both networks are ballanced.\nThe balance between networks can be changed such that if one network is twice the size then it needs twice the resources.\nThis can be changed by changing the divide by arithmetic combinator found near the roboports.\n* If the right hand ride needs twice as many resources as the left hand side then set the left /combinator to 1 and the right /combinator to 2.\n\nThen watch the bots fly and ballance resources between networks.\n\nIve used this to balance resources needed for a defensive wall.\n\nCenter part of the blueprint: Change the combinators and inserters signals to change item balanced.\n",
 	"fileName": "Screenshot from 2021-08-08 19-02-14.png",
-	"image": {
+	"image":
+	{
 		"height": 528,
 		"id": "eHLcl8R",
 		"type": "image/png",

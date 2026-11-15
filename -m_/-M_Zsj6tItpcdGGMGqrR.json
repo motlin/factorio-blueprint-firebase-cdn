@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ovgCRWWrUSfNnyIIdoGSAeUui472"
 	},
 	"authorId": "ovgCRWWrUSfNnyIIdoGSAeUui472",
@@ -7,7 +8,8 @@
 	"createdDate": 1620895265332,
 	"descriptionMarkdown": "A collection of rails that prioritize modularity over all else.\n\nRHD, for 1-4-1 (or smaller) trains. Grid-aligned for ease of placement, but each grid is small enough (50x50) such that the train tracks can be maneuvered around obstacles.\n\nCurrently experimental, haven't fully tested these.\n\nFirst 4 pieces can be placed on each other in any combination. Stations are built such that they can be placed with the first 4 pieces in any combination.\n\nComponents:\n* Straight - Typical straight track\n* Straight Intersect - Special straight track, with chain signals such that it can intersect itself or any other piece\n* Turn - Allows a direct turn.\n* Roundabout - By itself just creates a loop back to the start, but can rotate and place again to create entrance/exits in any direction\n* Station - A rail station that can be added either at the end of a rail, or inline (use straight intersect). Holds 1-4-1 trains, and has an extra waiting place to hold a 2nd train.\n* Extra Station - Add onto existing station, enough space for loading/unloading. Also works either inline or at the end of the rail.\n* Stacker - Extra waiting space for a train, use to create stacker station. Grid-aligned to existing waiting place.\n\nWant a T-Intersection? Place 2 turn tiles and a straight intersect. Or 3 roundabout pieces. Want a 4 way intersection? 4 turn tiles plus 2 straight intersections, or 4 roundabout pieces.\n\nNote that there are surplus chain signals on some of the components, in order to ensure it works when you place it rotated over itself\n\nInspiration from [Brian's Train's](https://factorioprints.com/view/-LaIPNgh8f16V8EwXXpW) and [https://www.factorio.school/view/-LWx6-9IjBQghLeLI07g]().\n\n\nTODO: \n\n* Add station types (request/provider/depot), will be placed over the station\n* Add loading/unloading (may combine with above, may be tileable by itself)\n\n\nRelease History:\n\n+ Version 0.2\n * Added modular stations\n * Base station that works either inline or not\n * Extra station print, can add onto existing base stations, either inline or not\n * Stacker print, add onto base station\n+ Version 0.1\n * Initial version\n * Straight+Straight Intersect+Turn+Roundabout should all be good/finalized\n * First draft of stations, requires manual rework to make them work",
 	"fileName": "factorioModularRailsv2.PNG",
-	"image": {
+	"image":
+	{
 		"height": 749,
 		"id": "YYhtO9F",
 		"type": "image/jpeg",
@@ -25,7 +27,8 @@
 		"/train/stacker/"
 	],
 	"title": "N8's Super Modular Rails",
-	"favorites": {
+	"favorites":
+	{
 		"2962e98RqLhBoxcU6NYNZLxNhWk2": true,
 		"0xkjCPRtKAMFNPnQYxtJlTsnUkg1": true,
 		"qxlHV7IxNPd6O0ZpbHUs2MqGrm12": true,

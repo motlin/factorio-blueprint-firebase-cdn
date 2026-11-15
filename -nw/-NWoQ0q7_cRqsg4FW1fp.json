@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "alluYgrs9tPgXXit0hjej0xGJwV2"
 	},
 	"authorId": "alluYgrs9tPgXXit0hjej0xGJwV2",
@@ -7,21 +8,23 @@
 	"createdDate": 1685580422611,
 	"descriptionMarkdown": "Connect a roboport to the Logistic Train Stop Input lamp using a red wire. The red wire transmits the contents of connected logistics storage. Set the LTN signals in the constant combinator for network ID.\n\nThe stop will be able to provide items in the connected logistics network, but due to bot travel time its best to have nearby storage.",
 	"fileName": "Screenshot 2023-05-31 at 5.40.21 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 639,
 		"id": "bzhyIcy",
 		"type": "image/png",
 		"width": 1724
 	},
 	"lastUpdatedDate": 1685580422762,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/loading station/",
 		"/mods/ltn/",
 		"/mods/space-exploration/"
 	],
 	"title": "LTN Logistic Provider for SE - V4.3",
-	"favorites": {
+	"favorites":
+	{
 		"8XMZ3od131e6GDoa9Apy1zuNxBZ2": true,
 		"LDSPhy30E8W4NKaT7U1SAQNQVMJ2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1"
 	},
 	"authorId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1",
@@ -7,7 +8,8 @@
 	"createdDate": 1634024947063,
 	"descriptionMarkdown": "This is my blueprint for late game iron ore smelting which includes electric furnaces, beacons, speed 3 modules, and efficiency 3 modules.\n\nMax Calculator predicts 45.075 iron plates per second which is one full express (blue) belt.  After running some tests, the game shows an output of ~2.7k/m which is equivalent to 45 items/s.\n\nThe layout is able to be tiled and able to be mirrored.\n\nIf doing this by hand, notice that the end beacons only have one speed 3 module, not 2 so as to achieve 45 items/s as closely as possible.",
 	"fileName": "Iron Smelting Overhead View.png",
-	"image": {
+	"image":
+	{
 		"height": 877,
 		"id": "vH4Nymx",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/production/modules/"
 	],
 	"title": "Late Game Smelting of Iron (Copper)",
-	"favorites": {
+	"favorites":
+	{
 		"TZLiDwJAi9ZAHyAyKN5AN8qblsz2": true,
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true
 	}

@@ -1,7 +1,8 @@
 {
 	"createdDate": 1539898035313,
 	"fileName": "Example.png",
-	"image": {
+	"image":
+	{
 		"height": 456,
 		"id": "hYlTnd4",
 		"type": "image/png",
@@ -14,7 +15,8 @@
 	"authorId": "aqH07SkNOMQTAwSD0lf0kIkpCJx2",
 	"descriptionMarkdown": "Dumpididump",
 	"numberOfFavorites": 6,
-	"favorites": {
+	"favorites":
+	{
 		"Jl4maxbqAqZU4sBtdNMfT1ggq6P2": true,
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true,
 		"VWLRKEAf5rXYUs57cbHpV5OtIWq1": true,
@@ -22,7 +24,8 @@
 		"l2sl7xw5tAdgSam5t9kOtx4Irxx1": true,
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "aqH07SkNOMQTAwSD0lf0kIkpCJx2"
 	}
 }

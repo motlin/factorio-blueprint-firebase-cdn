@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wNVVktVaTLOXaWe9Ve3yQXmSoGG2"
 	},
 	"authorId": "wNVVktVaTLOXaWe9Ve3yQXmSoGG2",
@@ -7,7 +8,8 @@
 	"createdDate": 1617965764332,
 	"descriptionMarkdown": "This design was made by a reddit user called MediocreMeat (https://www.reddit.com/user/MediocreMeat)\n\nThis build produces 36 fish per minute.\n\nThank you for MediocreMeat for designing this build!",
 	"fileName": "Fish Production[item=raw_fish].png",
-	"image": {
+	"image":
+	{
 		"height": 1856,
 		"id": "7wTsq0z",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/production/other/"
 	],
 	"title": "Automatic fish production",
-	"favorites": {
+	"favorites":
+	{
 		"edD3c21p5USPtTIgIdqW659UNPs1": true
 	}
 }

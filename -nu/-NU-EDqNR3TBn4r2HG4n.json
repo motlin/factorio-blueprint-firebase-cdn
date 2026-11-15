@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "okV8d2hNWRSZYNLfq6En614wDE72"
 	},
 	"authorId": "okV8d2hNWRSZYNLfq6En614wDE72",
@@ -7,14 +8,15 @@
 	"createdDate": 1682557431293,
 	"descriptionMarkdown": "There was an awful lack of RHD rail and station designs for my own needs, so here we go, I decided to make my own. I'll keep adding more and more things to it, but hopefully it doesn't get too massive.",
 	"fileName": "NtONSSy.png",
-	"image": {
+	"image":
+	{
 		"height": 778,
 		"id": "m5LLE1F",
 		"type": "image/png",
 		"width": 1445
 	},
 	"lastUpdatedDate": 1682557431616,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/loading station/",
 		"/train/unloading station/",
@@ -28,7 +30,8 @@
 		"/version/0,15/"
 	],
 	"title": "RHD Train Collection",
-	"favorites": {
+	"favorites":
+	{
 		"bm3nlNGhB8YV6e2WtBk4ydVp1hG2": true,
 		"9LEFNqGqSMQWeD0fPomXkmftGo22": true
 	}

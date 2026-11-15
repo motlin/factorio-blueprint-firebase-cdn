@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ny0zpmhYabeLoAGjPm9ofJyVTGD3"
 	},
 	"authorId": "Ny0zpmhYabeLoAGjPm9ofJyVTGD3",
@@ -7,7 +8,8 @@
 	"createdDate": 1623435538009,
 	"descriptionMarkdown": " input brick and iron ore on the left, input steel and iron rods on the right. water goes in both pipes. output is middle conveyor ",
 	"fileName": "refined concrete (tileable).png",
-	"image": {
+	"image":
+	{
 		"height": 250,
 		"id": "NleS6jW",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/general/tileable/"
 	],
 	"title": "refined concrete (tileable)",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"OmVR4eEVQrNICPUptQo3rfkjgf53": true
 	}

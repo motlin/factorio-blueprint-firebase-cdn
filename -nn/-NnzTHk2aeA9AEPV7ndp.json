@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "88LLgeekSVeQtyMDFyc0SabhW9h1"
 	},
 	"authorId": "88LLgeekSVeQtyMDFyc0SabhW9h1",
@@ -7,14 +8,15 @@
 	"createdDate": 1705093180446,
 	"descriptionMarkdown": "Made for mostly personal use, after making a super-early game design multiple times for new playthroughs.\n\nNote: This blueprint requires the ability for inserters to input on the close side of the belt for the iron beams and transport belts. Could be fixed by some belt weaving, but this is mainly for my use so I'll keep it like this.\n\n Made for the very beginning of the game, where all you have is yellow belts and makes the following:\n\nYellow logistics (Belt, Underground, Splitter, Loader),\nAutomation Core,\nAssembly Machine 1,\nElectric Mining Drill,\nYellow Inserter,\nRed Inserter\n\nTakes copper into the top belt (the side closer to the center) and a a belt of iron into the belt just below that (doesnt matter which side)\n\n",
 	"fileName": "image_2024-01-12_155839247.png",
-	"image": {
+	"image":
+	{
 		"height": 342,
 		"id": "biTziP0",
 		"type": "image/jpeg",
 		"width": 2156
 	},
 	"lastUpdatedDate": 1705114280332,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/krastorio/",
 		"/general/early game/",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "Krastorio 2 Super Early Mall",
-	"favorites": {
+	"favorites":
+	{
 		"H0OVd48PdpR5tnvLJ9W33wNaN612": true,
 		"bZHNM7R6NvOArsmgDV6nHmBw4gt2": true
 	}

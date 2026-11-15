@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IdzpyWSJpTVAVwydWQ1v7eRfWIc2"
 	},
 	"authorId": "IdzpyWSJpTVAVwydWQ1v7eRfWIc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1707044927879,
 	"descriptionMarkdown": "A blueprint for the Rocket-Silo Construction, which automatically digs, requests and builds a rocket silo. It automatically packs itself up.\n\nInstructions: Place down the first blueprint, and then put the blueprint book (within the root blueprint book) into the blueprint deployer. Make sure to have green, red and copper wire, steel, iron sticks, stone bricks, concrete, pipe, pipe-to-ground, green, red and blue circuits, Electric engines, refined concrete and radars in your logistics system. Make sure to have a lot of each item, since if no items get delivered, the circuits think the stage is finished meaning it will advance, and eventually break.\n\nRequires: Noxy's waterfill, Recursive Blueprints and Rocket-Silo Construction.",
 	"fileName": "image_2024-02-04_120950282.png",
-	"image": {
+	"image":
+	{
 		"height": 1089,
 		"id": "NNbvSvT",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/production/rocket parts/"
 	],
 	"title": "Auto Rocket Silo with Rocket-Silo Construction",
-	"favorites": {
+	"favorites":
+	{
 		"wOKd2dNKNcTedCuoHekwAafywLu2": true
 	}
 }

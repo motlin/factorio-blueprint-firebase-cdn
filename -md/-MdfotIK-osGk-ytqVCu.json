@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "as5xJfdISsTPNmn3WrsOFlU3O0S2"
 	},
 	"authorId": "as5xJfdISsTPNmn3WrsOFlU3O0S2",
@@ -7,7 +8,8 @@
 	"createdDate": 1625306666613,
 	"descriptionMarkdown": "Count perfect, non throughput limited Balancers with rudementary Sidebalancing. Available in 4, 8, 16, 32 Lanes. Blueprints with a + implement a rudimentary Sidebalancing. These Balancers are not cheap and not small. They are designed for drop in Megalanes.\n\nIf you need a Balancer with odd numbers, you use the next higher Balancer and connect the unused outputs with the unused inputs.\nThey are fractal balancers, that means that each balancer uses 2 previous balancers as inputs and 2 previous balancers as outputs. Then each output lane of the pervious Balancer is balanced with a lane of the other balancer.  The Outputs do the same with the output Balancers. That way you get max throuput in all situations. \n\nThe side balancers are an afterthought. I am not satisfied with them yet.",
 	"fileName": "balancers_overview.png",
-	"image": {
+	"image":
+	{
 		"height": 787,
 		"id": "XxroSRc",
 		"type": "image/jpeg",

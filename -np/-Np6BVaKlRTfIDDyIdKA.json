@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1UBikQ8KURRDNW6Cpj4lCaC4Igu1"
 	},
 	"authorId": "1UBikQ8KURRDNW6Cpj4lCaC4Igu1",
@@ -7,13 +8,14 @@
 	"createdDate": 1706296478248,
 	"descriptionMarkdown": "Testing if a train will repath to a closer station",
 	"fileName": "Skärmbild 2024-01-26 201351.jpg",
-	"image": {
+	"image":
+	{
 		"height": 841,
 		"id": "spcP6PP",
 		"type": "image/jpeg",
 		"width": 976
 	},
 	"lastUpdatedDate": 1706296478708,
-	"numberOfFavorites": -1,
+	"numberOfFavorites": 0,
 	"title": "Train repathing test"
 }

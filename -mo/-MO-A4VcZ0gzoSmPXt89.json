@@ -3,14 +3,16 @@
 	"createdDate": 1607394417275,
 	"descriptionMarkdown": "The constant combinator specify the chest item request and it's amount.\n\nThis is insane :D",
 	"fileName": "24x24-min.jpg",
-	"image": {
+	"image":
+	{
 		"height": 977,
 		"id": "2VpSHXH",
 		"type": "image/jpeg",
 		"width": 863
 	},
 	"title": "Balancer 24x24 roboport based",
-	"favorites": {
+	"favorites":
+	{
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,
 		"2NiZfy8LZVSNhM0vsDT4RNuIUdh2": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true,
@@ -19,13 +21,14 @@
 	},
 	"authorId": "GU0atYtIIJZEAeYn313mNCV45g52",
 	"lastUpdatedDate": 1607394418813,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/mods/vanilla/",
 		"/version/0,15/",
 		"/belt/balancer/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "GU0atYtIIJZEAeYn313mNCV45g52"
 	}
 }

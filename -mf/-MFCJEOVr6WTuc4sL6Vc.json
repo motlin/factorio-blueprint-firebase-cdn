@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "[**Demonstration Video**](https://www.reddit.com/r/factorio/comments/idgwpu/how_to_print_a_new_mining_outpost_in_seconds/)\n\nThis is a set of blueprints that allow quick and easy outpost construction without any manual belt routing. There are some circuit wires included, which make it compatible with my [ETSv7](https://factorioprints.com/view/-MEbTqQQ7og2aoLNB9NY) train system. The stacker includes one station space for a [fuel/construction train](https://factorioprints.com/view/-MEbos2Pi4AOr866g_g-) and new stacker slots can be added through simple copy/paste.",
 	"fileName": "factorio_2020-08-20_21-15-54.jpg",
-	"image": {
+	"image":
+	{
 		"width": 1920,
 		"height": 1080,
 		"id": "6JGsoOS",
@@ -13,7 +14,8 @@
 		"/production/smelting/"
 	],
 	"title": "OutpostPrinterV3",
-	"favorites": {
+	"favorites":
+	{
 		"PMtka9hzl8cxjPJjZrJc6OLMBK73": true,
 		"4MT7V13r61Pua3WS8GUBa13Qlo23": true,
 		"8v7NYQlRARPkI4QCk84HBkScqgC2": true,
@@ -67,7 +69,8 @@
 	"createdDate": 1597951244005,
 	"lastUpdatedDate": 1614111204020,
 	"numberOfFavorites": 48,
-	"author": {
+	"author":
+	{
 		"userId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2"
 	},
 	"authorId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2"

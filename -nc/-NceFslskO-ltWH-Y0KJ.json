@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tXTebAFatHXmvnfJlaDowwwVi9J3"
 	},
 	"authorId": "tXTebAFatHXmvnfJlaDowwwVi9J3",
@@ -7,19 +8,21 @@
 	"createdDate": 1692926184788,
 	"descriptionMarkdown": "Compact factory at an advanced level of the game.\nCapacity 11.2 cryonite rods per second.\n\nRequired resources:\nCryonite 52/sec,\nFuel oil 8/sec,\nSteam 78/sec.\n\nBy-product:\nSand 13/sec.",
 	"fileName": "Cryonite.png",
-	"image": {
+	"image":
+	{
 		"height": 779,
 		"id": "75bZZwb",
 		"type": "image/jpeg",
 		"width": 726
 	},
 	"lastUpdatedDate": 1692926359497,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Production of cryonite rods (Space Exploration)",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"8XMZ3od131e6GDoa9Apy1zuNxBZ2": true,
 		"JE47OxK2v5YDWIeRxkh2iNwqkbI2": true

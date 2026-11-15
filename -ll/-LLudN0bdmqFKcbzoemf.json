@@ -6,7 +6,8 @@
 		"/general/mid game/",
 		"/production/oil processing/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2"
 	},
 	"authorId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2",
@@ -14,7 +15,8 @@
 	"descriptionMarkdown": "This compact array uses 5 Sulphur plants to feed one Sulphuric acid plant.\nIt is surrounded by 8 Beacons to ensure rapid output.\n\nRequires :-\n\n1 Petroleum gas input\n1 Water input\nIron Plate on the logistic network for requester container.",
 	"createdDate": 1536434733340,
 	"fileName": "cpsp.PNG",
-	"image": {
+	"image":
+	{
 		"id": "tk8iEST",
 		"type": "image/png",
 		"width": 443,

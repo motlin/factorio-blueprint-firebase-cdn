@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "b3ek1STCqWb4YK9S3baUFGv35r12"
 	},
 	"authorId": "b3ek1STCqWb4YK9S3baUFGv35r12",
@@ -7,7 +8,8 @@
 	"createdDate": 1636407126113,
 	"descriptionMarkdown": "I stole this blueprint from a multiplayer server. I have no idé how any of it works... But it does.\n\nWhen everything is up and running. Turn on the constant combinator wish is called \"Data Robopt\". Setup the Cargo rocket silo to launch at Full.\n\nYou need \"Warehouse\" mod to use this. And \"AAI Signal Transmission\" and \"Space Exploration\" obviously.\n\nAll hail the mighty rvn0",
 	"fileName": "factoriopic.png",
-	"image": {
+	"image":
+	{
 		"height": 864,
 		"id": "kToEort",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/version/0,15/"
 	],
 	"title": "[Space Exploration] Requester and Provider",
-	"favorites": {
+	"favorites":
+	{
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true
 	}
 }

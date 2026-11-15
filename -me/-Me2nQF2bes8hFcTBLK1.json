@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "m4dda2lKeqUY8dhNDDlFQ6aaadv1"
 	},
 	"authorId": "m4dda2lKeqUY8dhNDDlFQ6aaadv1",
@@ -7,21 +8,23 @@
 	"createdDate": 1625708934290,
 	"descriptionMarkdown": "# Self-starting uranium processing and kovarex enrichment\n\n* Kovarex enrichment starts automatically\n  * each centrifuge is filled with exactly 30 U235\n  * Once all centrifuges start, and the output belt fills up, excess U235 is siphoned off into a buffer chest\n* Large buffer chest, automatically fills with U238 up to a given threshold\n  * Additionally, if the output belt is backed up, automatically loads U238 into chest to ensure U235 production continues ",
 	"fileName": "Screen Shot 2021-07-07 at 6.36.22 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 1760,
 		"id": "Tl6nWsl",
 		"type": "image/jpeg",
 		"width": 1642
 	},
 	"lastUpdatedDate": 1625710555097,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/production/uranium/",
 		"/power/kovarex enrichment/",
 		"/mods/krastorio/"
 	],
 	"title": "Self-starting Enrichment",
-	"favorites": {
+	"favorites":
+	{
 		"Vx9R519Xg6TJDNtA74BzorAre3I3": true,
 		"yuOBtFcr0KXhOuQnIjjOzWsL6eP2": true,
 		"CjtL7L9yMGeN5AzcZDFdwoOpgn53": true,

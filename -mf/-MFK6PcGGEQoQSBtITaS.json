@@ -1,13 +1,15 @@
 {
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"AqmwX0N6McbIKCeR8aM0LTTF1wR2": true,
 		"Fii0aBQHY1XQpEqw5KEKUxXPz6v1": true,
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	},
 	"descriptionMarkdown": "##All info you need\n\nSystem works as each inserter check the next box if it has less goods than the box it loads. In that situation, the inserter stop working untill the next box have more goods (+1 is enough). \n\nIt is easy to use, simply copy and paste. \n\nI probably put more combinator than enough, since I've created it for myself I had no effort to make the best one. After all, It works as it must be. (I put my blueprint to save it for later, however it is open for everyone, feel free to use it.)\n\n---------------------------------------------------------\n---------------------------------\n--------------------------\n---------------------\n##This part is only for curious readers, no need to read if you only want to use and nothing else.\n\nHow the system works? First, the box sends it's goods value to the arithmetic combinator. At this step, I needed to convert the box value to a signal (as a term, to a variable) because I want combinators to compare the values, if 2 box sends same value , such as iron ores, then decider combinator will not count them as seperate info, instead it will consider them as one signal/value.  So we need the seperate them by using arithmetic combinator. \n\nNow, what does arithmetic combinator do? It gets the value from the box via cable, now it wants to do arithmetic operation. Since we don't need it, I just made the operation as \"value+0\". In other words, it gets the value info then adds 0 on it, basically does nothing (such as 10+0=10). Next, the arithmetic combinator finishes his math, it wants to send the signal to the receivers (other machines). It sends the signal to the decider combinator. At this point we do this process, for 2 box to 1 decider combinator. In other words, 2 box create 2 diffferent signals via 2 different arithmetic combinator. these 2 signals go for 1 decider combinator. \n\nNow, decider combinator gets 2 different signals, thus 2 different box value, now it does its job. it compares the values. Let's say the first box signal is A and the second one is B. Decider combinator does this: If A is bigger than B, send the signal X. \n\nNow decider combinator compared the values and created the signal X. We send this signal X to the first inserter. First we set the inserter's options as \"Enabled contion: X < 1\". What does the inserter do with this logic. Basically, it stops if it gets signal X. That's all. Now I needed to do same process with every box-inserter with different signals to prevent mixing signals and causing problems. \n\nI'm pretty sure this system takes more process, more land, more combinator than enough. However, it works as it must be. Thanks. ",
 	"fileName": "TRAIN SS.png",
-	"image": {
+	"image":
+	{
 		"width": 1207,
 		"height": 836,
 		"id": "7u2tevc",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Smart Train Loader System 2020",
-	"author": {
+	"author":
+	{
 		"userId": "kEqZIaG4mdUju7YNCVEWA2JV4ny2"
 	},
 	"authorId": "kEqZIaG4mdUju7YNCVEWA2JV4ny2",

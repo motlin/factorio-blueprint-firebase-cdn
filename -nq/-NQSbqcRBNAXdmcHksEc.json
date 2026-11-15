@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EqlrU2EBjPNJx28BOouB4Io1lIu2"
 	},
 	"authorId": "EqlrU2EBjPNJx28BOouB4Io1lIu2",
@@ -7,16 +8,18 @@
 	"createdDate": 1678755457600,
 	"descriptionMarkdown": "A requester for misc items, including missing construction ghosts.",
 	"fileName": "e2372bf14448e0f5da7d81cfeeee867f.png",
-	"image": {
+	"image":
+	{
 		"height": 563,
 		"id": "tcvmzGl",
 		"type": "image/png",
 		"width": 833
 	},
 	"lastUpdatedDate": 1678755457888,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"title": "Space Exploration offworld misc requester",
-	"favorites": {
+	"favorites":
+	{
 		"XYYPjDthS4T23eRQ42lbi126GCv2": true
 	}
 }

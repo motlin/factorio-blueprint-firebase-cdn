@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xeF5fi8sHXSjDZCyLjO61JOwOnm2"
 	},
 	"authorId": "xeF5fi8sHXSjDZCyLjO61JOwOnm2",
@@ -7,14 +8,15 @@
 	"createdDate": 1703830783197,
 	"descriptionMarkdown": "# A book of smart item and fluid stations.\n\nThe blueprints may be updated at any point, and may not be backwards compatible.  \nIf you rely on a specific version, please keep a local copy.\n\n# Details\n- Stations were made for bi-directional 1-1-1 trains, but will work fine with mono-directional 1-1 trains.\n- Item stations can handle 45/s (1x blue belt)\n- Stations cam call up to 3 trains if there is space for them all to unload (Item unloader can be modified to call up to 6 trains).\n- Stations can send away trains if chests/tanks get filled externally.\n- Tillable design with a grid size of 6*24.\n- Fuel refueling using bots, default is nuclear fuel.\n\nItem unloaders are in a book (within a book) containing 3 blueprints made for stack sizes of 50, 100 and 200.\n\nThe book also comes with sample trains witch were made to work neatly with these stations.",
 	"fileName": "Screenshot from 2023-12-29 07-19-17.png",
-	"image": {
+	"image":
+	{
 		"height": 1021,
 		"id": "1pbrSKH",
 		"type": "image/jpeg",
 		"width": 987
 	},
 	"lastUpdatedDate": 1703830858449,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/version/0,15/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Smart train station book",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true,
 		"26i54FAUW4SeMyjvmHoPjGUBCnE2": true
 	}

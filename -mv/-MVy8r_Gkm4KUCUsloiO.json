@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6S4OWMWoosYT7UMLM4HJO1m3cB92"
 	},
 	"authorId": "6S4OWMWoosYT7UMLM4HJO1m3cB92",
@@ -7,7 +8,8 @@
 	"createdDate": 1615950477863,
 	"descriptionMarkdown": "An early game (pre-oil) mall for producing most of the items and buildings available before chemical (blue) science.\n\nFeatures:\n* easy to build\n* clean and compact design\n* 44 final products\n* 6 mixed input belts (2x steel/green circuits, 2x iron plates/gear wheels, 1x stone/bricks, 1x copper plates/iron plates)\n* upgradeable belts and assembing machines\n* uses steel chests for easier later upgrade to logistic chests\n\nNotes:\n\nChange the limits in the chests as you want (to prevent overproduction; I set my values as a default.)\nIf you want to make wooden poles, first put the wood in the relevant chest.\nAs a compromise between the variety (and usability) of mall's product and the number of neccessary assembing machines, handguns and armours, circuit stuff, burner drills and inserters, etc. are not included. The mall also doesn't produce ammo, because you will probably need to produce it in larger scale, and this could be bottlenecking for the mall.",
 	"fileName": "early-game-mall-v2.png",
-	"image": {
+	"image":
+	{
 		"height": 638,
 		"id": "QuuBdkp",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/production/mall (make everything)/"
 	],
 	"title": "Early game mall",
-	"favorites": {
+	"favorites":
+	{
 		"f6oV8IINvChax7bbyPJUjMBhzos1": true,
 		"CL9H3AtAEAfAongJ8uPTl7RdcE22": true,
 		"ddEGs4a0W8PuSrEYSZJ35nkztvq2": true,

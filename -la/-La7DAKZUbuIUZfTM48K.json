@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gQ0FAhEdGIeW1p0p55DTFhX792c2"
 	},
 	"authorId": "gQ0FAhEdGIeW1p0p55DTFhX792c2",
 	"title": "Multiple-Item Train Loader",
-	"favorites": {
+	"favorites":
+	{
 		"w8u5XX28eBhMjmdcJ3UaxNPB41i2": true,
 		"zMLCw8waWOXiMKy4JDN3QtC40iC2": true,
 		"esvNuxWxJlfpeJRdIUYJRq0Uiwa2": true,
@@ -25,7 +27,8 @@
 	"createdDate": 1552768611764,
 	"descriptionMarkdown": "When loading a cargo wagon with many different item types from a single requester chest, a problem can arise when the inserter tries to over-fill the reserved slots for an item, causing the inserter to become deadlocked, and not continuing to load the other items. There are a few solutions to this problem:\n\n* Use one requester chest for each item. This limits you to 12 items per cargo wagon with stack inserters, or 24 items with long handed inserters.\n* Set the inserter to a stack size of 1. This can be incredibly slow.\n* Use these blueprints.\n\nAs a bonus, these blueprints can signal when the items are fully-loaded, for use in a train condition. This is useful when you don't want to load a full stack of a given item, or if you want to leave empty slots available in your wagons.\n\nTo use these blueprints, use the screenshot as a guide:\n\n* Use the station blueprint when building the station.\n* Connect a red wire from its output to the shown corner of each loader. (If the inserter is in the upper-left, you want to connect the red wire to the upper-right.)\n* Configure the requested items from each constant combinator. Each loader is limited to 12 items (the maximum that a requester chest may request).\n* Connect a green wire from the other end of each loader, back to the train station.\n\nIf you wish to configure the train's schedule to only leave once all of the items have been loaded, set it to leave once the `A` signal equals the number of loaders. (This will be `A = 6` in the screenshot, for example.)",
 	"fileName": "train-loader.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "RPT1BVn",
 		"type": "image/jpeg",

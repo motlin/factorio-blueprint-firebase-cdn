@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4DV89kwrl8cSTMXPCzlwNXbIKiZ2"
 	},
 	"authorId": "4DV89kwrl8cSTMXPCzlwNXbIKiZ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1651082950570,
 	"descriptionMarkdown": "Modified blueprint of a modified of another blueprint.",
 	"fileName": "Intersection.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1243,
 		"id": "PY4tD20",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "2-Lane RHD Intersection",
-	"favorites": {
+	"favorites":
+	{
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true
 	}
 }

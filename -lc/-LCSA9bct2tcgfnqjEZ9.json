@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"EnJWIfHYBPQTn2x9IZcdICfn7K63": true,
 		"8ykp14LWlVUEgtFE9QcnxkIzRSi2": true,
 		"98qSIlEOEcYBirdLQcpNXKWhFQU2": true,
@@ -58,7 +59,8 @@
 		"Tjoi252AAaWjLgmaCtCBRB09o1g1": true,
 		"k23EXV6CQNP76hEWfyLAcWwqOsl2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "QBq0TJtdR5VAiTdh5DKdPLMWgyo1"
 	},
 	"authorId": "QBq0TJtdR5VAiTdh5DKdPLMWgyo1",
@@ -74,12 +76,13 @@
 	"title": "Kitch's Completely Practical Strip Mall - 1.0 ",
 	"createdDate": 1526276598305,
 	"fileName": "kitchsMall.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "hQ1IlAw",
 		"type": "image/jpeg",
 		"width": 932
 	},
 	"lastUpdatedDate": 1526276598305,
-	"numberOfFavorites": 56
+	"numberOfFavorites": 57
 }

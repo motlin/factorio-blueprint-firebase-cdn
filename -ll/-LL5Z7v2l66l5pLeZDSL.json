@@ -1,7 +1,8 @@
 {
 	"numberOfFavorites": 1,
 	"title": "Bot Mine with Trash and Supply Stops",
-	"author": {
+	"author":
+	{
 		"userId": "5heir7KuraNAg5vFcVM3Evk5mNt2"
 	},
 	"authorId": "5heir7KuraNAg5vFcVM3Evk5mNt2",
@@ -14,14 +15,16 @@
 	],
 	"createdDate": 1535560945607,
 	"descriptionMarkdown": "This a Bot based mining outpost, that could easily be converted to belt, that includes a PAX, 2 Ore pick ups, trash, and supply stations.  The trash system is based on Xterminator's BP.\n\nThe constant combinators at the top of the system are for the ore that is being mined just clear or enter the desired ore as 1.  the other is what you want to request from base, enter the desired item and quantity.\n\nThis is a part of a system that includes the main base supply/trash loader/unloader blue print.\nhttps://factorioprints.com/view/-LL5_RGjYqhAGBf5BsY4",
-	"image": {
+	"image":
+	{
 		"height": 834,
 		"id": "73iz1Jw",
 		"type": "image/jpeg",
 		"width": 1600
 	},
 	"lastUpdatedDate": 1535561316819,
-	"favorites": {
+	"favorites":
+	{
 		"Zau4lBCTpYOVGMfnImyZO5WPNE13": true
 	}
 }

@@ -3,7 +3,8 @@
 	"descriptionMarkdown": "Балансировка продуктов нефти версии 2. Добавлено большее количество маяков, возможность расширения вверх, а так же по условию происходит отключение электричества, если не нужно использовать заводы + маяки.\n\nПоставка воды производится в правой части. Там же мы можем брать необходимые нам ресурсы, как например, газ.\n\nВ данном чертеже используется принцип модульности. То есть первичная переработка нефти может быть какой угодно. Этот чертеж сбалансирует все, как необходимо, нужно лишь подвести общую трубу (все заводы соединены трубами) на каждый ресурс.",
 	"numberOfFavorites": 7,
 	"fileName": "Продукты нефти (1) v2.png",
-	"image": {
+	"image":
+	{
 		"height": 678,
 		"id": "fQGGfM1",
 		"type": "image/png",
@@ -19,13 +20,15 @@
 		"/mods/vanilla/",
 		"/general/compact/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "8PGojdgcADgwqz0o0GdovrBG3rE3"
 	},
 	"authorId": "8PGojdgcADgwqz0o0GdovrBG3rE3",
 	"createdDate": 1519130765514,
 	"title": "Balancing oil products v2",
-	"favorites": {
+	"favorites":
+	{
 		"ZK8iZwyAGEWT4Yz2oUBpskDlHsc2": true,
 		"Cq839SxFA3ZyW3l5UJJCrAcQ0Zy1": true,
 		"NLbM0BzWD0e1xQQzxupGjvql3Er1": true,

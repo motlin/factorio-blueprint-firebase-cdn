@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KK4CAKjyjsYAo9v07TdcaXTdprv2"
 	},
 	"authorId": "KK4CAKjyjsYAo9v07TdcaXTdprv2",
@@ -7,7 +8,8 @@
 	"createdDate": 1628221696139,
 	"descriptionMarkdown": "A module two-way train blueprint book meant for city blocks. oc you can remove the extra tiles and what not if you don't use city blocks. I'll update it as I add more or if I get suggestions, which are welcome! 😊\n\nI added an image of my test area. While everything seems to be functional there does seem to be some backups which could just be not solvable without switching to one-way trains.",
 	"fileName": "2 way train Factorio.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1113,
 		"id": "Jh21N6D",
 		"type": "image/png",
@@ -28,7 +30,8 @@
 		"/version/1,0/"
 	],
 	"title": "2-Way Train Modules",
-	"favorites": {
+	"favorites":
+	{
 		"5wSu2wrBTdanqyClOZmGGNyoEeq1": true,
 		"SIYgi3tfIDbbkq6kylHl67wJ7Re2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Fu2XktNYXTbARRod2pl5pQkRjmb2"
 	},
 	"authorId": "Fu2XktNYXTbARRod2pl5pQkRjmb2",
@@ -7,7 +8,8 @@
 	"createdDate": 1619892433572,
 	"descriptionMarkdown": "Balancing items in two chests. Just a principe to remind.\nTaken from here:\nhttps://forums.factorio.com/viewtopic.php?f=8&t=20605#p129598",
 	"fileName": "458564845.png",
-	"image": {
+	"image":
+	{
 		"height": 519,
 		"id": "3YeXyes",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/mods/warehousing/"
 	],
 	"title": "Balanced Warehousing Station (un)loading",
-	"favorites": {
+	"favorites":
+	{
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true
 	}
 }

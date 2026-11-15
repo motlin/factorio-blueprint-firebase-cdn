@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2OOxn9GCF2WhHCORRgnKGAuAI3e2"
 	},
 	"authorId": "2OOxn9GCF2WhHCORRgnKGAuAI3e2",
@@ -7,7 +8,8 @@
 	"createdDate": 1651422003392,
 	"descriptionMarkdown": "Lane Left to Right,\nLane 1 = Iron Plates\nLane 2 = Copper Plates\nLane 3 = Stone Brick\nLane 4 = Iron Plates\nLane 5 = Steel",
 	"fileName": "Foundary.PNG",
-	"image": {
+	"image":
+	{
 		"height": 987,
 		"id": "aenDKQN",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "Electric Smelters",
-	"favorites": {
+	"favorites":
+	{
 		"9jA2nY7gZRbXeBGvhBh503UxrmT2": true,
 		"CCeilOffxwfpFvuqYCkabVjg91Y2": true
 	}

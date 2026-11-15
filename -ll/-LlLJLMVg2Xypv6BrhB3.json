@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 956,
 		"id": "Go10efd",
 		"type": "image/jpeg",
@@ -10,7 +11,7 @@
 	"descriptionMarkdown": "This all-electric laser wall turns off your lasers when there are no enemies around to reduce power usage. It works by using a canary turret to turn on the lasers when it sees an enemy. This is achieved by measuring the discharge rate of an accumulator. When the rate increases above a threshold, it means the canary turret is firing, which triggers a latch that turns the lasers on for a short duration. The design swaps between 2 accumulators so 1 can be charging while the other is used for detection.\n\n**Advantages**\n+ All electric.\n+ Saves power from laser drain.\n+ Fully blueprintable - no manual wire connections.\n+ Fail-safe design: the lasers will turn on if the accumulators run out of charge, or if the canary turret is destroyed.\n**Known Issues**\n+ If you have a lot of lasers, can cause a split-second brownout once in a while when all the lasers briefly turn on after night. This appears to be because lasers have a very high power draw when filling their internal electric buffers.\n+ When switching between accumulators, the lasers turn on for a second or two.\n+ Relies on accumulators being charged - If you don't have enough power, the lasers will turn on, which might slightly exacerbate your power problems.\n+ This design is for small to mid-sized bases instead of megabases because the circuits will use UPS.\n\nFor a corner version, click here: https://factorioprints.com/view/-LlLNCd9MGAZUNxnGls5",
 	"fileName": "Screen Shot 2019-08-03 at 2.59.33 AM.png",
 	"lastUpdatedDate": 1564817329590,
-	"numberOfFavorites": 23,
+	"numberOfFavorites": 25,
 	"tags": [
 		"/general/tileable/",
 		"/version/0,17/",
@@ -18,11 +19,13 @@
 		"/mods/vanilla/"
 	],
 	"title": "Enemy Detecting Laser Wall",
-	"author": {
+	"author":
+	{
 		"userId": "KAiH3RRhk1QqwrcC2hbUjjqMF0a2"
 	},
 	"authorId": "KAiH3RRhk1QqwrcC2hbUjjqMF0a2",
-	"favorites": {
+	"favorites":
+	{
 		"7WMLI7DEKrX9okn8lFsfxc2d3OZ2": true,
 		"Qq0c9F2gAtSNE0AmnO96gz8NoTo1": true,
 		"8x3mu9FFMDND5wPV1H6P9ct2dtf2": true,

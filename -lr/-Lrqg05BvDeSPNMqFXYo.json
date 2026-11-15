@@ -1,7 +1,8 @@
 {
 	"createdDate": 1571801797235,
 	"descriptionMarkdown": "This is a blueprint of single segment, which can be placed in a line of repeatable segments\n\ninput: light oil",
-	"image": {
+	"image":
+	{
 		"height": 631,
 		"id": "vIHa25h",
 		"type": "image/jpeg",
@@ -17,13 +18,15 @@
 		"/version/0,17/"
 	],
 	"title": "rocket fuel (scalable)",
-	"favorites": {
+	"favorites":
+	{
 		"V0Q4SJK58phP2jEreBbaRbNCWi92": true,
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
 		"wBtUMexBFUbPrLi1vW4qUtF8qNk1": true,
 		"hLfgXAz8jSezxNfllWRBEVJgjKA3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "nxvpuK0V9fRE32dFCI9r05FIwbG2"
 	},
 	"fileName": "rocket_fuel.png"

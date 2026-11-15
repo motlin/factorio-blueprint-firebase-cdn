@@ -4,12 +4,14 @@
 		"/production/science/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "m3qAWJv9MqQ7Y9s4FBbFhHmADPA3"
 	},
 	"authorId": "m3qAWJv9MqQ7Y9s4FBbFhHmADPA3",
 	"descriptionMarkdown": "## Basic red science\nMy tweaks to the [original blueprint](https://factorioprints.com/view/-LFRXjpfzBViyQST_rgN)",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "uiADM2m",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	"fileName": "Screenshot (1).png",
 	"lastUpdatedDate": 1530369612098,
 	"title": "Red science",
-	"favorites": {
+	"favorites":
+	{
 		"E9f9uNDeyycwsBpbUtagxUNsRf53": true
 	}
 }

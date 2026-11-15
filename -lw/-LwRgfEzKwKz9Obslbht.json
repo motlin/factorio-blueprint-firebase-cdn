@@ -1,24 +1,27 @@
 {
 	"authorId": "QaAAI4Lt3GOYCsdJilXEzWEWqLe2",
 	"createdDate": 1576734471390,
-	"image": {
+	"image":
+	{
 		"height": 797,
 		"id": "0X2ElOv",
 		"type": "image/jpeg",
 		"width": 1049
 	},
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/production/uranium/",
 		"/power/kovarex enrichment/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"NgBzqG2VRIg1R5gVTmINfsmCtMQ2": true,
 		"8ZtQPFOKJjeZd37aNV8ClVfAnyc2": true,
 		"189yZkTrakUxkuUIs1bFXgyrba62": true,
 		"oEiqOA6YvQVngyjKEJQ40jleaEz1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "QaAAI4Lt3GOYCsdJilXEzWEWqLe2"
 	},
 	"descriptionMarkdown": "Look like in picture",

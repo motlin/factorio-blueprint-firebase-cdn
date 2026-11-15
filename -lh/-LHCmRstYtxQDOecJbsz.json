@@ -1,8 +1,9 @@
 {
 	"lastUpdatedDate": 1531411879638,
-	"numberOfFavorites": 15,
+	"numberOfFavorites": 10,
 	"title": "2.3k/min Beaconed Green Circuit",
-	"favorites": {
+	"favorites":
+	{
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true,
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true,
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true,
@@ -14,12 +15,14 @@
 		"i3lsVQhsUQcId1KjN85jsMAA9LH2": true,
 		"nsxW7NWtG8dg7xJmnJyrjZ71uW82": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "8tsbAs4ngnRVkWduHpTKKj05Yjx2"
 	},
 	"authorId": "8tsbAs4ngnRVkWduHpTKKj05Yjx2",
 	"descriptionMarkdown": "To output a blue belt (40/s) of GC, this setup requires less than a blue belt of iron and copper respectively.\n\nThe extra fast inserters supplying iron and copper only serves the purpose of smoother production WHILE those placing GC are necessary because 3 fully upgraded stack inserter together cannot transfer 40 items/s onto the belts.\n\nTheoretically these 3 GC assemblers are capable of producing more than 40GC/s, the only limitation comes from the speed of 1 blue belt.\n\nThe gaps between beacons are intentional so as to support each assembler with 8 beacons.\n\nEdit: added missing electric poles and made minor adjustment.",
-	"image": {
+	"image":
+	{
 		"height": 581,
 		"id": "3Kz3Gpo",
 		"type": "image/png",

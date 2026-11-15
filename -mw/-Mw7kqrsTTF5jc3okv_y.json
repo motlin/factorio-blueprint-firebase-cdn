@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1645119500787,
 	"descriptionMarkdown": "https://www.youtube.com/watch?v=NnLIQYIIAhc\n\nThis book contains 3 different versions for different fuel feeding of the reactors (single belt, double belt or logistic chests), and two variations, one with fuel saving in mind and one without. Single belt is for when you don't care about returning the empty fuel cells in the same direction, double belt is when you want the empty fuel cells to go back in the same direction and logistic chests is for robot use. There is enough space for roboports between reactors but are not included to give more flexibility on where to put them.\n\nFor the fuel saving variation, you need to manually feed one fuel cell for each reactor for the reactor to start working. Has 479 MW constant output, 1MW less due to the time it takes for a fuel cell to be replaced but in real world scenarios where you will not utilize 100% of your reactor 100% of the time you will get 480 MW instead.",
 	"fileName": "Factorio Screenshot 2022.02.17 - 19.35.44.95.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "Ez5OrPM",
 		"type": "image/jpeg",

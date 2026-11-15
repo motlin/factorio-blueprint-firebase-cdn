@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "f9fwEbpKqdQOLVIWslVa6INJstJ2"
 	},
 	"authorId": "f9fwEbpKqdQOLVIWslVa6INJstJ2",
@@ -7,21 +8,23 @@
 	"createdDate": 1696501399487,
 	"descriptionMarkdown": "2-to-1 combiners have the disadvantage that full belts bias selecting the furthermost-side from a full belt on each side when the input is larger than the output.\n\nFor example if the output belt goes from left-to-right, the input full-belts will bias the left side of the belt. \n\nThis combiner solves the bias by splitting each side of the full belt into half-belts, then combining each different half belt into 2 full belts at half the throughput. Then using a splitter to merge them back together.",
 	"fileName": "ss-combiner-balanced.png",
-	"image": {
+	"image":
+	{
 		"height": 991,
 		"id": "SFca4Hi",
 		"type": "image/png",
 		"width": 1645
 	},
 	"lastUpdatedDate": 1696502844522,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/belt/balancer/",
 		"/general/compact/"
 	],
 	"title": "2-to-1 full belt balanced merger",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/belt%20combinator.gif?alt=media&token=6863965d-f8e8-40f7-87c0-808812daa9b2",
-	"favorites": {
+	"favorites":
+	{
 		"T0iuazYZIyajGRDBDMCkh23CX293": true,
 		"TA1TuRCRI1PozZCSc38yJMVQWch2": true,
 		"RHaUn8wA8Bfck3HtnAegqYYH96D3": true

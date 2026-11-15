@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6QrnfqXIffQcWgHC6Xs4uHv1BGg2"
 	},
 	"authorId": "6QrnfqXIffQcWgHC6Xs4uHv1BGg2",
@@ -7,7 +8,8 @@
 	"createdDate": 1632725227319,
 	"descriptionMarkdown": "This blueprint is part of the \"Dense City Blocks\" blueprint book. ([HQ Album](https://photos.app.goo.gl/kkHRgdKJk7AE9yLy5), [Complete Book String](https://pastebin.com/raw/UDCQ6JEU)).\n\nFlexible oil refining. Converts all heavy oil into light oil, and all unused light oil into petroleum gas. Produces (4650 Petroleum  OR 2193.6 Petroleum + 2820.5 Light Oil) AND 119.6 Lube, 7.9 Solid Fuel (into Logistics Chest). Unused light oil is thresholded; if light oil storage rises above a set level (default 250K), it is cracked into petroleum gas.\n\nIt is assumed that all Input/Output pipes have a capacity of 1,000 units / sec. To power fully, supply all four crude and all six water pipes. Don't miss the two water pipes at the top! Without the beacons, this much water is unnecessary.\n\nThis is the \"paste and forget\" blueprint. The idea is to remove light oil usage as a factor in your refinery. For early factories, use the beacon deconstruction planner included in the Dense City Blocks book to remove the beacons until they are needed.",
 	"fileName": "Refining-City-Block-s.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1920,
 		"id": "4kLKiF8",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Oil Refinery City Block",
-	"favorites": {
+	"favorites":
+	{
 		"dKfLsv9iWzdCAff2FlKJnxkmFPA2": true,
 		"FzJgeQeObOdqoYRKBf5G2DNHhVB3": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true,

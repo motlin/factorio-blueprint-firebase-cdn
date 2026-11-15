@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EYIOrJXJyJXkJCJnTvA2xMSkvRk2"
 	},
 	"authorId": "EYIOrJXJyJXkJCJnTvA2xMSkvRk2",
@@ -7,7 +8,8 @@
 	"createdDate": 1617352587373,
 	"descriptionMarkdown": "Stampable advanced solar with standard accumulator layout. Roboport included. This blueprint contains 1 extra accumulator according to the ratio of 1.75:1. The blueprint can't be rotated as the substations are slightly of center, but still looks symmetrical. The build can produce 11.9 MW continuously. ",
 	"fileName": "2021-04-02_10-34-55.png",
-	"image": {
+	"image":
+	{
 		"height": 673,
 		"id": "Y6sSMcu",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/power/accumulator/"
 	],
 	"title": "Advance solar with standard accumulator",
-	"favorites": {
+	"favorites":
+	{
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true,
 		"apot99FcYSQNL8oLlSYQ4xpnj8n1": true
 	}

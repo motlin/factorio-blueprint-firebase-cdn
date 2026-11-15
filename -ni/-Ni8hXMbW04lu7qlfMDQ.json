@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mjoQPzNj2AdXBRn1a5MEcUOh9IW2"
 	},
 	"authorId": "mjoQPzNj2AdXBRn1a5MEcUOh9IW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1698822498042,
 	"descriptionMarkdown": "Self-sufficient power plant with on-site production of deuterium gas.\n\nRequires initial inputs of fusion catalysts, empty nuclear fuel cells, and bottled hydrogen sulfide gas (put 80 bottles into each of the barreling pumps).\n\nThis blueprint was designed with waterfill, so the offshore pumps are right up against the buildings they supply.  However, I didn't include landfill or waterfill in the blueprint.\n\nThe steam tanks are very much optional; if you don't have Angel's Storage Options mod installed, just replace them with a length of underground pipe, it will make no difference.",
 	"fileName": "blueprint_screenshot.png",
-	"image": {
+	"image":
+	{
 		"height": 941,
 		"id": "6AUCHXr",
 		"type": "image/png",

@@ -1,7 +1,8 @@
 {
 	"numberOfFavorites": 5,
 	"title": "Late Game Oil by Pavke",
-	"favorites": {
+	"favorites":
+	{
 		"TdskFTIO3jZnvVunkJr5g90OCTw1": true,
 		"qJs1UwJHRQPQkxXdzcvMl6UowUh2": true,
 		"O4f0CQyHwCZejCU2VuWfeJTtV5A3": true,
@@ -19,12 +20,14 @@
 		"/mods/vanilla/",
 		"/version/0,17/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "8CtAVDo7d3Qk1U89wAOk3BXNVwK2"
 	},
 	"authorId": "8CtAVDo7d3Qk1U89wAOk3BXNVwK2",
 	"descriptionMarkdown": "This is a recreation of the [blueprint created by Pavke](https://www.reddit.com/r/factorio/comments/5p8jgl/late_game_beaconed_oil_processing_with_almost/)\nwith small additions like storage tanks in between for Heavy and Light Oil",
-	"image": {
+	"image":
+	{
 		"height": 453,
 		"id": "82tJ4d1",
 		"type": "image/png",

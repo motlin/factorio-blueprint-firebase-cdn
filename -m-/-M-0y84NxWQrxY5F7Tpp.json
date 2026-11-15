@@ -1,6 +1,7 @@
 {
 	"fileName": "modulo.png",
-	"image": {
+	"image":
+	{
 		"id": "vFubqfC",
 		"type": "image/png",
 		"width": 1366,
@@ -16,7 +17,8 @@
 		"/power/nuclear/"
 	],
 	"title": "NuCleAr power \"Antichrist\" Reactor control module ",
-	"author": {
+	"author":
+	{
 		"userId": "YoKyEyYV12VwWZZB4UQx6csnKIR2"
 	},
 	"authorId": "YoKyEyYV12VwWZZB4UQx6csnKIR2",
@@ -24,7 +26,8 @@
 	"createdDate": 1580581032420,
 	"descriptionMarkdown": "Module to control any nuclear reactor, the reactor must have tanks that store steam, in the comparator input signal of the steam tanks you must put the number of tanks that you connect, the green light shows the constant comparator that works as switch (above the green light), it must be turned on and off immediately and your reactor will be autonomous and efficient so that it will only charge one fuel cell at a time thanks to a pulse generator and stop charging cells when the tanks are full (blue light) of steam and will only load a cell when the steam is very low (red light)\n\n\nModulo para controlar cualquier reactor nuclear, el reactor debe tener tanques que almacenen vapor, en el combinador comparador de entrada de la señal de los tanques de vapor le debes poner el numero de tanques que conectes, la luz verde muestra el comparador constante que funciona como interruptor(encima de la luz verde), se debe encender y apagar de inmediato y tu reactor sera autonomo y eficiente ya que solo cargara una celda de combustible a la vez gracias a un generador de pulsos y dejara de cargar celdas cuando los tanques esten llenos(luz azul) de vapor y solo cargara una celda cuando el vapor este muy bajo(luz roja)\n\n",
 	"numberOfFavorites": 9,
-	"favorites": {
+	"favorites":
+	{
 		"Ly06q37RBNhWD10e9Hf7Zeawkq73": true,
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,
 		"SS0ivWSelScggoritSCjMW2VOo32": true,

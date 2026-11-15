@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9MsOmHrBVQUGVrA07Ygwf3VsODU2"
 	},
 	"authorId": "9MsOmHrBVQUGVrA07Ygwf3VsODU2",
@@ -7,7 +8,8 @@
 	"createdDate": 1647980019240,
 	"descriptionMarkdown": "Self-starting, tiles linearly. Uranium-235 and Uranium-238 are belted in from the top and sequentially fed through each unit. Footprint compatible with miniloaders.",
 	"fileName": "Screenshot from 2022-03-22 16-12-59.png",
-	"image": {
+	"image":
+	{
 		"height": 905,
 		"id": "1EnIHHX",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Tileable Kovarex",
-	"favorites": {
+	"favorites":
+	{
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true
 	}
 }

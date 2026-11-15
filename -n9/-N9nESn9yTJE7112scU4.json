@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "k4JznAefY0b7e52trluikp4Y8wE2"
 	},
 	"authorId": "k4JznAefY0b7e52trluikp4Y8wE2",
@@ -7,7 +8,8 @@
 	"createdDate": 1660864552271,
 	"descriptionMarkdown": "Input: sulfur, plastic, copper plate, iron plate\nOutput: chemical science pack\n\nInput distribution (only at top):\n- Belt 1 (left input): left sulfur; right plastic\n- Belt 2 (middle input): both copper plates\n- Belt 3 (right input): left iron plates; right empty\n\nCan be stacked under eachother!",
 	"fileName": "Screenshot 2022-08-19 011341.png",
-	"image": {
+	"image":
+	{
 		"height": 840,
 		"id": "NMNzphy",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Efficient modular chemical science pack",
-	"favorites": {
+	"favorites":
+	{
 		"HSvMBY9qFMTEdOJyRB2w7xJzgGi2": true
 	}
 }

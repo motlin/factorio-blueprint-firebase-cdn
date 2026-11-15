@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EqlrU2EBjPNJx28BOouB4Io1lIu2"
 	},
 	"authorId": "EqlrU2EBjPNJx28BOouB4Io1lIu2",
@@ -7,19 +8,21 @@
 	"createdDate": 1678756103558,
 	"descriptionMarkdown": "The sender rocket",
 	"fileName": "7e7f293d2708d998cb59736dc41aaa84.png",
-	"image": {
+	"image":
+	{
 		"height": 576,
 		"id": "uUuuoJO",
 		"type": "image/png",
 		"width": 1181
 	},
 	"lastUpdatedDate": 1678756103753,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Sending rocket for requests",
-	"favorites": {
+	"favorites":
+	{
 		"f6v9U7fV7ker5fErsyVpjIDIQSJ3": true
 	}
 }

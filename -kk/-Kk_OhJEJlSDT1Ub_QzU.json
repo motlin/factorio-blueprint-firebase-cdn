@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"createdDate": 1495276115324,
 	"descriptionMarkdown": "- In the constant combinator, set the repeating interval of Hours Minutes and Seconds (H:M:S) that you would like a clock to reset\n- Switch the combinator on\n- The green power pole on the right is the clock counter on the green wire, green signal\n- Every time the clock starts or resets the green signal is 0\n\nNotes\n\n- The green signal is ALWAYS zero when you switch off the combinator\n- The screenshot includes concrete, the blueprint does not\n- The H:M:S in the blueprint is preset to 0:0:5 and the combinator is off\n- Play with the Green variable in the constant combinator at your peril, you may break the clock if you do",
 	"fileName": "hmsclock.PNG",
-	"image": {
+	"image":
+	{
 		"height": 688,
 		"id": "wM8kIEQ",
 		"type": "image/png",

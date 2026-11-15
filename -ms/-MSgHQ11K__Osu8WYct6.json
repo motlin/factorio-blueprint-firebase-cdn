@@ -1,12 +1,14 @@
 {
 	"fileName": "Solar frog.PNG",
 	"numberOfFavorites": 3,
-	"author": {
+	"author":
+	{
 		"userId": "NMi14jaWEfYbWPzO9ZFFNgp9qqw2"
 	},
 	"createdDate": 1612429504751,
 	"descriptionMarkdown": "Solar array basic",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 684,
 		"height": 667,
@@ -14,7 +16,8 @@
 	},
 	"lastUpdatedDate": 1612429505106,
 	"title": "18:15 Solar",
-	"favorites": {
+	"favorites":
+	{
 		"m83kx0kZ4Qhf0VtRj6iHhJTCkFw1": true,
 		"ZpWafCHEFNbw3xulMwYkG4TcBgK2": true,
 		"OPHkmWbAlofRG3bnXraLRvTnVzj2": true

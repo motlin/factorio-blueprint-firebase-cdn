@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "Requires the [Water Well](https://mods.factorio.com/mod/WaterWell) mod.\n\nBased on:\n- https://factorioprints.com/view/-Knh6UB1rtQbBtKkxb0X\n- https://www.reddit.com/r/factorio/comments/67xgge/nuclear_ratios/\n\nThe blueprint itself is an incredibly long nuclear setup that should (might) scale indefinitely if you place multiple of them next to each other.\n\nTests:\n- 1 column (4 reactors): https://imgur.com/EbO8kXy\n- 2 columns (8 reactors): https://imgur.com/8J3e8MG\n- 3 columns (12 reactors): https://imgur.com/v4IBToF\n- 4 columns (16 reactors): https://imgur.com/4wsyNIm\n- 5 columns (20 reactors): https://imgur.com/LyQVTfX\n- 20 columns (80 reactors): https://imgur.com/qYKPsIo\n\nNotes:\n- It takes some time for it to warm up and reach maximum power generation.\n- If you use only a few columns then you might notice that some of the Steam Turbines are inactive. Those will only be active when you add more columns.",
 	"fileName": "3g1g1g1g12.png",
-	"image": {
+	"image":
+	{
 		"height": 871,
 		"id": "tG8KUeb",
 		"type": "image/jpeg",
@@ -9,7 +10,8 @@
 	},
 	"lastUpdatedDate": 1546743804179,
 	"title": "Tileable Nuclear Reactor (Water Well mod)",
-	"author": {
+	"author":
+	{
 		"userId": "dZnWaoDprVNwTQbZEN77c5gm6Ig1"
 	},
 	"createdDate": 1522632744783,
@@ -20,7 +22,8 @@
 		"/general/tileable/",
 		"/version/0,16/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"eeK13ksO87hJ3NagYGjQSCk0owB2": true,
 		"rsWbW9i1CsfvS09MmjZm2faUs1a2": true,
 		"5dree0jIyHaSRqZ14iC4Jo3MhYu1": true,

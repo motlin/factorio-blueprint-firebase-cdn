@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uDQSpUDtz1ZcyRQjd77bKuTmBM52"
 	},
 	"authorId": "uDQSpUDtz1ZcyRQjd77bKuTmBM52",
@@ -7,14 +8,15 @@
 	"createdDate": 1691910383300,
 	"descriptionMarkdown": "A <L<CCCC station(s) setup for using the [LTN Cleanup](https://mods.factorio.com/mod/ltn-cleanup) mod by keombre.\n\nThe cleanup station balances cleaned items across four car length chest sections in an attempt to equally load a train from cleanup items.\n\nThis station(s) are **slow** it is designed for low quantities of overflow not entire trains of product. It can take a signification amount of time to sort material from the buffer chests. Loading is equally **slow** and may hold your trains until their timeout period if material is still draining from the offload buffer chests.\n\nThe section balancer sections are designed in blocks so it should be possible to extend this design for more cars but it will be limited by the central belt for unloading/sorting.",
 	"fileName": "Screenshot 2023-08-13 023452.png",
-	"image": {
+	"image":
+	{
 		"height": 1019,
 		"id": "QIt1NL8",
 		"type": "image/jpeg",
 		"width": 984
 	},
 	"lastUpdatedDate": 1691910383568,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/ltn/",
 		"/version/0,15/",
@@ -22,7 +24,8 @@
 		"/train/loading station/"
 	],
 	"title": "LTN Cleanup and Provider station",
-	"favorites": {
+	"favorites":
+	{
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true,
 		"BCRmbzwLNgQJeikdFAZxOAj9pA42": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jfpD6csp9QQzEcyHpAS7LuhyEaQ2"
 	},
 	"authorId": "jfpD6csp9QQzEcyHpAS7LuhyEaQ2",
@@ -7,7 +8,8 @@
 	"lastUpdatedDate": 1679669447830,
 	"numberOfFavorites": 5,
 	"title": "Train Unloaders",
-	"favorites": {
+	"favorites":
+	{
 		"gPll4IeElZbC6NWVwtS7Nx2k1Jw1": true,
 		"PWBsM8evP5RqCv798JwkWwmExP73": true,
 		"cZkO9EJ9o7aCpou0mUfJLM8E3WE2": true,
@@ -17,7 +19,8 @@
 	"createdDate": 1589244967564,
 	"descriptionMarkdown": "Some train unloaders for single wagons. Includes a ups friendly unloader, a 4 belt/wagon unloader, and an inherently balanced version\n",
 	"fileName": "Annot-11 174716.png",
-	"image": {
+	"image":
+	{
 		"height": 333,
 		"id": "Hxg5udP",
 		"type": "image/png",

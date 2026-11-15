@@ -4,11 +4,13 @@
 	"createdDate": 1542663797715,
 	"descriptionMarkdown": "Destroys wood by turning it into boxes and burning it to power the machine itself.\n\nONLY connect the bottom substation to your power grid, DO NOT CONNECT THE OTHERS.\n\nThe steam engines power the factories. The circuit logic makes sure it can start cold, since the inserters at the request chests are powered by your power grid. It will burn raw wood until enough chests have been made to power the machine, then it switches to burning wooden chests only.",
 	"title": "wood destroyer",
-	"author": {
+	"author":
+	{
 		"userId": "uuAOtTDxUibI1R2wQxCVoMS2cwu2"
 	},
 	"fileName": "2018-11-19 22_38_47-Factorio 0.16.51.png",
-	"image": {
+	"image":
+	{
 		"id": "dHOKDD4",
 		"type": "image/jpeg",
 		"width": 899,
@@ -16,7 +18,8 @@
 	},
 	"lastUpdatedDate": 1542811756869,
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"x737lAhQ3Fcc8KAF6f2NLu8kWlm2": true
 	}
 }

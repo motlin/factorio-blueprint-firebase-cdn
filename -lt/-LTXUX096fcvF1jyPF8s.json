@@ -12,7 +12,8 @@
 	"createdDate": 1544619434197,
 	"descriptionMarkdown": "see my video on youtube! https://www.youtube.com/watch?v=68hcb6ALSC4&t=326s",
 	"fileName": "green.jpg",
-	"image": {
+	"image":
+	{
 		"height": 720,
 		"id": "lK2zjK0",
 		"type": "image/jpeg",
@@ -20,10 +21,12 @@
 	},
 	"numberOfFavorites": 1,
 	"title": "green Processing Units",
-	"author": {
+	"author":
+	{
 		"userId": "WPuKQqpHoxg8TfsFqdX2XAr0Y553"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true
 	}
 }

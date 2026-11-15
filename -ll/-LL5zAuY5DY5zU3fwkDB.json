@@ -1,7 +1,8 @@
 {
 	"authorId": "4t3yqh5LubNE1hRLFLufKQTgJ292",
 	"fileName": "Bluue Circuit.png",
-	"favorites": {
+	"favorites":
+	{
 		"uH31Zsh3s5bwqWOhxeaXRC83DN82": true,
 		"ODcanrJ5m0RKMQ4p8mjPnlmsck42": true,
 		"bDJMmaOFWifCciP1nFzKHWhjDIb2": true,
@@ -13,19 +14,21 @@
 		"HQSpYqKLIsMAYCkARrMahsEDFVz1": true,
 		"gikbOCGvWwY7hiFgsIoZrxMh4x93": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "4t3yqh5LubNE1hRLFLufKQTgJ292"
 	},
 	"createdDate": 1535568035838,
 	"descriptionMarkdown": "A Blueprint Book with beltbased, tile-able Green, Red and Blue Circuits\n\nGreen = 1800/m\n\nRed = ~ 150/m\n\nBlue = ~ 30/m\n\nEach block produces everything it needs, i.e. Red Circuits produce Green Circuits on site and direct insert them, only base items (Copper plates, Iron Plates, Plastic Bar, etc.) need to be feed",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "LkLWiRo",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1535579208429,
-	"numberOfFavorites": 9,
+	"numberOfFavorites": 10,
 	"tags": [
 		"/production/electronic circuit (green)/",
 		"/production/advanced circuit (red)/",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RyMbU8p5AVSgTxp0s7ZGRwgz27q1"
 	},
 	"authorId": "RyMbU8p5AVSgTxp0s7ZGRwgz27q1",
@@ -7,7 +8,8 @@
 	"createdDate": 1648273584294,
 	"descriptionMarkdown": "A modular green circuit build, copper sheets in at top and stone bricks on top and bottom left.",
 	"fileName": "preview.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1209,
 		"id": "D89fYnR",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Green Circuit Modular",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true
 	}
 }

@@ -4,14 +4,16 @@
 	"createdDate": 1496150217882,
 	"descriptionMarkdown": "This setup could be used for very fast ore processing. With 16 beacons and 40 mark 3 speed-ups this should be enough, even for large reactor setups.\nIn early-game you can leave the beacons.\n\nFavorite this blueprint if you think it is usefull.",
 	"fileName": "20170530150055_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 528,
 		"id": "Q7QzSSx",
 		"type": "image/jpeg",
 		"width": 730
 	},
 	"numberOfFavorites": 1,
-	"author": {
+	"author":
+	{
 		"userId": "ExFWyyZlosc81thIiDdqtmp7nht2"
 	},
 	"authorId": "ExFWyyZlosc81thIiDdqtmp7nht2",
@@ -23,7 +25,8 @@
 		"/general/beaconized/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"ywlOvhX2mZS8RgA8Ly0UN2c99tu2": true
 	}
 }

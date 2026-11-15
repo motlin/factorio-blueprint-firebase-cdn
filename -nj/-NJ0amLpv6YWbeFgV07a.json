@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zB0rxKJ7weVLnb03VUTMZvUabQo2"
 	},
 	"authorId": "zB0rxKJ7weVLnb03VUTMZvUabQo2",
@@ -7,7 +8,8 @@
 	"createdDate": 1670769223276,
 	"descriptionMarkdown": "a solar energy station",
 	"fileName": "solar-panel.png",
-	"image": {
+	"image":
+	{
 		"height": 128,
 		"id": "RTAgkQq",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Solar generator",
-	"favorites": {
+	"favorites":
+	{
 		"hgvX9zmq0FbARaWaMqoNURS8A1o2": true,
 		"01AL6Iara4Q3ceevpcfvPiAaJ0p2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Z78en283UtTVotdSEiO9tIW9oqm2"
 	},
 	"authorId": "Z78en283UtTVotdSEiO9tIW9oqm2",
@@ -7,7 +8,8 @@
 	"createdDate": 1676766293727,
 	"descriptionMarkdown": "A number display based on the font \"Consolas\", so more readable than the \"common\" 7-segment display, although it does eat into the combinators.\n\nCan be tiled by aligning the power poles. Input number needs to be signal \"N\" on the green line on the right-most, bottom power pole. A color signal can be provided on the red line on any of the top power poles.",
 	"fileName": "display-white.jpg",
-	"image": {
+	"image":
+	{
 		"height": 519,
 		"id": "Li1MbMz",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CqtWho9cUEQkIKoOfTNi3jPz7ow1"
 	},
 	"authorId": "CqtWho9cUEQkIKoOfTNi3jPz7ow1",
@@ -7,7 +8,8 @@
 	"createdDate": 1617368668231,
 	"descriptionMarkdown": "I present to you the all new: Maintenance Train. \n\nOnce you've set it up, this train will bring materials (fully automated) to repair your mining outposts from biter attacks. The blueprint book contains: the train, the main station and the outpost station.\n\nEvery time the outposts are missing materials the train will get a signal and bring the needed stuff.\n \n- There are different lamp types at the stations:\n- the blue lamps indicate that the train is ready for a new maintenance task\n- the yellow ones indicate that the station is waiting for a new train\n-the red light indicates which material is currently missing/needs to be filled up\n\nTo bring in the materials for the train you definitely need robots!\n\nFor more pictures, please visit reddit: https://www.reddit.com/r/factorio/comments/mi1w8f/this_lil_beauty_right_here_is_repairing_my/\n\n--\n\nThe Train load consists of:\n- blue belts\n- blue underground belts\n-blue splitter\n-pipes normal/underground\n-productivity/speed modul 3\n-walls/gates\n-electric mining drills\n-laser turrets\n-repair packs\n-storage tanks\n-pumps\n-stack inserters\n-pumpjacks\n-steel chests\n-flamethrower turrets\n-substation\n-medium electric pole\n-roboports\n-logistic/construction bots\n-gun turrets\n-radars\n-rails\n-rail (+chain) signal\n-lamps\n\n--\n\nUpdate:\n\n- added cliff explosives\n\n--\n\n\nLeave a comment, if you have any suggstions for improvement or other stuff.\nMy english is not the best, so sorry for that. Have fun! ^_-",
 	"fileName": "Repair Train by E.L.S.N.PNG",
-	"image": {
+	"image":
+	{
 		"height": 966,
 		"id": "hqyoBCV",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "Maintenance/Repair - Train, (Main)Station, (Outpost)Station",
-	"favorites": {
+	"favorites":
+	{
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true,
 		"mgzaB559GKQRL7QtiME6MluIubD2": true,

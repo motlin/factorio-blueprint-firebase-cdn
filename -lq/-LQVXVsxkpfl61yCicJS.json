@@ -1,6 +1,6 @@
 {
 	"lastUpdatedDate": 1541365436029,
-	"numberOfFavorites": 20,
+	"numberOfFavorites": 21,
 	"tags": [
 		"/production/robots/",
 		"/general/early game/",
@@ -8,7 +8,8 @@
 		"/version/0,16/"
 	],
 	"title": "Early Robots",
-	"favorites": {
+	"favorites":
+	{
 		"CBdKM9nPBQeSu9ldrYwt1wpSbRI3": true,
 		"o8Oapj00P7M1DRvs4PwaBultpr53": true,
 		"V0Q4SJK58phP2jEreBbaRbNCWi92": true,
@@ -31,12 +32,14 @@
 		"YD397oZLmbZjwjTMp3tXcDYyV1J2": true,
 		"1JnuGI3XcYdMdQcvXLZGXuNqbDm1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "YYKfFeMBCAeKcZhFL4L65sw0NMz2"
 	},
 	"createdDate": 1541365436029,
 	"descriptionMarkdown": "Designed for early game robots directly from raw materials into bots, roboports, storage and passive provider chests, and repair packs.\n\nCan replace the electric furnaces with stone or steel furnaces for early game. Can also cut the smelting out (along the hazard concrete line) if you have a main bus already. Oil section is piped up to work with advanced oil processing and oil cracking, but is set to basic oil processing and solid fuel for early game.\n\nWill automatically keep a set number of bots in the network (configurable via combinators near pink light).\n\nAlso features belt guards.",
-	"image": {
+	"image":
+	{
 		"height": 968,
 		"id": "3abLJat",
 		"type": "image/jpeg",

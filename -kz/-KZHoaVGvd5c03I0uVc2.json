@@ -1,6 +1,7 @@
 {
 	"createdDate": 1482079496531,
-	"image": {
+	"image":
+	{
 		"id": "Ebz4qZk",
 		"type": "image/png",
 		"width": 478,
@@ -19,7 +20,8 @@
 	"descriptionMarkdown": "Takes up to 4 inputs and outputs equally onto 4 belts. Original design by Madzuri: https://www.twitch.tv/madzuri",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/4-to-6%20Belt%20Balancer.png?alt=media&token=fcbabc4c-85c8-4d34-8c2e-f9b430ec8427",
 	"numberOfFavorites": 7,
-	"favorites": {
+	"favorites":
+	{
 		"jPM1VBgSgPeHCeAoUtfjtkhW7GR2": true,
 		"8h4IJgxNSReiCyoWDH6XzBe1GcQ2": true,
 		"AnrBgDN5WfhK6aRj1vSbJnh1eJp2": true,
@@ -28,7 +30,8 @@
 		"eDDclr8SAcbBjTitIPYqGs0qCJv1": true,
 		"UU6Q74jQlmSOL25wWvu36gXHzQ63": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "lP2DMMRDX3OYXzkzLM0zcpEOt2c2"
 	}
 }

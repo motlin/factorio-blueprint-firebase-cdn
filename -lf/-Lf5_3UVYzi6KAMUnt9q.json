@@ -4,14 +4,16 @@
 		"/mods/ltn/",
 		"/general/tileable/"
 	],
-	"image": {
+	"image":
+	{
 		"height": 837,
 		"id": "fg9HJKj",
 		"type": "image/png",
 		"width": 841
 	},
 	"lastUpdatedDate": 1558109768114,
-	"author": {
+	"author":
+	{
 		"userId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2"
 	},
 	"authorId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2",
@@ -20,7 +22,8 @@
 	"descriptionMarkdown": "LTN based. Scaleable and Tileable",
 	"fileName": "LTN - Electric Engine Units.PNG",
 	"title": "LTN - Electric Engine Units",
-	"favorites": {
+	"favorites":
+	{
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"XoCxLqSLEkOOcsnzT6izq3XWptr2": true

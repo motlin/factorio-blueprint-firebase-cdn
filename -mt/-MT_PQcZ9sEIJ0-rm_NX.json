@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "qbNDS89",
 		"type": "image/jpeg",
@@ -14,12 +15,14 @@
 	"tags": [
 		"/production/smelting/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"opfW14fF3mMmziozKpFHI0OM1QC2": true,
 		"ZRm8a8ViWlPOorx8ndLZN0hRtZB2": true,
 		"ThXlezKEEhST36oc3PI860MEaLb2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "e7sMfIqIovgjcun74Pj1hDGSUJy1"
 	},
 	"descriptionMarkdown": "Very space efficient furnace blueprint. (2 tiles thinner than regular smelter). This 2 tiles let you fit 11 smelteries in space of 9 old ones.\n\n\nWhy space matters?  \n-Death world, water world, spending less time on running between factory parts...  Also it's not like 1 tile saving, it's over 20% more smelteries in same space and smelteries usually take big part of overall base size.  \n\nIs this expensive?  \n-96 furnaces + 100Belts + 22Unders +48RIns +48YIns +12Poles ( 870.5 Iron +6 wood +150 copper +480 stone )  \nvs 96 furnaces + 144Belts + 96YI's + 24Poles ( 600 Iron +12 wood +156 copper +480 stone )     \nSo it's 45% more iron (20% more resources)*. Still for me both variants (this and \"most common smeltery\") have very low overall costs... Even in early game I often find I have 500 iron plates just laying in my inventory, not to mention you don't build first smelter all at once.\n\n*I don't count pre-input splitter magic in both cases. It evens out and doesn't matter for smelter design.",

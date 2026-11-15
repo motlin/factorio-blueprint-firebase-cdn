@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "UcrGxLMzP2fWxmToe1tG7V4sdKP2"
 	},
 	"authorId": "UcrGxLMzP2fWxmToe1tG7V4sdKP2",
@@ -7,7 +8,8 @@
 	"createdDate": 1671885832942,
 	"descriptionMarkdown": "This is a basic early smelting, you need only one tier of search for make this smelting.",
 	"fileName": "basic early smelting.png",
-	"image": {
+	"image":
+	{
 		"height": 764,
 		"id": "ZX2yrSd",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "Basic early smelting",
-	"favorites": {
+	"favorites":
+	{
 		"HcmnzDPiZzdMROMiKwkPpvHblCZ2": true
 	}
 }

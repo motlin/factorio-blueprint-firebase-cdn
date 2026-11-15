@@ -1,7 +1,8 @@
 {
 	"authorId": "8ERTrRiNWvOjoPzi06trAyHLsnS2",
-	"numberOfFavorites": 6,
-	"favorites": {
+	"numberOfFavorites": 8,
+	"favorites":
+	{
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,
 		"8Myo9tPkflfEpMHNSZ6YpJtaM8J3": true,
 		"8aFgUX6S0LenU0tlu51T9yFEtcF2": true,
@@ -11,13 +12,15 @@
 		"ggzFpkYTSic1nAnrFRpNcbEWoIW2": true,
 		"WRHArC9HWPejoXLRTWuU42CiQgn2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "8ERTrRiNWvOjoPzi06trAyHLsnS2"
 	},
 	"createdDate": 1597197399590,
 	"descriptionMarkdown": "This is very neat and battle-tested design. Connect uranium processing output to the bottom belt and iron plates to top right chest and you're all set.\n- compact and neat\n- autostarts\n- it won't get stuck unless you don't have storage for uranium cells\n- it may seem slightly imperfect but it has self-compensating property that will endure even heavy abuse\n- eco-friendly but you can use any modules\n- buffer chests for everything\n- easy to expand to the left, easy to shrink from the left\n- no beacons (I don't like them), but you can add if you want\n- no overcomplicated circuit network\n\nEnjoy!",
 	"fileName": "kovarex10best.png",
-	"image": {
+	"image":
+	{
 		"width": 1249,
 		"height": 776,
 		"id": "6wprc1T",

@@ -7,7 +7,8 @@
 		"/train/junction/",
 		"/circuit/counter/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "LcyzIj31B9Sg0lJU46rVlz81Xr33"
 	},
 	"authorId": "LcyzIj31B9Sg0lJU46rVlz81Xr33",
@@ -16,13 +17,15 @@
 	"title": "Train counter with reset",
 	"createdDate": 1532342237625,
 	"fileName": "counter.png",
-	"image": {
+	"image":
+	{
 		"height": 390,
 		"id": "kUAz0FV",
 		"type": "image/png",
 		"width": 772
 	},
-	"favorites": {
+	"favorites":
+	{
 		"vZuqItzdzkX1lDgkiL0m7hCvaXz2": true
 	}
 }

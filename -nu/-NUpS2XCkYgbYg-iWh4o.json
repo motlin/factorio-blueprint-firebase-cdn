@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IJjb8wNDiVMHmJcNkKEpY1c0cic2"
 	},
 	"authorId": "IJjb8wNDiVMHmJcNkKEpY1c0cic2",
@@ -7,19 +8,21 @@
 	"createdDate": 1683450247511,
 	"descriptionMarkdown": "backup power",
 	"fileName": "backuup power.jpg",
-	"image": {
+	"image":
+	{
 		"height": 361,
 		"id": "eQ3kKfj",
 		"type": "image/jpeg",
 		"width": 840
 	},
 	"lastUpdatedDate": 1683450248026,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/vanilla/"
 	],
 	"title": "backup power",
-	"favorites": {
+	"favorites":
+	{
 		"PEdWodcdf1OYThDowGRLYZw7dRt2": true
 	}
 }

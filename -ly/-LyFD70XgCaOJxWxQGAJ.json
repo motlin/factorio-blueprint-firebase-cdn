@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KnocxlV949WWjUK2OZFxXuLWaKp2"
 	},
 	"authorId": "KnocxlV949WWjUK2OZFxXuLWaKp2",
 	"descriptionMarkdown": "#### [Recommened Usage with: MBus - Simple Modular Supply Line - Warehouse - Space Age - Main Hub](https://factorioprints.com/view/-LyFBvJgKLNiXgSl9ZTx)\n \nModules are designed to ask the Modal Bus Hub System for Items. Then they send manufactured Items back to the Main Hub by Push/Pull.\n\n---\nThe Modules will send Request via Green network to the System. If required, they will push the Items produced onto the System.\n##### Instructions \n1. Connect the red & green wire from the main pole of the module to the Bus System Pole.\n2. Set the Constant Combinator to other Values if needed\n3. Set the Decider Combinator to a different Threshold if needed.\n\n\n\n##### Support\nMany Many more Modules are planned.\n\n---\n## Updates\n##### 2025-04-24\n- Found a Bug with Item Threshold, Bus Grapper should stop request when Lower Threshold has been reached, but Inserters should still pick Items if higher Threshold is not reached yet. This Prevents flooding and ineffiency on the Bus System.",
 	"fileName": "Main Hub System2.JPG",
-	"image": {
+	"image":
+	{
 		"width": 590,
 		"height": 639,
 		"id": "4wjvZMw",
@@ -14,7 +16,8 @@
 	"lastUpdatedDate": 1745493757248,
 	"numberOfFavorites": 3,
 	"title": "MBus - Simple Modular Supply Line - Modules",
-	"favorites": {
+	"favorites":
+	{
 		"ISlIx598w0Y2bI6M6NKKdUzHONw2": true,
 		"ib5KVwhi5bhXMSvZgqFUCjyYgN82": true,
 		"vl8w3rfB0ZY3Bx1Jhbvv0CjEce03": true

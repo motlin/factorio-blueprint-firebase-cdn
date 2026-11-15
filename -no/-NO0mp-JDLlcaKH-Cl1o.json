@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "b2NRltXvQ8Te4a24xClt3n7QOJx1"
 	},
 	"authorId": "b2NRltXvQ8Te4a24xClt3n7QOJx1",
@@ -7,7 +8,8 @@
 	"createdDate": 1676141088862,
 	"descriptionMarkdown": "Automated ships that will go to destination, load a train with naq (or whatever you set), then return and unload said train.\nA single ship doesn't do much but the idea is to get around a dozen or so pasted down.\n\nCan be improved, but this is what works for me.\n\nMods used: Space exploration, Space trains, text plates, repair tower, Krastorio 2.\n\nSE and Krastorio 2 are the only real 'required mods' and K2 can be edited out.",
 	"fileName": "SE_NaqTransport.png",
-	"image": {
+	"image":
+	{
 		"height": 1160,
 		"id": "lkZbwLc",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "Space exploration Naq transport",
-	"favorites": {
+	"favorites":
+	{
 		"Sqtfs4ywXIdMUI2PBZiCgoew3qq2": true,
 		"u87RAeLIkFfiWxLfvxnIbcRBCDA3": true,
 		"Rog1msNFRvOG51T4jxJeo2o47U92": true,

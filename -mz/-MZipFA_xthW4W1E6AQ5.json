@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WRjb1TPhumXYXv6HDzTnfDRFLgl2"
 	},
 	"authorId": "WRjb1TPhumXYXv6HDzTnfDRFLgl2",
@@ -7,7 +8,8 @@
 	"createdDate": 1619988382616,
 	"descriptionMarkdown": "6 reactors nuclear module with fuel supplied by belts",
 	"fileName": "schem_killjan.png",
-	"image": {
+	"image":
+	{
 		"height": 1039,
 		"id": "mg2UzKQ",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Simple 0.8 GW nuclear module",
-	"favorites": {
+	"favorites":
+	{
 		"rbWHB8UrYZf1YPo14F5Ng7ukNiE2": true,
 		"wBxHXnpfxgTZAwGzTvTdPC2Q3y72": true
 	}

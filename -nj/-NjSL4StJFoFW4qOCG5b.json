@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hzCpqg5XL2WpwCfrd3jqWsZ7Ifi1"
 	},
 	"authorId": "hzCpqg5XL2WpwCfrd3jqWsZ7Ifi1",
@@ -7,19 +8,21 @@
 	"createdDate": 1700225636394,
 	"descriptionMarkdown": "Easily stackable Pulverizer setup.",
 	"fileName": "obrázek_2023-11-17_135143412.png",
-	"image": {
+	"image":
+	{
 		"height": 1075,
 		"id": "z1ZjWl8",
 		"type": "image/jpeg",
 		"width": 928
 	},
 	"lastUpdatedDate": 1700225636909,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Pulveriser",
-	"favorites": {
+	"favorites":
+	{
 		"u5r7kHdYIFRqyWglJkbzbalQS7m1": true
 	}
 }

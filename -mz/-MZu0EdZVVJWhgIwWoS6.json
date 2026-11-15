@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qGi2HSnCaYg053Jr7ZGxhp3zLvw1"
 	},
 	"authorId": "qGi2HSnCaYg053Jr7ZGxhp3zLvw1",
@@ -7,7 +8,8 @@
 	"createdDate": 1620176075419,
 	"descriptionMarkdown": "```\nBUILDS\n   [4] Basic Circuits\nFROM\n   [5] Copper Ingots  /  [10] Glass Ingots\n   [4] Tin Ingots\n\n⚡ 4 cylinders of steam powerplant\n📦 19 wide X 24 tall\n```\n-------------------------------------\n\nInputs/outputs are measured in 24ths of a yellow belt, equal to 0.8s per item. This aligns evenly with most numbers in IR2.\n\n### Construction\n\nTo build this blueprint, it's recommended that you manufacture the following items in your mall before commencing construction. Further handcrafting will take about 2 minutes total.\n\n- 21 large copper frames\n- 70 steam inserters\n- 100 steam pipes\n- 100 tin gears\n- 120 yellow belts\n\n### Scaling\n\nCan be doubled by copy pasting machines down and then separating the big copper/glass belt into two separate belts, one running down each side. Can be doubled again by upgrading to red belts.",
 	"fileName": "circuit_blueprint_info.png",
-	"image": {
+	"image":
+	{
 		"height": 1584,
 		"id": "hBTXuuu",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "IR2 Basic Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"u62gXRdkkqZDsp8l9Kz3fZvKyZa2": true
 	}
 }

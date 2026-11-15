@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0PM0sQhBsyLMDoohxdcOQrqNYsE3"
 	},
 	"authorId": "0PM0sQhBsyLMDoohxdcOQrqNYsE3",
@@ -7,21 +8,23 @@
 	"createdDate": 1696415847646,
 	"descriptionMarkdown": "Two trains won't stop when passing an intersection when going in opposite directions or when making a right turn ",
 	"fileName": "photo_2023-10-04_14-13-17 (2).jpg",
-	"image": {
+	"image":
+	{
 		"height": 1014,
 		"id": "mbQXZ9Y",
 		"type": "image/jpeg",
 		"width": 1280
 	},
 	"lastUpdatedDate": 1696415848010,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/junction/",
 		"/train/roundabout/",
 		"/mods/vanilla/"
 	],
 	"title": "Trail efficient intersection",
-	"favorites": {
+	"favorites":
+	{
 		"3IqHvEKPUHh1ss2hnoGb9zTxyfm1": true,
 		"MxUBiOdmCrRbkiZUAauMEgdfF6t2": true
 	}

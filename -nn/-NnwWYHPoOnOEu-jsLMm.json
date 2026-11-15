@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cqyzraQaTVe4GPJyC217gCj1amv2"
 	},
 	"authorId": "cqyzraQaTVe4GPJyC217gCj1amv2",
@@ -7,19 +8,21 @@
 	"createdDate": 1705043703152,
 	"descriptionMarkdown": "печки топливо + руда для SE начало",
 	"fileName": "печки.jpg",
-	"image": {
+	"image":
+	{
 		"height": 576,
 		"id": "cMEHO5q",
 		"type": "image/jpeg",
 		"width": 187
 	},
 	"lastUpdatedDate": 1705058859262,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/early game/"
 	],
 	"title": "pechki start",
-	"favorites": {
+	"favorites":
+	{
 		"nDosMb3R2uVfB6f1KEg5BcV49X32": true,
 		"imrF1k7JOsRBiOfC5DFaEIGTb6h2": true
 	}

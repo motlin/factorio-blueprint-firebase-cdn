@@ -2,7 +2,8 @@
 	"createdDate": 1508112804760,
 	"descriptionMarkdown": "This is compact backup factory block with a combine of all red belts and fast/long inserters. Also there located assemblers and electric drills.\nIt should be handy in the middlegame to make jump from your cradle nest to a mass production universe.\n\nModule uses only iron and copper, so no railroads and other steel stuff.",
 	"fileName": "Middle BuckUp.png",
-	"image": {
+	"image":
+	{
 		"height": 506,
 		"id": "8yK1wjD",
 		"type": "image/jpeg",
@@ -19,10 +20,12 @@
 		"/production/belts/",
 		"/production/inserters/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "Ojh0Lmt8dPMoyeQpyF1qE5VblFI3"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"th7yHxlA1IX6FWc8hqeuowFplUq1": true
 	}
 }

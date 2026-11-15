@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2lxEMUAasnZbDBphbEhFWeHMojY2"
 	},
 	"authorId": "2lxEMUAasnZbDBphbEhFWeHMojY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1654448529932,
 	"descriptionMarkdown": "A very general purpose and expandable Memory Array. for when you need to store a lot of data!<br>\nThe Book contains all the components needed to construct an Array of arbitrary size<br>\nThe bottom right has the Memory Controller and uses a total of 6 signals:<br>\n![](https://i.imgur.com/WUPIpth.png)\n\n(in case the image won't load: https://imgur.com/WUPIpth.png)\n\nX and Y select the Cell to be accessed. note that the Array is 1 indexed, so X or Y being 0 won't select any cell.<br>\nR and W are used to either Read from, or Write to the selected Cell. both signals are expected to be either 0 or 1, otherwise the circuit breaks.<br>\nThe Data Input and Output are there to supply the data to be written into the selected Cell, or to read the selected Cell's contents. Because they use different wire colors you can both read and write to a Cell at the same time without the signal screwing itself up.\n\nNote that pretty much any signal can be written to the Array, except for the \"dot\" and \"info\" signals, as those are used inside the Cell's Logic.\n\nAlso note that when expanding or building an Array you have to partly overlap the blueprints as otherwise the connections between them won't be pasted and you have to manually hook everything up... which is a major PITA.",
 	"fileName": "factorio_gFmmateghE.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1600,
 		"id": "uy8Uk5f",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Tileable Memory Array",
-	"favorites": {
+	"favorites":
+	{
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true
 	}
 }

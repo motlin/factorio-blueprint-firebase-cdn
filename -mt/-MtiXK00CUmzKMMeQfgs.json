@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5ZgqWKW26pXd0GwvwWAgazTnZL63"
 	},
 	"authorId": "5ZgqWKW26pXd0GwvwWAgazTnZL63",
@@ -7,7 +8,8 @@
 	"createdDate": 1642531999895,
 	"descriptionMarkdown": "A basic tileable array using stone furnaces. The belt that is next to the power pole is the input.",
 	"fileName": "Screenshot_79.png",
-	"image": {
+	"image":
+	{
 		"height": 441,
 		"id": "yPfcgfO",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 		"/version/0,15/"
 	],
 	"title": "Tileable Stone Furnace",
-	"favorites": {
+	"favorites":
+	{
 		"9WV5duQ8gQdZdl9OvlglxF45fY42": true
 	}
 }

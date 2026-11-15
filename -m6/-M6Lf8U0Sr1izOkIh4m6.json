@@ -3,14 +3,16 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screen%20Shot%202020-05-08%20at%2012.24.01.png?alt=media&token=98d51eb3-2e42-4d07-91e1-b73146b73dec",
 	"descriptionMarkdown": "Octagon city block",
 	"fileName": "Screen Shot 2020-05-08 at 12.24.01.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 1409,
 		"height": 948,
 		"id": "d4Olae5"
 	},
 	"lastUpdatedDate": 1588929930100,
-	"author": {
+	"author":
+	{
 		"userId": "6V5VWH7C76TGTz52GU4XgzL2ckw2"
 	},
 	"authorId": "6V5VWH7C76TGTz52GU4XgzL2ckw2",
@@ -23,7 +25,8 @@
 		"/general/early game/",
 		"/train/track/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true
 	}
 }

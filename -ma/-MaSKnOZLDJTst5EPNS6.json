@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mr22WynbpacSCp4LlYsTlY1nz2x1"
 	},
 	"authorId": "mr22WynbpacSCp4LlYsTlY1nz2x1",
@@ -7,21 +8,23 @@
 	"createdDate": 1621842409250,
 	"descriptionMarkdown": "Hi there, it's my first post here.\n\nI read tons of posts about kovarex setups but they all seemed super complicated to me. So here is my try on a vanilla, single centrifuge (can possibly easily be expanded with multiple centrifuges), belt-only kovarex setup. Let me know what you think. I'm happy about any feedback.\n\nExplanation:\n\nThere are two loops around the centrifuge: the inner loop holds the U-235, the outer loop feeds U-238. The 2 U-238 from the process output are fed to the outer loop via the prioritized splitter at the bottom right. Any more needed U-238 is fed from the blue chest at the left . The blue chest beneath the centrifuge is just needed to start the whole thing (feed the initial 40 U-235 and can be deleted after). The inner loop will fill with U-235 and all excess U-235 will then sum up in the chest on the right (can be converted to red chest).",
 	"fileName": "Screenshot 2021-05-24 115330.png",
-	"image": {
+	"image":
+	{
 		"height": 335,
 		"id": "DUbIILv",
 		"type": "image/png",
 		"width": 322
 	},
 	"lastUpdatedDate": 1621850087596,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/mods/vanilla/"
 	],
 	"title": "Vanilla, Single Centrifuge, Belt-only, Kovarex Setup",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screenshot%202021-05-24%20115330.png?alt=media&token=8c733cff-269a-451f-ade6-78c3524fa025",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true,
 		"jr8BlPW3LzZ1e3g1boFEvX7gUED2": true
 	}

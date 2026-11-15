@@ -1,12 +1,14 @@
 {
 	"lastUpdatedDate": 1534139338430,
 	"numberOfFavorites": 4,
-	"author": {
+	"author":
+	{
 		"userId": "b1E2T6w2XSWHqUC3CrrEN8RT9I53"
 	},
 	"descriptionMarkdown": "Takes 4 input belts of ore and sorts them to 4 output belts. Pattern is 4x7 and entirely inline. Uses tunnels and line balancers, but no inserters",
 	"fileName": "20180812223434_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "qZAFqPU",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/",
 		"/belt/express transport belt (blue)/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"VWLRKEAf5rXYUs57cbHpV5OtIWq1": true,
 		"XapKJxfpaCOr004b6kXVsc5wZzd2": true,
 		"lVDSl31y8QU3fRxOGdv6CzlRq4A2": true,

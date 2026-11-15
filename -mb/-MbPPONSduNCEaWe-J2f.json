@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ClSB2LTHuWhXhyDMuYWf7AqEiFI3"
 	},
 	"authorId": "ClSB2LTHuWhXhyDMuYWf7AqEiFI3",
@@ -7,7 +8,8 @@
 	"createdDate": 1622867023537,
 	"descriptionMarkdown": "A self-contained (from an oil perspective) coal liquefaction factory.  The five-refinery setup on the left are the \"seeds\" that provide the heavy oil that is then used for the liquefaction process across the eighteen-factory setup.  It needs enough \"priming\" oil to start the process, but one input of heavy oil to a single one of the seed refineries is enough to start and eventually support the entire process.",
 	"fileName": "20210604210035_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1050,
 		"id": "9xReB6C",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Self-contained coal liquefaction setup (just add coal and water)",
-	"favorites": {
+	"favorites":
+	{
 		"ba36tH1lK1UBqVNjVGLqT0FocdO2": true,
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "W25rO3SzPoXXXMICOjPd5kWs7Jx1"
 	},
 	"authorId": "W25rO3SzPoXXXMICOjPd5kWs7Jx1",
@@ -7,7 +8,8 @@
 	"createdDate": 1650596782259,
 	"descriptionMarkdown": "Blueprint for producing red circuits",
 	"fileName": "screenshot-tick-148907.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "XRHldwC",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Beaconized Red circuit factory",
-	"favorites": {
+	"favorites":
+	{
 		"AY4UJ5ppBvOnRWFH9kaXlpuYzvp1": true
 	}
 }

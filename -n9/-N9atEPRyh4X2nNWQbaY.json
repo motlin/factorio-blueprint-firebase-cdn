@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hheB5N54ehWoDeie0bfUoYE6CMq2"
 	},
 	"authorId": "hheB5N54ehWoDeie0bfUoYE6CMq2",
@@ -7,7 +8,8 @@
 	"createdDate": 1660657399491,
 	"descriptionMarkdown": "Input an external circuit signal; have a train load those exact items quickly and accurately. How hard could it be?",
 	"fileName": "Screenshot 2022-08-16 094127.png",
-	"image": {
+	"image":
+	{
 		"height": 412,
 		"id": "1pChetC",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Circuit-driven exact count fast train loader",
-	"favorites": {
+	"favorites":
+	{
 		"u9otYPfN9OY0XUVkvgwiZxTUNsg1": true,
 		"AqmwX0N6McbIKCeR8aM0LTTF1wR2": true
 	}

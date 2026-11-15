@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RNQKhmN5VtPYk5nmq6lhpXah09q2"
 	},
 	"authorId": "RNQKhmN5VtPYk5nmq6lhpXah09q2",
@@ -7,7 +8,8 @@
 	"createdDate": 1617949476050,
 	"descriptionMarkdown": "WIP\n\n画像で似たようなのを見かけるけど BlueprintStringを見かけなかったので自分で作った。\nI see something similar in the image, but I didn't see the BlueprintString so I made it myself.",
 	"fileName": "factorio_bluprint_railway_2lane4way.png",
-	"image": {
+	"image":
+	{
 		"height": 648,
 		"id": "weIKNNe",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/train/junction/"
 	],
 	"title": "Railway cross 2Lane 4way",
-	"favorites": {
+	"favorites":
+	{
 		"VokhIBCTZbgZ23Y1awCCSlVlpWr1": true,
 		"pmUKxGbhJQZckhG2WfhhKsj2CEj2": true
 	}

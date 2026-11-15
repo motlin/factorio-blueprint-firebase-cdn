@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1kPtUEQgJBagBu1Ciu4DQR5dRc83"
 	},
 	"authorId": "1kPtUEQgJBagBu1Ciu4DQR5dRc83",
@@ -7,19 +8,21 @@
 	"createdDate": 1698907401113,
 	"descriptionMarkdown": "This build loads ~40 light green Uranium (235) for enrichment instead of using 120 (40+80 backup)\n\nThe way it works is the loading is +X and the unloading is -X. if X≥40 it wont load\n\nUnloading is 41 Uranium-235 and 2 Uranium-238 so I made Uranium-238 = 0.5X\n\nreddit post with video demo:\nhttps://redd.it/17lxo1h",
 	"fileName": "factorio Kovarex.png",
-	"image": {
+	"image":
+	{
 		"height": 749,
 		"id": "HlXx2dA",
 		"type": "image/jpeg",
 		"width": 1349
 	},
 	"lastUpdatedDate": 1698916584795,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
 	"title": "Early Kovarex Enrichment",
-	"favorites": {
+	"favorites":
+	{
 		"r5dPxcCZl1aHlbVdPeMcQDWSIuw2": true,
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true
 	}

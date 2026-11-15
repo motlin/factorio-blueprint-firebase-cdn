@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "H3QlaVpvadfVuTpGGxs7016oR2K3"
 	},
 	"authorId": "H3QlaVpvadfVuTpGGxs7016oR2K3",
@@ -11,8 +12,9 @@
 	],
 	"title": "4-lane bus tap with 0.16.17 priorities",
 	"lastUpdatedDate": 1516674284001,
-	"numberOfFavorites": 27,
-	"favorites": {
+	"numberOfFavorites": 28,
+	"favorites":
+	{
 		"nPYWG002QIY4xgU257MU4800Ezg1": true,
 		"1RoQ69IL29ZsOPK9HnWofY9qSzj2": true,
 		"CYCFZUse5fcF3jOyE364GK83GMl2": true,
@@ -46,7 +48,8 @@
 	"createdDate": 1516674284001,
 	"descriptionMarkdown": "The same 4-lane bus tap that's already in use, but additionally including splitter priorities new in 0.16.17. You can use one or both outputs.",
 	"fileName": "tap with splitter priorities.PNG",
-	"image": {
+	"image":
+	{
 		"height": 379,
 		"id": "gwUjR2h",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RgMCpioq0kZFdsAeVocbAQfk5913"
 	},
 	"authorId": "RgMCpioq0kZFdsAeVocbAQfk5913",
@@ -7,7 +8,8 @@
 	"createdDate": 1633291955628,
 	"descriptionMarkdown": "Loading and unloading stations along with the components broken out into parts to use. Missing fluid loading and unloading which is a pain to make nice.\n\nThey are chainable ie you can connect the combinators to the next train stop and set the constant signals to the matching materials it will expects to disable stops that cannot unload a full train worth of materials except the first stop to prevent it from not being able to access any stops. These designs were stolen from [Circuit Book (Green/Red/Blue)](https://factorioprints.com/view/-LWY-DinCSVmp1fy3OVa) and adapted for top and bottom unloading as well as sending materials forward and backwards relative to the train. Loading is much more basic as it just uses averages to get it to load in an even way. I definitively lost some connections while working on this.",
 	"fileName": "GuidStations.PNG",
-	"image": {
+	"image":
+	{
 		"height": 442,
 		"id": "wq4II16",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/train/left-hand-drive/"
 	],
 	"title": "2-4-0 Stations",
-	"favorites": {
+	"favorites":
+	{
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
 		"a0Ug6rccqrOicl4YYgTIixV6lOK2": true,
 		"DFb3VsY6aAdGDUwAAzRjyBAWGf43": true,

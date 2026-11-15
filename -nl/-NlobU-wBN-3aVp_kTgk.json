@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "oKo7kYMn1DU8sDZN88eNQQFNVp02"
 	},
 	"authorId": "oKo7kYMn1DU8sDZN88eNQQFNVp02",
@@ -7,16 +8,18 @@
 	"createdDate": 1702763557145,
 	"descriptionMarkdown": "Advanced Oil Production",
 	"fileName": "Oil.JPG",
-	"image": {
+	"image":
+	{
 		"height": 754,
 		"id": "TN03aft",
 		"type": "image/jpeg",
 		"width": 1921
 	},
 	"lastUpdatedDate": 1702763557402,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"title": "Advanced Oil Production",
-	"favorites": {
+	"favorites":
+	{
 		"cUku97fDotM02M52z8MNa5HgVAe2": true
 	}
 }

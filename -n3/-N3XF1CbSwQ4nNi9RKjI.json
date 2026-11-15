@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jB4PDkolTsXxmHNwYtbbWygJpgX2"
 	},
 	"authorId": "jB4PDkolTsXxmHNwYtbbWygJpgX2",
@@ -7,20 +8,22 @@
 	"createdDate": 1654137038755,
 	"descriptionMarkdown": "A handful of logic circuits that I've collected and put together into a single Book.\n\nIncludes:\n* Max: Compute maximum values for all signals across two networks (missing is equal to Zero).\n* Min: Compute minimum values for all signals across two networks (missing is equal to Zero). [not shown in Preview]\n* Snapshotter: Save all input signals, when a specific signal matches a specific value.\n* Snapshot, 2-ticks: Save all input signals, when all inputs are unchanged across two ticks.\n* Snapshot, 3-ticks: Save all input signals, when all inputs are unchanged across three ticks.\n* Counter: Basic counter building block.\n* SR Latch: Basic SR latch building block.\n* Monostable Circuit: Trigger an uninterruptible countdown with a specific input value.\n* Edge Detector: Output +/- 1 exactly when input value changes.\n* 7-segment Display: Pieces for 7-segment displays of various sizes [not shown in Preview]\n\nNo specific mods required.",
 	"fileName": "LogicCircuits.png",
-	"image": {
+	"image":
+	{
 		"height": 551,
 		"id": "cqvqO73",
 		"type": "image/png",
 		"width": 796
 	},
 	"lastUpdatedDate": 1654140614872,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/circuit/indicator/",
 		"/circuit/counter/"
 	],
 	"title": "Logic Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"HJf3XvBw1YcrswZK6GJg3AwKgCG3": true,
 		"Ww4EJ9NV5IclhjM9Ovp5l7SGEmG2": true,
 		"0rdpwQPdhgc0RFaRpodeMug1JmO2": true,

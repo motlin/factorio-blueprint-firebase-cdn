@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RJKwaaGyEhONoW71jAz17XKUyUm2"
 	},
 	"authorId": "RJKwaaGyEhONoW71jAz17XKUyUm2",
@@ -7,19 +8,21 @@
 	"createdDate": 1643621179570,
 	"descriptionMarkdown": "A device that counts every train that goes past it. Hover over substation to view the count.",
 	"fileName": "Screenshot (496).png",
-	"image": {
+	"image":
+	{
 		"height": 914,
 		"id": "LiWsLKN",
 		"type": "image/png",
 		"width": 927
 	},
 	"lastUpdatedDate": 1643621179889,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "Train Counter (Roundabout)",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,

@@ -2,7 +2,8 @@
 	"authorId": "10tbytSsJvS6fPAqS8YqXjQ3Ll52",
 	"createdDate": 1614358248596,
 	"descriptionMarkdown": "Circle based train layout, as seen at https://www.reddit.com/r/factorio/comments/lsbkit/needs_more_circles/",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 2970,
 		"height": 2970,
@@ -10,11 +11,13 @@
 	},
 	"lastUpdatedDate": 1614358248884,
 	"numberOfFavorites": 2,
-	"favorites": {
+	"favorites":
+	{
 		"u8fWVwvKXKXv15yU76ZVWr5jfE13": true,
 		"9n3V2tSzmedTbViY99rgyBIreBD2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "10tbytSsJvS6fPAqS8YqXjQ3Ll52"
 	},
 	"fileName": "factorio-Grid section.png",

@@ -1,6 +1,7 @@
 {
 	"createdDate": 1500234145541,
-	"image": {
+	"image":
+	{
 		"id": "xkKoRUg",
 		"type": "image/jpeg",
 		"width": 1388,
@@ -12,7 +13,8 @@
 		"/version/0,15/"
 	],
 	"numberOfFavorites": 10,
-	"author": {
+	"author":
+	{
 		"userId": "FmBLyS8ofBeJ2YuaPscssOYVtPm1"
 	},
 	"authorId": "FmBLyS8ofBeJ2YuaPscssOYVtPm1",
@@ -22,7 +24,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/4_reactor_nuclear_power_plant.jpg?alt=media&token=abc0e7ff-a8e6-4115-a0cc-aee49edacb71",
 	"lastUpdatedDate": 1500249934500,
 	"title": "nuclear power plant with 4 reactors",
-	"favorites": {
+	"favorites":
+	{
 		"ZRrPmXYSrfPRn0hzaKkSCOLWYf03": true,
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true,
 		"101Q2y1Osug8dkmGUgtmhxM9kjQ2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qayKu14BqlNxF2qGRkMWtO77Zs33"
 	},
 	"authorId": "qayKu14BqlNxF2qGRkMWtO77Zs33",
@@ -7,14 +8,15 @@
 	"createdDate": 1686241080320,
 	"descriptionMarkdown": "A relatively inexpensive and efficient biofuel plant that produces 90 megawatts of power.\n\n360kW of wind turbines are also included to ensure that the generators do not need to burn fuel in order to operate inserters/pumps/etc... necessary to maintain the system.\n\nWithout efficiency mods in the production facilities, the wood/fuel production process takes almost 45MW of juice to operate, so bootstrapping the system with only the wind power is not recommended. Most of this power draw is unfortunately from steam generation, so cannot be improved with mods.\n\nWith efficiency mods, and once the steam pipes have filled up, the operating draw on the system averages closer to 4.5MW.\n\nThe greenhouses mitigate all of the pollution produced by the fuel production process, but cannot combat the pollution output of actually burning the fuel for power. 6.5 air filters are required per plant stack to achieve carbon neutrality.",
 	"fileName": "factorio-90mw-biofuel-plant.jpg",
-	"image": {
+	"image":
+	{
 		"height": 879,
 		"id": "vIbPfZ2",
 		"type": "image/jpeg",
 		"width": 1081
 	},
 	"lastUpdatedDate": 1686241080408,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/mods/krastorio/",
 		"/mods/space-exploration/",
@@ -22,7 +24,8 @@
 		"/mods/aai/"
 	],
 	"title": "90MW Biomethanol Plant (K2+SE)",
-	"favorites": {
+	"favorites":
+	{
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true,
 		"G7t3hwb4OwbWsPLhPLYvnMniWPD2": true,
 		"M0KdcgGSzmOVA23Bcmp8exNwO8F2": true,

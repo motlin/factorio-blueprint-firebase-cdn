@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eKng6FknyeMMLwitc83aS9si6lY2"
 	},
 	"authorId": "eKng6FknyeMMLwitc83aS9si6lY2",
@@ -7,19 +8,21 @@
 	"createdDate": 1678645831766,
 	"descriptionMarkdown": "For use with Fluid Sending (https://factorioprints.com/view/-NQM4D-nwBRqz0YuAj28). Receives up to eight different fluids for priority use on the planet. Requires sending barrels out on the belt for further processing/reuse. \n\nSet an amount of an item you want. For fluids -40 seems to work well. Deliveries will be made until the receiver is full to that amount. ",
 	"fileName": "fluidsrecieving123.JPG",
-	"image": {
+	"image":
+	{
 		"height": 1271,
 		"id": "sm0p0gY",
 		"type": "image/jpeg",
 		"width": 1291
 	},
 	"lastUpdatedDate": 1678646953398,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Fluid Recieving",
-	"favorites": {
+	"favorites":
+	{
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true
 	}
 }

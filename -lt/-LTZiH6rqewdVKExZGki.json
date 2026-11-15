@@ -3,19 +3,22 @@
 		"/belt/balancer/",
 		"/version/0,16/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "9CNKjEywndhQ3b7KxIwXmPVhvYq2"
 	},
 	"createdDate": 1544656855857,
 	"descriptionMarkdown": "Takes two Belts as Input and swaps one Lane so they end up mixed and outputs 2 with full throughput.\n5 different Sizes of all vanilla tiers of Belts in one Book. \nAll Versions, except for the 4th one are input/lane balanced.\n\n1: 3x13\n2: 4x7 \n3: 6x4\n4: 4x7\n5: 3x8\n\nTo who ever needs to use this: please tell me why, i can see no reason for this o.0",
-	"image": {
+	"image":
+	{
 		"height": 1174,
 		"id": "mnTEcYN",
 		"type": "image/jpeg",
 		"width": 952
 	},
-	"numberOfFavorites": 10,
-	"favorites": {
+	"numberOfFavorites": 12,
+	"favorites":
+	{
 		"Ec0EtT2qHQcoMkhUtXSkVeVwMg63": true,
 		"KUafRsGImnQqqGD9L0EM5Lcn5CC2": true,
 		"J3M9hVSfQiMDN4xL7JgzDSIetvG3": true,

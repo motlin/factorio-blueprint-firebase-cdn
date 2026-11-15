@@ -1,12 +1,14 @@
 {
-	"image": {
+	"image":
+	{
 		"width": 1826,
 		"height": 1145,
 		"id": "6i2Tbur",
 		"type": "image/png"
 	},
 	"lastUpdatedDate": 1587035538445,
-	"author": {
+	"author":
+	{
 		"userId": "PuY2jnOJlmPlOtIOzCLyEQzIoHC3"
 	},
 	"descriptionMarkdown": "Building blocks for a safe rail way system based on roundabouts and right-hand drive. This includes loading and unload stations and a stacker that can support up to seven (7) trains. Note that loading station does not have chests as I prefer to park cars to function as three combined chests.\nStraights and U-turns (one exit roundabout) has alternatives without crossing.\nAll blocks have roboports for a train-wide system. It is a good idea to separate train and base networks!\n",
@@ -26,7 +28,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "SafeRails v2",
-	"favorites": {
+	"favorites":
+	{
 		"5uS9uacTm0h4TfXJRhXms4rut6S2": true,
 		"lWO1jwAhWxf3Dgb0vn5fUUpBpeI3": true,
 		"RSUniHYhthYrz4WmwrPF5cqg97C3": true,

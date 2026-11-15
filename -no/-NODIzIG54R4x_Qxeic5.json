@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hHE2fjKCFff6vyHHJOyJ7s7qe1l2"
 	},
 	"authorId": "hHE2fjKCFff6vyHHJOyJ7s7qe1l2",
@@ -7,7 +8,8 @@
 	"createdDate": 1676351108370,
 	"descriptionMarkdown": "Requires infrequent train inputs of iron plates, and U-238, as well as a generous starting supply of u-235 to enable Kovarex refinement on the recycled fuel cells. after the revolving fuel belt is saturated on a side, the first 4 cells will need to be inserted manually into the reactors, at which point the reaction will become self-sufficient (excluding shipments of iron and u238). \nTwo pressurized pipe inputs of water are also required (at least 2400 units per second each, I recommend two sets of 3 offshore pumps, feeding into sets of landpumps separated by underground pipes), making this more convenient to construct adjacent to a body of water. Due to the recycling and Kovarex refinement, no further U-235 is required to fuel this power plant, and it is also capable of fully recycling all waste; in the event that U-235 eventually reaches a surplus, the excess u-238 will then be used directly in fuel cell production instead of refinement, bypassing the train based uranium supply.\n\nProduces a maximum of approximately 475MW, and has built in fuel cycles and steam storage to avoid wasting excess fuel automatically.\nFits precisely into a block 3x3 chunks large (96x96) and contains tillable radar, roboports, and power transmission towers, as well as rails and intersections on each side.",
 	"fileName": "FactorioBlockReactor.png",
-	"image": {
+	"image":
+	{
 		"height": 1015,
 		"id": "OLwm6Sp",
 		"type": "image/jpeg",

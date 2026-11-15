@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2"
 	},
 	"authorId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1659310561367,
 	"descriptionMarkdown": "An input controller for a warehouse bus-based manufacturing hub. Similar idea to a sushi belt but faster and less error-prone. Set the requests for the warehouse bus on the constant combinator at the bottom right of the warehouses. The warehouse chain will load with 100 * the number of warehouses amount of materials set. An assembler is included as an example of a possibility of wiring simple intermediaries that will produce materials to fill the warehouse chain from materials contained in the chain.. This can also be used for recipe chaining like, but can be a bit tricky if you want to keep the buffer low. With steel furnaces as an example, a good strategy for recipe chaining stone furnace -> steel furnace would be to wire an inserter from the red wire and set a low value like 50-100, then set the constant combinators below \"L\" and \"R\" with negative item values to try and encourage certain items to not send far from where you want them.\n\nThe bus module to extend the warehouse chain is located here: https://factorioprints.com/view/-N8LYVxEC54JZqzPlzMQ",
 	"fileName": "Input Controller.png",
-	"image": {
+	"image":
+	{
 		"height": 1030,
 		"id": "pj6BNH9",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/aai/"
 	],
 	"title": "[SE | K2] Warehouse Hub Input Controller",
-	"favorites": {
+	"favorites":
+	{
 		"ah1bYcVp3GWVjJxSuByw3HluGuE2": true
 	}
 }

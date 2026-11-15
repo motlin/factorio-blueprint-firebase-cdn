@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "C4I8JuciCdOkpij2a9qZC1EHbx72"
 	},
 	"authorId": "C4I8JuciCdOkpij2a9qZC1EHbx72",
@@ -7,20 +8,22 @@
 	"createdDate": 1678152757470,
 	"descriptionMarkdown": "\"To bake a pie from scratch, you must first reinvent the universe.\"\nDoesn't work upon blueprinting, one must stop flickering RS-latches by setting one of them to \"input value\" temporarily.",
 	"fileName": "image.png",
-	"image": {
+	"image":
+	{
 		"height": 922,
 		"id": "yuSZ7N0",
 		"type": "image/png",
 		"width": 662
 	},
 	"lastUpdatedDate": 1678152871751,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/",
 		"/belt/transport belt (yellow)/"
 	],
 	"title": "Spliterless 4-to-4 Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true
 	}
 }

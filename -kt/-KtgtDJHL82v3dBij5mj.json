@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"lh9Sb6mMHBOem0bKqprUB71aBjD2": true,
 		"wzNhid5ulXa4nYwhOCG3Ani6GC72": true,
 		"HCHPmUGeZgNcpvrxwhmbHrCBz0h2": true,
@@ -17,21 +18,23 @@
 	"fileName": "20170910192848_1.jpg",
 	"lastUpdatedDate": 1505091564998,
 	"createdDate": 1505065493896,
-	"image": {
+	"image":
+	{
 		"height": 460,
 		"id": "tksVyg2",
 		"type": "image/jpeg",
 		"width": 934
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/20170910192848_1.jpg?alt=media&token=3346d85e-7264-4be8-85a5-c9a774b3aa12",
-	"numberOfFavorites": 11,
+	"numberOfFavorites": 12,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/mods/vanilla/",
 		"/version/0,15/",
 		"/moderation/screenshot missing alt info/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "QdoIqWTgUHcKONzrjETnWdL6tyY2"
 	},
 	"authorId": "QdoIqWTgUHcKONzrjETnWdL6tyY2",

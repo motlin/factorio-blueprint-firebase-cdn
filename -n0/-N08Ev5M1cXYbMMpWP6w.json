@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hZwHkMFbgzZMAbJOLlUVXv0FwJD3"
 	},
 	"authorId": "hZwHkMFbgzZMAbJOLlUVXv0FwJD3",
@@ -7,21 +8,23 @@
 	"createdDate": 1650496352862,
 	"descriptionMarkdown": "This is the Compact 480MW 48x48 reactor from https://factorioprints.com/view/-KjUiaibx5dJBC9svbMy with added circuit network logic to only insert fuel when steam is running low making it much more fuel efficient at low utilization. I also adjusted the design a bit so you can walk to the center.\n\n**For fuel efficiency to work correctly** you need to setup 4 passive provider chests close by that hold ONE uranium fuel cell each (use inserter stack override to 1 to drop fuel cells on the ground/belts and then fill chests with exactly 1 fuel cell). If you don't do this your researched construction robots might bring multiple fuel cells at once and the stack override from the requester chest into the reactor doesn't work (for whatever reason).\n\n5 Turbines are missing. 4 of them were replaced with steam tanks and one is missing in the top right as my roboport stands there :). You can add the turbines outside the 48x48 to actually reach the full 480MW.\n",
 	"fileName": "Screenshot 2022-04-21 011151.png",
-	"image": {
+	"image":
+	{
 		"height": 1260,
 		"id": "tc5cqwZ",
 		"type": "image/jpeg",
 		"width": 1259
 	},
 	"lastUpdatedDate": 1650496353573,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/power/nuclear/",
 		"/version/1,0/",
 		"/mods/vanilla/"
 	],
 	"title": "Fuel Efficient Compact 480MW 48x48 tile nuclear reactor",
-	"favorites": {
+	"favorites":
+	{
 		"ka9uPDoWwJTjLYOtXliwlzyz3zB2": true,
 		"1SRfWpST82Net1gW6jNX7pOFAVY2": true,
 		"2YnotwJC1xSI4FmOYinNljsjHbI3": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2IGShNDk6qUZpvxzd3eOizUBu3m1"
 	},
 	"authorId": "2IGShNDk6qUZpvxzd3eOizUBu3m1",
@@ -7,21 +8,23 @@
 	"createdDate": 1693174713223,
 	"descriptionMarkdown": "Uses a switch and some belts to connect a seperate power supply if batteries drop below a certain level ",
 	"fileName": "Screenshot 2023-08-28 080917.png",
-	"image": {
+	"image":
+	{
 		"height": 531,
 		"id": "L5SZdRj",
 		"type": "image/png",
 		"width": 436
 	},
 	"lastUpdatedDate": 1693174713475,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/accumulator/",
 		"/power/steam/",
 		"/power/solar/"
 	],
 	"title": "Power Connector if Battery low (accumulator low)",
-	"favorites": {
+	"favorites":
+	{
 		"9hJLNNHcGbbHFt3TIp4ZZvXxqQ52": true
 	}
 }

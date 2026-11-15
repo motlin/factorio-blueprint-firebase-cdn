@@ -3,13 +3,15 @@
 	"createdDate": 1516816857554,
 	"descriptionMarkdown": "Modular Rocket Control Unit production with Speed module production on site.\n\nThe blueprint produces more speed module then needed, but that doesn't matter as not many are stored, so no waste of ressources.\n\nRed/Green Belts could be even mixed to save on belts OR you use multiple of this blueprints in a row. \n\n3 of these are enough for 2 rocket silos.\n",
 	"fileName": "rcu.jpg",
-	"numberOfFavorites": 13,
+	"numberOfFavorites": 14,
 	"title": "Rocket Control Unit",
-	"author": {
+	"author":
+	{
 		"userId": "FB1eQGN86AdEBKGn8b3hOncdcoV2"
 	},
 	"authorId": "FB1eQGN86AdEBKGn8b3hOncdcoV2",
-	"image": {
+	"image":
+	{
 		"height": 761,
 		"id": "DphgWlu",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 	"tags": [
 		"/version/0,16/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"wW9RGHlNP6YraZFACs3NyzpwSbh2": true,
 		"06BuTBSY81e5KJpy7Kha18KDOEs1": true,
 		"Ceeucp8wN8OB5wE53dqhfH9A1QF3": true,

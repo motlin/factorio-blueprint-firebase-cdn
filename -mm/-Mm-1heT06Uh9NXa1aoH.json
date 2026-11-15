@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qGi2HSnCaYg053Jr7ZGxhp3zLvw1"
 	},
 	"authorId": "qGi2HSnCaYg053Jr7ZGxhp3zLvw1",
@@ -7,7 +8,8 @@
 	"createdDate": 1634235767513,
 	"descriptionMarkdown": "Handles input of 1 electric miner. Consumes 3.2 MW. \n\nHorizontally tileable.",
 	"fileName": "IR2 Smelting.png",
-	"image": {
+	"image":
+	{
 		"height": 1350,
 		"id": "4zC9QaY",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/other/"
 	],
 	"title": "IR2 Smelting -- Iron Age",
-	"favorites": {
+	"favorites":
+	{
 		"u62gXRdkkqZDsp8l9Kz3fZvKyZa2": true,
 		"we7GMANN5SYFeddgkztRoERAX3n2": true
 	}

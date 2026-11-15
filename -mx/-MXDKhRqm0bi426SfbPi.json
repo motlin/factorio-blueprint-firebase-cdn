@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "O6Wh9F27yiavhjSBGmF5ycVmUho1"
 	},
 	"authorId": "O6Wh9F27yiavhjSBGmF5ycVmUho1",
@@ -7,19 +8,21 @@
 	"createdDate": 1617295759295,
 	"descriptionMarkdown": "Loop that produces fuel cells",
 	"fileName": "screenshot-tick-75388078.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "aBKvZ1L",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1617295759703,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
 	"title": "Fuel  cell reprocesing/Kovarex/Fuel Cell Production ",
-	"favorites": {
+	"favorites":
+	{
 		"dHktYaUx7AX9qWBT7xi27Z5GvCy1": true
 	}
 }

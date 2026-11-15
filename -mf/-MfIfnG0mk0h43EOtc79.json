@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CI3AUQ6pb4d3FK4YdG7MaEYWlSB2"
 	},
 	"authorId": "CI3AUQ6pb4d3FK4YdG7MaEYWlSB2",
@@ -7,7 +8,8 @@
 	"createdDate": 1627049112799,
 	"descriptionMarkdown": "modified version of RockD's blueprint: https://www.factorio.school/view/-Map4CgXX6smXN2OuG2E\n\nreplace blue inserters with green ones if Inserter Capacity Bonus hasn't been fully researched",
 	"fileName": "green_circuit.png",
-	"image": {
+	"image":
+	{
 		"height": 900,
 		"id": "L8LveqU",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ysJJdUHD5VQ3RlsPBLOayz3BWYA3"
 	},
 	"authorId": "ysJJdUHD5VQ3RlsPBLOayz3BWYA3",
@@ -7,7 +8,8 @@
 	"createdDate": 1699430945511,
 	"descriptionMarkdown": "Uranium RNG\n\nRandom numbers are output at the bottom\nGreen wire as the random numbers on signal 0 and 1\nRed wire as the number of bits generated for each signal\n\nFresh numbers every 2 seconds, can be anywhere from 0 to 4 bits generated, most of the times nothing will be generated, be patient!\n\nThe output on the green wire could be empty if all generated bits are 0\nThe signals for u235 and u238 can be ignored, they will be used to connect to additional units and generate more bits per cycle\n",
 	"fileName": "Sans titre11.png",
-	"image": {
+	"image":
+	{
 		"height": 923,
 		"id": "DOSUvvu",
 		"type": "image/png",

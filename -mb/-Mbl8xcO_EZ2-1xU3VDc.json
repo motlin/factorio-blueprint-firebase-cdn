@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RNQKhmN5VtPYk5nmq6lhpXah09q2"
 	},
 	"authorId": "RNQKhmN5VtPYk5nmq6lhpXah09q2",
@@ -7,7 +8,8 @@
 	"createdDate": 1623248591532,
 	"descriptionMarkdown": "# LTN depot\n\n上下繰り返し可能\n\n左上→右下に機関車が移動する前提。\n左のレールは上→下の一方通行。\n右のレールも、上→下の一方通行。",
 	"fileName": "factorio_ltn_depot.png",
-	"image": {
+	"image":
+	{
 		"height": 1067,
 		"id": "ERmr9zQ",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/general/tileable/"
 	],
 	"title": "LTN depot tileable",
-	"favorites": {
+	"favorites":
+	{
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true,
 		"qTPHEehZxVd75yPR3mz7UOmRUGc2": true,
 		"ThXlezKEEhST36oc3PI860MEaLb2": true,

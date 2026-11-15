@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yNpCdQHeNDeqxRM9ZEhfrpiVYC53"
 	},
 	"authorId": "yNpCdQHeNDeqxRM9ZEhfrpiVYC53",
@@ -7,7 +8,8 @@
 	"createdDate": 1664301283110,
 	"descriptionMarkdown": "Robo production. Control how many robots you want to have in the network by adjusting the amount in control system.\nBlueprint comes in separated parts.",
 	"fileName": "RoboPorts.PNG",
-	"image": {
+	"image":
+	{
 		"height": 949,
 		"id": "DaWxAwb",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Compact Roboports production Vanilla 60/m",
-	"favorites": {
+	"favorites":
+	{
 		"ID2SvySEsPRsu8M8hxcmUzVsVxu2": true,
 		"3JBFgiNW0FWzn9ifDjHCmrGvwQq1": true
 	}

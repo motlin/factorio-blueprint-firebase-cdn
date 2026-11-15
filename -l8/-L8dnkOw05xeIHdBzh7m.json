@@ -7,14 +7,16 @@
 		"/general/beaconized/",
 		"/production/modules/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"KsxlwwfGD9Zx7vEWOJKMFIxycet2": true,
 		"qeW0Xd7nJxblv1K0hLJEu8y6Udq1": true,
 		"5keEuuC3juYSIkZL8YXL2ZS7Fsx2": true,
 		"CfP69eqp73QIUZF1JhnBdupp2uJ2": true,
 		"x7TK8SuuRaW8UIkkTuOdHHuj7Wl2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "8CtAVDo7d3Qk1U89wAOk3BXNVwK2"
 	},
 	"authorId": "8CtAVDo7d3Qk1U89wAOk3BXNVwK2",
@@ -23,7 +25,8 @@
 	"lastUpdatedDate": 1522194028742,
 	"createdDate": 1522193598198,
 	"descriptionMarkdown": "Late game factory for producing lvl3 modules\nRequires input of:\n- 1.3k/min - Advanced Circuit\n- 1.0k/min - Electronic Circuit\n- 300/min - Processing Unit\n\nOutput, due to not very balanced production(lvl 3 module require 5 lvl 2 modules, whilst we have 4 assembling machines)\n- Will produce up to 10 lvl 3 modules per minute.\n\nEnergy consumption:\n- avg. of 28.8 MW",
-	"image": {
+	"image":
+	{
 		"height": 564,
 		"id": "qHscaia",
 		"type": "image/png",

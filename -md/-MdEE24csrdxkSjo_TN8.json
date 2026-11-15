@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1624826982766,
 	"descriptionMarkdown": "Just some chunk aligned solar. Pretty basic but effective. The bigger ones have radar.\n\nThree different sizes are included: 1, 4, and 16 chunks. Snapped to global grid.",
 	"fileName": "chunkyv1.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1271,
 		"id": "DFGQvut",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "Chunky Solar v1",
-	"favorites": {
+	"favorites":
+	{
 		"hR9kBkjGa6VqOEtkZJMank8IHsF2": true
 	}
 }

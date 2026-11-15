@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4OyPcpmsN1QheUcAdXGvP4kz89N2"
 	},
 	"authorId": "4OyPcpmsN1QheUcAdXGvP4kz89N2",
@@ -7,14 +8,15 @@
 	"createdDate": 1631197009185,
 	"descriptionMarkdown": "Compacted green circuits, which also make it very light in terms of used modules. ",
 	"fileName": "asdasdasffas.png",
-	"image": {
+	"image":
+	{
 		"height": 364,
 		"id": "oIG220r",
 		"type": "image/png",
 		"width": 1059
 	},
 	"lastUpdatedDate": 1631197010054,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/electronic circuit (green)/",
 		"/general/beaconized/",
@@ -24,7 +26,8 @@
 		"/version/1,0/"
 	],
 	"title": "Compact beaconed green circuit(blue belt output). 7 Assemblers, 44 Speed 28 Prod modules.",
-	"favorites": {
+	"favorites":
+	{
 		"koAghxFRYiSBA2wMRYJ2gRahyHI2": true
 	}
 }

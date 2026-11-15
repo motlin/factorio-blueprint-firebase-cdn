@@ -5,11 +5,13 @@
 		"/train/unloading station/",
 		"/version/0,15/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "7fZJw6U2IuNkODcVttXvTOopf5G3"
 	},
 	"descriptionMarkdown": "**Module to inhibit buildup of higher IDs**\n\nHere you find a blueprint for a cluster of combinators that can be attached to a existing RequesterBase to add a certain behaviour. \nThose clusters are subsequently called \"module\". \n\nExplanation of the module is below. \n\n\n**A system to deliver items by train from a central base to outposts.** \n\n\nsee also: [ItemDelivery - ProviderBase](https://factorioprints.com/view/-L4ThUDlc3ebWiNTQHbv)\n\nsee also: [ItemDelivery - RequesterBase](https://factorioprints.com/view/-L4Thzw_FogBACMitAlR)\n\nsee also: [ItemDelivery - TestSetup](https://factorioprints.com/view/-L4Tj7Wzf3BhoIh_kFoE)\n\nsee also: [ItemDelivery - Requester Module \"Inhibitor\"](https://factorioprints.com/view/-LX9bQG1RsJzUXNQPRm3)\n\nsee also: [ItemDelivery - Requester Module \"BotLossPrevention\"](https://factorioprints.com/view/-LXA1qPbtXRp8KI8ZPxW)\n\n\n--- \n\n- **usecase: **\n - you are using the ItemDelivery system to build up you lategame base\n - you want to make sure that the buildup of a certain subfactory / ProductionCell is completed before another is started\n - e.g. you want to make sure that ID 400 is completed before buildup for ID 420 is begun\n - this applies for all IDs that are greater than the ID of the RequesterBase with the blocking module\n\n---\n- **usage**\n - module is blueprinted over existing RequesterBase\n - blueprint will fit to any existing RequesterBase\n - module will send a blocking signal if \n   - RequesterBase is enabled \n   - RequesterBase is at least at step 1\n   - it's own ID is reached (in the clocked counter)\n   - no item request can be made (because items of last delivery are not used up)\n   - the last step is not reached (the last step effectively disables the RequesterBase)\n - this module will not block requests of IDs lower than the RequesterBase it is attached to \n - no additional configuration is required. The RequesterBase ID is read from the existing base. \n\n--- \n- **combinator-switches**\n - the module has two constant combinators that can either \n   - enforce the blocking signal even if buildup is completed\n     - the buildup of higher IDs is supressed \n   - disable the blocking signal despite the existence of the module\n\n\n---\n- **annotation** \n - the blocking only works reliable if the distance to the next higher ID is at least 20. \n\n---\n\n- **compatibility**\n - RequesterBase v09 and above\n - ProviderBase v09 and above\n\n--- \n\n- **changelog** \n - 2019-01-26 v04\n   - initial release",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1740,
 		"height": 627,

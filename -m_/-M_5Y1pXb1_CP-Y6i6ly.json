@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "33AD6kGimhOQjkDESwHCI5e09aP2"
 	},
 	"authorId": "33AD6kGimhOQjkDESwHCI5e09aP2",
@@ -7,14 +8,15 @@
 	"createdDate": 1620386262583,
 	"descriptionMarkdown": "this is a regulator that controls how many generators are active when the main power to the base is supplied using solar and accumulators. See labelled thumbnail for details",
 	"fileName": "Screenshot (298).png",
-	"image": {
+	"image":
+	{
 		"height": 588,
 		"id": "pekTlX3",
 		"type": "image/png",
 		"width": 1624
 	},
 	"lastUpdatedDate": 1620386263808,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/power/nuclear/",
 		"/power/solar/",
@@ -23,7 +25,8 @@
 		"/version/1,0/"
 	],
 	"title": "generator regulator for solar based bases",
-	"favorites": {
+	"favorites":
+	{
 		"VFh1c0NEWmdA2t4uUPIXttfL8hF3": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true,
 		"YJStRrFfskM4j4bFRvhE8w6UeNp2": true

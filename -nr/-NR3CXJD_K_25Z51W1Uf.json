@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RDhBatqCXUcqMPbhcr3WtbKBFBn2"
 	},
 	"authorId": "RDhBatqCXUcqMPbhcr3WtbKBFBn2",
@@ -7,14 +8,15 @@
 	"createdDate": 1679402870245,
 	"descriptionMarkdown": "Compact power hub.\n\nUSE:\n- Build gradually as you unlock tech.\n- Initially direct-connect water to pipe at top.  Remove it when you unlock circuits.\n- DO NOT connect the steam plant poles to anything.  \n- Replace radar with your power grid.\n\nOPERATION:\n- Uses wood first (usually at night) when available at chests.\n- Shuts down Steam if you have other power.\n- Add power capacity if lights are low.\n\nOPTIONAL:\n- With Luzivras Factorio Power mod you can fit all of your power generation in one chunk.",
 	"fileName": "bulldog power hub.jpg",
-	"image": {
+	"image":
+	{
 		"height": 891,
 		"id": "D8tmCkY",
 		"type": "image/jpeg",
 		"width": 1328
 	},
 	"lastUpdatedDate": 1679402870656,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/general/early game/",
 		"/general/mid game/",
@@ -26,7 +28,8 @@
 		"/version/1,1/"
 	],
 	"title": "Bulldog Power Hub",
-	"favorites": {
+	"favorites":
+	{
 		"3r5P10Vd7Ect0mD3rIoJ2JUTvfR2": true,
 		"WCdYq76bjZcOznCJvh6YB3DMY2U2": true,
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true

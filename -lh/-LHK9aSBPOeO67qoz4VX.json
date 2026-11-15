@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tDcu2675GWYwhozmFE4fHokh0nD3"
 	},
 	"authorId": "tDcu2675GWYwhozmFE4fHokh0nD3",
 	"descriptionMarkdown": "A small-ish compact-ish oil processing plant.\n\nDue to beacons, the 'normal' 5-1-7 formula is a bit different. The refineries have a speed of 5.55 and a production of 30%, the chemical factories have a a speed of 5.68 and a production of 30%.\n\nThis leads to 7 refineries, 2 heavy->light and 10 light->gas factories.\n\nTotal input is 777 oil/s and 1071 water/s, both doable with a pipe less than 100 segments long. The result is barreled, but that can obv be removed. Also there is a lube factory producing lube. The heavy oil crackers are only enabled when there is enough oil.\n\nThis factory produces 74 lube/s and ~1000 gas/s",
-	"image": {
+	"image":
+	{
 		"height": 1599,
 		"id": "nECLbjG",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	"createdDate": 1531510941644,
 	"fileName": "Screenshot from 2018-07-13 21-35-50.png",
 	"title": "Beaconed compact oil processing",
-	"favorites": {
+	"favorites":
+	{
 		"xY9rEKNEQMbXOOplxstm479GMBc2": true,
 		"kcRuexny20RE5gVWwzjns5PyZvH3": true,
 		"GE6dWRZP5ocPZDzAiXVkaSpyJzi2": true,

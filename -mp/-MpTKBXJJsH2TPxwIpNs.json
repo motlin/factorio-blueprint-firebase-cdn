@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "oRbsys9ameYFLGYPzap2vkKBHfS2"
 	},
 	"authorId": "oRbsys9ameYFLGYPzap2vkKBHfS2",
@@ -7,14 +8,15 @@
 	"createdDate": 1637965154494,
 	"descriptionMarkdown": "Available in 3 belt types. This is designed to be able to be placed in the center of a bus of belts and not interfere with its surrounding lanes.\nThis is accomplished by turning the underground belts sideways compared to a traditional 1:1 lane balancer.",
 	"fileName": "balancer1.png",
-	"image": {
+	"image":
+	{
 		"height": 600,
 		"id": "xOlVR1e",
 		"type": "image/png",
 		"width": 919
 	},
 	"lastUpdatedDate": 1637965154786,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/",
 		"/belt/transport belt (yellow)/",
@@ -23,7 +25,8 @@
 		"/general/tileable/"
 	],
 	"title": "Tileable 1:1 Lane Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true
 	}
 }

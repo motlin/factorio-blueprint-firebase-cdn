@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"5SqDeisY5nbwrjUai3Yv4CBdqnl2": true,
 		"xY9rEKNEQMbXOOplxstm479GMBc2": true,
 		"nD5KgJnP8mRmFp4nmzZnKWSIzmt2": true,
@@ -26,16 +27,18 @@
 		"/mods/vanilla/",
 		"/version/0,16/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "lYTmoBKn5CTmbCsIVjRFDZQn2x43"
 	},
 	"authorId": "lYTmoBKn5CTmbCsIVjRFDZQn2x43",
-	"image": {
+	"image":
+	{
 		"height": 916,
 		"id": "ebFNLno",
 		"type": "image/jpeg",
 		"width": 916
 	},
 	"lastUpdatedDate": 1549872415368,
-	"numberOfFavorites": 12
+	"numberOfFavorites": 13
 }

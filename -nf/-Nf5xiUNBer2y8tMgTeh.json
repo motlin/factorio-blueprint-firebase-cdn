@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sODdnGORgPZeX74OPtCsiJBrccM2"
 	},
 	"authorId": "sODdnGORgPZeX74OPtCsiJBrccM2",
@@ -7,7 +8,8 @@
 	"createdDate": 1695555184741,
 	"descriptionMarkdown": "These are the blueprints from my [LTN tutorial on Github](https://github.com/quchen/factorio/blob/master/ltn.md).",
 	"fileName": "requester.png",
-	"image": {
+	"image":
+	{
 		"height": 784,
 		"id": "zRjMFDm",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/ltn/"
 	],
 	"title": "LTN train stops (with tutorial)",
-	"favorites": {
+	"favorites":
+	{
 		"xjwCWDEQK2XLKgNl2ePXxXLY7b82": true,
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true
 	}

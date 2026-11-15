@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fHzdI1yRRNaiCk2RmSsu20FHNTB3"
 	},
 	"authorId": "fHzdI1yRRNaiCk2RmSsu20FHNTB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1629236581633,
 	"descriptionMarkdown": "When repeating this blueprint in a row, the Solar Panel to Accumulator Ratio is 84:69, not 84:70, because 1 Accumulator is shared.\n",
 	"fileName": "LinearSolar.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1195,
 		"id": "OI0SXHH",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/power/accumulator/"
 	],
 	"title": "Linear Solar",
-	"favorites": {
+	"favorites":
+	{
 		"StKMH5P8SEXCGpLrvuvUeppsyR02": true,
 		"ee0y1OC2txUGS0LxGUT5PCGm9VT2": true
 	}

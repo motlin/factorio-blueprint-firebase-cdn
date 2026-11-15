@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qT2AGsjiQMUpJd5TAWXRmoZRTvV2"
 	},
 	"authorId": "qT2AGsjiQMUpJd5TAWXRmoZRTvV2",
@@ -7,19 +8,21 @@
 	"createdDate": 1673147379145,
 	"descriptionMarkdown": "From Zisteau's video titled \"Nuclear Power Without End - Factorio Space Exploration #8\"\nUses nuclear reactors as heat pipes. Infinitely tile-able. Must be built on water.\n\nThe substations aren't in the exact same spots but that shouldn't matter. I'm too lazy to make the landfill blueprint, I just use the pump anywhere mod.",
 	"fileName": "Ugntitled.png",
-	"image": {
+	"image":
+	{
 		"height": 1050,
 		"id": "ASF3o6k",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1673147379868,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/nuclear/"
 	],
 	"title": "Zisteau's Nuclear Power Without End build",
-	"favorites": {
+	"favorites":
+	{
 		"u87RAeLIkFfiWxLfvxnIbcRBCDA3": true,
 		"b4jeb86uOBXFQAqBJENfhjMGJ1J3": true
 	}

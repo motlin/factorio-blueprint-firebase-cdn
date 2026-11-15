@@ -1,15 +1,17 @@
 {
 	"createdDate": 1609617519220,
 	"fileName": "Screenshot (61).png",
-	"image": {
+	"image":
+	{
 		"height": 691,
 		"id": "PzJBQOL",
 		"type": "image/jpeg",
 		"width": 741
 	},
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 7,
 	"title": "Welcome Back",
-	"favorites": {
+	"favorites":
+	{
 		"GlABljA7Y8XOU5rOOU7oD3VpB182": true,
 		"3OaaZ5iSGjgDU8yOOt3PEpsyjMb2": true,
 		"yWfhgslv3QcoXJZ1QlqpGT2WvDx1": true,
@@ -22,7 +24,8 @@
 	"authorId": "ATfVuDThAYeVMkbCNKjhOZhgOTH2",
 	"descriptionMarkdown": "A simple but warm greeting for your immediate but unexpected  returns to your spawn point.\n\nRoboports and radar are there so you can populate the columns on either side of the message with chests of items you might like to find when you return - I always put a requester with a spidertron, remote, and appropriate equipment to safely and quickly I can get back to my body fast.",
 	"lastUpdatedDate": 1609617621102,
-	"author": {
+	"author":
+	{
 		"userId": "ATfVuDThAYeVMkbCNKjhOZhgOTH2"
 	}
 }

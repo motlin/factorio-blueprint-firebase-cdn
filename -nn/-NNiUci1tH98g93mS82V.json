@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wwvU4rWsynVgUP3o8y7eQ1rsfgK2"
 	},
 	"authorId": "wwvU4rWsynVgUP3o8y7eQ1rsfgK2",
@@ -7,7 +8,8 @@
 	"createdDate": 1675817291015,
 	"descriptionMarkdown": "Late game raw to Rocket Control Unit.  Add the following Raw materials:\nCrude Oil,\nWater,\nCoal,\nIron Ore,\nCopper Ore,\nand the system will spit out Rocket Control Units.\n\nMy goal is to make this as compact as possible.  My next focus is on increasing production while keeping the same size.  If you want to increase production on this blueprint, simply add Production modules to the rocket control units and expand the line of them westward.\n\nNote:  The crude and water inputs are labeled as copper.  this is known and will be corrected in the next iteration.  Please use crude and water, it's pretty simple to determine which is which. ",
 	"fileName": "RCU.jpg",
-	"image": {
+	"image":
+	{
 		"height": 944,
 		"id": "xFhKCbv",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Raw to Rocket Control Unit",
-	"favorites": {
+	"favorites":
+	{
 		"wc2im6vcElVVfYGMgN1AFpygFi22": true,
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true
 	}

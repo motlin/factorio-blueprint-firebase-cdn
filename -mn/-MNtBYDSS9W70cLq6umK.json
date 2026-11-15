@@ -2,7 +2,8 @@
 	"fileName": "rails_45is.png",
 	"lastUpdatedDate": 1607277391602,
 	"numberOfFavorites": 2,
-	"author": {
+	"author":
+	{
 		"userId": "Hf33mFexf0Np9KmFdaVd4jfG24Y2"
 	},
 	"authorId": "Hf33mFexf0Np9KmFdaVd4jfG24Y2",
@@ -12,13 +13,15 @@
 		"/mods/vanilla/"
 	],
 	"title": "Rails, 45 items per second",
-	"favorites": {
+	"favorites":
+	{
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true,
 		"m83kx0kZ4Qhf0VtRj6iHhJTCkFw1": true
 	},
 	"createdDate": 1607277360077,
 	"descriptionMarkdown": "Saturates one blue belt with rails.\n\nInputs are iron plates, steel plates, stone.",
-	"image": {
+	"image":
+	{
 		"height": 520,
 		"id": "2wb3EOw",
 		"type": "image/png",

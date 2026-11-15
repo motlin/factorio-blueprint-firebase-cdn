@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,21 +8,23 @@
 	"createdDate": 1678888971327,
 	"descriptionMarkdown": "~ smelting - Iron&Copper ore ~\n\ninput: 25.19/s, 0.84 RedBelt\n\noutput: 30.22/s, 1.007 RedBelt\n\npower consumption: 23.27 MW\n\nCan be connected horizontally.\n\n@Design by cowzy",
 	"fileName": "R belt smelter.png",
-	"image": {
+	"image":
+	{
 		"height": 803,
 		"id": "PO1ekcQ",
 		"type": "image/png",
 		"width": 554
 	},
 	"lastUpdatedDate": 1680733342846,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
 		"/general/mid game/"
 	],
 	"title": "1-RedBelt Beacon Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"YFlz4I9hxGRUcziA9zlcOeM6Sm72": true
 	}
 }

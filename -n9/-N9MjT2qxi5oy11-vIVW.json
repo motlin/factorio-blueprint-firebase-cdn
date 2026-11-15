@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WwRcUgQ7XpXDlKhcHnNh3acCXXS2"
 	},
 	"authorId": "WwRcUgQ7XpXDlKhcHnNh3acCXXS2",
@@ -7,7 +8,8 @@
 	"createdDate": 1660403180465,
 	"descriptionMarkdown": "Mods Used:\n\nhttps://mods.factorio.com/mod/LogisticTrainNetwork\n\nhttps://mods.factorio.com/mod/ltn-cleanup\n\nhttps://mods.factorio.com/mod/ElectricTrains\n\nhttps://mods.factorio.com/mod/WideChests\n\nhttps://mods.factorio.com/mod/miniloader\n\nStation Instructions:\n\nRename the depots \"depot\"\n\nRequesters\n\nSet the stack size \"S\" combinator (default 50)\nSet the requested item that \"S\" feeds into\n\nProviders\n\nSet the stack size \"S\"\n\nCleanup Station\n\nAdd the cleanup item to the combninator that has the trash symbol\n\nRename the cleanup station with the trash symbol and the symbol of the cleanup item\n\nConnect Green wire from combinator to LTN station input (not the stop itself)\n\nSetup the provider station as normal (stack size|rename station)",
 	"fileName": "2022-08-13 16_05_09-Factorio 1.1.61.png",
-	"image": {
+	"image":
+	{
 		"height": 999,
 		"id": "DCwpFll",
 		"type": "image/jpeg",

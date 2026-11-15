@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "q9elapfWkQMEUcndtnY0Bv8wjKl2"
 	},
 	"authorId": "q9elapfWkQMEUcndtnY0Bv8wjKl2",
@@ -7,7 +8,8 @@
 	"createdDate": 1597987110127,
 	"descriptionMarkdown": "This facility consumes these resources:\n\n* Uranium ore (express belt)\n* Iron plates (any belt)\n* Used up uranium fuel cell (requester chest)\n* 40-50 MW of electrcity (30 MW for centrifuges, 13 for beacons, etc)\n\nThis facility outputs these resources:\n\n* Uranium-235 (passive provider) 28/m\n* Uranium-238 (passive provider) 169/m\n* Uranium fuel cell (passive provider) 333/m\n\nHow to:\n\n* Start by connecting a belt of uranium ore\n* When you have 40x Uranium-235, add it into the first Kovarex Centrifuge\\\nRepeat until all have exactly 40\n* Connect iron when all kovarex centrifuges are running\n* Transport your used up fuel cells to this facility for disposal\n\nAlerts:\n* if belts become overfilled, the refinery will eventually stall if left unchecked.\n\nNOTE1: Do not put productivity modules in the kovarex machines as that will stall them eventually with an overabundance of U-235.\\\nNOTE2: Speed modules in kovarex centrifuges are optional.",
 	"fileName": "screenshot-2020-08-21-05-17-44.png",
-	"image": {
+	"image":
+	{
 		"height": 1550,
 		"id": "YBPzNIQ",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/version/1,0/"
 	],
 	"title": "Kovarex beaconed",
-	"favorites": {
+	"favorites":
+	{
 		"JXiGzEarp2bKcIUZsjYMbFGpOHP2": true,
 		"HQlknIiTChT4ajuoLKZOpSkqAbO2": true,
 		"WBbQpHbV3IRsQc3tTnFd6PZ7YPc2": true,

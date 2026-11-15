@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vyfSVhHbhrPPmmHXTei8ed68bIX2"
 	},
 	"authorId": "vyfSVhHbhrPPmmHXTei8ed68bIX2",
@@ -7,7 +8,8 @@
 	"createdDate": 1651075678742,
 	"descriptionMarkdown": "Probably one of the train loaders ever, fills a train full of items that can stack up to 100 in roughly 175 seconds if empty and 72 seconds if the station has items. Half the time for ore.\n\nAlso has enough space for undergrounds under the station, so you can make an extremely compact train loader, just don't blame me if it ain't up to par with 48 chest loaders.\n\nCan easily be placed on both sides of a station, just dont flip it.\n\nJust make sure to constantly feed it 90 items a second. We don't want the balancing to fail now, do we?",
 	"fileName": "cool.png",
-	"image": {
+	"image":
+	{
 		"height": 396,
 		"id": "OvgAOye",
 		"type": "image/png",
@@ -28,7 +30,8 @@
 		"/version/1,0/"
 	],
 	"title": "2 tile inline loader (90/s)",
-	"favorites": {
+	"favorites":
+	{
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true,
 		"8HfhNghSe2gdhj2iiGJErAXyDZC2": true
 	}

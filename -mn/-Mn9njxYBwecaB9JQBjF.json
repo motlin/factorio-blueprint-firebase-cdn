@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "I6IhiF7aivMexo3y7QJRSBPqqRv1"
 	},
 	"authorId": "I6IhiF7aivMexo3y7QJRSBPqqRv1",
@@ -7,7 +8,8 @@
 	"createdDate": 1635490135956,
 	"descriptionMarkdown": "This crossing will stop oncoming trains if you decide to cross it. But it will also not let you cross if a train already has priority to the rail segment!",
 	"fileName": "9yqymjin5cw71[1].png",
-	"image": {
+	"image":
+	{
 		"height": 947,
 		"id": "GtOyNnG",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Player Test Safe Railway Crossing",
-	"favorites": {
+	"favorites":
+	{
 		"ocWkBjblJcXc5hLKrrhOOwmFHpe2": true,
 		"ilDi3debs6PX0RVCVe1ItluYeCA3": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8DOeL4GgzHTkCuKC5Ev0pBNqk8s2"
 	},
 	"authorId": "8DOeL4GgzHTkCuKC5Ev0pBNqk8s2",
@@ -7,7 +8,8 @@
 	"createdDate": 1632229085344,
 	"descriptionMarkdown": "This will produce 1k/minute with a full line of iron plate.  Use the pipe assemblers at the bottom to control flow.  At full rate this will hit almost 1.5k engine/minute but there are 4 assemblers not really being used on the top 2 rows due to pipe supply.  Let me know if you have suggestions, this works really well in my 1k spm base to supply Chemical Science.",
 	"fileName": "Engine1kPM.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1249,
 		"id": "GSp0xRK",
 		"type": "image/jpeg",

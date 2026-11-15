@@ -1,12 +1,14 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 712,
 		"id": "OMmB8UZ",
 		"type": "image/png",
 		"width": 832
 	},
-	"numberOfFavorites": 8,
-	"favorites": {
+	"numberOfFavorites": 9,
+	"favorites":
+	{
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true,
 		"KUhD01lo2pctrfTnVN7wQXw8lmD2": true,
 		"Qlg4c53YtmYEqVSDjTYSmLkj0rv2": true,
@@ -35,7 +37,8 @@
 		"/version/0,15/"
 	],
 	"title": "YAMATO's Disco of Circuits",
-	"author": {
+	"author":
+	{
 		"userId": "QIE2KWG9txYWeZcZtcboDUSME8G2"
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WwRcUgQ7XpXDlKhcHnNh3acCXXS2"
 	},
 	"authorId": "WwRcUgQ7XpXDlKhcHnNh3acCXXS2",
@@ -7,7 +8,8 @@
 	"createdDate": 1641460136756,
 	"descriptionMarkdown": "A small collection of assembler layouts that maximise the number of inputs and use no long arm inserters. Each BP needs to be separated into individual BPs",
 	"fileName": "2022-01-06 09_07_55-Window.png",
-	"image": {
+	"image":
+	{
 		"height": 469,
 		"id": "jxoi6aT",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/general/tileable/"
 	],
 	"title": "More Assembler layouts",
-	"favorites": {
+	"favorites":
+	{
 		"oze12jqqGNPBaRHVyEruuC94eyw2": true
 	}
 }

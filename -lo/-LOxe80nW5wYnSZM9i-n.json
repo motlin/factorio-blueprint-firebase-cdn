@@ -1,11 +1,13 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 896,
 		"id": "o3LftNW",
 		"type": "image/png",
 		"width": 207
 	},
-	"favorites": {
+	"favorites":
+	{
 		"w8u5XX28eBhMjmdcJ3UaxNPB41i2": true,
 		"rzQJFqmsMzSg8PPL8pAewgZiLRG2": true,
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true,
@@ -31,7 +33,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Smart Personal Train Station",
-	"author": {
+	"author":
+	{
 		"userId": "9afngekgZUbdNYlnfB3QnABtHwB2"
 	},
 	"descriptionMarkdown": "What it does:\n- This Station will load the train with the desired ammount of items wich are set up in  the Constant Combinator.\n- If there is more items on the train the filter inserter will unload these unwanted items.\n- No need to set item filters on wagons\n- If the train/wagons get destroyed, just replace it and send it to the Station. The Station will take care of the rest as usual.\n\nWhat you got to do:\n- Set up a train with 1 Train / 5 Wagons ( You can customize it to your needs! works with more or less wagons. just needs to be configured)\n- Add the Station to the trainscedule and \"wait till - everything = 0\" as the requirement to leave\n- EDIT: place down a constantcombinator and hook it up to the red wire + configure as described to your needs\n\nHow it works:\n- The wanted items are added into the constant combinators\n- Type in the desired ammount of each item as a negative (if you want 100 coal you have to put \"-100 coal\" into the combinator)\n- Wire the combinator with the Inserters and the trainstation\n- Set the Station to \"read train contents\"\n- Setup the requests in the chests (1 item for 1 chest)\n- Setup the filter stackinserter - Set filter as the requested item of the chest it is pulling from - Activate Condition \" same item as the filter < 0 \" \n- Setup the filter inserter - overwrite stacksize to 1 - Set filter same as the filter stackinserter is using on the opposite site - Activate Condition \" same item as the filter > 0 \"\n\n [ ( for example. coal < 0 ) with -100 coal in the constant combinator the inserter will start filling the train. The train sends it's contents as a positive signal. As soon as the signal reaches 0 the inserter stops. The filter inserter will remove items one by one if the signal is above 0. Once the Signal all reach 0 the expected items are loaded and the train is free to go. ] \n\nUse:\n- I use a second blueprint (smart outpost kinda) wich I may upload if wanted. Designed for this system to operate correctly and efficient.\n- basically a outpost wich's trainstation turns off if all items wanted are present.\n- it wont turn on again untill a certain amount of any item is left. If an item reaches a \"critical\" amount the Station will turn on again.\n- the train comes in and the inserters only refill the desired items. Station shuts off till next request.\n- all outpost share the same name. So train scedule should be only the \"main station\" and the \"outpost\" wich turns on if items are needed.\n\nFeel free to ask questions and give me your feedback in the comments.",

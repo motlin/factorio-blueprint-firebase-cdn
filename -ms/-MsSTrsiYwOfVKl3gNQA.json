@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WRlP0KUWLYTQ4A9O9PHHP8sNFB12"
 	},
 	"authorId": "WRlP0KUWLYTQ4A9O9PHHP8sNFB12",
@@ -7,7 +8,8 @@
 	"createdDate": 1641172139597,
 	"descriptionMarkdown": "Early game red belt production from iron alone. Makes 1 belt/s per unit and consumes a little less than a full yellow belt of iron",
 	"fileName": "tileable red belt.png",
-	"image": {
+	"image":
+	{
 		"height": 464,
 		"id": "lLqqEFW",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/general/tileable/"
 	],
 	"title": "Early game tileable red belt",
-	"favorites": {
+	"favorites":
+	{
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true,
 		"8TUyd4Dm1TOQ6QkmHvXyhqhudc43": true
 	}

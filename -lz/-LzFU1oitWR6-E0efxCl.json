@@ -6,15 +6,18 @@
 		"/power/solar/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"o84J2EtwXAMWytkGagfGyL2cYso1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "BtwR1RhR2AM2B2mRs7f7Zly71CC3"
 	},
 	"descriptionMarkdown": "A simple solar layout that allows you to build new sections on the map within the range of the included radar. This design produces 16.468 MW and has a size of 72x72 tiles.",
 	"fileName": "Solar Farm.png",
-	"image": {
+	"image":
+	{
 		"id": "IH1PjdZ",
 		"type": "image/jpeg",
 		"width": 1638,

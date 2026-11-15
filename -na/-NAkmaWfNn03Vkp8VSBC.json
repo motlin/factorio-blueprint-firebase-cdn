@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RFBYRc7DSEalI9pbH56N7RPmYT53"
 	},
 	"authorId": "RFBYRc7DSEalI9pbH56N7RPmYT53",
@@ -7,14 +8,15 @@
 	"createdDate": 1661897173183,
 	"descriptionMarkdown": "U235 Comes in from the bottom. U238 comes in from the right side.  Once 40 pieces of U235 reach the centrifuge, it will automatically output the new U235 to the belt on the left side. The stack inserters will automatically load at their maximum speed, without waste, due to the combinators. The lower combinator, inserters and belt can be removed once the centrifuge is primed, or left as a passthrough.\n\nThis is Nilaus' kovarex design with some tweaks:\n1.  Use boxes with the stack inserters instead of belts.\n2.  No queue of U235 that needs to be built up before output begins.\n3.  Make it full-self-priming with an extra inserter and combinator at the bottom.\n4. Allow pass-through of extra U235 once primed, so that it can be ignored after building.\n\nEdit: Added two more level three speed modules to the centrifuge. Fixed typos.\n\n\n",
 	"fileName": "MatrixllamaKovorex.png",
-	"image": {
+	"image":
+	{
 		"height": 599,
 		"id": "ygXyUz8",
 		"type": "image/png",
 		"width": 599
 	},
 	"lastUpdatedDate": 1662760043997,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/production/belt based/",
@@ -24,7 +26,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Maximum Uranium - Kovarex U235 Without Waste",
-	"favorites": {
+	"favorites":
+	{
 		"Y3bxY60AnQNwJ3jcTnoepdkD9mv2": true,
 		"1P8ZTLqSk5TIlHixJiuFZ9dfxk92": true,
 		"Lzk3E159OnMtTItLyyuUmH0jVwx1": true,

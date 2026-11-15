@@ -1,13 +1,15 @@
 {
 	"lastUpdatedDate": 1501074571728,
 	"numberOfFavorites": 1,
-	"author": {
+	"author":
+	{
 		"userId": "Fj5kgqS1acXZKyeB9HV3mT6q3jz1"
 	},
 	"createdDate": 1501074390085,
 	"descriptionMarkdown": "Produces one fully loaded red belt of fertilizer out of thin air and electricity (31-32 MW). Uses MK2 chemical plants and electrolysers, MK3 assembling machines. It is recommended to prefill the tank to start smoothly.\n\nRequired mods:\n* Bob's Greenhouse mod\n* Bob's Power\n* Bob's Metals, Chemicals and Intermediates\n* Bob's Assembling machines\n* Bob's Logistics mod\n* Flow Control\n* Water Well (pump free water from the ground)",
 	"fileName": "fertilizer_plant_v1.png",
-	"image": {
+	"image":
+	{
 		"height": 589,
 		"id": "ZyQR3k8",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/mods/other/"
 	],
 	"title": "Fertilizer plant",
-	"favorites": {
+	"favorites":
+	{
 		"4r6s5gcg0ySAAGBwQZXwSwvP6oR2": true
 	}
 }

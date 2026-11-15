@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jpeo7QCpPMP5xy3g6LWPDSfn9wx2"
 	},
 	"authorId": "jpeo7QCpPMP5xy3g6LWPDSfn9wx2",
@@ -7,7 +8,8 @@
 	"createdDate": 1656795981809,
 	"descriptionMarkdown": "Contains a Primary reactor blueprint for the first reactor with Smart circuitry and a Secondary reactor blueprint that tiles all the way up the map. Uses reactors as heat pipes so very expensive to make but is optimised for very low UPS so you can scale this up massively for megabases when you don't want to resort to using solar.",
 	"fileName": "Huge Reactor001.jpg",
-	"image": {
+	"image":
+	{
 		"height": 999,
 		"id": "IMs5aRc",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/general/ups friendly/"
 	],
 	"title": "1.7GW Tile-able Low UPS Smart nuclear reactor",
-	"favorites": {
+	"favorites":
+	{
 		"x1wfbgpMtyWpXTVGbaDlEaeiLAq2": true,
 		"EleSgBuuJ0YjCIIAUoJAvlF6zSf1": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YNyNkCMN7CWgQU69AxO3iQbwCAy1"
 	},
 	"authorId": "YNyNkCMN7CWgQU69AxO3iQbwCAy1",
@@ -7,7 +8,8 @@
 	"createdDate": 1631361156337,
 	"descriptionMarkdown": "Just a set of 3-way and 4-way junctions, mostly for personal use so I don't have to copy them from a save game every time. LHD, 3-track spacing.",
 	"fileName": "junction.png",
-	"image": {
+	"image":
+	{
 		"height": 940,
 		"id": "GK2zvjT",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/train/junction/"
 	],
 	"title": "LHD 3-way and 4-way junctions",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true
 	}
 }

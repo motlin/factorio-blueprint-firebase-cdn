@@ -3,10 +3,12 @@
 		"/power/nuclear/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "3q9RBx9ECyTNnkXCV4pRZLyHLrF3"
 	},
-	"image": {
+	"image":
+	{
 		"height": 1608,
 		"id": "SEj6PeU",
 		"type": "image/jpeg",
@@ -17,7 +19,8 @@
 	"fileName": "melin_simple_nuclear.png",
 	"numberOfFavorites": 2,
 	"title": "Simple 4xNuclear, 480MW",
-	"favorites": {
+	"favorites":
+	{
 		"TdskFTIO3jZnvVunkJr5g90OCTw1": true,
 		"6xpJkBb1CcahGsWJ9s65vzViYms2": true
 	},

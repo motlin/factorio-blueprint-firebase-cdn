@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8tFylJ0RP6YkDxF0vnSIuBvpSNX2"
 	},
 	"authorId": "8tFylJ0RP6YkDxF0vnSIuBvpSNX2",
@@ -7,19 +8,21 @@
 	"createdDate": 1618796726678,
 	"descriptionMarkdown": "A display to visualise power, smelter usage ect",
 	"fileName": "unknown (1).png",
-	"image": {
+	"image":
+	{
 		"height": 269,
 		"id": "pUuoMCf",
 		"type": "image/png",
 		"width": 943
 	},
 	"lastUpdatedDate": 1618796727040,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/"
 	],
 	"title": "Circuit Graph Display",
-	"favorites": {
+	"favorites":
+	{
 		"9n3V2tSzmedTbViY99rgyBIreBD2": true
 	}
 }

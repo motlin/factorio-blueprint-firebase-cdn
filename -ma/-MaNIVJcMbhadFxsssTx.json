@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gNtDvAu5slRMIpoaJ76VztTLhJP2"
 	},
 	"authorId": "gNtDvAu5slRMIpoaJ76VztTLhJP2",
@@ -7,7 +8,8 @@
 	"createdDate": 1621757920691,
 	"descriptionMarkdown": "Set the channel you wish to broadcast to or send to in the leftmost constant combinators.",
 	"fileName": "factorio_multiplexer.png",
-	"image": {
+	"image":
+	{
 		"height": 1107,
 		"id": "Lvfd7gW",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Circuit network multiplexer",
-	"favorites": {
+	"favorites":
+	{
 		"Fwhx4HVYzVSRDjcWS3wYweUuzAs2": true,
 		"L4kIB0FgPhg0UDevesWBy6bl3O12": true,
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true

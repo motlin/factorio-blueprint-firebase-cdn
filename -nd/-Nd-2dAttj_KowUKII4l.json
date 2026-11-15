@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nQkEF8m8nDa38rf6Yvi8tELjkH42"
 	},
 	"authorId": "nQkEF8m8nDa38rf6Yvi8tELjkH42",
@@ -7,7 +8,8 @@
 	"createdDate": 1693291811795,
 	"descriptionMarkdown": "This CLA performs 16-bit additions with 4 ticks of delay from input to output.\n\nBiggest bit is always on the right, smallest always on the left.\n\nInputs :\n- carry in (green cable on far left)\n- nth bit of number A\n- nth bit of number B\n(both signals A & B must be sent on the green cables connected to the power poles at the bottom)\n\nOutputs :\n- result (on the top)\n- carry out (rightmost bit)",
 	"fileName": "Capture d’écran (35).png",
-	"image": {
+	"image":
+	{
 		"height": 852,
 		"id": "uWM2S1Q",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RcCDivYMmgYacIbyb0oJszqTrCU2"
 	},
 	"authorId": "RcCDivYMmgYacIbyb0oJszqTrCU2",
@@ -7,7 +8,8 @@
 	"createdDate": 1697470953514,
 	"descriptionMarkdown": "Provides 1 blueprint per Science type :\n - each BP takes raw ore as input from the bottom (see constant combinators to know what goes where),\n - each produces 1kspm of it's science type at the top.",
 	"fileName": "yellow-min.png",
-	"image": {
+	"image":
+	{
 		"height": 2092,
 		"id": "Bttb9Ev",
 		"type": "image/jpeg",

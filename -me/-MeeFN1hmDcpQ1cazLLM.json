@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "z92VOAgI2uRXFxoNFrBeMhqsD2z2"
 	},
 	"authorId": "z92VOAgI2uRXFxoNFrBeMhqsD2z2",
@@ -7,7 +8,8 @@
 	"createdDate": 1626354057530,
 	"descriptionMarkdown": "Just Train stop names, they are colorful and easy to see in Train GUI - little harder on map :)\n They have Index Number so for example Research have Index of 1 ( its top of the list ) Smelters have Index 2 so they are under Research, Power and other stuff have Index 3, Main Stops like MALL etc. have Index 0 ( so they are most Top on the List )\n\nThis Book is still WIP\n i still have many many stations that use ugly names... so im just gonna need some time to rename all my stations :)\n Maybe ill upload Update Soon <3333",
 	"fileName": "s3.png",
-	"image": {
+	"image":
+	{
 		"height": 415,
 		"id": "i0qxv2V",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/other/"
 	],
 	"title": "Train Stop Names",
-	"favorites": {
+	"favorites":
+	{
 		"JmZDbQTTorT5wVCvtJW24dyIZrD3": true,
 		"NtqVQ4BkKjNPe5YOW5BM8KcarnA2": true,
 		"pTE5GluQp1R31Yry7XZP1hARdJr1": true

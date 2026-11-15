@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "3EX09zeUkOVN4xtJcsiItYoDTn23"
 	},
 	"authorId": "3EX09zeUkOVN4xtJcsiItYoDTn23",
@@ -7,7 +8,8 @@
 	"createdDate": 1619390601064,
 	"descriptionMarkdown": "I've noticed a lack of concrete factory blueprints, so here's my tileable one. Stone bricks go in the top and bottom belts and ore goes in middle.",
 	"fileName": "20210425174133_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1015,
 		"id": "845Rzlq",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/version/0,15/"
 	],
 	"title": "Tileable Concrete Factory",
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true
 	}

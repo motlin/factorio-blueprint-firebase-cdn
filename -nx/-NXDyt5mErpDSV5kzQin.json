@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wVSXbP9AFMZbTiPZE0ovAgsnXbx2"
 	},
 	"authorId": "wVSXbP9AFMZbTiPZE0ovAgsnXbx2",
@@ -7,19 +8,21 @@
 	"createdDate": 1686026031742,
 	"descriptionMarkdown": "Automatic production.\nCounts products in the network.\nAutomatically adds required ingredients to production",
 	"fileName": "Auto Mall.png",
-	"image": {
+	"image":
+	{
 		"height": 655,
 		"id": "QoRpe4g",
 		"type": "image/png",
 		"width": 1689
 	},
 	"lastUpdatedDate": 1686049456896,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/production/mall (make everything)/"
 	],
 	"title": "Auto Mall (Crafting Combinators)",
-	"favorites": {
+	"favorites":
+	{
 		"qNMD2RJpIDRv09oSz6w7pYYEOdy1": true,
 		"zVVk7GVeblcAwWqO9OFmYlDiuh32": true,
 		"AqmwX0N6McbIKCeR8aM0LTTF1wR2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2"
 	},
 	"authorId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2",
@@ -7,7 +8,8 @@
 	"createdDate": 1618441215530,
 	"descriptionMarkdown": "A simple metro system that sends the train when a passenger is at the gate. No combinators and nothing very fancy, the train just goes around in a loop. To build your own metro, just copy and paste the stations as needed, and connect all the stations with green wire. Enjoy!",
 	"fileName": "20210414165740_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "DfMeXnI",
 		"type": "image/jpeg",
@@ -16,7 +18,8 @@
 	"lastUpdatedDate": 1618441215652,
 	"numberOfFavorites": 2,
 	"title": "Simple Metro",
-	"favorites": {
+	"favorites":
+	{
 		"edD3c21p5USPtTIgIdqW659UNPs1": true,
 		"0fhM74QFcEhauQvZnqERgot7RRL2": true
 	}

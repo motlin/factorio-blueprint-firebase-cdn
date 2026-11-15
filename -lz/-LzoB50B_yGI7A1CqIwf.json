@@ -10,14 +10,16 @@
 	],
 	"title": "2x2 Idiot-Proof Smart Reactor",
 	"fileName": "factorio_CFuFCcnc1E.jpg",
-	"image": {
+	"image":
+	{
 		"height": 752,
 		"id": "QcdlvSO",
 		"type": "image/jpeg",
 		"width": 1597
 	},
 	"lastUpdatedDate": 1580526372488,
-	"author": {
+	"author":
+	{
 		"userId": "pT6TaG3U1kZVLzOYpPE5hQbREnl1"
 	},
 	"authorId": "pT6TaG3U1kZVLzOYpPE5hQbREnl1",
@@ -25,7 +27,8 @@
 	"createdDate": 1580349808850,
 	"descriptionMarkdown": "**Stats**\n\nMaximum power output of 480MW (up to 600MW when used with solar)\n\n**Setup**\n\nPlace this reactor down and supply it's four water intake pipes with the water from at least 6 offshore pumps, pressurize this water with pumps. That's it. The reactor requires no manual startup or initial fuel insertion. It starts itself up upon receiving fuel, and will be able to restart itself if it ever runs out.\n\n**Description**\n\nThis compact nuclear setup contains 4 reactors, all supplied with fuel by bots. The reactors are set up to automatically conserve fuel during times of low power consumption, only turning on when more power is needed. It also will warn the player of excessive power consumption with a notification icon of a copper wire saying \"Low Power\".\n\nThis reactor was designed to be used along with solar panels to provide a factory with even more power, up to 600MW. Excess steam is buffered in tanks during the day when the solar panels are active, and this steam is consumed for power at night. This makes accumulators unnecessary. With this reactor, you are now free to place only solar panels in your solar farms.\n\n**Controls**\n\nThe reactor comes with a single constant combinator that can be used to force the reactor to turn on or shut down. Set the white signal to 100k to force the reactor to consume fuel and turn on, or set it to 0 to force the reactor to shut down and not consume fuel. The white signal is 80k by default. It's value determines when the reactor will shut down to conserve fuel.",
 	"numberOfFavorites": 10,
-	"favorites": {
+	"favorites":
+	{
 		"mwTpoIFBSVTzYUStC0tNay5QzoA2": true,
 		"uPXNAXldJ4a7B0UN7UtHSWfYqW12": true,
 		"3kHQwHN3KCNQ0rQ82I1TMyMpAhk2": true,

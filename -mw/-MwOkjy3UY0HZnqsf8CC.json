@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9LSmltTd9rYNGkbahYkkkweG35Q2"
 	},
 	"authorId": "9LSmltTd9rYNGkbahYkkkweG35Q2",
@@ -7,7 +8,8 @@
 	"createdDate": 1645404684358,
 	"descriptionMarkdown": "To begin configuring the game first place the grid and the main controller connected to the grid.\n\nThen on every cell you want to make alive just put any signal with a value of 1 on the constant combinator.\n\nOn the main constant combinator add a value of the symbol of the configuration you want. Remove it afterwards.\n\nThen add the symbol ✅ to start the grid.\n\nR signal: Reset the entire grid\nT signal: Ticks per step",
 	"fileName": "Screenshot (37).png",
-	"image": {
+	"image":
+	{
 		"height": 662,
 		"id": "4mh5x7S",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "Conway's Game of Life by DaviAMSilva",
-	"favorites": {
+	"favorites":
+	{
 		"IAJ9hnewZYRKgcaDUg8KYIKvU333": true
 	}
 }

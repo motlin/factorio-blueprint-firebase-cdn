@@ -10,20 +10,23 @@
 	"fileName": "LTN stations 2.png",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/LTN%20stations%202.png?alt=media&token=a4547753-cdf0-40f9-8506-b3728d61d143",
 	"lastUpdatedDate": 1507409290133,
-	"numberOfFavorites": 21,
-	"author": {
+	"numberOfFavorites": 22,
+	"author":
+	{
 		"userId": "ID69gZJo8VUogRLCwxCbBdIdaCf2"
 	},
 	"authorId": "ID69gZJo8VUogRLCwxCbBdIdaCf2",
 	"descriptionMarkdown": "See [this Reddit post](https://www.reddit.com/r/factorio/comments/73xyd5/) for info.\n\nStations are designed for bot loading/unloading, but can easily be modified for belts.\n\nLast updated 2017-10-07",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "N1yryTM",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"title": "Logistic Train Network Depot/Loading/Unloading Stations",
-	"favorites": {
+	"favorites":
+	{
 		"wctEyqNiHpcG0kVhMHAzMv4od6n1": true,
 		"V0Q4SJK58phP2jEreBbaRbNCWi92": true,
 		"PhS1ggQvnkZODooxr6ijo4Ca3Fb2": true,

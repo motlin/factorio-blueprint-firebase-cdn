@@ -8,13 +8,15 @@
 		"/version/0,16/",
 		"/power/nuclear/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "LRm7ONVbw9PqiQxW4sdLR396GYX2"
 	},
 	"createdDate": 1553827650920,
 	"descriptionMarkdown": "2x3 Nuclear Reactor Setup using 6 Reactors, 80 Exchangers, and 138 Turbines.  Bot fed.  Tried to keep some light aesthetics in mind.  Definitely NOT UPS optimized, but should be fuel efficient.  Blueprint is just for half the shown picture, 1.6GW in the picture. Steam systems will combine and work together when placed next to eachother as shown, though each blueprint is capable of fully running (800 MW) on its own.   Just need to attach 7-8 offshore pumps or a fluid station if there's no nearby water, and have reactor fuel available in the bot network.  Can probably be converted to belts but it would take a little work.",
 	"fileName": "Factorio 0.17.21 3_28_2019 10_41_02 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "zbWErAO",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 	"lastUpdatedDate": 1553867107833,
 	"numberOfFavorites": 3,
 	"title": "800 MW Reactor Rectangle",
-	"favorites": {
+	"favorites":
+	{
 		"wJTgxTSUSTW8pxP8gHJORPznqE52": true,
 		"vu9x82xA5HaId4IpOEpJvnbOHDz2": true,
 		"nE5qYjXcnJVGFEfdPmjwYCCeWM22": true

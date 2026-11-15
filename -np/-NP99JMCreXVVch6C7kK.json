@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PjyCPfZ091e2SUFPMu6wGNWZd6B3"
 	},
 	"authorId": "PjyCPfZ091e2SUFPMu6wGNWZd6B3",
@@ -7,7 +8,8 @@
 	"createdDate": 1677355206518,
 	"descriptionMarkdown": "автоматически выдает один активный уран и запускает цикл заново\n\nAutomatically outputs one active uranium and restarts the cycle",
 	"fileName": "rgerg.png",
-	"image": {
+	"image":
+	{
 		"height": 446,
 		"id": "eVk8JyR",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/power/kovarex enrichment/"
 	],
 	"title": "система обогащения урана (модульная) / Uranium Enrichment System (Modular)",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true
 	}
 }

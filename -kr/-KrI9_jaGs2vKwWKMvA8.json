@@ -1,7 +1,8 @@
 {
 	"authorId": "4POMqXHwmtatNNqubcNRuFoCYml2",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Solar.PNG?alt=media&token=1fbb9780-71f1-43f3-aedc-365fc33c2d00",
-	"favorites": {
+	"favorites":
+	{
 		"60ZlSlFY9VSHKz2iXzgPFbnaXey2": true,
 		"PMtka9hzl8cxjPJjZrJc6OLMBK73": true,
 		"q4WNCUZBHbaZyAgM1ITSuVAvCqq1": true,
@@ -110,20 +111,22 @@
 		"k23EXV6CQNP76hEWfyLAcWwqOsl2": true,
 		"p09lW5GIFqPBL5l3QAmZh6Bc3353": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "4POMqXHwmtatNNqubcNRuFoCYml2"
 	},
 	"createdDate": 1502486355089,
 	"descriptionMarkdown": "Tileable Solar/Accumulator blueprint with 208 Solar / 188 Accumulators\nThis is tiled by overlapping the outer ring of accumulators with the next blueprint. For that reason you cannot compare the ratio 208/188 vs. the ideal 25/21 ration. When tiled this blueprint gets really close to the ideal ratio,\n\nThe blueprint is used extensively in my YouTube Lets Play series \"My Megabase\": https://www.youtube.com/playlist?list=PLV3rF--heRVvamjqOwgBBfaw0ZQ3uigOl",
 	"fileName": "Solar.PNG",
-	"image": {
+	"image":
+	{
 		"height": 936,
 		"id": "GXzrPPe",
 		"type": "image/jpeg",
 		"width": 1181
 	},
 	"lastUpdatedDate": 1502486355089,
-	"numberOfFavorites": 106,
+	"numberOfFavorites": 107,
 	"tags": [
 		"/power/accumulator/",
 		"/power/solar/"

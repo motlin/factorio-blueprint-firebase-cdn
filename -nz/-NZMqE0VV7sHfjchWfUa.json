@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PtwN3lP9uHSSxdtmVAa9AqcDpU02"
 	},
 	"authorId": "PtwN3lP9uHSSxdtmVAa9AqcDpU02",
@@ -7,20 +8,22 @@
 	"createdDate": 1688322240751,
 	"descriptionMarkdown": "Basic LTN depot for 6 trains, 4 cars each, with solids unloading capability.",
 	"fileName": "4eb3375b-4af8-4415-8d3a-8ba243801c92.png",
-	"image": {
+	"image":
+	{
 		"height": 1006,
 		"id": "yxfHj7P",
 		"type": "image/jpeg",
 		"width": 1566
 	},
 	"lastUpdatedDate": 1688322240988,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/ltn/",
 		"/version/1,1/"
 	],
 	"title": "Basic 6x LTN depot",
-	"favorites": {
+	"favorites":
+	{
 		"eNQYJc3lHSXbMUiL3upBwXgnvmi2": true
 	}
 }

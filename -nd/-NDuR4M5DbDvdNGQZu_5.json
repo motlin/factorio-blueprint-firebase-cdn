@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xfF215xfixREEw3eQSpl4GVpISm1"
 	},
 	"authorId": "xfF215xfixREEw3eQSpl4GVpISm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1665280268051,
 	"descriptionMarkdown": "The items per second monitor will... monitor a transport belt and count the number of items that pass through it per second. If, however, the average number of items per second is lower than the limit value you set, an alert is given (visible on the map). This way you can be alerted directly if a resource runs out.\n\nSeveral parameters can be pushed :\n\nOn the top right it is the monitoring time on which the average of items will be calculated :\n- __S__, the number of seconds to calculate this average (choose at least 10 seconds)\n- __M__, is the \"margin time\" of the interval associated with the count it MUST BE less than S / 2 otherwise the calculation will not be done (if you don't understand what it does, put 1/3 of S).\n\nAt the top left the limits:\n- __L__ the limit for the red alert : 3, 2, 1 for example ...\n- __W__ when it should issue a warning (this is the time when it would be good to \"look\" at it) it will issue a yellow alert.\n\nNote: When the belt is in saturation (even if the limit is set higher than) then the alert is not given.\n",
 	"fileName": "Clipboard_2022-10-09-03-36-08.png",
-	"image": {
+	"image":
+	{
 		"height": 1853,
 		"id": "jiJJ7SR",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "Items / second monitor",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

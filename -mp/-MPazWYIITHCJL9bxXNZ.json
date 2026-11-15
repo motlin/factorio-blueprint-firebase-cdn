@@ -3,14 +3,16 @@
 	"createdDate": 1609119439093,
 	"descriptionMarkdown": "Combinators are what to input where",
 	"fileName": "bots 4.0.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1065,
 		"id": "U2PCQxx",
 		"type": "image/jpeg",
 		"width": 1920
 	},
-	"numberOfFavorites": 4,
-	"favorites": {
+	"numberOfFavorites": 5,
+	"favorites":
+	{
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true,
 		"VjQKBjnonCMhsYXKgQOSGm97xz62": true,
 		"SgR8Rb2kZ1Szxcbl9LNC2b7rofr2": true,
@@ -23,7 +25,8 @@
 		"/production/robots/"
 	],
 	"title": "Bot Manufactorum V4.0 with labels",
-	"author": {
+	"author":
+	{
 		"userId": "IbvrHIkVr7aLNTbY6okcaaLBtGF2"
 	}
 }

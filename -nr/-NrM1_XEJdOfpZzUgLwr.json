@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7t5xZ28BtmSLvrXhQRKeuL05Nmr1"
 	},
 	"authorId": "7t5xZ28BtmSLvrXhQRKeuL05Nmr1",
@@ -7,21 +8,23 @@
 	"createdDate": 1708709796077,
 	"descriptionMarkdown": "Features:\n\n* Each reactor outputs the full 160MW, except for the 4 at the ends. Proof: [https://imgur.com/ZGC7FVS.png](https://imgur.com/ZGC7FVS.png) 116 reactors running for 1 hour under maximum load gives 112\\*160MW + 4\\*120MW = 18.4GW. Reactors in the center never get above 901 degrees, so no fuel is wasted (when under maximum load)\n* 11 tiles wide, but with a \"grid size\" of 10 (power poles are shared between adjacent tiles). 318 tiles high.\n* Input fuel cells and output spent fuel are fed in/out from the same side, allowing easy expansion to the other side\n* Up to 6000 reactors can be tiled in a row (almost 1 terawatt) before the spent cells will fill up the red belt -- this can be upgraded to a blue belt or both sides of the belt could be used to get this up to 2.88 terawatts\n* Blueprint includes landfill for placing on a lake\n* All of the offshore pumps are close together, so the lake only needs to be 26 tiles wide (and as long as the row of reactors, of course)\n* Very little component wastage -- heat exchangers are at the exact ratio, and 55 steam turbines are used while 54.98 are required\n* Not buffered -- each reactor will consume exactly 1 fuel every 200 seconds, regardless of how much power the factory actually uses. Buffering is generally [not necessary](https://www.youtube.com/watch?v=Qw_NzPuccxk&t=2051s)\n\nTo place, find a like that is at least 26 tiles wide and is as long as possible. Hold shift while placing the blueprint to get the landfill down first. Once all the landfill is placed, place the blueprint again to place the buildings. You can drag while holding the mouse to tile, or you can line it up manually by looking for where arrows appear that show that the underneathies connect (be careful! If the landfill is placed wrong, it's impossible to remove without mods)\n\nPotential improvements:\n\n* A smaller design for the ends, where the reactors only produce 120MW instead of 160MW\n* UPS optimizations -- I'm not very sure how to do this. My test with 116 reactors allowed me up to around 320UPS, which is pretty good IMO\n* Output spent fuel cells to both sides of the belt. This is a fairly trivial modification, but I didn't think it was worth the few extra pieces of belt and landfill in order to support >1.5TW.\n* The number of pumps could be reduced",
 	"fileName": "screenshot-tick-9230798.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "eLzr0Fy",
 		"type": "image/jpeg",
 		"width": 2560
 	},
 	"lastUpdatedDate": 1708709796327,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/nuclear/",
 		"/general/tileable/",
 		"/mods/vanilla/"
 	],
 	"title": "Tileable nuclear",
-	"favorites": {
+	"favorites":
+	{
 		"twSEqheFcBUCMW0Xvm6DWSZnGnB2": true
 	}
 }

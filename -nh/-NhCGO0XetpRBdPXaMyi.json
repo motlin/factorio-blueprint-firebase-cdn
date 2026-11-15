@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,14 +8,15 @@
 	"createdDate": 1697808486677,
 	"descriptionMarkdown": "・Minimum 100x100 square grid based on robot station\n\n・Can be made to any size you like, such as 200x200, 300x300, etc.\n\n・You can extend the straight line as much as you like.\n\n\n1020/2023@cowzy",
 	"fileName": "スクリーンショット 2023-10-23 043559.png",
-	"image": {
+	"image":
+	{
 		"height": 698,
 		"id": "Shad26R",
 		"type": "image/png",
 		"width": 1106
 	},
 	"lastUpdatedDate": 1698003509072,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"title": "Multi GRID Rail",
 	"tags": [
 		"/general/chunk aligned/",
@@ -23,7 +25,8 @@
 		"/general/tileable/"
 	],
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202023-10-23%20043559.png?alt=media&token=d5b21deb-5b3d-4f99-b941-7b1bb696463a",
-	"favorites": {
+	"favorites":
+	{
 		"zrX4vJBYYOggDQWmufyzhM2OJrZ2": true,
 		"fbSPTcH3o9d2sXroYFB3TXlVKZ82": true
 	}

@@ -6,7 +6,8 @@
 		"/mods/vanilla/",
 		"/version/0,14/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "6mQ7yhBNSMV0yK84HsbvpU59qIa2"
 	},
 	"authorId": "6mQ7yhBNSMV0yK84HsbvpU59qIa2",
@@ -14,14 +15,16 @@
 	"createdDate": 1482098431759,
 	"descriptionMarkdown": "A row of balanced solar panels and accumulators.  Easy to tile one row at a time.  If you flip it around, you can mirror it to make it symmetrical, if you have enough space.",
 	"title": "Panel Accumulator Row",
-	"image": {
+	"image":
+	{
 		"width": 1920,
 		"height": 1080,
 		"id": "feXiv2V",
 		"type": "image/jpeg"
 	},
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"FUPNuTqREVUgdpLgGwKtyYv3iKH2": true,
 		"DkiGlMSxZjMMPirttD2P2Pzyqge2": true,
 		"GzxCrd4gBxUArz93p1sMacp9jd93": true

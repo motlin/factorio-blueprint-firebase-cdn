@@ -1,17 +1,19 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "aQUv89N22vezowRkgHfI3VNOGhJ2"
 	},
 	"authorId": "aQUv89N22vezowRkgHfI3VNOGhJ2",
 	"lastUpdatedDate": 1590443416570,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/power/accumulator/",
 		"/mods/vanilla/",
 		"/version/0,18/",
 		"/power/solar/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"cWjI29AjZpV6UIeHNVtFtHgNGAn2": true,
 		"3LQpMA9g8hXK3r2GuNMhFHa5gQd2": true,
 		"uNaLZB7XMtXaHG6sEnZcV225euq1": true,
@@ -22,7 +24,8 @@
 	"createdDate": 1590210075889,
 	"descriptionMarkdown": "Small Solar / Accumulator [repeatable]\n\nI use the optimal ratio 0.84 accumulators per solar panel.\n\nFeatures:\n\n100/84 solar/accumulator perfect ratio\n\nnetworked roboport for easy solar field expansion\n\nStats:\n\n- 100 Solar panels\n- 84 Accumulators\n- 4 Substations\n- 1 Roboport\n- 36 x 36 tile footprint\n",
 	"fileName": "Capture d’écran (157).png",
-	"image": {
+	"image":
+	{
 		"id": "44d3T9U",
 		"type": "image/jpeg",
 		"width": 983,

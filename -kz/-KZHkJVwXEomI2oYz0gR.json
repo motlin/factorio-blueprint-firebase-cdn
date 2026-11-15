@@ -6,11 +6,13 @@
 		"/belt/express transport belt (blue)/"
 	],
 	"title": "4-to-4 Belt Balancer",
-	"author": {
+	"author":
+	{
 		"userId": "lP2DMMRDX3OYXzkzLM0zcpEOt2c2"
 	},
 	"descriptionMarkdown": "Takes up to 4 inputs and outputs equally onto 4 belts. Original design by Madzuri: https://www.twitch.tv/madzuri",
-	"image": {
+	"image":
+	{
 		"id": "YZgDFc8",
 		"type": "image/png",
 		"width": 224,
@@ -22,7 +24,8 @@
 	"blueprintString": "H4sIAAAAAAAA/6WUwYqDMBCGX0U8J4ux7l5KLn2RktWhBNKJJCNYxHffqN3LNmrjngSZf+bPNz/T2MzYWpnsKgdA0qTBy2FAdQeZQ9868J771mgicDlrrQ8l\nFuXQSy4+PtlD8moc2VuCYrWenELfWkf8Gwz9GVNOotMRUZkmKhYNa7SDev5Zvug7bMDdnA3ftQ6nkdGjDRrbUdtRnmZcvJj4SjSxtPiXC3EAuThAfF5TsU18\nb2NF4kgR16xk/JlZkc6i2N7hLpYjKCM29wMrfpOiMRqUTTIRl2+kc2/kHttENiKOZvOsRdK/ddVC+ch0bXG6nl7fUBk5PN9IcM/ZSqsgCrj62d5SUnGyvMou\n4RXZRRmF9VR2dkCdw+x6Bmx+ACnKUf61BQAA\n",
 	"createdDate": 1482078374193,
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/4-to-4%20Belt%20Balancer.png?alt=media&token=207f5b8d-d610-44c1-a0ea-ed8a2632044a",
-	"favorites": {
+	"favorites":
+	{
 		"ZozZ6r1GZSRQJc5UnVd8Ox25fS43": true,
 		"cTx5Fr0F2IT18BEq8QFo68fN7fs1": true,
 		"JCDu19n05zTsCABLNroLXCi7gtv2": true,

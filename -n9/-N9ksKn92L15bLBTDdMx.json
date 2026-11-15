@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EyecpwfzRzXkkeg3nBE2XlXYnvd2"
 	},
 	"authorId": "EyecpwfzRzXkkeg3nBE2XlXYnvd2",
@@ -7,16 +8,18 @@
 	"createdDate": 1660824935677,
 	"descriptionMarkdown": "Simple yet effective, especially when layered in a grid next to each other.",
 	"fileName": "20220818081305_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "z7j6oCO",
 		"type": "image/jpeg",
 		"width": 2560
 	},
 	"lastUpdatedDate": 1660825008836,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"title": "Laser Grid",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"mZWvK518iZZLOhqKFbNiZqqIzj02": true
 	}

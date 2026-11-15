@@ -1,6 +1,7 @@
 {
 	"title": "LTN Creation module",
-	"favorites": {
+	"favorites":
+	{
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"0hl206XAZDYNRafblxoYAZbgj9W2": true,
 		"goTwXW9UgwMFY9lAIYZB98spntS2": true
@@ -9,7 +10,8 @@
 	"fileName": "dsghawerjhaer.JPG",
 	"createdDate": 1528302859095,
 	"descriptionMarkdown": "Part of a No belts challenge with this mod https://mods.factorio.com/mod/OnlyTrainTransportation\n\nThis is meant to be chained together in rows upon rows 1 after the other\nHere is a example of how the network could look https://i.imgur.com/dmm1xbp.png\n\nLeft side double track raw mats come in on the right(left side of the double track is downwards)\nRight side double track trains come in to pick up what ever is being produced\n\nThe idea is that you stack 5 or 10 after each other and make it so that the trains can come back down again via the other side(or in my case on a whole other double sided track)\n\nEdit the assembly machine's and the top left constant combination to the items required in the recipe your crafting\n\nMods needed:\nhttps://mods.factorio.com/mods/Optera/LogisticTrainNetwork\nhttps://mods.factorio.com/mod/bobinserters\n\n\nUpdate: 07/06/18:\nAdded mod list and extra explanation\n",
-	"image": {
+	"image":
+	{
 		"id": "IojPI9D",
 		"type": "image/jpeg",
 		"width": 420,
@@ -21,7 +23,8 @@
 		"/mods/other/",
 		"/version/0,16/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "J22FTW8uFhZbbuSO27IoBMr9af83"
 	},
 	"authorId": "J22FTW8uFhZbbuSO27IoBMr9af83"

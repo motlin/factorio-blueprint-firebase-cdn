@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2"
 	},
 	"authorId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2",
@@ -7,21 +8,23 @@
 	"createdDate": 1651868934732,
 	"descriptionMarkdown": "Автономный локатор на солнечной энергии.",
 	"fileName": "радар.png",
-	"image": {
+	"image":
+	{
 		"height": 512,
 		"id": "OsZh4RL",
 		"type": "image/png",
 		"width": 514
 	},
 	"lastUpdatedDate": 1651868935847,
-	"numberOfFavorites": 7,
+	"numberOfFavorites": 8,
 	"tags": [
 		"/power/accumulator/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Автономный локатор",
-	"favorites": {
+	"favorites":
+	{
 		"FkwPOk7dK6hN76Trl2Lw6vwBA3V2": true,
 		"9jA2nY7gZRbXeBGvhBh503UxrmT2": true,
 		"Dt1eznZCOeOjzHD7kmK7WsupjWW2": true,

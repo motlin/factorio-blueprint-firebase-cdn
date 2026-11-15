@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Tc46AXiYoFPDVne8kGkHg5Z7we22"
 	},
 	"authorId": "Tc46AXiYoFPDVne8kGkHg5Z7we22",
@@ -7,7 +8,8 @@
 	"createdDate": 1684557457374,
 	"descriptionMarkdown": "Delays minelaying/repair until after biter attack is finished\n\nParameters:  P= total period, S = start time (ticks).  red combinator by left pole.\n\nInputs: any set of signals. can be flamethrower fuel or total turret ammo.red wire on left pole\n\nControl Narrative: On input change, dot wraps around from P and counts up.\n when dot>S, mines/kits transfered from iron chest to yellow chest.\n When dot<S or dot=P, mines/kits transferred from yellow chest to iron chest. \nsend supplies to left inserter\nsend supplies to left inserter. This will maintain fill level in the iron chest as to avoid causing clogging.",
 	"fileName": "minelayer.png",
-	"image": {
+	"image":
+	{
 		"height": 736,
 		"id": "3toYtuI",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Minelaying/repair permissive",
-	"favorites": {
+	"favorites":
+	{
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VG6Jh4EW6LgUNP72gGAEzkywz2x1"
 	},
 	"authorId": "VG6Jh4EW6LgUNP72gGAEzkywz2x1",
@@ -7,19 +8,21 @@
 	"createdDate": 1661011967534,
 	"descriptionMarkdown": "A signal multiplexer from doshdoshingtons video",
 	"fileName": "Multiplexer example.png",
-	"image": {
+	"image":
+	{
 		"height": 438,
 		"id": "b2KwjTG",
 		"type": "image/png",
 		"width": 1365
 	},
 	"lastUpdatedDate": 1661011967851,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "Signal Multiplexer",
-	"favorites": {
+	"favorites":
+	{
 		"5h7kuFgvmvdLXeCJk64LGXZZkFx1": true
 	}
 }

@@ -10,16 +10,19 @@
 		"/mods/vanilla/"
 	],
 	"title": "Logistics bot catcher",
-	"favorites": {
+	"favorites":
+	{
 		"xY9rEKNEQMbXOOplxstm479GMBc2": true,
 		"jbvu7KqXNxZIaAIZjRNtOULyRVs2": true,
 		"Yn9eEAQKSjP22wESxwPbmdoqqpU2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"descriptionMarkdown": "For when your have (too many spare) logistics bot spread all over your network, you cannot make any more, but you need some for a distant outpost, here's a simple logistics bot 'trap'.\n\n**How to use**\n\n- Put down the blueprint\n- Put something that you don't use in your factory, into the provider chest at the bottom the screen. Burner miners are good.\n- Get the requester chest to request a large number of what you put in the provider chest\n- Don't have so many things in the provider chest so that it is never empty. It must be empty some of the time, so that the bots land\n- Watch, as logistics bots land, and fly into the trap\n\n** How it works **\n- Bots fly to the provider, then the very short distance to the requester. Then they land in the roboport\n- When they land, the purple inserter grabs them from the roboport, if the number of available logistics bots is not zero\n- Simples",
-	"image": {
+	"image":
+	{
 		"height": 1002,
 		"id": "biI3x7K",
 		"type": "image/jpeg",

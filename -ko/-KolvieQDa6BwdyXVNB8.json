@@ -1,12 +1,14 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4POMqXHwmtatNNqubcNRuFoCYml2"
 	},
 	"authorId": "4POMqXHwmtatNNqubcNRuFoCYml2",
 	"blueprintString": "0eNrdWttumzAYfhXka6iwMZDkMhfTbqo9wDRFpPEqq8QgDlWjinefSdSELiT+f8CjWqQIYeDzMd/B5J1s01rkhVTVZptlL2T1fikpyepn57S9Jp8ydSou5bNK0rasOuSCrIisxJ64RCX79qwqElXmWVF5W5FWpHGJVDvxRla0+eUSoSpZSXFCOp4cNqreb0Whb7iF4ZI8K/VjmWpr1VAec8lBH6hG38lCPJ2usca9AmVn0DJPZVXpsis4/4TmP4RmvADeSHqCZU0PDEfD0D6YEAxDwSMWYacBgBljMX0z5gI7hIB2LsGYPhSS+th2AvpOKXLiIQ1lSExIOwPsxDMAKPrHAwENkVMPwYyQI3qFqRnzyK6rDhm7JE00iC7jD85jIpWzrkvHc77VaeqkUgl9x6soyiNExDmLAq4/ywsT+21b52P320R85joIEzMbchFYIFSOXFn9ihFOLGSRBfqMLVDdwoIcLS3IEYLn4ZRMLVAys6BxgQ1G5ja0IxxLyaNo3h9P89+T9DeM5qkVmneND5/56fIYm9n7jyHeAItC7xv+Wg9J8Vxk+mi0/J+76J7HW+V1Oyt3RMJci6mSrK5u1BJh+tJPoOauxBZ4fwHWUJADwaYFv7mvG0ZjBBJ2y9kAurB8/Lr6L9PCBM7+Ue52qUAwP5vX4AN5Mmj+vaufKHtwCzFhPoN/T/1ibE//WunRl9u5gcvF3Fs3iPAx794NXEe4hfAR2iD4yIYUxRbCx2KW8OH80N9S7sTOKEbBV4oh5seu/E23J9OlmKCXLYe+wfA4QryGvML4BMrHvdBg4K6HI8VnnCzC2xkDpihAzBAkp3ysIB+XVIxrCJYx5lZGuK1CRZfBabUjluBaBuR7ysfpPJ8iy/RvcHQUcxr/2lFL85CywZlzga5lyJYJXYIpAjQ4zMdKDWS/jOKNeR8Ms+DFmQU3yjhSC+gY78TfuLNO0kQ9Hef+vmnifdDe8Y8aF/x1UgpPKi/x1vqC06lO35ToRr6KzccrvxsVNn8AJKZH0Q==",
 	"createdDate": 1499781327695,
 	"descriptionMarkdown": "Sample Blueprints of how to split of the Main Bus and how to balance it\n- Full line split\n- Half line split\n- Middle half line split\n- Half line One sided split\n- 4x4 balancer\n\nThis blueprint is part of the \"Base-in-a-Book\" Tutorial series by Nilaus: https://goo.gl/rGdWWV",
-	"favorites": {
+	"favorites":
+	{
 		"010LE5wEbpMUuiBvbYb20woabeG2": true,
 		"04EvLLA1HVRkkB39O4q8quYP9n23": true,
 		"065uxINa0WfYol6Ubsvz2Hr81Eo2": true,
@@ -851,6 +853,7 @@
 		"m9UkrbybGAewmqVsWT9jw1UtgYn1": true,
 		"mGkqYdsZqwanJ6iafLh9NdTjmvt1": true,
 		"mLUTSohs6JMrgqWIScNx77OZUru1": true,
+		"mRWaoAr2M6PT4vuucv192Eq1OIV2": true,
 		"mSTM2FtTvdPYQPEZQkJA20eZAq72": true,
 		"mTiuvlps0JPVw3tHfnnB64K9LLf1": true,
 		"mUHloDIAlqVXLrrLSw1ShU9Gh273": true,
@@ -1101,7 +1104,8 @@
 		"zoH8eabtWyfhW7zINKxDJSmOFn43": true
 	},
 	"fileName": "4. Main Bus.PNG",
-	"image": {
+	"image":
+	{
 		"height": 861,
 		"id": "4LaqCCb",
 		"type": "image/jpeg",
@@ -1109,7 +1113,7 @@
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/4.%20Main%20Bus.PNG?alt=media&token=22d4e85e-864c-40a4-81bb-42cde148fbfc",
 	"lastUpdatedDate": 1499901557726,
-	"numberOfFavorites": 1091,
+	"numberOfFavorites": 1093,
 	"tags": [
 		"/belt/tap/",
 		"/belt/transport belt (yellow)/",

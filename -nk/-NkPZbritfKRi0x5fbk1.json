@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HSRT76cc7sd1xeqDNV6MZhzyfp72"
 	},
 	"authorId": "HSRT76cc7sd1xeqDNV6MZhzyfp72",
@@ -7,20 +8,22 @@
 	"createdDate": 1701252857375,
 	"descriptionMarkdown": "Iridium 375/min",
 	"fileName": "iridum.png",
-	"image": {
+	"image":
+	{
 		"height": 1015,
 		"id": "L8wn3SU",
 		"type": "image/jpeg",
 		"width": 1960
 	},
 	"lastUpdatedDate": 1701253544527,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/",
 		"/production/smelting/"
 	],
 	"title": "Iridium 375/min",
-	"favorites": {
+	"favorites":
+	{
 		"RerN6urysuWhY47aSzrJPerRaQz1": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1630137527829,
 	"descriptionMarkdown": "Soft balanced unloading of items based on setting stack size instead of enable/disable.\n\nMust set control signal to storage item to make it work.\n",
 	"fileName": "image_2021-08-28_175833.png",
-	"image": {
+	"image":
+	{
 		"height": 206,
 		"id": "BqfZHXh",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Stack Size based Balanced Unloader",
-	"favorites": {
+	"favorites":
+	{
 		"T9OIZU22ThV3GTn5spVvSht4dSJ3": true,
 		"0rdpwQPdhgc0RFaRpodeMug1JmO2": true
 	}

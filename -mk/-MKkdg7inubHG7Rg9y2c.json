@@ -1,6 +1,7 @@
 {
 	"createdDate": 1603912778462,
-	"image": {
+	"image":
+	{
 		"width": 1269,
 		"height": 603,
 		"id": "PHygz8x",
@@ -16,11 +17,13 @@
 	"fileName": "Gray.png",
 	"numberOfFavorites": 2,
 	"title": "Early Game Gray Science",
-	"favorites": {
+	"favorites":
+	{
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true,
 		"TN6ewrEhqUbGr70NzE4KpYoIzjB2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "0KqKBZRzUNbD7J2PqfqTs5GsCon1"
 	},
 	"descriptionMarkdown": "Easy to build gray science sub factory. It is important, that the iron plates are on the upper side of the belt because the granades will be at the lower side. It needs a bit time to ramp up, so it is possible that the upper machine does not get any granates for some time. This changes over time and can be enhanced furhter by increasing the granate output with modules. It can also be enhanced with a stack inserter for the wall production. I added two blue inserters because the stack inserter migth not be available early in the game. Same goes for the missing modules."

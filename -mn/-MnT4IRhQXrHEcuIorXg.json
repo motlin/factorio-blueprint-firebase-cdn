@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "F19yFTrj0Ygw9jqcbxqyNreU5T52"
 	},
 	"authorId": "F19yFTrj0Ygw9jqcbxqyNreU5T52",
@@ -7,7 +8,8 @@
 	"createdDate": 1635813504863,
 	"descriptionMarkdown": "Basic smelting processing with 6x6 furnaces.",
 	"fileName": "BasicSmelting.PNG",
-	"image": {
+	"image":
+	{
 		"height": 596,
 		"id": "vn62cBI",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "Starting furnace",
-	"favorites": {
+	"favorites":
+	{
 		"juEDvk4aAYVMDa24i6TARajItr32": true,
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true
 	}

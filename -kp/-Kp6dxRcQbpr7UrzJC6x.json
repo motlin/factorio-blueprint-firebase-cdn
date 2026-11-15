@@ -1,7 +1,8 @@
 {
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/11.PNG?alt=media&token=6bba964f-f7c6-4a5d-8a59-aa9939b3541c",
 	"numberOfFavorites": 344,
-	"favorites": {
+	"favorites":
+	{
 		"r1bYpceVwfdUnrbEPz71XljbyPl1": true,
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"8WT9pzJBgBfW524hWTBP2bZvgFv2": true,
@@ -351,13 +352,15 @@
 	"createdDate": 1500145768370,
 	"descriptionMarkdown": "2 Blueprints for the efficient creation of Plastic and Sulfuric Acid (the two main components of Oil Processing)\n- Plastic (1 compressed red belt)\n- Sulfuric Acid (250 / second)\n\nThis blueprint is part of the \"Base-in-a-Book\" Tutorial series by Nilaus: https://goo.gl/rGdWWV\n",
 	"fileName": "11.PNG",
-	"image": {
+	"image":
+	{
 		"height": 698,
 		"id": "fWxeAEn",
 		"type": "image/jpeg",
 		"width": 1006
 	},
-	"author": {
+	"author":
+	{
 		"userId": "4POMqXHwmtatNNqubcNRuFoCYml2"
 	},
 	"authorId": "4POMqXHwmtatNNqubcNRuFoCYml2",

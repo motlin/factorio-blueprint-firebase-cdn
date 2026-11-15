@@ -1,6 +1,7 @@
 {
 	"fileName": "Science Mixer - RGBM with Yellow.png",
-	"image": {
+	"image":
+	{
 		"width": 647,
 		"height": 780,
 		"id": "v9sfnwY",
@@ -10,13 +11,15 @@
 	"tags": [
 		"/production/science/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "kwnerD1t7BUjTYCaWHPNBTZVCUw2"
 	},
 	"authorId": "kwnerD1t7BUjTYCaWHPNBTZVCUw2",
 	"createdDate": 1543171598047,
 	"descriptionMarkdown": "The mixer will evenly fill a yellow belt with the 4 sciences.  Unused science packs are recycled with priority, so the output belt should never back up.\n\nThe mixer will fill all empty belt spaces with iron plates.  The chests must be filled with 3 stacks of iron plates (1200 total).  The constant combinator is the (E)nable switch.  Turn the conbinator to ON and the iron plates will begin to flow.\n\nAssembly and startup images available here: https://imgur.com/a/uNZblAe",
-	"favorites": {
+	"favorites":
+	{
 		"Jl4maxbqAqZU4sBtdNMfT1ggq6P2": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true
 	},

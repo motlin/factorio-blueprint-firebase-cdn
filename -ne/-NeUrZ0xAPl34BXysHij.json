@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BIFVQnRudjTZvxi4DjCNc8rPWpI3"
 	},
 	"authorId": "BIFVQnRudjTZvxi4DjCNc8rPWpI3",
@@ -7,14 +8,15 @@
 	"createdDate": 1694899257521,
 	"descriptionMarkdown": "Old Train Blueprints",
 	"fileName": "old.png",
-	"image": {
+	"image":
+	{
 		"height": 540,
 		"id": "n0GuklL",
 		"type": "image/png",
 		"width": 546
 	},
 	"lastUpdatedDate": 1694899257600,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/junction/",
 		"/train/roundabout/",
@@ -22,7 +24,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "Old Base Trains",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,
 		"WRHArC9HWPejoXLRTWuU42CiQgn2": true
 	}

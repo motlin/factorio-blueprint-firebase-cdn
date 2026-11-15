@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QKXlVlhmd9eiH5XxQYzX3NTsJEv1"
 	},
 	"authorId": "QKXlVlhmd9eiH5XxQYzX3NTsJEv1",
@@ -7,7 +8,8 @@
 	"createdDate": 1649432056465,
 	"descriptionMarkdown": "Hook the green wire on the outputs up to (all of) the loaders, and set T values to the _negative_ of the train (boat) you want to match, and an output of 1 for each item you want to load onto the boat.  I've pre-set some values from JD's episode 12, though it's probably not complete (i think at least some of these boats need steel?), and I don't guarantee that it's correct, even where complete.\n\nExtend by copy/paste of a pair of the T=0 combinators before setting, so it's always easy to extend (free wires).",
 	"fileName": "Screenshot from 2022-04-08 08-31-49.png",
-	"image": {
+	"image":
+	{
 		"height": 1088,
 		"id": "L80sq3p",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/other/"
 	],
 	"title": "train load smarts - for JD Plays",
-	"favorites": {
+	"favorites":
+	{
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true
 	}
 }

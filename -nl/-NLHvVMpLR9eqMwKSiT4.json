@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ekTBggCdRjXVMw0vGVUEZVCXTFm1"
 	},
 	"authorId": "ekTBggCdRjXVMw0vGVUEZVCXTFm1",
@@ -7,21 +8,23 @@
 	"createdDate": 1673207350932,
 	"descriptionMarkdown": "Self sustaining ~12MW power generator, needs only water.\n\nMods:\n* Angel's Bioprocessing 0.7.22\n* Angel's Petrochemical Processing 0.9.22\n* Angel's Refining 0.12.2\n* Angels Smelting 0.6.19",
 	"fileName": "Screenshot 2023-01-08 204258.png",
-	"image": {
+	"image":
+	{
 		"height": 674,
 		"id": "kgKWqwM",
 		"type": "image/png",
 		"width": 1443
 	},
 	"lastUpdatedDate": 1673207351225,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/angels/",
 		"/power/steam/",
 		"/version/1,1/"
 	],
 	"title": "Angel's Bioprocessing Perpetuum Mobile",
-	"favorites": {
+	"favorites":
+	{
 		"5vLzBAXdfJWO68IkX53q3oHvjMn2": true,
 		"J7isgknfXIMeIKxYRR0jCo6rhhC2": true
 	}

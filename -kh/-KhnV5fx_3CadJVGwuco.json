@@ -5,10 +5,12 @@
 	"descriptionMarkdown": "Train station used to move goods between districts (x4 1Head2Cargo train stops). The main bus used in the district to provide city blocks with supplies from the two warehouses that unload incoming trains.  Robots transfer finished products to eight warehouse requesters at the station.  Setup ready for 1-36 lanes of belt on the main bus of the district.  All the warehouses and filter inserters are hooked up and ready to go with the LTN mod!\n\nMods Used: Logistics Train Network, Lighted Electric Poles, add-loader, Warehouses\n\n-Inspired by Nilaus's concept on Youtube !!",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/20170415151930_1.jpg?alt=media&token=45f19e09-099d-47ad-a9d2-752fd65aa687",
 	"lastUpdatedDate": 1492292078836,
-	"author": {
+	"author":
+	{
 		"userId": "UlXf1N8EXUfddHj3a5NChfy0ssN2"
 	},
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "2mKSwZA",
 		"type": "image/jpeg",
@@ -16,7 +18,8 @@
 	},
 	"numberOfFavorites": 6,
 	"title": "District with 6 blocks",
-	"favorites": {
+	"favorites":
+	{
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
 		"7N2X7HnNLFhOMRi1F7Dyq0hnEDL2": true,
 		"ISlIx598w0Y2bI6M6NKKdUzHONw2": true,

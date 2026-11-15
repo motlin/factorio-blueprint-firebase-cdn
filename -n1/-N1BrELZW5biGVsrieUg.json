@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cpneYD8vY9T04McVqSLHrZw1uUD3"
 	},
 	"authorId": "cpneYD8vY9T04McVqSLHrZw1uUD3",
@@ -7,19 +8,21 @@
 	"createdDate": 1651630732766,
 	"descriptionMarkdown": "Easy to use loader with some extra circuitry to make life even easier.\n\n\nI've created a fairly dense multipurpose cargo rocket loader that I wanted to share. I wasn't finding any equivalents in my searches online. I'll give a run-through of it's features in order of complexity. The piece I'm most proud of is the timer which prevents bots from receiving requests to fill the chest until the rocket has landed at the destination. Forgive the out of order numbering.\n\n1. Constant Combinators provide a negative value representing the desired amount of various materials at the destination. As an example, I want to keep 500 stacks of rocket fuel at my outpost planets, so it has -5000 Rocket Fuel as one of the many values put out by the 4 constant combinators. These values need to be subtracted from the inventory of the destination, so they are entered as negatives. The arithmetic combinator above takes the signal from them and from the Signal Receiver and multiplies the values by -1 so we can end up with a positive value to feed to requester chest further on (2).\n\n\n2. These 2 Decider Combinators enforce two conditions;\n\tFirst, the Cargo Rocket must not have been sent within the last 35 seconds. This is to prevent 'in-flight' items from being missed in the calculation.\n\tSecond, the destination must have power, or no values will be passed. This is done with the 'P' signal being received from the destination. This is required because in the case of a power-outage, our negative values won't be subtracted from the destination inventory, and we would be requesting the complete list instead of just topping the items off.\n\n\n3. The requester chest receives the values to load into the cargo rocket silo. I added an extra pair of steel chests limited to 1 stack with matching stack inserters to speed up loading, and connected circuits back so that the system counts anything thats in the chests as part of the inventory of the destination planet, so we don't have excessive requests to the logistic bots network. (ie. if I'm requiring 2000 Iron Plates, and there are 400 Iron Plates at the destination, 500 in the Cargo Rocket Silo, another 300 in the requester chest, and 100 in each of the steel chests, the total request to the bot network will only be the remainder, 500 plates.) The contents of the inserters are also counted.\n\n\n4. These Decider Combinators have two conditions, and ensure there is enough space in the rocket for the Cargo Rocket Parts and Space Capsule to be provided. If either of the two conditions are met, the inserters for group 3 are allowed to load materials.\n\tFirst condition, there must be at least 5 empty inventory slots.\n\tSecond condition the rocket must be ready to send.\nThese enable the inserters to load up the first 495 stacks of items while you're waiting around for the Packed Cargo Rocket Parts to unpack, and the Space Capsule to load in.\n\n\n5. This is a simple requester chest for Cargo Rocket Parts, and the inserter is rigged to only load if Cargo Rocket Parts are less than 100.\n\n6. This is a failsafe for when you're offworld - if for some reason the system gums up or you put a bad decimal into your requests, you can turn the inserter and empty the silo into your logistics network.\n\n7. This is a simple requester chest for Space Capsules, and the inserter is rigged to only load if there is less than 1 Space Capsule.\n\n8. This belt feeds Solid Rocket Fuel. It could easily be replaced with a requester chest or two. I allow extra Solid Rocket Fuel into the provider chest, because I often am sending rockets nearly full of Solid Rocket Fuel, and it keeps the bots from moving too far.\n\n9. This is the most complicated bit. This series of Decider and Arithmetic combinators triggers when the Cargo Rocket is fired. The first two Deciders watch for Empty Inventory Slots = 500 and Full Inventory Slots =500, respectively, and load a value into the next set. The next set counts infinitely until both of the previous conditions exist, and then for 2400 ticks, which is 40 seconds. In that 40 second window it passes the values on to the next set, which creates a 'red' signal, and when the red signal is created, another timer kicks off, counting for 2100 ticks (35 seconds). After 35 seconds, the value is wiped away, but as long as the red signal is greater than 0, a Pink signal stops sending to the first combinator in square 2. If the combinator in 2 doesn't receive the pink signal it won't send any signals further along into the system, thereby preventing any logistic requests from generating.\n\n10. This is a simple requester chest taking in Packed Cargo Rocket Parts and loading them into the rocket until 100 Parts have been loaded.\n",
 	"fileName": "Multipurpose Loader Explanation.PNG",
-	"image": {
+	"image":
+	{
 		"height": 942,
 		"id": "fBp82nP",
 		"type": "image/png",
 		"width": 1776
 	},
 	"lastUpdatedDate": 1651630733035,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/mods/other/"
 	],
 	"title": "Multipurpose Loader",
-	"favorites": {
+	"favorites":
+	{
 		"spzKhCVZrFPB7v600KgV8dLAFD73": true,
 		"WO20LJAcWdNE8VvaJG2tc2F4wDj1": true,
 		"gDgX4de49wbL7ASlahMaidkarNG3": true,

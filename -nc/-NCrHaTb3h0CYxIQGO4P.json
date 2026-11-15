@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "a4nltjQAXVc4CZixZ10YAWPzDEt1"
 	},
 	"authorId": "a4nltjQAXVc4CZixZ10YAWPzDEt1",
@@ -7,7 +8,8 @@
 	"createdDate": 1664153708742,
 	"descriptionMarkdown": "A rudimentary quick setup to get those modules crafted early. The blueprint has 1 setup, which crafts all 3 modules when provided with the correct circuits (belt setup for circuits shown in screenshot) - Also as shown this obviously works for all the Module types, also with any belt, assembler or inserter. (Assembler, inserter and/or beacons do impact the efficiency, this setup seems to be the quickest and most power friendly setup I could come up with)  ",
 	"fileName": "Factorio Module Setup.jpg",
-	"image": {
+	"image":
+	{
 		"height": 744,
 		"id": "HVbcD4h",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/modules/"
 	],
 	"title": "Module Setup + Beacons ",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

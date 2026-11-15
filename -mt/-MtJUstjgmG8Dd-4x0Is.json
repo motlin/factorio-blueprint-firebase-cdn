@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IcNoaoR8tmYo5keF2eD2MhckH7B2"
 	},
 	"authorId": "IcNoaoR8tmYo5keF2eD2MhckH7B2",
@@ -7,7 +8,8 @@
 	"createdDate": 1642095152895,
 	"descriptionMarkdown": "A loading and unloading Station where you can set the inputs on the train per wagon with constant-combinators and request as a whole on the unload-station with another constant-combinator.",
 	"fileName": "Loading.png",
-	"image": {
+	"image":
+	{
 		"height": 666,
 		"id": "4wsJZtl",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Service Train",
-	"favorites": {
+	"favorites":
+	{
 		"ueNR3iTMlaYhMquZne8o8zweUDS2": true,
 		"gikbOCGvWwY7hiFgsIoZrxMh4x93": true,
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,

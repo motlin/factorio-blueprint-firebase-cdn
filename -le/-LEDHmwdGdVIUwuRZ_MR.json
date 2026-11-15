@@ -2,14 +2,16 @@
 	"authorId": "Dpao822gmUMHlnAiFtlAA14dovo1",
 	"createdDate": 1528174423890,
 	"descriptionMarkdown": "Circuit conditions only turn on the loading station when there is >2k Uranium Ore, or <1k Sulfuric Acid. This prevents the train from making unnecessary trips, and allows you to have multiple ore outposts and the train only goes to the active ones.\n\n#### [Imgur Album](https://imgur.com/a/oaoFsr2)\n\n---\nTrain cars should be Engine - Cargo - Fluid\n\n---\nSchedule:\n\nUranium Loading\n* Cargo: Uranium ore = 2000\n* OR Fluid: Sulfuric acid < 1000\n\nUranium Unloading\n* Cargo: Uranium ore = 0 \n* AND Fluid: Sulfuric acid > 24000\n\n-\n\nThe AND condition on the unloading station will prevent the train from making trips if you have too much ore stored to unload the train, or if your acid production has ceased.",
-	"image": {
+	"image":
+	{
 		"height": 1210,
 		"id": "OomppAP",
 		"type": "image/png",
 		"width": 702
 	},
-	"numberOfFavorites": 14,
-	"favorites": {
+	"numberOfFavorites": 16,
+	"favorites":
+	{
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true,
 		"GzcyMSZHJQPbMsfhtFAQMTvLzar1": true,
 		"jJFYfBrlQdfH6nnNT03tTOU4ivz2": true,
@@ -27,7 +29,8 @@
 		"zC5MyQdIwueOWJM5obOWpBTTEW83": true,
 		"N22hyIvaElfCiKpMc0L6iAJwsfq1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "Dpao822gmUMHlnAiFtlAA14dovo1"
 	},
 	"fileName": "Quar's Uranium Stations.png",

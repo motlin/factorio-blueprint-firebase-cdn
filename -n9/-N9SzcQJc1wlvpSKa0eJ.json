@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0MBkTboaa0gVorH0fmrH7wvxcNB3"
 	},
 	"authorId": "0MBkTboaa0gVorH0fmrH7wvxcNB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1660508080074,
 	"descriptionMarkdown": "If your not using Bob´s Adjustable Inserters just replace the Stackinsertes with regular long inserters.\n\nThe powerplant will only produce the amount of energy drawn from it without wasting a single joule of nuclear fuel.\nThe size of the heat and the steam buffer are determined by the time it takes for a nuclear reactor to stop producing heat after the fuel has been cut off. \n\nThis time being anywhere inbetween 1000s to 1200s. This could be solved with some combinator trickery but I wanted to make a design completly without them.\n\nDue to the powerplant only being able to increase its power in 80-160MW steps its impossible for heat production and consumption to be equal so some of the reactors will pulse in 1000s to 1200s intervalls.\n\nThe logic works like this: The fuller the steambuffer is the more inserters will stop providing fuel to the reactors. After 1000s to 1200s the  first reactors start to shut of, the heatbuffer starts to cool, less steam is produced than is being consumed so the steambuffer level drops. Due to the level dropping the reactors start to get resupplied with fuel producing more heat than energy consumed heating the big enough heatbuffer to make sure the system never reaches it´s max 1000°C which would also cause energy loss.\n",
 	"fileName": "3t.JPG",
-	"image": {
+	"image":
+	{
 		"height": 1829,
 		"id": "l6i8bqL",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "1770Mw Simple fuel efficient reactor design ",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

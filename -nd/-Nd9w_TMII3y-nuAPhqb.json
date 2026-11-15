@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "SylcqaSrAtV8qys7bdQS2ydoF5R2"
 	},
 	"authorId": "SylcqaSrAtV8qys7bdQS2ydoF5R2",
@@ -7,7 +8,8 @@
 	"createdDate": 1693474510771,
 	"descriptionMarkdown": "Loaders and unloaders for 2x2 double headed trains. The Train car signals are the total number of items that can be carried in a train.\nthe Item signal is the total number of items that can be fit in the buffer chests. The stations only allow a train when there is enough room in the buffers to fully unload a train.",
 	"fileName": "Screenshot 2023-08-31 043406.png",
-	"image": {
+	"image":
+	{
 		"height": 1295,
 		"id": "tRtdhTE",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/train/unloading station/"
 	],
 	"title": "2x2 Double headed train book",
-	"favorites": {
+	"favorites":
+	{
 		"JE47OxK2v5YDWIeRxkh2iNwqkbI2": true,
 		"HnO4U7Oy9ugtG0TSt4c2gMIKilp1": true,
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true,

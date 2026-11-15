@@ -3,7 +3,8 @@
 		"/belt/balancer/"
 	],
 	"title": "Fluid Balancers",
-	"favorites": {
+	"favorites":
+	{
 		"6D9LJ3pnRMhuHaqhtc0s5IxCTuK2": true,
 		"oLswuHVaGAbqdt1fSbv41Td71b13": true,
 		"HdOVYMDv3CgMeW8mok2TU8wgOPp1": true
@@ -13,11 +14,13 @@
 	"descriptionMarkdown": "Circuit based fluid balancer book.\n\nIncludes:\n - 1 -> 2\n - 1 -> 3\n - 1 -> 4\n - 2 -> 2\n",
 	"fileName": "fluid_balancers.png",
 	"lastUpdatedDate": 1614387688258,
-	"author": {
+	"author":
+	{
 		"userId": "iMcmebLJT9gkJ7VHaLOP7SdRrOL2"
 	},
 	"authorId": "iMcmebLJT9gkJ7VHaLOP7SdRrOL2",
-	"image": {
+	"image":
+	{
 		"height": 810,
 		"id": "FzSCygQ",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eCqvDn9XWcQcaGpyt3XUCYitxdE2"
 	},
 	"authorId": "eCqvDn9XWcQcaGpyt3XUCYitxdE2",
@@ -7,19 +8,21 @@
 	"createdDate": 1672633511817,
 	"descriptionMarkdown": "Unload cargo from four trains that each have four wagons",
 	"fileName": "trainunload4.png",
-	"image": {
+	"image":
+	{
 		"height": 925,
 		"id": "NQ0J4de",
 		"type": "image/jpeg",
 		"width": 725
 	},
 	"lastUpdatedDate": 1672633512485,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/unloading station/"
 	],
 	"title": "Cargo Train [4] Unload x4",
-	"favorites": {
+	"favorites":
+	{
 		"0r2W0ZKLh6h6OF5tvUdLMeTeAW82": true,
 		"vjob7Xdt5hT8ULtPs5PRmUYpRIo2": true
 	}

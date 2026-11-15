@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 665,
 		"id": "5iXg9ka",
 		"type": "image/jpeg",
@@ -7,13 +8,14 @@
 	},
 	"lastUpdatedDate": 1525360380190,
 	"title": "Research Phase 2 Factory",
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/science/",
 		"/production/research (labs)/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "Zuh1krxTtyaUxHcz9Rwp8A2hXLn1"
 	},
 	"authorId": "Zuh1krxTtyaUxHcz9Rwp8A2hXLn1",
@@ -21,7 +23,8 @@
 	"createdDate": 1525354757266,
 	"descriptionMarkdown": "A Factory to produce science packs up to level 2",
 	"fileName": "Science Factory.png",
-	"favorites": {
+	"favorites":
+	{
 		"axGqa21gZUYPfa9gSTs4mHmKrya2": true
 	}
 }

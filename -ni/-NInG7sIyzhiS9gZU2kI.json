@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qTV1uQTlgHa5gTawH8y4QfrNsbS2"
 	},
 	"authorId": "qTV1uQTlgHa5gTawH8y4QfrNsbS2",
@@ -7,21 +8,23 @@
 	"createdDate": 1670528667203,
 	"descriptionMarkdown": "Balanced setup to support 4 module factories (5 modules per minute) \n\n*can switch between modules since recipes are the same\n\nInputs (from top to bottom )\n- Processing unit    \n- Advanced circuit\n- Electronic circuit\n\n\n",
 	"fileName": "jqwekl;rjaio;sjdfkl;njas;ldf.JPG",
-	"image": {
+	"image":
+	{
 		"height": 540,
 		"id": "c8N8ePg",
 		"type": "image/jpeg",
 		"width": 1182
 	},
 	"lastUpdatedDate": 1670528667399,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/modules/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Module Factory",
-	"favorites": {
+	"favorites":
+	{
 		"ISoPedemzbb4blqipRj8El9xLJv1": true,
 		"vjob7Xdt5hT8ULtPs5PRmUYpRIo2": true
 	}

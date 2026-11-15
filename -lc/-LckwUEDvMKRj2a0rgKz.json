@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"OKgqAss7mCSIAdUEPdXcIjdy7i63": true,
 		"rbPyJKUVm0MITtMrWfEKfs6Pvj93": true,
 		"TcJwntHSvANQ0RHywiSdyF4tT6k2": true,
@@ -9,11 +10,12 @@
 		"bqSNV5KeldNHhmw6ZRE34ZycNut2": true
 	},
 	"fileName": "BatteryTileable.png",
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 7,
 	"title": "TIleable Battery for 0.17  (red belts)",
 	"createdDate": 1555599324000,
 	"descriptionMarkdown": "Early game tileable battery blueprint for 0.17",
-	"image": {
+	"image":
+	{
 		"id": "oxtFDSJ",
 		"type": "image/png",
 		"width": 668,
@@ -24,7 +26,8 @@
 		"/production/batteries/",
 		"/general/tileable/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "wQgBkxOZxZVpToclI4qtMis1QPs2"
 	},
 	"authorId": "wQgBkxOZxZVpToclI4qtMis1QPs2",

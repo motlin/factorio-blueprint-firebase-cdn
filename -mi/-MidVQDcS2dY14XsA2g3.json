@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qLm6DttrU1TUxJF29zfIJrXafO92"
 	},
 	"authorId": "qLm6DttrU1TUxJF29zfIJrXafO92",
@@ -7,7 +8,8 @@
 	"createdDate": 1630636454899,
 	"descriptionMarkdown": "This design hooks up to your logistic or circuit system and holds trains there until resources reach a certain level. This is tailored to my base, so feel free to optimize it.",
 	"fileName": "Parking Garage.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "dWwSrqR",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/stacker/"
 	],
 	"title": "Smart Parking Garage",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"1rZVGkHs2VPTNLcwCz6r8BlyyMN2": true,
 		"HpMrzhUK89bw3JNGxgU0hXh4bZf2": true,

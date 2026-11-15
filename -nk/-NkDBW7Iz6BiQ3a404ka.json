@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "S6tvkuhDgbeW7MpFoAafMwhIhng1"
 	},
 	"authorId": "S6tvkuhDgbeW7MpFoAafMwhIhng1",
@@ -7,21 +8,23 @@
 	"createdDate": 1701045211825,
 	"descriptionMarkdown": "# Space Exploration 2x2 Controlled Condenser Nuclear Reactor\nSetup:\n1. Feed in water from both sides\n2. Supply nuclear cells on INNER side of the belt (best at splitter at the top middle)\n3. Remove burned fuel cells from belt \n4. Make sure circuit logic does not lose power\n\n__Do not connect outgoing power to the middle substations__ (covering the middle of the power plant).\nIt is on a separate power grid on purpose. \n\nMake sure you have enough starting power / solar (20kW) for the combinators to not run out of power! you can replace the bottom solar panels with stonger ones if you can, just stay inside the are of the substation that covers the bottom part.",
 	"fileName": "2023-11-29 09_44_05-Factorio 1.1.99.png",
-	"image": {
+	"image":
+	{
 		"height": 815,
 		"id": "LWymN4t",
 		"type": "image/jpeg",
 		"width": 1846
 	},
 	"lastUpdatedDate": 1701247815607,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/space-exploration/"
 	],
 	"title": "Space Exploration 2x2 Controlled Condenser Nuclear Reactor",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/2023-11-29%2009_44_05-Factorio%201.1.99.png?alt=media&token=e5877710-8f75-4814-a9c6-bceb7ae2bc3e",
-	"favorites": {
+	"favorites":
+	{
 		"bXqb3CgM9YYlPE9Og60HrFmhtI23": true,
 		"jU4LREy6RqeaK0Koqgq4G37vwsp1": true
 	}

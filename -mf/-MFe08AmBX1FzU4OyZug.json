@@ -1,13 +1,15 @@
 {
 	"descriptionMarkdown": "A simple layout for 4 locomotives station, with unloading bay",
-	"image": {
+	"image":
+	{
 		"height": 544,
 		"id": "qNFmFuh",
 		"type": "image/jpeg",
 		"width": 1371
 	},
 	"title": "4 Rail/Train/Locomotive station",
-	"favorites": {
+	"favorites":
+	{
 		"NBDWFj9AClPZh8J9sOsdgUBu9Ba2": true,
 		"doFKe9zfXYbmzJTM5vjWrdgOzPO2": true,
 		"VIjpHWltOIXviHbWTtgleef5yek2": true,
@@ -23,7 +25,8 @@
 		"/version/1,0/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "SG9QomLsN8RkFWakzQGDCT0T46D2"
 	},
 	"createdDate": 1598432777311

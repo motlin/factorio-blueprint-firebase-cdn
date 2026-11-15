@@ -1,7 +1,8 @@
 {
 	"createdDate": 1615657616670,
 	"descriptionMarkdown": "Kovarex setup no clug as soon as you empty the two passive provider chest and keep the two requester chest with some dark uranium in it (robot will do it). If you don't have the capacity inserter research for stack of 10 in stack inserter you can override it to 8 or 4 in the 2 stack inserter who reinsert the 40 light uranium in centrifuge. Jump start it by puting 5 dark uranium in each centrifuge and 40 light uranium on each belt with z or with chest/inserter (Really important for circuit condition)",
-	"image": {
+	"image":
+	{
 		"width": 911,
 		"height": 778,
 		"id": "pcb9N09",
@@ -12,12 +13,14 @@
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "A6ip9QgQiqZp3Jg8uxbkFBT63IO2"
 	},
 	"authorId": "A6ip9QgQiqZp3Jg8uxbkFBT63IO2",
 	"title": "Kovarex/logistic/circuit condition",
-	"favorites": {
+	"favorites":
+	{
 		"pCWMdD7kHUOYd7Tz2kjiv7aHgjy2": true,
 		"Bn2zm0kWCjMgBmCfGedoE0JKncC3": true,
 		"s5KhWKIJu3QfhBoJpHqLzNFIWE63": true

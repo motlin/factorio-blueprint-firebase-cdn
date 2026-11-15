@@ -1,12 +1,13 @@
 {
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screenshot22.png?alt=media&token=dcc80fa1-3013-4318-9100-6814fede37e3",
-	"numberOfFavorites": 21,
+	"numberOfFavorites": 23,
 	"tags": [
 		"/mods/other/",
 		"/power/steam/",
 		"/power/nuclear/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
 		"8M1pXcneHbOzZDtOIqD23u9umgr1": true,
 		"PuElJsUlrbVfeRMLi3Qxa8sum7X2": true,
@@ -31,14 +32,16 @@
 		"GYFV1JbquHSXI6BHm7emB5rbQ8n1": true,
 		"gpjc2uus1ITHn3GLNBHiBTwwTOx2": true
 	},
-	"image": {
+	"image":
+	{
 		"height": 812,
 		"id": "tvdVdYr",
 		"type": "image/jpeg",
 		"width": 870
 	},
 	"lastUpdatedDate": 1526735216545,
-	"author": {
+	"author":
+	{
 		"userId": "RfC2aClhJWgsVHovUZUY9QSyox72"
 	},
 	"authorId": "RfC2aClhJWgsVHovUZUY9QSyox72",

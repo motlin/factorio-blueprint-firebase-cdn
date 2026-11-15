@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"10ModK5hcvYxWzoY10gE9fPRzP32": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true,
 		"0brSiKWRFCS7JtivjZsIbZmYzP62": true,
@@ -9,7 +10,8 @@
 	"fileName": "Solar Panel Production Blueprint.jpg",
 	"lastUpdatedDate": 1594181623977,
 	"descriptionMarkdown": "A beaconed Solar Panel Production. Takes a full blue belt Electronic Circuits and half a blue belt of Steel and Copper.",
-	"image": {
+	"image":
+	{
 		"width": 499,
 		"height": 989,
 		"id": "XwdzkLN",
@@ -24,7 +26,8 @@
 		"/production/other/"
 	],
 	"title": "Solar Panel Production Beaconed",
-	"author": {
+	"author":
+	{
 		"userId": "f25rnggq8YSD145l4wU3FSALG2i1"
 	},
 	"authorId": "f25rnggq8YSD145l4wU3FSALG2i1",

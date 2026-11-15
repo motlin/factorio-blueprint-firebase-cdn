@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "iwBkNWiONXNEg6JTfcceXeOSCxt2"
 	},
 	"authorId": "iwBkNWiONXNEg6JTfcceXeOSCxt2",
@@ -7,7 +8,8 @@
 	"createdDate": 1664312383511,
 	"descriptionMarkdown": "Blueprint for making the kovarex U238 unlimited.\nLots of storage chest, and the design includes a setup for Uranium Fuel Cells with recycling.\nBlueprint is completely automatic. Train Station added to bring in the Uranium.\nHook up the bottom right string to the Fuel belt, and set to read content > Hold.",
 	"fileName": "Kovarex Production.png",
-	"image": {
+	"image":
+	{
 		"height": 949,
 		"id": "ZsiAmp8",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/uranium/"
 	],
 	"title": "Kovarex production and Fuel Cells",
-	"favorites": {
+	"favorites":
+	{
 		"ZK8iZwyAGEWT4Yz2oUBpskDlHsc2": true,
 		"iK2kVinIQQP3vx2H1Q2yKX62JEB2": true,
 		"5wSu2wrBTdanqyClOZmGGNyoEeq1": true,

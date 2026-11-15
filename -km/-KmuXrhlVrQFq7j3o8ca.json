@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"jpsdgPRUJAcXGHSAHDGIm9qy1WL2": true,
 		"sUJxDEQvaJUjQ5z1nT88FfcwBTA3": true,
 		"Vdfyg4Lk98QAUnrC2jpl5De4uFw1": true,
@@ -78,7 +79,8 @@
 	"descriptionMarkdown": "__Note:__\nNeeds to be placed fitting to uranium Chunk\n\n- Only drains as much Sulfuric Acid from Train as required\n- Runs on 2-4 Trains\n- Left Hand Drive",
 	"numberOfFavorites": 73,
 	"title": "Smart Uranium Mining Outpost [2-4] (LEFT HAND DRIVE)",
-	"image": {
+	"image":
+	{
 		"height": 774,
 		"id": "zzonpSB",
 		"type": "image/jpeg",
@@ -94,7 +96,8 @@
 		"/train/unloading station/",
 		"/train/left-hand-drive/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "gnO6LpZglTahFUtcEex0V6MhY942"
 	},
 	"authorId": "gnO6LpZglTahFUtcEex0V6MhY942",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ZIVYFvVo5ROu1PMOutg5GQ0gyvt1"
 	},
 	"authorId": "ZIVYFvVo5ROu1PMOutg5GQ0gyvt1",
@@ -7,14 +8,15 @@
 	"createdDate": 1704197413767,
 	"descriptionMarkdown": "This blueprint is a grid-aligned city block with rails on its edges. The blueprint can be used in a train-based base, where each block can host some production. The design is based off of the city blocks from this video by Nilaus on a self-expanding base: https://www.youtube.com/watch?v=dpLrnf1jWK8",
 	"fileName": "train-city-block.PNG",
-	"image": {
+	"image":
+	{
 		"height": 948,
 		"id": "qiYM4pB",
 		"type": "image/png",
 		"width": 950
 	},
 	"lastUpdatedDate": 1704202738272,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/train/junction/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "City Block with Rails",
-	"favorites": {
+	"favorites":
+	{
 		"AFls7kjUtpUGB1rknk2UJy3zgic2": true,
 		"gYy0jUcKRNgxpqaOhC1oDiMecdB2": true,
 		"4xF02Q2JD0dgrdWBjbVdM3Nb6x32": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "E57aDUw31NPwTYYeKfxxE6eCVyl1"
 	},
 	"authorId": "E57aDUw31NPwTYYeKfxxE6eCVyl1",
@@ -7,7 +8,8 @@
 	"createdDate": 1678047120302,
 	"descriptionMarkdown": "this is a design I came up with, its purely diagonal for what I can do. I don't know how efficient it is ",
 	"fileName": "Screenshot 2023-03-05 at 3.11.44 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 1620,
 		"id": "Xr85mq8",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "Diagonal reactor blueprint",
-	"favorites": {
+	"favorites":
+	{
 		"clPIPUDST6bu0tk7op5YNCPvIdT2": true
 	}
 }

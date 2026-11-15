@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "joTBR0dVWZNmtWJSHrBK3bBejhT2"
 	},
 	"authorId": "joTBR0dVWZNmtWJSHrBK3bBejhT2",
@@ -7,14 +8,15 @@
 	"createdDate": 1661253086687,
 	"descriptionMarkdown": "##### [EN] Modular production of Automation (RED) science packs.\n- Inputs: metal plate, copper plate (see filter inserters)\n- Outputs: Red Science Pack (Wow!)\n\nI suggest connecting it to a ring belt where one side has metal and the other side is copper plates.\n<br/>\n<br/>\n##### [RU] Модуль производства ~Автоматизационных Исследовательский Пакетов~ Красных Банок.\n- Вход: железная плита, медная плита (см. фиолетовые манипуляторы)\n- Выход: красные банки (Ничоси!)\n\nЗавод можно подключить к закольцованной ленте, где на одной стороне железо, а на другой медь.\n\nAuthor: [hyper_boar on twitch.tv](https://www.twitch.tv/hyper_boar)",
 	"fileName": "Automation_Science_Pack_Red.png",
-	"image": {
+	"image":
+	{
 		"height": 517,
 		"id": "xltsIEo",
 		"type": "image/png",
 		"width": 630
 	},
 	"lastUpdatedDate": 1661253087918,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/mods/vanilla/",
 		"/production/science/",
@@ -22,7 +24,8 @@
 		"/general/mid game/"
 	],
 	"title": "Automation (RED) science pack [EN,RU]",
-	"favorites": {
+	"favorites":
+	{
 		"nDbXSZ0ZBEOYUsryUakZHolRS7g1": true,
 		"dOj0SRq6fnbN5pb96P5vwmovH0J2": true,
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,

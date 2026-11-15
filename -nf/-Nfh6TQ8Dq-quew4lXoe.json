@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MA2E6Ixy1kS42GD83v17h6qNySM2"
 	},
 	"authorId": "MA2E6Ixy1kS42GD83v17h6qNySM2",
@@ -7,19 +8,21 @@
 	"createdDate": 1696195274499,
 	"descriptionMarkdown": "This is my sushi cargo rocket circuit design.\n\n1. The Landing pad sets desired inventory in constant combinator.\n1. Landing pad sends a green signal if inventory is less then 50% of desired amount.\n1. Launch area loads items only if rocket is built.\n1. Launch area loads items only if the landing area is powered.\n1. Launch area generates its own green signal if there are no more items to load.\n1. Rocket only launches if both the launch site and the landing site are green.\n\nSo this addresses common problems including power outages at the landing site causing too many items to be loaded and supply shortages at the launch site causing empty rockets to be sent.",
 	"fileName": "sushi.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1791,
 		"id": "3rmwYdi",
 		"type": "image/jpeg",
 		"width": 2820
 	},
 	"lastUpdatedDate": 1696195274673,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Sushi Rocket",
-	"favorites": {
+	"favorites":
+	{
 		"nR9jej5Z1VdCRYXkbrVbTSwtF7A2": true
 	}
 }

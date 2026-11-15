@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "3BNc6O52hROTajo7h3JEhcK14GN2"
 	},
 	"authorId": "3BNc6O52hROTajo7h3JEhcK14GN2",
@@ -7,19 +8,21 @@
 	"createdDate": 1704259321668,
 	"descriptionMarkdown": "Vitamelange build that works with regular and wide area beacons  \nProduces 430-730 vita extract per minute",
 	"fileName": "vita.png",
-	"image": {
+	"image":
+	{
 		"height": 843,
 		"id": "0Px87pP",
 		"type": "image/jpeg",
 		"width": 519
 	},
 	"lastUpdatedDate": 1704259447017,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Vita 430-750/m",
-	"favorites": {
+	"favorites":
+	{
 		"8XMZ3od131e6GDoa9Apy1zuNxBZ2": true
 	}
 }

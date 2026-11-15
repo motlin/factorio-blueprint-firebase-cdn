@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,20 +8,22 @@
 	"createdDate": 1679115333643,
 	"descriptionMarkdown": "This junction is 4-lane right-hand traffic.\n\n100x100 ctiyblock size",
 	"fileName": "スクリーンショット 2023-03-18 135425.png",
-	"image": {
+	"image":
+	{
 		"height": 860,
 		"id": "Jma0Twv",
 		"type": "image/jpeg",
 		"width": 1061
 	},
 	"lastUpdatedDate": 1679139927598,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"title": "T junction 4-lane RHD",
 	"tags": [
 		"/train/junction/",
 		"/train/right-hand-drive/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"mgraluTq2MX15wqUKCpG1qJLq6v1": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}

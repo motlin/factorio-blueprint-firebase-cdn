@@ -9,7 +9,8 @@
 		"/mods/vanilla/",
 		"/train/right-hand-drive/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"0HZOJb1AGQgp7PcKG00Aluu0YBs1": true,
 		"uXdDMNM8THhhGHdiUwePmSn5GlE3": true,
 		"doFKe9zfXYbmzJTM5vjWrdgOzPO2": true,
@@ -18,12 +19,14 @@
 		"CWkVUn7wTbWsjJCHG5AUVZETY812": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "zcgRyttRbPZFEHXKbcvv2l6ZQPI2"
 	},
 	"createdDate": 1600273890093,
 	"descriptionMarkdown": "Simple and compact 3-way T junction for 2-lane-rails with right-hand-driving. Connects three straight with two diagonal rails. Sparsely signaled to make the whole intersection into one single block. Includes large power poles with light and red and green circuits.",
-	"image": {
+	"image":
+	{
 		"id": "0IPC4zf",
 		"type": "image/jpeg",
 		"width": 704,

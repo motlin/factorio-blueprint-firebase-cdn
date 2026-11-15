@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Vo2TtboI1LRV4ZwfCyK9zwcIFMG2"
 	},
 	"authorId": "Vo2TtboI1LRV4ZwfCyK9zwcIFMG2",
@@ -7,7 +8,8 @@
 	"createdDate": 1627797665542,
 	"descriptionMarkdown": "Чертёж не мой, а найденный на просторах Интернета. Сиё творение позволяет равномерно разгружать продукцию с сундуков. Разгружать можно как в сундуки так и на конвеер или в ж/д вагон",
 	"fileName": "Screenshot_363.jpg",
-	"image": {
+	"image":
+	{
 		"height": 263,
 		"id": "BvYfSPO",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/belt/prioritizer/"
 	],
 	"title": "Равномерная разгрузка из сундуков. Масштабируемая. Для Factorio Paranoidal beta 7",
-	"favorites": {
+	"favorites":
+	{
 		"67G9TmALSfazXmtaxYMDd9ez8OB3": true
 	}
 }

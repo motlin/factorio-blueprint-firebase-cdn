@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "peYeUmUb7xSe1zAcqnP9ngmQyZF3"
 	},
 	"authorId": "peYeUmUb7xSe1zAcqnP9ngmQyZF3",
@@ -7,7 +8,8 @@
 	"createdDate": 1663249649274,
 	"descriptionMarkdown": "This Blueprint can be placed 900 times back to back (no speed modules)\nIt automatically only gives away one 235 and takes 3 extra 238.\nAlso stacker inserter level 3 must be researched (stack size 5 or higher).\n\nIt takes 1 Blue conveyer of 258 (if you have 900 of these).\nAnd it gives 0.5 Red conveyer.\n\nNow an extra blueprint that acts like a safety break.\nIt will now shutoff when power satisfaction (of that grid) is not met (browning).\nAnd it will now also shutoff when the chest hits 4k (to prevent over production).\n(The overproduction is when it finishes a cycle but the blue arm is still in use).",
 	"fileName": "Kovarex Chain.png",
-	"image": {
+	"image":
+	{
 		"height": 179,
 		"id": "SOCxdd4",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "11x3 Kovarex chain",
-	"favorites": {
+	"favorites":
+	{
 		"edD3c21p5USPtTIgIdqW659UNPs1": true,
 		"4zZAl7jOquQV8O11N7DUfviD3MH3": true,
 		"RFBYRc7DSEalI9pbH56N7RPmYT53": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "47au0wkfYmgIladZBFEHogyLTH33"
 	},
 	"authorId": "47au0wkfYmgIladZBFEHogyLTH33",
@@ -7,7 +8,8 @@
 	"createdDate": 1674674989372,
 	"descriptionMarkdown": "I wanna ask for possible improvements, I designed it myself so i would like to only edit this not have someone sent me done blueprint book. I would want for it to have those functionalities: full roundabout possibilities and shortcut in the middle. I plan on doing cityblock block design (2x2 chunks with 1-1 trains)  in my space exploration playthrough.",
 	"fileName": "Zrzut ekranu z 2023-01-25 20-26-51.png",
-	"image": {
+	"image":
+	{
 		"height": 932,
 		"id": "FImLatA",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/crossing/"
 	],
 	"title": "City block intersection",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true
 	}
 }

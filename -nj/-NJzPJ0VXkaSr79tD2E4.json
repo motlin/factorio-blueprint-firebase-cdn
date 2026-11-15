@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "y32b787C6ogG2KnJ8hiJqJT6RYx1"
 	},
 	"authorId": "y32b787C6ogG2KnJ8hiJqJT6RYx1",
@@ -7,21 +8,23 @@
 	"createdDate": 1671806140560,
 	"descriptionMarkdown": "Reasonably compact",
 	"fileName": "Refinery setup by applelord1.png",
-	"image": {
+	"image":
+	{
 		"height": 302,
 		"id": "6DWsDaz",
 		"type": "image/png",
 		"width": 616
 	},
 	"lastUpdatedDate": 1671806140842,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/compact/",
 		"/production/coal liquification/",
 		"/mods/vanilla/"
 	],
 	"title": "Refinery setup",
-	"favorites": {
+	"favorites":
+	{
 		"gunOWAzCrwTCywpfk0Z0x0KZSGO2": true
 	}
 }

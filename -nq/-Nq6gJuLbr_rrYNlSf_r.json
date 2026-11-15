@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5ccWzkEC89OOgGCYfDi8daqDFLa2"
 	},
 	"authorId": "5ccWzkEC89OOgGCYfDi8daqDFLa2",
@@ -7,14 +8,15 @@
 	"createdDate": 1707378560956,
 	"descriptionMarkdown": "- simple and reliable Kovarex Enrichment scheme.\n\n- without circuits and bots.\n\n- relatively easy to scale.\n\n- central centrifuges have 12 beacons; lateral - 6; corner - 3 beacons.\n\n- uranium-238 is supplied to input 1;\n- uranium-235 is supplied to input 2;\n- at the output we have uranium-235.",
 	"fileName": "аукауауа.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1194,
 		"id": "zBLPvZU",
 		"type": "image/jpeg",
 		"width": 1500
 	},
 	"lastUpdatedDate": 1707378983677,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Belt-Based Kovarex Enrichment Setup with beacons",
-	"favorites": {
+	"favorites":
+	{
 		"twSThkJF4jZcIPGprsTjhPnLjam2": true
 	}
 }

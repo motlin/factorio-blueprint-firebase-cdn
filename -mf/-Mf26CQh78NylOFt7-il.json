@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xYlfuha6rCQ274GIPMDPwh9hICB3"
 	},
 	"authorId": "xYlfuha6rCQ274GIPMDPwh9hICB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1626771085156,
 	"descriptionMarkdown": "Loading train station which sets train limit based upon space in chests",
 	"fileName": "LoadingStation.png",
-	"image": {
+	"image":
+	{
 		"height": 711,
 		"id": "MSWRhGt",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/train/loading station/"
 	],
 	"title": "Dynamic Train Station - Loading",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"PPZ3LAFehyN8eSL2L98RJvA4eem1": true,
 		"7cbaZC0zCFOhWYCpU5ephyALu6E2": true

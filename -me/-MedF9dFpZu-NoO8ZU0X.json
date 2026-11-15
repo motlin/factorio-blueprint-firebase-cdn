@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1626337225510,
 	"descriptionMarkdown": "A one bit memory cell, with two switch inputs",
 	"fileName": "image_2021-07-15_181957.png",
-	"image": {
+	"image":
+	{
 		"height": 77,
 		"id": "IhtCv2d",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "SR Latch demo",
-	"favorites": {
+	"favorites":
+	{
 		"z7RPsRZuqKVLjkOzKq1qPvKXw6h1": true
 	}
 }

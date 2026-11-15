@@ -1,6 +1,7 @@
 {
 	"title": "Science Setup",
-	"favorites": {
+	"favorites":
+	{
 		"HpEXxAqIyIOpLX2DqgvxTSNacZw2": true,
 		"KsxlwwfGD9Zx7vEWOJKMFIxycet2": true
 	},
@@ -14,12 +15,14 @@
 		"/mods/vanilla/",
 		"/version/0,17/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "bZNcXRlMr5dbPus7zXTcwZsXk3J2"
 	},
 	"descriptionMarkdown": "I found this blueprint a few years ago and can't seem to find it anywhere on here.",
 	"fileName": "scisci.png",
-	"image": {
+	"image":
+	{
 		"height": 346,
 		"id": "HXwQue4",
 		"type": "image/png",

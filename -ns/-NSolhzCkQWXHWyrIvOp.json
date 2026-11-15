@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,21 +8,23 @@
 	"createdDate": 1681291403450,
 	"descriptionMarkdown": "Changable train fuel inserter based on which type of fuel is in the chest.\n\nCan be changed to any desired items, priority output is from right to left (nuclear fuel highest and coal lowest).",
 	"fileName": "Skärmavbild 2023-04-12 kl. 11.20.18.png",
-	"image": {
+	"image":
+	{
 		"height": 338,
 		"id": "bOn1GaI",
 		"type": "image/png",
 		"width": 511
 	},
 	"lastUpdatedDate": 1681291403839,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/vanilla/",
 		"/circuit/indicator/",
 		"/train/loading station/"
 	],
 	"title": "Fuel changer",
-	"favorites": {
+	"favorites":
+	{
 		"FZBtFEpS13N87hKr26AjNJlgda92": true
 	}
 }

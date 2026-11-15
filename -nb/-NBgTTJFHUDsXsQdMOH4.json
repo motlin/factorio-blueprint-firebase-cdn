@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "bM9cDiKWNHdtmzfAei9X3jddCvh2"
 	},
 	"authorId": "bM9cDiKWNHdtmzfAei9X3jddCvh2",
@@ -7,7 +8,8 @@
 	"createdDate": 1662898529632,
 	"descriptionMarkdown": "I wouldn't be surprised if something similar has been done before, but this is my solution to a specific problem -\n\nImagine you want to load a wagon (not a train) or some arbitrary number of wagons with a specific arbitrary amount of bulk goods and this number does not correspond to the stack size. It needs to be count perfect. And it needs to be fast. No rinky dink single inserter based solution bottlenecking everything will do. And you don't wanna be messing around with overloading and then unloading and recycling excess either.\n\nWell, this is what I came up with.\n\nThis runs at up to 4x blue belt speed.\n\nHere's the BP book with included demos. The demos require the creative mod, nixie tubes, and text plates.\n\nNote that there is important information in the blueprint descriptions.\n\n\nFactorio thread - https://forums.factorio.com/viewtopic.php?f=194&t=103405",
 	"fileName": "pdq wagon loader.jpg",
-	"image": {
+	"image":
+	{
 		"height": 666,
 		"id": "KwJOA6I",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/loading station/"
 	],
 	"title": "CSL's PDQ Count Perfect Wagon Loader",
-	"favorites": {
+	"favorites":
+	{
 		"sL3p6IqTDsZgxZofBYc4f92S8aN2": true
 	}
 }

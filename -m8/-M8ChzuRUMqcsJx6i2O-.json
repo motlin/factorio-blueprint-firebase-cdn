@@ -2,7 +2,8 @@
 	"authorId": "E8bI9Rm4QzR750TrTZsIgSF97jz2",
 	"descriptionMarkdown": "A nuclear reactor design.\n* ~2.2GW\n* 16 Nuclear reactors\n* 360 Turbines",
 	"fileName": "unknown.png",
-	"image": {
+	"image":
+	{
 		"height": 1184,
 		"id": "ZLXsB31",
 		"type": "image/jpeg",
@@ -13,7 +14,8 @@
 		"/power/nuclear/"
 	],
 	"title": "2.2GW Nuclear Reactor (2x8)",
-	"author": {
+	"author":
+	{
 		"userId": "E8bI9Rm4QzR750TrTZsIgSF97jz2"
 	},
 	"createdDate": 1590441803694,

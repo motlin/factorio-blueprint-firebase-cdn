@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "bWJD0SgCbURwR87xHPtPaQCilWM2"
 	},
 	"authorId": "bWJD0SgCbURwR87xHPtPaQCilWM2",
@@ -7,21 +8,23 @@
 	"createdDate": 1618675939171,
 	"descriptionMarkdown": "Put arcospheres in Landing Pad.\n\nLeft is input any arcopshere you want balanced.\n\nRight is output, you can put any number you want in the constant combinator.",
 	"fileName": "Arcosphere2.png",
-	"image": {
+	"image":
+	{
 		"height": 892,
 		"id": "4ALzflB",
 		"type": "image/png",
 		"width": 975
 	},
 	"lastUpdatedDate": 1618679105279,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 9,
 	"title": "Arcosphere balancer",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Arcosphere2.png?alt=media&token=8a28ff6e-c4c7-4b0c-a973-093b0fbad8e6",
 	"tags": [
 		"/mods/aai/",
 		"/mods/other/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"iGOaQ1jd6Za9H8DUyhMwfabIA4s1": true,
 		"THLPFEC5KMXGBojVsr1a2mNaMpU2": true,
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true,

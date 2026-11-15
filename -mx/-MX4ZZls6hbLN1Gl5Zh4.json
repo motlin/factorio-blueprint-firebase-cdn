@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qL1BdS5UyvT3Fe8UjlxCpQpgQXW2"
 	},
 	"authorId": "qL1BdS5UyvT3Fe8UjlxCpQpgQXW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1617148661048,
 	"descriptionMarkdown": "21 beacon, 16 inserters, 8 assemblers\n\nOriginal design by DaveMcW (Dave's original design is much better in terms of UPS)\nWhat I did: \n1) rearranged beacons, making it possible to reuse them (tilability) \n2) removed a splitter, added 3 beacons\n\n",
 	"fileName": "GC.png",
-	"image": {
+	"image":
+	{
 		"height": 440,
 		"id": "x4uhzN3",
 		"type": "image/png",

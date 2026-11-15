@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xhIWBcfHnbMAPuM3yti7t3EcaZ03"
 	},
 	"authorId": "xhIWBcfHnbMAPuM3yti7t3EcaZ03",
@@ -7,20 +8,22 @@
 	"createdDate": 1671054077179,
 	"descriptionMarkdown": "Two nuclear reactor and 28 turbins.",
 	"fileName": "Nuclear reactor.jpg",
-	"image": {
+	"image":
+	{
 		"height": 911,
 		"id": "Hfr9TpR",
 		"type": "image/jpeg",
 		"width": 647
 	},
 	"lastUpdatedDate": 1671054077741,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/vanilla/"
 	],
 	"title": "Nuclear Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"ifzRFXOCRIYdFLaaUb89zHHFbjl2": true,
 		"IJjb8wNDiVMHmJcNkKEpY1c0cic2": true
 	}

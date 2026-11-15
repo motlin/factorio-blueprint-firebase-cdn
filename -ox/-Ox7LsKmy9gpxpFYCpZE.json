@@ -1,12 +1,14 @@
 {
-	"author": {
+	"author":
+	{
 		"displayName": "Courmisch",
 		"userId": "pt5WEV2fMxTM921hrmlOQ9X6nJm1"
 	},
 	"blueprintString": "0eNrVXEFvozgY/SuVpdVenC6fwQSincNIe9zDHvbWjSKaMA0qgQxx2omq/Pe1oWloJiqmgHijStRx7M/Pbuz33lfIC7tP9/G2SDLFZi8sWebZjs3uXtguecii1NRl0SZmM7aL03ip8mKyzDf3SRbpIjtylmSr+Aeb0ZFf6bNKdts0Oky2URantdbiOOcszlSikrgarnxxWGT7zX1c6HD8egjOtvlO98ozM4qONCHvVnJ20DFvpR5glRQaZfk+Cc70dFSRp4v7eB09JRqx7rWNCh1axUU1sm6yeov4LSl2anGehzpsDYinpFD7yAx/WoyyxeSrmZNZMhWZ9XPMi42JbxZnxr6UU15WoRtCOaatin/oMMyUewVGHYBRDRj1DUx0ACZqwETfwNwOwNwaMLdvYF4HYF4NmC7P9asofY4Ou8VunT+zmSr2MWemvEiyxXIdFaqqNHO42KHCfoe6I+7QEHWHhqg7NETdoSHqDg0H26H9ApMdgMkaMNk3ML8DML8GzO8b2LQDsGkN2LRvYEEHYEENWNA3sLADsLAGLOxIT649PYkR6SlApacAlZ4CVHoKUOkpQKWnAJWeAlR6ClDpKUClpwCTnjx7eqKP6OkVzi2znkUaK81ck1WuWJcJSPsJOCPy6/SCxi4J9s/RCPYCmeiCrF+GvUDmdkF2QbGd9oxv/ZELR/zE+aiKzkdVdD6qovNRFZ2Pquh8VEXnoyo6H1XR+aiKzh9M0fV8wOIe/bBnP8Ee/gR7+hPs8U+w5z/BEgDBMgDBUgDBcoCA5QCBq/9hOUD0yAGdnPDU2gkHFsmjmX3yaJmnul0X6IE19OmIJl6imniJauIlqomXqCZeopp4iWriJaqJl6gmXqKaeIn5b5mQf3S36xWOKhmKLhnKu05Q+TbWEyxbMJXoYTh70KMtVLJ8tF+6f818V9GhZbe/Tt3SOHtQa/uOf7Pj8cpSmfSGJZP7IzK5h8rkHiqTe6hM7qEyuYfK5B4qk3uoTO6hMrmHyuQeJpPT+QmSE7iPqVy+kpQtme+q93fvy5qtTg/EcL2S6RuHnWsbWYaz7/oNPRldmeXFpmx0saimYl/yhpn76aka3swU7YI7tegubz7uW0X369E93nxmt4xeDy958+e4VXj3fXyfNx+grePXB5jy5oOw1QCCLkYIePOJ1m2EkDcfTa1GkBR474cwqrTxlPnMGO8Gad7FXz83iKMPvfl1uW3/vI20yPn9bp/zi3R8ffpt13GnxB/Z35E95hN9LqpfcFH9govqF1xUv+Ci+gUX1S+4qH7BRfULLqpfcEH9wvmO7KhI1FrTSbL82DF4rfzCOeribfl2n1i/Mv2nDYeOYd8pjpZr06+egfxDt8r3artX7ePUMS+yWD3nxWM5mSJesdm3KN3phX8o4jg7Lfh7yD/3qf5Wr13KAMfrOsj+xvMxHzsWqDJCoMoIgSojBKqMEKgyQqDKCIEqIwSqjBCoMkKAygi/ZdpR/KJpR2fIvKM/ZNqRhk07Dpl0pEFTjv6g6UZv0FSjN2SakYbNMNKwuUX6IKlofyOhsEgq/sfss4rf97kqnchkExWP3TKL9vcU0oiWgFAtAaFaAkK1BIRqCQjVEhCqJSBUS0ColoBQLQGBWoKwdWaRRsksnpJ7fSQXf/slk4vC/p7GMb/UwkFVEg6qknBQlYSDqiQcVCXhoCoJB1VJOKhKwkFVEg6Ckphz9qxpxdDFHXFhfub8zvx2y5K+clmW9JX7ZUlfeVCW9JWTUxZD7nHyyqKp4VT1J+Jk6smUTTCqoukqXRlWZROaqojkm/Zh1d6EF1V4MvHLskacqHijZ3r+TnHO0uheM+iM/aPp9MY89nCzSh4SFaU3d6+LNqnW6svpIcM0Xz7Odc8nTZblH1D6IpSe8ELpiKlwjsf/AWW0wqg=",
 	"createdDate": 1783625385472,
 	"descriptionMarkdown": "Shows the total game tick time as DDD HH:MM\"SS'TT.",
-	"image": {
+	"image":
+	{
 		"id": "YL7JUul",
 		"type": "image/png"
 	},
@@ -17,7 +19,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "Play time display",
-	"favorites": {
+	"favorites":
+	{
 		"dPjb60YP06bQ1dPHzEaXAaCYkfi1": true,
 		"PimQSYKY0XNh5S1DjZ5qXN6SHB72": true
 	}

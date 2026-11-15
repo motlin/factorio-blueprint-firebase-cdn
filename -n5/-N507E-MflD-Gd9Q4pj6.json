@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "odOY2CyKOPSy64IkgcXeNFUOB2W2"
 	},
 	"authorId": "odOY2CyKOPSy64IkgcXeNFUOB2W2",
@@ -7,7 +8,8 @@
 	"createdDate": 1655728828874,
 	"descriptionMarkdown": "Trainbased (2-8-0) smelter setup, can be used easily for Iron, copper, steel and stone (image is for iron ore to plates)\n\nStations should explain where each train goes\n\neasily converted for electric smelting, just delete the coal bands and ofc train for the extra needed space\n\nonly known issues I have found is the lack of bufferboxes on the output and the coal band that fuels the ore trains tends to run dry before the rest (for obvious reasons)",
 	"fileName": "smelter.jpg",
-	"image": {
+	"image":
+	{
 		"height": 779,
 		"id": "lruAcCC",
 		"type": "image/jpeg",

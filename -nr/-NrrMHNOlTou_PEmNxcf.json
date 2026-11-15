@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5mtugiwAmrXPbkGY4ALOusWM8402"
 	},
 	"authorId": "5mtugiwAmrXPbkGY4ALOusWM8402",
@@ -7,21 +8,23 @@
 	"createdDate": 1709252093603,
 	"descriptionMarkdown": "A compact, tileable blueprint for rocket fuel from water. The yellow belt should have copper on the bottom, and the red belt should have copper on the top. Assuming pumps on only one end, this blueprint can be tiled approximately 57 times before encountering flow issues. Adding efficiency modules is recommended, as this recipe is very power-hungry.",
 	"fileName": "Screenshot (657).png",
-	"image": {
+	"image":
+	{
 		"height": 709,
 		"id": "3PbWEBg",
 		"type": "image/png",
 		"width": 793
 	},
 	"lastUpdatedDate": 1709252093967,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/space-exploration/",
 		"/general/compact/",
 		"/production/rocket parts/"
 	],
 	"title": "[Space Exploration 0.6] Compact Rocket Fuel from Water and Copper",
-	"favorites": {
+	"favorites":
+	{
 		"GNbsWDnsFZXKep3FNDDr43QdULx2": true,
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true
 	}

@@ -2,17 +2,20 @@
 	"lastUpdatedDate": 1607467353807,
 	"numberOfFavorites": 2,
 	"title": "Transfer items between different robot port networks",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "GU0atYtIIJZEAeYn313mNCV45g52"
 	},
 	"fileName": "usage.jpg",
 	"createdDate": 1607034067530,
 	"descriptionMarkdown": "This blueprint allow you to transfer items between two different networks, so you can isolate networks to improve the robots movements (making they fly in a straight line).\n\nI used this to isolate my wall from other networks.\n\nThe inserters must be at the frontier between the two networks to connect. (look at the screen shot for to see it).\n\nThere are two constant combinators that you can define the items to be transferred. (note: one of the constant combinators has this blueprint items to allow it to be build by the robots).\n\nThe belt insert the first worker to start the process remotely.\n\nThe tree or rocks destroyed are sent back through active provider chest to you main storage.\n",
-	"image": {
+	"image":
+	{
 		"height": 687,
 		"id": "WADxxUa",
 		"type": "image/jpeg",

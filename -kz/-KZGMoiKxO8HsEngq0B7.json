@@ -3,7 +3,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/train.PNG?alt=media&token=b89d98db-8f0b-4368-96a4-7427e38b7c5b",
 	"lastUpdatedDate": 1496182370482,
 	"numberOfFavorites": 222,
-	"favorites": {
+	"favorites":
+	{
 		"Wqu3VlocIlUaF6Pte65qHxLRTDx2": true,
 		"TQbz9JopIBbkFPjy7TNF1TCj5BA2": true,
 		"BdI344It5XP07GLYaQ52IaNLM7s1": true,
@@ -227,12 +228,14 @@
 		"gm4aLOzdpYYULYX572mgQsXEhjm1": true,
 		"IkT4kX3E3BUQcOHBqgRPgetvTAr2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "IJeRHjOutkUArJr9FgbCnBuBNY42"
 	},
 	"createdDate": 1482055175302,
 	"descriptionMarkdown": "A book with blueprints for making a train network.\nCreated by: LuziferSenpai. More info: https://forums.factorio.com/viewtopic.php?f=8&t=31575",
-	"image": {
+	"image":
+	{
 		"height": 908,
 		"id": "CBObj5Q",
 		"type": "image/jpeg",

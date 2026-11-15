@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,21 +8,23 @@
 	"createdDate": 1624011246434,
 	"descriptionMarkdown": "https://youtu.be/DBbAwvci54g\n\nThis is a rather simple module 3 production blueprint for late game. Each row need a blue belt of green and red circuits and a yellow of red and blue circuits.\nUses:\n170 MW Power\n4.050 Electronic Circuit/min\n5.265 Advanced Circuit/min\n1.215 Processing Unit/min\nOr 1,5 blue belt of Electronic Circuit, about 2 blue belt of Advanced Circuit and about 0,5 blue belt of Processing Unit.\nProvides:\n13,5/min Speed Module 3, Productivity Module 3 and Efficiency Module 3, or 810/hour of each.\nGives a higher priority to speed modules compared to the rest (50%,25%,25% split by default). Can vary between 0, 25, 50 and 100 depending on the splitter output priority (0,50 and 100 for speed modules).",
 	"fileName": "Factorio Screenshot 2021.06.18 - 09.57.55.61.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "LJqjJp1",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1624011615226,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/modules/",
 		"/general/beaconized/",
 		"/mods/vanilla/"
 	],
 	"title": "Modules Level 3",
-	"favorites": {
+	"favorites":
+	{
 		"PMSzTNnoEZY1rtMLsgTzlFRiuY82": true,
 		"PH4VSUhIqdW6ZslzuKyMzYQj4p13": true,
 		"ohXUBpaVXdQ6IgRBG5i1F2oX15I2": true

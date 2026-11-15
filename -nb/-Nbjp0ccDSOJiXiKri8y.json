@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HwQ50ltegFf56N7nxt5nNkSKlPX2"
 	},
 	"authorId": "HwQ50ltegFf56N7nxt5nNkSKlPX2",
@@ -7,21 +8,23 @@
 	"createdDate": 1691945802165,
 	"descriptionMarkdown": "Set a lower boundary condition on the comparator strip to output 1 of the resource you want when that resource falls too low. Only one signal will be served by the first station. The second station gets one of the other remaining/etc. \n\nThe belts here are poorly managed. This could be fixed by putting in more space and having requester chests at the north end of each station. But this also works. For higher through put you can add more stations, you just need to use the extra comparator to join green/red to strip out served signals.",
 	"fileName": "bmkk2sedepotrocket.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1337,
 		"id": "7tGzC8y",
 		"type": "image/jpeg",
 		"width": 1638
 	},
 	"lastUpdatedDate": 1691945802403,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/",
 		"/mods/krastorio/",
 		"/mods/ltn/"
 	],
 	"title": "Rocket Supply Staging for Single Requester Chest Stage",
-	"favorites": {
+	"favorites":
+	{
 		"EHq6ScQTiEQ5eA17OCvRtoZzC323": true
 	}
 }

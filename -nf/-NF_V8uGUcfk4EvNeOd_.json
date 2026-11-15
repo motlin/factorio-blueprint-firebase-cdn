@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "odvU1j7mmAWlp5P0U6XuyNv4mTk1"
 	},
 	"authorId": "odvU1j7mmAWlp5P0U6XuyNv4mTk1",
@@ -7,19 +8,21 @@
 	"createdDate": 1667076497093,
 	"descriptionMarkdown": "Takes 8 belts of one item and 8 belts of another item and combines them into one lane of 8 belts in which one lane of every belt is dedicated to one item.",
 	"fileName": "20221029164500_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "DZisA7P",
 		"type": "image/jpeg",
 		"width": 2560
 	},
 	"lastUpdatedDate": 1667076497293,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/"
 	],
 	"title": "8-8 Belt Combiner",
-	"favorites": {
+	"favorites":
+	{
 		"JtvGeUlfc2NMWtW0ljq88O9A3Yl2": true
 	}
 }

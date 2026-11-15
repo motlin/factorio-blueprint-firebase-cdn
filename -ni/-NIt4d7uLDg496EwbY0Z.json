@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2OOxn9GCF2WhHCORRgnKGAuAI3e2"
 	},
 	"authorId": "2OOxn9GCF2WhHCORRgnKGAuAI3e2",
@@ -7,7 +8,8 @@
 	"createdDate": 1670626316904,
 	"descriptionMarkdown": "Left to Right\n\nIron Beams\nIron Plates\nStone Bricks\nIron Plates\nCopper Plates\nCopper Plates\nIron Plates",
 	"fileName": "Smeltery.PNG",
-	"image": {
+	"image":
+	{
 		"height": 942,
 		"id": "e2h52vl",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "Maximum Smeltery",
-	"favorites": {
+	"favorites":
+	{
 		"lyPTlzDER9ei9oDJhzTCkoQHFY52": true
 	}
 }

@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "FkgcMKxcksWfacCqltdV3VlTfJm1"
 	},
 	"authorId": "FkgcMKxcksWfacCqltdV3VlTfJm1",
 	"descriptionMarkdown": "### English\n\nThis is a Train Counter that counts any train that passed through the signal. The front combinator shows the number of passed trains in \"E\" variable.\n\n----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\n### Polski\n\nOto licznik pociągów, który zlicza ilość pociągów, które przejechały przez podłączony do sieci sygnalizator. Przedni sterownik pokazuje liczbę pociągów, które przekroczyły sygnalizator i zapisuje tę liczbę w zmiennej \"E\".",
-	"image": {
+	"image":
+	{
 		"height": 413,
 		"id": "1JybNHl",
 		"type": "image/png",

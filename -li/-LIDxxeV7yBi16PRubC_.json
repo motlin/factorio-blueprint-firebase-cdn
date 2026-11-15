@@ -1,6 +1,7 @@
 {
 	"fileName": "blueprint.png",
-	"image": {
+	"image":
+	{
 		"height": 1747,
 		"id": "2rI4H3B",
 		"type": "image/jpeg",
@@ -8,7 +9,8 @@
 	},
 	"lastUpdatedDate": 1540238852215,
 	"numberOfFavorites": 100,
-	"favorites": {
+	"favorites":
+	{
 		"xJC3GUUBDvehSarD9UQc8DVneDt2": true,
 		"g9hE5Toln9Rgow0DLnlvDXm3Yv63": true,
 		"gPqFJsV9mQSCYnpDKYG5xqrrrT23": true,
@@ -110,7 +112,8 @@
 		"k23EXV6CQNP76hEWfyLAcWwqOsl2": true,
 		"1CbOnQpu64Q0CKiACzt7AQuWsN83": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "H1MvKZOe33Q6IAIAk0TB5AwCWLy2"
 	},
 	"descriptionMarkdown": "Compact All in One Science setup (including circuits, plastic, etc.), produces 45 science packs per min.  \nIntended for mid-game, hence no assembling machines 3, no blue belts, only speed modules 1.\n\nInputs (in red belts, approximate):  \n3.2 iron plates  \n3.3 copper plates  \n0.4 coal  \n0.2 steel  \n0.2 stone bricks  \npetroleum gas  \nlubricant  \nwater  \n\nAll inputs are aligned and input and output balanced.\n\nCalculations based on Kirk McDonald's fantastic [Factorio Calculator](https://kirkmcdonald.github.io/calc.html#zip=bckxDsIwDADA32TCAy0slfyYYExjkTiWYwZ+j6ouILrekeGcmihO6cY18JFHQHjWYd0DNksS3AYOElZisExPOC++XK6nH5sObN6tSZXI/obv3Mu8318U0vUgi6wFgqn8X5JVuzOOYK5gNQd/AA==). Support him on [Patreon](https://www.patreon.com/kirkmcdonald) :)\n\n![Production](https://farm2.staticflickr.com/1906/30562260727_7270f189d1_o.png)\n![Setup](https://farm2.staticflickr.com/1955/43684940380_d20ba23fba_o.jpg)\n\nAs per request, a screenshot of the complete setup (right click > Open image in new tab).\n\n---\n\nChangelog:\n\nRevision 1.1: Streamlined inputs and outputs (now truly tileable), fixed minor copper belt distribution issue.\n\n",

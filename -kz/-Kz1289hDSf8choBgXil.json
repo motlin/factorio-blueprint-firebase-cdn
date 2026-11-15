@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Belt buffer that is capable of holding a bit under 300k of anything (100x stacks). If used for 50x stacks, some combinators need to be modified. If you want a blueprint of the modified version, comment below, ill post it.",
-	"image": {
+	"image":
+	{
 		"height": 688,
 		"id": "yrGmNx1",
 		"type": "image/png",
@@ -14,7 +15,8 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "7ftLAL976DeFiCCzYRlityX40mf1"
 	},
 	"authorId": "7ftLAL976DeFiCCzYRlityX40mf1",
@@ -23,7 +25,8 @@
 	"title": "Belt buffer",
 	"fileName": "01.png",
 	"lastUpdatedDate": 1510920916364,
-	"favorites": {
+	"favorites":
+	{
 		"2NiZfy8LZVSNhM0vsDT4RNuIUdh2": true,
 		"lu5GWpsqUbTVKnU07q6l449tjGu1": true,
 		"7N2X7HnNLFhOMRi1F7Dyq0hnEDL2": true,

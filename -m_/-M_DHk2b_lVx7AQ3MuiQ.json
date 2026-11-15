@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1U79joLOm9NH48ASHl8g5ZD2AzR2"
 	},
 	"authorId": "1U79joLOm9NH48ASHl8g5ZD2AzR2",
@@ -7,21 +8,23 @@
 	"createdDate": 1620516209029,
 	"descriptionMarkdown": "# Self contained auto balancing and tileable refinery\n### Features:\n\n* vanilla\n* balance indicator with full and empty indicator for each product\n* produces: sulfuric acid, lubricant, heavy oil, ligtht oil, petrolium, plastic, sulfur and a small amount of explosives\n* needs: iron plates, coal ore, crude oil, water\n* inputs and outputs are next to each other\n* inputs are marked with a red signal on the constant combinators\n---\nA Stack of 2 rafineries will supply a full red belt of plastic.",
 	"fileName": "2021-05-09_01-19.png",
-	"image": {
+	"image":
+	{
 		"height": 1767,
 		"id": "zaCbad4",
 		"type": "image/jpeg",
 		"width": 1837
 	},
 	"lastUpdatedDate": 1620516209849,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/production/oil processing/",
 		"/mods/vanilla/",
 		"/general/tileable/"
 	],
 	"title": "Auto Balancing Refinery (tileable)",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"RNQKhmN5VtPYk5nmq6lhpXah09q2": true,
 		"JbijSaTGHkNgHDUABprJcIqrG1r2": true,

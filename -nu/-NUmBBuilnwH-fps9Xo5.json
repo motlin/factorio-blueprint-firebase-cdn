@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaV4aI11r0NEMdVZkeYODHOhnJl1"
 	},
 	"authorId": "VaV4aI11r0NEMdVZkeYODHOhnJl1",
@@ -7,14 +8,15 @@
 	"createdDate": 1683395497815,
 	"descriptionMarkdown": "need water and oil",
 	"fileName": "Снимок экрана (403).png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "CZl96P8",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1683395498322,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/early game/",
 		"/general/mid game/",
@@ -23,7 +25,8 @@
 		"/version/1,1/"
 	],
 	"title": " advanced refinery",
-	"favorites": {
+	"favorites":
+	{
 		"JUQFEaXh0JYGOUJz4fhu1EDfhn32": true
 	}
 }

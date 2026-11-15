@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Load/Unload using Iron Chest and Fast Inserter. Blueprint for single buffered, double buffered, and triple buffered. Included Medium Electric Pole. OK-ish for early/mid game.\n\n- **Using it for loading:** rotate the blueprint so that it takes items from your belt\n- **Using it for unloading:** rotate the blueprint so that it takes items from train cargo\n\n## Examples\n\nSee attached screenshot. Use belt that suits your need. You may want to use it on both sides for faster load/unload",
-	"image": {
+	"image":
+	{
 		"height": 583,
 		"id": "78qeij7",
 		"type": "image/jpeg",
@@ -17,7 +18,8 @@
 	"title": "Train Cargo Load/Unload, Fast Inserter",
 	"lastUpdatedDate": 1588239877628,
 	"numberOfFavorites": 0,
-	"author": {
+	"author":
+	{
 		"userId": "VNP1SlJxc9ROzYH3bBRG11bc7eT2"
 	},
 	"authorId": "VNP1SlJxc9ROzYH3bBRG11bc7eT2",

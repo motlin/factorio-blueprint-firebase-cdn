@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "XRGf77RqE4gxqaoNhAxG5ipwLtA2"
 	},
 	"authorId": "XRGf77RqE4gxqaoNhAxG5ipwLtA2",
@@ -7,7 +8,8 @@
 	"createdDate": 1672354561425,
 	"descriptionMarkdown": "Complete setup for cargo rocket silo\n-\n- Items on the belt are blacklisted from logistic network requests\n- belt \"remembers\" type of item which was/is on the belt\n- master switch disables requests if the new rocket is being built, this also prevents loading of previous requests, because rocket is in transit\n- automatically packs surplus sections and unpacks them when needed\n- requests come as negative numbers on the red wire trough receiver\n\nKnow issues and limitations\n-\n- does not and cannot support sushi belts\n- one type of item per belt is expected\n- if two belts have same type of item, blacklisting will break for that item\n\nOther uses\n-\n- can be used to load a train if K2 loaders are replaced with inserters and circuits are rewired to read train content and detect when it is in station.",
 	"fileName": "Cargo Rocket Silo.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1057,
 		"id": "WlHuKOz",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "Space Exploration (+K2) Automated Cargo Rocket silo",
-	"favorites": {
+	"favorites":
+	{
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"WHT6U6aD4lYQ2PxMDGKW6Zv8Fpj1": true,
 		"yz0kfUd0BlcvWLUtpsx5cDn1ZkI3": true,

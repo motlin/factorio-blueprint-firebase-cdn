@@ -1,6 +1,7 @@
 {
 	"title": "Single-Lane Belt Balancers",
-	"favorites": {
+	"favorites":
+	{
 		"HkSn5CQxO3MuXrPh5heCABgdT802": true,
 		"SKFETf26LTRYzpF18AfTGVsWj782": true,
 		"2NiZfy8LZVSNhM0vsDT4RNuIUdh2": true,
@@ -9,12 +10,14 @@
 		"xQ09HoWjWRVs9CuesANu4Bthx5g1": true,
 		"UfI0eZikVUVkKmmB9fUww9voe5w2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "f9xtoZ8wCBc0m5qFPkbS0YKgZSe2"
 	},
 	"descriptionMarkdown": "Yellow, Red, and Blue belt balancers. They prevent a row of inserters all drawing off one side of a belt from creating a backup upstream.\n\nRequires two splitters, one complete underground belt, and ten basic belts (same setup for each color).\nTakes up a 3x6 plot of land, feeds in and out on the center of the short sides.\n\nOn the output side, the corner belt can optionally be omitted. In that case the output will only fill up one side of the output lane. For this purpose, both \"left\" and \"right\" versions are present (without the corner belt, these will output to the respective side relative to the direction of the belts).",
 	"fileName": "Screen Shot 2019-04-27 at 7.17.27 PM.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 2540,
 		"height": 1430,

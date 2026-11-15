@@ -1,7 +1,8 @@
 {
 	"createdDate": 1555944964614,
 	"descriptionMarkdown": "Blueprint for a solar array that's covered with roboport and radars.\n\n0.54 accumulators short of perfect ratio.\n\nCan have 2 tiles (sideways) / 4 tiles (up/down) gap between each array for pathways/rails and still have full roboport coverage.\n\nProduces: 16.128 MW of power",
-	"image": {
+	"image":
+	{
 		"height": 1843,
 		"id": "cv0At6N",
 		"type": "image/jpeg",
@@ -16,7 +17,8 @@
 		"/power/solar/"
 	],
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/gfsgdsfhgfsd.png?alt=media&token=cfbcb7cf-69ff-443c-9748-1ece6192e21b",
-	"favorites": {
+	"favorites":
+	{
 		"X6rrsw6FG5O4AbE4goX8fwWWoJJ3": true,
 		"ONj7fQM8xkZrphgYlQnC0sHiOBe2": true,
 		"vg8vqIt2brQbC5pG8Bo0iLa0PRh1": true,
@@ -24,7 +26,8 @@
 		"Eu9sKA9LP7VAGu7tHdwlPhCAk583": true,
 		"zNTzEUsdlgMcEBpGegR7LTTZ1FD3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "w8kJNdt4TZSV1R48sYnb2O6ddgv1"
 	},
 	"fileName": "gfsgdsfhgfsd.png"

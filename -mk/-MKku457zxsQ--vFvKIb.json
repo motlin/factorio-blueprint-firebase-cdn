@@ -2,13 +2,15 @@
 	"createdDate": 1603917074982,
 	"descriptionMarkdown": "Simple red-yellow-green indicator unit.\n\nDefault blueprint indicate light oil level in such ranges:\n- 0....25k units - Red light\n- 25k...50k units - Yellow light\n- 50k+ units - Green light\n\n1. Set the link between the inputs of the arithmetic combinator (A) in upper-left corner and storage.\n2. Set type of fluid/item indication on this (A) arithmetic combinator.\n3. Set values of indication ranges on two decider combinators below (B and C, see figure)\n\nNotice, that number [0] and settings [>=] on decider combinator (D) in lower-left corner must stay untochable to proper work of the red indicaton range of the scheme. ",
 	"numberOfFavorites": 4,
-	"favorites": {
+	"favorites":
+	{
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true,
 		"lNnOGyboF2fNJmtrQHoNXKNPRRk1": true,
 		"mUyT2467SZaK2J5KctU2mJcDSuA3": true,
 		"BOIqg2z8ujg63YmEqQnvnQYi6Xv1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "tbP5ZCyaS0hNhE7rns1u8h5unru2"
 	},
 	"authorId": "tbP5ZCyaS0hNhE7rns1u8h5unru2",
@@ -19,7 +21,8 @@
 	],
 	"title": "3-phase light indicator ",
 	"fileName": "FIGURE2.png",
-	"image": {
+	"image":
+	{
 		"height": 425,
 		"id": "L7jZyTC",
 		"type": "image/png",

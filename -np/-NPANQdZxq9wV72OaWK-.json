@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "NmXekmz5qQZeaWim9KbEsTI9psN2"
 	},
 	"authorId": "NmXekmz5qQZeaWim9KbEsTI9psN2",
@@ -7,19 +8,21 @@
 	"createdDate": 1677375683224,
 	"descriptionMarkdown": "The petrochemical generator allows you  to generate power from \"light oil\", \"petroleum\", \"ethanol\" and \"natural gas\".  Because of the fluid system in Factorio you can normally only allow one type of fuel in a system.  This allows for all 4 fuels to be pumped into the system based on capacity.\n\nThe rightmost tank is the sensor.  For natural gas (blue), petroleum (purple), ethanol (green), or light oil (yellow).  The pumps to the left of the sensor tank are set to a greater than 2495 - the tanks hold 2500 so only if the system is maxed out will they pump into the second tank, the buffer tank.\n\nThe second pump reads from each tank above it - blue reads only pumps if \"everything\" \"equals\" \"0\" and is connected to the buffer tanks of purple, green and yellow with red wire.  Purple does the same but connects to green and yellow buffer tanks with green wire.  \nGreen buffer pump connects with red wire to yellows tank (which also means its connected to purple, and green also because of the blue wire connection) so it uses a specific \"light oil\" \"equals\" \"0\" condition so it only looks at the one specific fuel.  Yellow pump is always enabled.\n\nOn the left hand size it goes from a connection to the right side that consists alternately of connections and one way valves so there is no back flow.  The final tank at the bottom is for monitoring fuel status in the system.  The decider combinator checks if \"everything\" \"equals\" \"0\" (meaning that there is no fuel in the system at all) it sends a signal to my a belt outside my coal power plant to \"enable\".",
 	"fileName": "Screenshot_53.png",
-	"image": {
+	"image":
+	{
 		"height": 1078,
 		"id": "gyXlM0c",
 		"type": "image/jpeg",
 		"width": 1919
 	},
 	"lastUpdatedDate": 1677375683522,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/industrial revolution/"
 	],
 	"title": "Petrochemical generator (4 fuels) - Industrial Revolution 3",
-	"favorites": {
+	"favorites":
+	{
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true,
 		"TjhsU8JBfJOCYwnDPIRfZANInuJ2": true,
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true

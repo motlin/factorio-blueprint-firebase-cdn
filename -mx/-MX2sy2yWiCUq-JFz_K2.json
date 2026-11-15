@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vQovso50QZSaUM7G1wegURDZQ2U2"
 	},
 	"authorId": "vQovso50QZSaUM7G1wegURDZQ2U2",
@@ -7,7 +8,8 @@
 	"createdDate": 1617120452995,
 	"descriptionMarkdown": "A Display that shows the number of items stored in a chest. Also usable as clock.",
 	"fileName": "1615823669_fffff.gif",
-	"image": {
+	"image":
+	{
 		"height": 593,
 		"id": "BZC5LeB",
 		"type": "image/gif",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Item Counter / Clock with Display",
-	"favorites": {
+	"favorites":
+	{
 		"rbWHB8UrYZf1YPo14F5Ng7ukNiE2": true
 	}
 }

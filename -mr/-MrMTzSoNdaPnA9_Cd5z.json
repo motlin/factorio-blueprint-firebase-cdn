@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03"
 	},
 	"authorId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03",
@@ -7,7 +8,8 @@
 	"createdDate": 1639997765680,
 	"descriptionMarkdown": "列車から直付けで歯車を作成しよう。\n（歯車と、防壁以外では利点が見いだせない。未熟な私を許して）",
 	"fileName": "歯車.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "3tEbuoJ",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/other/"
 	],
 	"title": "7.2Ｋ Iron gear wheel. train direct works",
-	"favorites": {
+	"favorites":
+	{
 		"dKODuSYcovXizxj35jj50cbJWlz2": true
 	}
 }

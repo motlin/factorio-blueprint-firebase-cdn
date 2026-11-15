@@ -2,7 +2,8 @@
 	"authorId": "5b2ij8qt7Jhg8Xiqmdkl20p8Cfy1",
 	"descriptionMarkdown": "RHD 4 way intersection. Basically a 4 lane roundabout with some lane shifting at the entrances and exits for optimal train flow. Makes it as least likely as possible for a train to get stuck in the middle. ",
 	"fileName": "20170823220723_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "dClYH7c",
 		"type": "image/jpeg",
@@ -10,7 +11,8 @@
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/20170823220723_1.jpg?alt=media&token=5d082c86-db0d-4b8a-8158-987562bd79b2",
 	"title": "4 way intersection - 8 lane rail - RHD",
-	"author": {
+	"author":
+	{
 		"userId": "5b2ij8qt7Jhg8Xiqmdkl20p8Cfy1"
 	},
 	"createdDate": 1503544096782,
@@ -23,7 +25,8 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
 		"o6UgGcujguUYbgyWMkTMt3uxUi93": true,
 		"2NiZfy8LZVSNhM0vsDT4RNuIUdh2": true,

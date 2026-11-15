@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QFt6cO1KnAXMqxDdEqrDgXNiECG3"
 	},
 	"authorId": "QFt6cO1KnAXMqxDdEqrDgXNiECG3",
@@ -7,7 +8,8 @@
 	"createdDate": 1682504104531,
 	"descriptionMarkdown": "Needs the following mods:\n\n1. Miniloader (https://mods.factorio.com/mod/miniloader)\n2. Probalistic Smelting (https://mods.factorio.com/mod/probabilistic-smelting)\n\nThe \"chutes\" from miniloader can later be upgraded to yellow/red miniloaders so you can remove the buffer bypasses on the left. The buffers are needed so the ore input can be disabled via circuit condition.\n\nThe colors for the ores are \"realistic ores\" (not required for the blueprint).\n\nAnd the smelters + belt can also upgraded offcourse,",
 	"fileName": "afbeelding_2023-04-26_122246280.png",
-	"image": {
+	"image":
+	{
 		"height": 564,
 		"id": "ODk6CrX",
 		"type": "image/jpeg",

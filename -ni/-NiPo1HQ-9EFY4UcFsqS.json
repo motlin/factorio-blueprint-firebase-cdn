@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ysJJdUHD5VQ3RlsPBLOayz3BWYA3"
 	},
 	"authorId": "ysJJdUHD5VQ3RlsPBLOayz3BWYA3",
@@ -7,7 +8,8 @@
 	"createdDate": 1699109414196,
 	"descriptionMarkdown": "Did you ever wwonder the braking distance of your trains?  This blueprint is for you, simply send a train into the loop and you will get the braking distance!!",
 	"fileName": "Sans titre4.png",
-	"image": {
+	"image":
+	{
 		"height": 440,
 		"id": "I5ko11s",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/version/1,1/"
 	],
 	"title": "Train braking distance measurement rig",
-	"favorites": {
+	"favorites":
+	{
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true
 	}
 }

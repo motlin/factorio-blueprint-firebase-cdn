@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CR9FOMfHJQUNhgezUALJu7BL6DN2"
 	},
 	"authorId": "CR9FOMfHJQUNhgezUALJu7BL6DN2",
@@ -7,7 +8,8 @@
 	"createdDate": 1659040741208,
 	"descriptionMarkdown": "Train station is configured with wooden chests for a small location, however logic in combinators can accept putting any size chest to determine train limits.\n\nFor example, you have a single train engine with 4 cargo wagons A,B,C,D.  The logic of the combinators gets the lowest possible trains it could fill.  6 full steel chests can fill 7 cargo wagons.  The train limit is determined by the lowest number reported across each section that could fill a cargo wagon.\n\nIf the chests at section A could fill 5, B could fill 6, C could fill 4, and D could fill 5, then the train limit would calculated at 4 for that station.",
 	"fileName": "station.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1268,
 		"id": "wQRBVmw",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/train/loading station/"
 	],
 	"title": "Ore train station with logic for train limits",
-	"favorites": {
+	"favorites":
+	{
 		"fDsBSfzolPNlaTN0GBhbTlcxNOT2": true,
 		"FOkeJ5l45uPJGFwA7revwCBouVP2": true,
 		"9WV5duQ8gQdZdl9OvlglxF45fY42": true,

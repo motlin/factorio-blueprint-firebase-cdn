@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "S6tvkuhDgbeW7MpFoAafMwhIhng1"
 	},
 	"authorId": "S6tvkuhDgbeW7MpFoAafMwhIhng1",
@@ -7,7 +8,8 @@
 	"createdDate": 1708269899280,
 	"descriptionMarkdown": "Useful layout for smelting in a Factorissimo mk2 factory, combined with Deadlock's Stacking Beltboxes.\n\nCan handle 27.13 stacked smeltable plate or iron/coppe ore/sec, so almost a red belt (0.9)\n\nCoal is looped through on the most bottom.\nOutput on top left or right.\n\nProvides mirrored versions L2R and R2L.\n\nSee> https://mods.factorio.com/mod/deadlock-beltboxes-loaders\n",
 	"fileName": "2024-02-18 16_07_18-Clipboard.png",
-	"image": {
+	"image":
+	{
 		"height": 1271,
 		"id": "kwyTLVW",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/factorissimo/"
 	],
 	"title": "Factorissimo DSR stacked Smelting for mk2 Factory",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true
 	}
 }

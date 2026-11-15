@@ -1,14 +1,15 @@
 {
 	"descriptionMarkdown": "<h1>BBQ Ammo Mall</h1>\nDeath and despair to your Enemies !!!!\n<h2>Features</h2>\n\n* most ammo types in the game, except personal defence capsules\n* constant combinators mark input belts\n* uranium-235 consumption disabled with constant combinator\n* compact design, cheap belts, simple oil compatible\n\n<table><tr><td valign=top>\n\n<h2>Input</h2>\n\n\n* oil\n* water\n* steel plates\n* coal\n* iron plates\n* electronic circuits\n* iron gear wheels\n* copper plates\n* rocket control units\n* uranium-238\n* uranium-235 (disabled by default)\n</td><td valign=top>\n\n\n\n\n<h2>Ammo</h2>\n\n* Firearm magazine\n* Piercing rounds magazine\n* Uranium rounds magazine\n* Shotgun shells\n* Piercing shotgun shells\n* Cannon shell\n* Explosive cannon shell\n* Uranium cannon shell\n* Explosive uranium cannon shell\n* Artillery shell\n* Rocket\n* Explosive rocket\n* Atomic bomb\n* Flamethrower ammo\n* Grenade\n* Cluster grenade\n* Land mine\n\n</td><td valign=top>\n\n<h2>Utility</h2>\n\n* Cliff explosives\n\n\n</td></tr></table>\n\nLast Update: Factorio 0.18.4\n",
 	"fileName": "20200208230521_1a.png",
-	"image": {
+	"image":
+	{
 		"width": 951,
 		"height": 684,
 		"id": "sd0FUhi",
 		"type": "image/jpeg"
 	},
 	"lastUpdatedDate": 1581202179582,
-	"numberOfFavorites": 11,
+	"numberOfFavorites": 12,
 	"tags": [
 		"/mods/vanilla/",
 		"/version/0,17/",
@@ -16,11 +17,13 @@
 		"/general/compact/",
 		"/production/mall (make everything)/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "pocQb1EV4IQsVPcxZE0apBAO1vj1"
 	},
 	"createdDate": 1581202178662,
-	"favorites": {
+	"favorites":
+	{
 		"V515dCjEUngAzrK44nUMwDHWagn1": true,
 		"0toDbbJcWXSAxOc7ldflT9zCCA13": true,
 		"cmVK0qxzUle25kRKDaLf9uOQt8w2": true,

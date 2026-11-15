@@ -9,7 +9,8 @@
 		"/general/beaconized/",
 		"/general/late game (megabase)/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"5X3k9gqXPOWYd26WoEW6Qb0lDti2": true,
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true,
 		"1RoQ69IL29ZsOPK9HnWofY9qSzj2": true,
@@ -28,13 +29,15 @@
 	},
 	"lastUpdatedDate": 1499873964969,
 	"title": "Late Game Electronic Circuit (Drone Based)",
-	"author": {
+	"author":
+	{
 		"userId": "WejPl795pgdM7DPB3hkFHrqeCWP2"
 	},
 	"authorId": "WejPl795pgdM7DPB3hkFHrqeCWP2",
 	"createdDate": 1499754071618,
 	"descriptionMarkdown": "Late game bot based green circuit factory.\n\nYou will need to provide power to the outer row of beacons on your array, if you want to have rail between two of these arrays make sure you point the inserter side of the array towards the rail.\n\nUnder perfect requester chest conditions it makes:\n\nElectronic Circuit 70/sec  4,200/min\n\nConsumes:\n\nIron Plate 50/sec   3,000/min\nCopper Plate 56/sec    3,360/min",
-	"image": {
+	"image":
+	{
 		"height": 432,
 		"id": "ivsUir0",
 		"type": "image/png",

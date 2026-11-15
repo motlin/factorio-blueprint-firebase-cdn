@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pmJMx5sekNW6LN6gfkPSNwWKJgm2"
 	},
 	"authorId": "pmJMx5sekNW6LN6gfkPSNwWKJgm2",
@@ -7,7 +8,8 @@
 	"createdDate": 1679511205883,
 	"descriptionMarkdown": "The blueprintbook contains one tile of the setup and the controller.\nWhen every reactor has three neighbours, the Output is 1.89GW with an Efficiency of 98.44%.\n\n\nHow to set up the controller is explained in the description of the controller.\n\nIt should feed and regulate itself.\nConnecting other bot-networks to it could cause Problems.\n\nPlease Tell me if something doesn't work or could be improved.",
 	"fileName": "Full Scale.png",
-	"image": {
+	"image":
+	{
 		"height": 1067,
 		"id": "L4B1iLr",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "86PrW8r14RaAB9gfCDZeuxR9gq23"
 	},
 	"authorId": "86PrW8r14RaAB9gfCDZeuxR9gq23",
@@ -7,7 +8,8 @@
 	"createdDate": 1680500912857,
 	"descriptionMarkdown": "A compact cargo rocket silo, with a lot of mods. Used mods:\n\n- Space Exploration (duh)\n- AAI Signal Transmission (duh)\n- Krastorio 2\n- Advanced Fluid Handling\n- Bob's Adjustable Inserters\n- Text Plates\n- fCPU\n- Larger Lamps\n- Circuit HUD V2\n- Schall Lamp Contrast (matters only to light appearance in screenshot)\n\nAdd lines to the fCPU to request stuff to be put into the cargo rocket silo. Change the condition in the timer section of the fCPU (and on the lower decider combinator) to change when/why the rocket launches. By default, \"launch when green\" is turned off on the silo, just in case you haven't set up a destination launch pad yet. You'll need to start the fCPU yourself, with the ▶️ button.",
 	"fileName": "2023-04-07_00-13.png",
-	"image": {
+	"image":
+	{
 		"height": 937,
 		"id": "DmjmxFC",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 	],
 	"title": "Cargo Rocket Silo with fCPU",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/2023-04-07_00-13.png?alt=media&token=25c9fdb0-beff-4527-b22e-f1323b4a9488",
-	"favorites": {
+	"favorites":
+	{
 		"s5PnC1JZNeZDWP8YctgHkC44xBA3": true,
 		"gsMmfj0jQ5cYuH9Lk03BbOwPS8f1": true,
 		"aSy5BUuG4vUeyv7CefOWhXv6Zdx2": true,

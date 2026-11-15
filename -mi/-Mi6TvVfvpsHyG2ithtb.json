@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1630065637633,
 	"descriptionMarkdown": "Loads an arbitrary number of different items into e.g. a cargo wagon.\nMake sure to leave at least one inventory space empty to remove excess items.",
 	"fileName": "image_2021-08-27_215934.png",
-	"image": {
+	"image":
+	{
 		"height": 346,
 		"id": "YkpYS4b",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Multi Item Loader",
-	"favorites": {
+	"favorites":
+	{
 		"67G9TmALSfazXmtaxYMDd9ez8OB3": true,
 		"T9OIZU22ThV3GTn5spVvSht4dSJ3": true
 	}

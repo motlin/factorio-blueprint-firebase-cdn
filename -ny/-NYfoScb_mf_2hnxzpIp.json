@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7EAvPMQF83URIcDnfX3zlTayZVl2"
 	},
 	"authorId": "7EAvPMQF83URIcDnfX3zlTayZVl2",
@@ -7,14 +8,15 @@
 	"createdDate": 1687583578859,
 	"descriptionMarkdown": "Just slightly improved blueprints\n",
 	"fileName": "factorio_ezaRMkVnfi.png",
-	"image": {
+	"image":
+	{
 		"height": 832,
 		"id": "UWVc2Nc",
 		"type": "image/png",
 		"width": 546
 	},
 	"lastUpdatedDate": 1687583722086,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/right-hand-drive/",
 		"/mods/other/",
@@ -23,7 +25,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Zy's Chunk Aligned Rails with some QoL extensions",
-	"favorites": {
+	"favorites":
+	{
 		"57W0PqWEoXb7y5j3mRLFEXIPKFA2": true,
 		"OvcA0qwkoobqDOop02tKHvp4TKi2": true
 	}

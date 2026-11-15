@@ -2,7 +2,7 @@
 	"authorId": "lJXZxTZS6zLvOHZ5Y9RYrcXpHcn2",
 	"createdDate": 1553579765263,
 	"lastUpdatedDate": 1553579765725,
-	"numberOfFavorites": 26,
+	"numberOfFavorites": 27,
 	"tags": [
 		"/production/modules/",
 		"/general/beaconized/",
@@ -11,7 +11,8 @@
 		"/version/0,17/"
 	],
 	"title": "Compact Tier 3 Module Factory",
-	"favorites": {
+	"favorites":
+	{
 		"EyonIldtCqhMM23r9lshGA3hVTf2": true,
 		"Rn5P1lU4oHRx4HoWs2BREUZCZKO2": true,
 		"Xm5gIKQOpGbOe5JxfG1EWralwYF2": true,
@@ -40,12 +41,14 @@
 		"6L1CQhv8CxdXqza0PXW8XUW5Kv32": true,
 		"jwQQ7ShhUBXHFcRayG4W9uJJ1hD2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "lJXZxTZS6zLvOHZ5Y9RYrcXpHcn2"
 	},
 	"descriptionMarkdown": "Outputs 8.75/m - theoretical max for an 8 beacon assembler 3.",
 	"fileName": "Screen Shot 2019-03-25 at 10.54.31 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 1850,
 		"id": "7vTsmEm",
 		"type": "image/jpeg",

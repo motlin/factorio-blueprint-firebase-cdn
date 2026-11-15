@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "XLTyxQXT5aYa5DhWzuhYsfsIkjU2"
 	},
 	"authorId": "XLTyxQXT5aYa5DhWzuhYsfsIkjU2",
@@ -7,20 +8,22 @@
 	"createdDate": 1696689993198,
 	"descriptionMarkdown": "slightly overcomplicated example of a single pipe, multi fluid provider station for cybersyn",
 	"fileName": "Screenshot from 2023-10-08 01-45-59.png",
-	"image": {
+	"image":
+	{
 		"height": 502,
 		"id": "TnwuwhM",
 		"type": "image/png",
 		"width": 1468
 	},
 	"lastUpdatedDate": 1696689993940,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/other/",
 		"/train/loading station/"
 	],
 	"title": "Single Fluid, Multi Pipe (Cybersyn)",
-	"favorites": {
+	"favorites":
+	{
 		"ReVPGpPIwpggiIaTRDgIhFJrrLz2": true
 	}
 }

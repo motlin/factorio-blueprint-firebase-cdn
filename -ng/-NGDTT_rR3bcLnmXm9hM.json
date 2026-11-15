@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8nhc508Xonbdrq8M52tWp1Ndz593"
 	},
 	"authorId": "8nhc508Xonbdrq8M52tWp1Ndz593",
@@ -7,19 +8,21 @@
 	"createdDate": 1667763923463,
 	"descriptionMarkdown": "iron smelting",
 	"fileName": "iron smelting.png",
-	"image": {
+	"image":
+	{
 		"height": 491,
 		"id": "ZvcZMXd",
 		"type": "image/jpeg",
 		"width": 1319
 	},
 	"lastUpdatedDate": 1667763924414,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/"
 	],
 	"title": "iron smelting",
-	"favorites": {
+	"favorites":
+	{
 		"u87RAeLIkFfiWxLfvxnIbcRBCDA3": true
 	}
 }

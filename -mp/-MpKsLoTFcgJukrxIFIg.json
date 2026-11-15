@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,19 +8,21 @@
 	"createdDate": 1637823376891,
 	"descriptionMarkdown": "A series of smart loaders of various complexities",
 	"fileName": "image_2021-11-25_165555.png",
-	"image": {
+	"image":
+	{
 		"height": 393,
 		"id": "iiEp9Pq",
 		"type": "image/png",
 		"width": 555
 	},
 	"lastUpdatedDate": 1637823378177,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "Various smart loaders",
-	"favorites": {
+	"favorites":
+	{
 		"PimQSYKY0XNh5S1DjZ5qXN6SHB72": true
 	}
 }

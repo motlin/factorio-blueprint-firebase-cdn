@@ -1,7 +1,8 @@
 {
 	"fileName": "20210404155638_1.jpg",
 	"lastUpdatedDate": 1673614301686,
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"fZcqlQRI7wbMDzewMJyIFmGc9iR2": true,
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
@@ -20,7 +21,8 @@
 		"ph81bAKnzSTPWTcokY5pLF0j6zi2": true,
 		"TQPScyYNZ2RILyv8J54AUwgXZzb2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "LQdRSCAgo4Z9NcSY1JKKVB85bEV2"
 	},
 	"authorId": "LQdRSCAgo4Z9NcSY1JKKVB85bEV2",
@@ -29,13 +31,14 @@
 	"title": "Smart supply/building train",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/20210404155638_1.jpg?alt=media&token=71d9b454-0018-4517-9768-e0875a31dad0",
 	"descriptionMarkdown": "This train allows multiple different robot networks to request items from your mall/main base. Each requester station can request up to 20 different items. The train will be loaded accordingly at the provider station and delivers the items to active requester stations. If multiple stations activate before the train left the provider station, the train will supply the active stations in one go. You can also load the train at the requester e.g. to recycle wood and rocks. Other requesters filter their items, and the provider will unload the train as soon as all requesters are offline.  \n\nSetup:\n* Connect all stations (power poles) with red wire. Set items and quantity at the constant combinator for each requester station. Turn on the combinator to activate the requester.\n* The combinator next to it sets the \"R\" value. That's the critical amount activating the station when a requested item amount falls below (default is 5).\n*The combinator at the provider station can be used to define an intermediate storage.\n* The inserters inserting into the roboports (requester stations) regulate the amount of robots in the network. Change the numbers if you want more or less (default 200).\n* Train scedule: Provider, Requester 1, Requester 2, Requester 3, etc.",
-	"image": {
+	"image":
+	{
 		"height": 818,
 		"id": "nYqmoJl",
 		"type": "image/jpeg",
 		"width": 1433
 	},
-	"numberOfFavorites": 15,
+	"numberOfFavorites": 17,
 	"tags": [
 		"/mods/vanilla/",
 		"/train/loading station/",

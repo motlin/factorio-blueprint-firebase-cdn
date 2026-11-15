@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "94XNNNgHHgakNKIysV0Zqy5fO5I3"
 	},
 	"authorId": "94XNNNgHHgakNKIysV0Zqy5fO5I3",
@@ -7,7 +8,8 @@
 	"createdDate": 1538524018460,
 	"descriptionMarkdown": "This book contains a design for belt-fed blue plastic production that outputs 80 plastic per second, or two blue belts. It also includes a blueprint the same design repeated twice side-by-side, with the second column flipped horizontally so that the combined factory is lane-balanced.",
 	"fileName": "plastic-2.jpg",
-	"image": {
+	"image":
+	{
 		"width": 896,
 		"height": 510,
 		"id": "8RnzChI",
@@ -22,7 +24,8 @@
 		"/version/0,16/"
 	],
 	"title": "Plastic (80/s, 8 beacons/assembler)",
-	"favorites": {
+	"favorites":
+	{
 		"GpcM6ZUC8RVaxFbIGldanqcANO02": true,
 		"O4f0CQyHwCZejCU2VuWfeJTtV5A3": true,
 		"f7bfRsB74adtYqgZ4lIZbOOQtf52": true,

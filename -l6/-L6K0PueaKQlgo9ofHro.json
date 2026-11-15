@@ -7,20 +7,23 @@
 		"/version/0,16/"
 	],
 	"title": "General Train Loadout Station",
-	"author": {
+	"author":
+	{
 		"userId": "i3NFwLiBLVQORBVX1x6wnPBlIMA2"
 	},
 	"authorId": "i3NFwLiBLVQORBVX1x6wnPBlIMA2",
 	"createdDate": 1519697374974,
 	"descriptionMarkdown": "requirements: https://mods.factorio.com/mods/anoyomouse/Warehousing  (need a single storage as big as a wagon)\n\nUnable to find anything close to what i needed i made this. ugly but works\n\nthis station takes an input of what goes in to the wagon (three constant combiners at bottom)\nthere is a 4th combiner that screens out the train code and the ammo in the artillery. (loaded  by the requester warehouse)\n\nwhen a train arrives it loads the 3x3 warehouse with all the things missing from the train by requester. the filter inserter removes excess (stupid robot stacks)\n\nonce the warehouse is perfectly loaded it disables the 2 inserters (make sure to connect the wooden pole ONLY to the power switch) and enables the wagon loaders to load the train wagon as well as enabling the requester chest purger. it then stops functioning until the train leaves (as told by the chain signal). it also has the benefit of my train stop disabling setup (not that you are likely to run multiple trains to this spot) and loads nuclear fuel for speed (higher stack backup fuel is in my wagon loadout)\n\nit works and works well. it can load an empty wagon or a partially full wagon and i have yet to break it. it has no ability to remove excess or other items from the wagon so running by a train purger first might be a smart idea. it also seems to leave a few items extra in the requester chest but this gets cleaned up next time the train stops.\n\nany help in cleaning it up or streamlining it is much appreciated.",
-	"image": {
+	"image":
+	{
 		"id": "RRDjoev",
 		"type": "image/jpeg",
 		"width": 1470,
 		"height": 741
 	},
 	"numberOfFavorites": 2,
-	"favorites": {
+	"favorites":
+	{
 		"ywlOvhX2mZS8RgA8Ly0UN2c99tu2": true,
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true
 	}

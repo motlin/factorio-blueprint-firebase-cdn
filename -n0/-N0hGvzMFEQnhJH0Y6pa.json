@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2"
 	},
 	"authorId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1651100860434,
 	"descriptionMarkdown": "Two minute timer",
 	"fileName": "timer.png",
-	"image": {
+	"image":
+	{
 		"height": 538,
 		"id": "ieXNOed",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Two minute timer",
-	"favorites": {
+	"favorites":
+	{
 		"4DV89kwrl8cSTMXPCzlwNXbIKiZ2": true,
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true
 	}

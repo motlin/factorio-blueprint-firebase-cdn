@@ -4,12 +4,14 @@
 	"descriptionMarkdown": "This blueprint book can be used to design loading stations that set the train limit to the number of trains the station can fill.\n\nI included information on how each piece works and their functions in the descriptions of the blueprints. \n\nThe blueprints have 6 inserters on one side of the train, and an additional blueprint for adding 6 more on the other side. The outer 2 and middle 2 inserters can be removed as desired. No rewiring is necessary.\n\nI did not design unloading stations that function in a similar way way because I don't think it is necessary to have a variable train limit for unloading stations, but this can be done by subtracting the count from the total inventory space of a single wagon stage. The way I design train networks I have one train for every unloading station and parking space, so a static train limit works just fine.",
 	"numberOfFavorites": 4,
 	"title": "Smart Train Limiting Loading Station",
-	"author": {
+	"author":
+	{
 		"userId": "u8fWVwvKXKXv15yU76ZVWr5jfE13"
 	},
 	"authorId": "u8fWVwvKXKXv15yU76ZVWr5jfE13",
 	"fileName": "smarttrainstation165471635487613548765138765.png",
-	"image": {
+	"image":
+	{
 		"height": 842,
 		"id": "zEloqJZ",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/general/mid game/",
 		"/general/late game (megabase)/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"thlbXSd5B1bqHuXZrgaoGBhQoMz1": true,
 		"4ADfH3nIsMU7uOa4YnyRZYLLpPM2": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true,

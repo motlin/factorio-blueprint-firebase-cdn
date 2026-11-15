@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "74jrnkCGoiPGS7ybvOvDGToUe1Y2"
 	},
 	"authorId": "74jrnkCGoiPGS7ybvOvDGToUe1Y2",
@@ -7,7 +8,8 @@
 	"createdDate": 1659722876612,
 	"descriptionMarkdown": "This is a tileable 1/s pellet farm, based on Bob's greenhouse mods\nIf you are trying to do the least amount of pollution this helps, as it is less polluting that coal.\nCan be extended by wrapping another belt for fertilizer but, by the time you get to use it, you have solar and electric furnaces, so furnace fuel is less of an issue",
 	"fileName": "PelletFarm.PNG",
-	"image": {
+	"image":
+	{
 		"height": 423,
 		"id": "nqTI2lt",
 		"type": "image/png",

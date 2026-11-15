@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1lgeG39mdgOFBOuoTFrW3TI9kkp1"
 	},
 	"authorId": "1lgeG39mdgOFBOuoTFrW3TI9kkp1",
@@ -7,21 +8,23 @@
 	"createdDate": 1699539219545,
 	"descriptionMarkdown": "MESARAD Mobile Easy Scalable And Removable Artillery Defense\n\n(untested in practice-stationary defense around the base may still be required especially in higher difficulties)\n\nso look at it for inspiration or try it out for yourself.",
 	"fileName": "Screenshot 2023-11-09 test MESARAD.png",
-	"image": {
+	"image":
+	{
 		"height": 717,
 		"id": "67MCbpB",
 		"type": "image/png",
 		"width": 1123
 	},
 	"lastUpdatedDate": 1699539219760,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/chunk aligned/",
 		"/train/left-hand-drive/",
 		"/version/1,1/"
 	],
 	"title": "Mobile Artillery Perimeter?",
-	"favorites": {
+	"favorites":
+	{
 		"DRs4fFesokedFZG3er6wTvyYFhg2": true
 	}
 }

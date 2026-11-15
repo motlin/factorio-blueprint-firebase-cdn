@@ -3,18 +3,21 @@
 	"createdDate": 1614245020443,
 	"descriptionMarkdown": "*Update 22.03.2021:*\n* BPs contain ghost [scanner](https://mods.factorio.com/mod/GhostScanner). Blueprints can work without it, it is used only for real-time ordering of items for buildings. Just use constant combinator. \n* Get rid of timers, now train wait for sygnals;\n* Simplified scheme;\n* Removed some deciders;\n* Now you need only one loading\\cleaning station;\n* Removed BP without requester chests; \n* Removed construction BPs; \n\n*Update 07.03.2021:* \n* Even more deciders now! Hurrah! \n* Added a filter for the signal so that the stations do not interfere with each other with their requests\n* Added two blueprints for construction of [my](https://factorioprints.com/view/-MUO3RNeILtU9HY34Ar9) ore loading stations;\n* Added timer from main station with some sound feedback; \n* Also added a cleaning station, the train will be cleaned after the order is fully completed OR every 3 laps (Added a simple train counter). This fixed a possible endless loop if multiple stations request items that cannot be delivered because the train is full.\n* Timer on main station should be edited in both places: Loco AND most right decider; \n* Now more accurate, but still not perfect; \n\n*Description may be little outdated, but in general its okay. Im too lazy, sorry*  \n\nSolution now universal for delivering of anything to anywhere. Solution not really precise and sometimes adds little more things than requested, but it works. \n\nOnly one combinator used to set amount of materials which will be added to cars. With global network, you can set amount on unload station and it will be delivered to requester chests at loading point. Limit of station will be set to 0 after every asked item will be delivered. If combinators are enabled then the unloading station will request any missing items from the network. Thus, you can make an endless delivery of any missing items. You just need network for it. \nAdditional segments of loading\\unloading stations should be placed overlapping existing because of logistic wires.  \nMore segments you add less precise it will be, but Im too lazy to set millions of chests\\cars manually anyway, soooo Im ok with it.   \n\n\n##### Details of this mess:   \n* Every segment of loading station contains C = 11. Eventually every value will be divided by C (If 2 segments, C = 22, if 3, C = 33 etc). \n* Every segment of loading station now includes cleaning inserters;\n* If entered value lower than C, it will be set to 1 and sent to chests; \n* If value higher than C, it will be divided to C;\n* For filter insterters Im using negative train content added to positive input from combinators, so they take from chests items which are not enough in train only. \n* Stack inserters are used to clean the train/station after delivery",
 	"fileName": "SupportTrain3.png",
-	"image": {
+	"image":
+	{
 		"height": 623,
 		"id": "29AGTV1",
 		"type": "image/jpeg",
 		"width": 1644
 	},
 	"lastUpdatedDate": 1616428105804,
-	"author": {
+	"author":
+	{
 		"userId": "i2ukrR7eu5d1Z3KbCNNYx1UGfgl2"
 	},
 	"authorId": "i2ukrR7eu5d1Z3KbCNNYx1UGfgl2",
-	"favorites": {
+	"favorites":
+	{
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
 		"MsvijdKJ6fWWBCx2JDxH6fVL4Kk2": true,
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,

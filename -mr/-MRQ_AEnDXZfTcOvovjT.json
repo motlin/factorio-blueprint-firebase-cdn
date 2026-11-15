@@ -1,7 +1,8 @@
 {
 	"title": "Clearing Base Project",
 	"descriptionMarkdown": "If you are tired of waiting half an hour for logistics bots to come to your construction plans Clearing Base is for you!\n\nThe blueprint book in the string will provide the 5 blueprints required to setup the \"Clearing Base\" project.\n\nTo supply this project, you must have a robust supply of all items in the game available on the logistics network the “Clearing Base Staging” station is located.\n\nThe operations and setup of this project will be explained by the functions of each blueprint and parked train.\n\n\nClearing Base Staging:\n\n- This is where your trains start their journey. Each train will load and unload product here in preparation to supply your “Clearing Bases’” needs. Everything is automated, all that’s required is a connection to your logistics network and the station will manage the rest. \n\n- If you do decided to alter items loaded into the train, you will need to change the item’s register in the two paired combinators in “Clearing Base Staging” and each of the identical combinators in “Clearing Base” and “Clearing Base Purge”, list the inventory count as negative numbers and be careful not to overfill your train as this will cause problems down the line. \n\nClearing Base Purge:\n\n- Over time, your trains’ inventories will become a cluttered mess of single items scattered throughout each wagon. To combat this, every two trains should have access to one “Clearing Base Purge” station to help reorganise their inventories. Items not listed in the combinators will be filtered out saving time in staging later on.\n\nArty Base:\n\n- This will become the death machine of your factory. Here, artillery trains will be supplied and dispatched to your “Clearing Base”, once said base is built and stocked with items. It is STRONGLY advised you remove the “Arty Park” station from the “Clearing Base” once the area around your base is cleared so you can free up the artillery train to aid future base clearing, otherwise your artillery train will just path back and forth from the nearest “Clearing Base”.\n\nAmmo and Fuel:\n\n- This is an optional support train and station available to the engineer. This is a secondary base focused on supplying a few high demand items to many stations. Once the rest of the network is established, just plonk this down beside “Clearing Base Staging” and it should manage itself.\n\nClearing Base: \n\nThis is your Forward Base, to setup:\n\n1. Connect the base to your rail network on the side where no steam engine is located. \n2. Build the railway, stations and logistics network beside the “Clearing Base X” station, including the inserters, purple and yellow crates. \n3. Deposit some logistic and construction bots into the Roboport and defend your base.\n\nSupply trains will path to this station and provide resources for your bots to build the base.\n\nOnce the area around the base is cleared using the artillery train:\n\n1. Remove the “Arty Park” station and build an artillery piece(s) to substitute the artillery train.\n2. Go forth and build your forward base\n\nSupply trains will keep the inventories stocked and “Clearing Base Products” will ensure the base does not become cluttered with items.\n\nOnce your base is establish **and after you have ensured there is another \"Clearing Base X\" station in your network**, you may rename “Clearing Base X” to “Clearing Base” to reduce the priority of this base to maintain focus from the supply trains to your most current forward base.\n\nI hope these blueprints prove useful and if you have any questions, you can find me at zappyguy111@gmail.com or until I get bugged enough to open a forum page for these blueprints. :P",
-	"image": {
+	"image":
+	{
 		"height": 1165,
 		"id": "WxDgDN2",
 		"type": "image/jpeg",
@@ -15,10 +16,12 @@
 	],
 	"fileName": "screenshot 2 M.png",
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"ch3PwKFBWveZRxB7MQsEBLB0cmB3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "K46T1pDqVihn8NgmmgJi4fCbS3z2"
 	},
 	"authorId": "K46T1pDqVihn8NgmmgJi4fCbS3z2",

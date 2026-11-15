@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RJKwaaGyEhONoW71jAz17XKUyUm2"
 	},
 	"authorId": "RJKwaaGyEhONoW71jAz17XKUyUm2",
@@ -7,19 +8,21 @@
 	"createdDate": 1643621226437,
 	"descriptionMarkdown": "A device that counts every train that goes past it. Hover over substation to view the count.",
 	"fileName": "Screenshot (497).png",
-	"image": {
+	"image":
+	{
 		"height": 925,
 		"id": "wR9eYwA",
 		"type": "image/jpeg",
 		"width": 930
 	},
 	"lastUpdatedDate": 1643621226793,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "Train Counter (Celtic Knot)",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"EY5CrrIarWY8lXU1Ve3TvZBasbz1": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,

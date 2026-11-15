@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "3dAngwpFnsQexB4wpbsmpTtZP4J3"
 	},
 	"authorId": "3dAngwpFnsQexB4wpbsmpTtZP4J3",
@@ -7,7 +8,8 @@
 	"createdDate": 1621865117687,
 	"descriptionMarkdown": "Counter for how many times a train passes a rail signal.\n\n*Test loop:* Simple loop with two trains circling as a test base.\n\n*Red signal counter:*\nCounts the number of times the rail signal turns red.\n\nThe bottom combinator is an edge detector. It turns the signal into a one tick pulse when the input signal changes. A positive pulse means the signal turned on. A negative pulse means it turned off.\n\nThe middle combinator filters for positive changes, when the signal turns on.\n\nThe top combinator is the counter. It adds up the pulses it receives. Reset it by connecting an \"R\" signal to its input.\n\n*Red Count vs. Green Count:*\nShows how counting green signals is inaccurate.\n\nThe combinators on the left count the number of times the rail signal turns red. The ones on the right count the number of times it turns green.\n\nCounting greens is in accurate because when traffic is heavy the signal can go from red to yellow and back to red without turning  green inbetween.\n\nSee the description of \"Red signal counter\" for an explanation of how the counters work.\n\n*Timed Counter:*\nCounts the number of times the signal turns red and resets once an hour.",
 	"fileName": "Train counter.png",
-	"image": {
+	"image":
+	{
 		"height": 733,
 		"id": "bbcjo00",
 		"type": "image/png",

@@ -4,7 +4,8 @@
 	"createdDate": 1540916157550,
 	"numberOfFavorites": 7,
 	"title": "2 Belt Smelting Array",
-	"favorites": {
+	"favorites":
+	{
 		"iknVlssYY1bmK75g45YQCCQvjjE3": true,
 		"5WBwlfihhCOj517eiGyCycwP1Wx1": true,
 		"5iNoxDfNxHXckHBnueAJvhw4yM82": true,
@@ -13,12 +14,14 @@
 		"x737lAhQ3Fcc8KAF6f2NLu8kWlm2": true,
 		"7UhVbeMgoJaMQJKP5W4Mudh4FQD2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "v1SeQRdbZbVIHdqTD9XgXVpK98S2"
 	},
 	"descriptionMarkdown": "Even better efficiency! The output belts are not quite full, but all the smelters run at full speed. The middle splitter needs to be reset to a specific material. The other two splitters are also important, even the first one. It helps with evenning both input lanes a lot. The 4 stack inserters are also needed exactly in these spots to keep it running smoothly.",
 	"fileName": "плавка 2 линии v2.png",
-	"image": {
+	"image":
+	{
 		"height": 648,
 		"id": "eOuCIyY",
 		"type": "image/jpeg",

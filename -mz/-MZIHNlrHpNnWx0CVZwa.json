@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JUGSz326cpgwOjs3N66J69Maugh1"
 	},
 	"authorId": "JUGSz326cpgwOjs3N66J69Maugh1",
@@ -7,7 +8,8 @@
 	"createdDate": 1619526258076,
 	"descriptionMarkdown": "Advanced oil processing, to supply factories producing 90 science per minute (24 chemical science at assembling machines 2).\n\nUpdated 06/05/2021: Swapped a Flamethrower ammo factory for an Explosives factory, and changed one output from solid fuel to rocket fuel.\n\nExpected output:\n\n1. 60 batteries p/m\n2. 450 lubricant p/m\n3. 1680 plastic p/m\n4. 45 sulfur p/m\n5. 60 rocket fuel p/m\n6. 10 flamethrower ammo p/m\n7. 30 Explosives p/m\n\nSupports:\n\n1. 45 chemical science p/m\n2. 45 production science p/m\n3. 45 utility science p/m\n4. 45 rocket science p/m\n\nRequires ~25MW power to run.\n\nCalculations:\n\nhttps://factoriolab.github.io/list?z=eJwr8NMy1TKOdyrVMgNRBmBespahEZBy9tMyB1IuIWDKuVTLxFStyDlPS8uzzlMtzTDeKT4w3lOtWEvLVq3MGACrNxLw",
 	"fileName": "Screenshot_1.png",
-	"image": {
+	"image":
+	{
 		"height": 1071,
 		"id": "7iZn765",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/production/batteries/"
 	],
 	"title": "Advanced oil processing",
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"51yGR0WvmyS9sexp506alZYhS5U2": true,
 		"074jey9nB3bn2gyavqoBL2in5Sz2": true,

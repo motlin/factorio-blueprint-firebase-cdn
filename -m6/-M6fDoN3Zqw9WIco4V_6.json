@@ -1,8 +1,9 @@
 {
 	"lastUpdatedDate": 1588789463743,
-	"numberOfFavorites": 9,
+	"numberOfFavorites": 10,
 	"fileName": "unknown (17).png",
-	"image": {
+	"image":
+	{
 		"height": 537,
 		"id": "aRtyY8l",
 		"type": "image/png",
@@ -19,7 +20,8 @@
 		"/general/late game (megabase)/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "TPzkmVjnIiMlixomMAKVdlvs8Hq1"
 	},
 	"authorId": "TPzkmVjnIiMlixomMAKVdlvs8Hq1",
@@ -27,7 +29,8 @@
 	"createdDate": 1588789462639,
 	"descriptionMarkdown": "Just a book for all belt types for a one lane balancer",
 	"title": "1 Lane Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"tkfq5YFgTAWJfjptIq5A4OdPH6u1": true,
 		"PWBsM8evP5RqCv798JwkWwmExP73": true,
 		"2NiZfy8LZVSNhM0vsDT4RNuIUdh2": true,

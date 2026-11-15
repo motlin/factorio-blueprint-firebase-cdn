@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qPiI5JuzvVci7dmGJmBjw5Spktg2"
 	},
 	"authorId": "qPiI5JuzvVci7dmGJmBjw5Spktg2",
@@ -7,21 +8,23 @@
 	"createdDate": 1681818795244,
 	"descriptionMarkdown": "### Sushi Mall to make most early/mid items in K2SE.\n\n*Tips*: \n\n- Item limits may be configured via the circuit connections on the belt for raw resources, or on the output inserters.  No centralised combinator sorry\n- This is not an ideal build for belts, I've included them but throughput will be low\n- Feel free to leave off wood/alien matter, they're only used for one building each\n- Bring your own lubricant\n- Plenty of space to add additional items as needed (I've excluded items I don't personally use)\n- Most people will prefer passive provider chests, but I've gone with storage chests\n- Iron loading is dirty and different, because it is in high demand (and one of the early bottlenecks is loading speed)\n- The output limit of most items is set to 50 (there are a few exceptions), increase to your preference\n- Plenty of room for improvement here (ratios are whack)\n- I use the LTN, and LTN combinator mods, so this mall also makes those items\n- Apologies for the potato image\n",
 	"fileName": "sushi_mall.png",
-	"image": {
+	"image":
+	{
 		"height": 904,
 		"id": "6HsoMM4",
 		"type": "image/jpeg",
 		"width": 992
 	},
 	"lastUpdatedDate": 1681818821295,
-	"numberOfFavorites": 5,
+	"numberOfFavorites": 9,
 	"tags": [
 		"/production/mall (make everything)/",
 		"/mods/krastorio/",
 		"/mods/space-exploration/"
 	],
 	"title": "K2SE Sushi Mall",
-	"favorites": {
+	"favorites":
+	{
 		"aSy5BUuG4vUeyv7CefOWhXv6Zdx2": true,
 		"gsMmfj0jQ5cYuH9Lk03BbOwPS8f1": true,
 		"0N8QVjzuanMaW4AjqMbH8qxTNnA3": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "aYKlaojjnSRU1pNjyW8G4E5Y7Y32"
 	},
 	"authorId": "aYKlaojjnSRU1pNjyW8G4E5Y7Y32",
@@ -7,7 +8,8 @@
 	"createdDate": 1697136460609,
 	"descriptionMarkdown": "#### Introduction\nThese blueprints feature a loading and unloading station designed for delivering items like walls and laser turrets to your defenses. They come pre-configured for specific items like uranium ammo and laser turrets, but you can easily customize them to suit your needs on the frontlines.\n\nVersion 1.2 - 25 Sep 2023\n\n#### Suitable for Earlier Stages\nThese blueprints are ideal for use when you have logistic bots with requester and active chests, which typically occurs in more advanced stages of vanilla play. However, you can replace these logistic setups with regular chests and belts if you prefer. You can even use a sushi belt configuration or a simple belt setup if you're primarily concerned with walls.\n\n#### How to Utilize\n1. Place the Loading station.\n2. Customize the item selection in the constant combinators based on your current requirements. For instance, you can remove uranium ammo and opt for red or yellow ammo. Also, consider removing light oil barrels if necessary.\n3. Set up the unloading station.\n4. Ensure that the items you request in the unloading station (in the constant combinators) match what you load onto the train in the loading station. This way, you can have a larger set of items in the loading station but never request items in the unloading station that you didn't load onto the train or don't have in your logistics network.\n5. Set the constant combinator in the unloading station next to the roboport to bots. That is separate from the other items.\n\n#### Misc\nOf course you can use it as a pax system as well. I do.  \nWhen you have issues, please let me know in the comments or via caschque@gmail.com  \nLink on factoriobin.com: https://factoriobin.com/post/pz3Aefup  ",
 	"fileName": "render-d5d63369b401024b.jpg",
-	"image": {
+	"image":
+	{
 		"height": 352,
 		"id": "vXWauTL",
 		"type": "image/jpeg",

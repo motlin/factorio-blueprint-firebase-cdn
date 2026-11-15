@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tbP5ZCyaS0hNhE7rns1u8h5unru2"
 	},
 	"authorId": "tbP5ZCyaS0hNhE7rns1u8h5unru2",
@@ -7,7 +8,8 @@
 	"createdDate": 1646148723261,
 	"descriptionMarkdown": "Automatic kovarex process line based on belt logic.\n\nIt consists of an input-output unit (A) and enrichment units (B). Each of those enrichment modules can be placed both in the basic version (without beacons), and in the advanced version (9 beacons per factory). Beaconless modules can be easily upgraded to its beacon variant by blueprint. \n\nJust put the one or two belts from the uranium ore processing (1) directly to the port of the I/O unit (2), and after filling the buffers (3) you get light uranium from the output belt of the finished product (4).\n\nIMPORTANT NOTICE\nThe line logic is such that the produced light uranium first will fill the belt buffer of the first enrichment unit (D), after that - the buffer of the next one (E), and so on. Only after overflowing of buffer of the last unit the light uranium will run to its output belt (4). Therefore, start with many enrichment units in a row at once will significantly delay the beginning of effective production of uranium ",
 	"fileName": "kovarex belt logic 20.png",
-	"image": {
+	"image":
+	{
 		"height": 620,
 		"id": "TRu2Z2Y",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 	],
 	"title": "Kovarex process, modular, with beacons",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/kovarex%20belt%20logic%2020.png?alt=media&token=07438d28-f2ea-45c7-95fc-65c3d31dd0d3",
-	"favorites": {
+	"favorites":
+	{
 		"N6P0MWM3mfPF87ahiPeLJcKiJIt2": true
 	}
 }

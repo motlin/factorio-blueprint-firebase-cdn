@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xYlfuha6rCQ274GIPMDPwh9hICB3"
 	},
 	"authorId": "xYlfuha6rCQ274GIPMDPwh9hICB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1626771474735,
 	"descriptionMarkdown": "Unloading station that sets train limit based upon items in chests",
 	"fileName": "UnloadingStation.png",
-	"image": {
+	"image":
+	{
 		"height": 615,
 		"id": "uN7kUpb",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Dynamic Unloading Station",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"T9OIZU22ThV3GTn5spVvSht4dSJ3": true
 	}

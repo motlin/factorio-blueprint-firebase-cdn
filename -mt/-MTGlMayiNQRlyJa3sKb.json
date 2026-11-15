@@ -1,10 +1,11 @@
 {
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/advanced circuit (red)/",
 		"/production/science/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "qTV1uQTlgHa5gTawH8y4QfrNsbS2"
 	},
 	"authorId": "qTV1uQTlgHa5gTawH8y4QfrNsbS2",
@@ -13,14 +14,16 @@
 	"fileName": "XWTD7ln50a.PNG",
 	"lastUpdatedDate": 1613058374317,
 	"createdDate": 1613058374128,
-	"image": {
+	"image":
+	{
 		"height": 713,
 		"id": "UOcjKA7",
 		"type": "image/png",
 		"width": 730
 	},
 	"title": "Blue Research - Large, dubiously useful",
-	"favorites": {
+	"favorites":
+	{
 		"N9rgn3lSUgU4gPLUCTFrtXDXTqC2": true,
 		"o87zD9kBpAagaCDS0eHOr6xX8Mb2": true
 	}

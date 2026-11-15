@@ -5,8 +5,9 @@
 		"/mods/vanilla/",
 		"/circuit/counter/"
 	],
-	"numberOfFavorites": 10,
-	"author": {
+	"numberOfFavorites": 11,
+	"author":
+	{
 		"userId": "WGLcRY6xh6fT9GIOP6i3ejblBcx2"
 	},
 	"authorId": "WGLcRY6xh6fT9GIOP6i3ejblBcx2",
@@ -14,14 +15,16 @@
 	"createdDate": 1579788484302,
 	"descriptionMarkdown": "## Item Counter and digital display (each piece is separate)\n\n* Item Counter:\n  \n  Connect Input (any signal) with a GREEN wire to the top left Decider, diagonal from the Constant Combinator.\n  \n  Take output (signal 'N') from the right side (opposite the Constant Combinator) with a RED wire.\n\n  Counts items per second by default, but it's easy to change the time by editing the Decider next to the Constant Combinator. (Default is 60 ticks = 1 second)\n\n  Set it to 514 (60×60÷7) for example to count SPM with 7 science belts connected.\n\n* Digital Display\n\n  Connect input as signal 'N' with a RED wire to the bottom right Arithmetic Combinators (or the power poles)\n\n  If you want more digits, simply copy the left two digits and repeat towards the left.\n\n  All digits are identical except the 'ones' digit where the combinator storing the font is located instead of a zero-blanking decider.\n\n  Only has numbers, use a different blueprint if you want letters.",
 	"fileName": "Screenshot_20191228_111441_1.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "OTeWfXX",
 		"type": "image/jpeg",
 		"width": 2560
 	},
 	"title": "Item Counter and Digital Display",
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"4x3FiHGpbjOLt9JjvcIZrfgaO9i2": true,
 		"YoKyEyYV12VwWZZB4UQx6csnKIR2": true,

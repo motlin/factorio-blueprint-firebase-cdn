@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "LP2wYXVmGURIuQJDFOV9Drp1y9g2"
 	},
 	"authorId": "LP2wYXVmGURIuQJDFOV9Drp1y9g2",
@@ -7,7 +8,8 @@
 	"createdDate": 1688316045507,
 	"descriptionMarkdown": "Taken inspiration from here and there, but built this version myself.\n\nWorks on a 200sec timer to insert fuel, so it's a bit slow to react to power spikes, multiple reactors with timers started (it starts automatically with the constant and aritmetic combinators placed) at different times does help with them working for power spikes too. \n\nNow with this V2 setup it works better on power spike management, since it has enough storage tanks for steam to hold out most of the 200sec timer even if on full power draw.",
 	"fileName": "Dark_2x5_Reactor_v2.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1266,
 		"id": "4Jirski",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/power/nuclear/"
 	],
 	"title": "1.44GW \"smart\" v2 nuclear reactor 2x5",
-	"favorites": {
+	"favorites":
+	{
 		"maUFk3hqXPZlyEluOm8sTH1lyJ32": true
 	}
 }

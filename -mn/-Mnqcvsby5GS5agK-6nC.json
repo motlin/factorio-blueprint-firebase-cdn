@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "os3skfDMoNXDjnTC56Iuxcs9X283"
 	},
 	"authorId": "os3skfDMoNXDjnTC56Iuxcs9X283",
@@ -7,7 +8,8 @@
 	"createdDate": 1636225498730,
 	"descriptionMarkdown": "And this version feeds input to / pulls output from 150 refineries! Nice!",
 	"fileName": "SIR-MKIV-Base Image.png",
-	"image": {
+	"image":
+	{
 		"height": 1020,
 		"id": "JTbrbjd",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Shiverczar's Infinite Refinery MK IV - SIR [MK IV]",
-	"favorites": {
+	"favorites":
+	{
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true
 	}
 }

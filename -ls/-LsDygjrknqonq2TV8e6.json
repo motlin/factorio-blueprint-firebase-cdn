@@ -1,6 +1,7 @@
 {
 	"title": "Automated stations, v2",
-	"author": {
+	"author":
+	{
 		"userId": "LREOSaNKYAUGRHt9BNgGve3uVVk2"
 	},
 	"authorId": "LREOSaNKYAUGRHt9BNgGve3uVVk2",
@@ -14,7 +15,8 @@
 		"/train/unloading station/",
 		"/version/0,17/"
 	],
-	"image": {
+	"image":
+	{
 		"width": 1812,
 		"height": 564,
 		"id": "F2Rr3pk",
@@ -22,7 +24,8 @@
 	},
 	"lastUpdatedDate": 1573393071751,
 	"numberOfFavorites": 10,
-	"favorites": {
+	"favorites":
+	{
 		"lh9Sb6mMHBOem0bKqprUB71aBjD2": true,
 		"0KqcmX1S84WvyMK15qTySEK4NlA2": true,
 		"COYk4gOhU4UvaxuHKEPnEw2k5cZ2": true,

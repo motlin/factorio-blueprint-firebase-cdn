@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Just another power plant 840 mw output Autobuild with RoboPorts",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 279,
 		"height": 962,
@@ -13,7 +14,8 @@
 		"/version/1,0/"
 	],
 	"title": "Atomic power/Nuclear power",
-	"author": {
+	"author":
+	{
 		"userId": "qOel1fOnlxPQhPTlgsdoYgcV2pk2"
 	},
 	"authorId": "qOel1fOnlxPQhPTlgsdoYgcV2pk2",

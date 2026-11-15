@@ -3,7 +3,8 @@
 	"createdDate": 1548861252117,
 	"descriptionMarkdown": "Design based on Xterminator's SSTS optimized designs. This is a rail and bot-based plastic depot capable of about 64,600 plastic per minute.",
 	"fileName": "Plastic.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 512,
 		"height": 894,
@@ -16,10 +17,12 @@
 		"/mods/vanilla/",
 		"/version/0,16/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "5s6kRqxxZmU8iIenrOFjXwutiev1"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"74o0ZKGnlIQqNsi2aPwnxTVeIci2": true,
 		"BrOOY4b0elcZztHl7UwHL2oPsO92": true
 	},

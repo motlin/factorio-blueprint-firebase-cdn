@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "**The Problem**\n\n- Coal Liquefaction needs far more refineries to produce the similar amount of products compare with crude oil. Therefore they occupy a much larger footprint in comparison\n- If you beacon the coal liquefaction process, the refineries require very large quantities of coal on belts. It's difficult to produce the classic North to South Beacon->Chemical Plant->Shared Beacon->Refinery->Beacon typed build\n- If you're not careful, a liquefaction build can stall because too much heavy is cracked so that there is not enough left as input into the refineries\n\nI wanted a liquefaction build that considered all the above, and which would produce similar output to the 5:1:7 beaconed crude oil build. This is the result.\n\n- It is similar to my pre-beaconed [balanced liquefaction build](https://factorioprints.com/view/-Kr03fSKDQqr6dK3e7xU) and can be placed in the same footprint space\n- It produces almost 48K gas a minute, about 60 per minute more than a crude refinery 5:1:7 build\n- It does not allow all the heavy to be used, and therefore does not stall\n\n**Instructions for Use**\n\n- Place the Blueprint\n- Connect the build to:\n - water (3 locations at the top of the build)\n - power at the top left\n - coal (1 location in each of the North, West and East)\n  - The Northern coal feed requires a full red belt, the East and West feeds each require 2 blue belts\n- Insert at least one barrel of heavy oil into the assembler at the top left\n- Watch how the refineries start working one by one\n- The refineries are now running in a closed loop, with the only output being gas on the right hand side, about two thirds down on the screenshot\n\n**Notes**\n\n- After bootstrapping the build with at least 1 barrel of heavy oil, it is safe to remove the assembler\n- The concrete in the screenshot is not part of the blueprint\n- The blueprint includes Creative Mode entities only to supply the coal, water and power and to consume the gas. Without these entities, you can use the build in vanilla.\n- A pump is used, measuring the fluid level of heavy in the tank, to stop too much heavy from being cracked. This stops the build from stalling. On paper, this tank and pump are required, but if you remove them and just pipe the heavy into the crackers, the build still works. This appears to be a bug in factorio which, if fixed, would mean that the build WOULD stall if there was no tank and pump",
-	"image": {
+	"image":
+	{
 		"height": 803,
 		"id": "1oNjoB6",
 		"type": "image/jpeg",
@@ -9,7 +10,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Beaconed%20Liquefaction.PNG?alt=media&token=fdf1ee7d-f945-4b67-a016-4ee6f52d2f95",
 	"lastUpdatedDate": 1502297315268,
 	"numberOfFavorites": 14,
-	"favorites": {
+	"favorites":
+	{
 		"esvNuxWxJlfpeJRdIUYJRq0Uiwa2": true,
 		"TdskFTIO3jZnvVunkJr5g90OCTw1": true,
 		"iknVlssYY1bmK75g45YQCCQvjjE3": true,
@@ -36,7 +38,8 @@
 		"/mods/creative/"
 	],
 	"title": "Gas from Beaconed Coal Liquefaction",
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	}
 }

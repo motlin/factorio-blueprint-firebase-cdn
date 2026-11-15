@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 456,
 		"id": "jkz7hch",
 		"type": "image/jpeg",
@@ -10,7 +11,8 @@
 		"/mods/other/",
 		"/version/1,0/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "kds75zhc8wV6IKG1Q5WAQHlLc8q2"
 	},
 	"descriptionMarkdown": "Using 4 bio-reactors. Default config is algae biomass 2.\n\nNo electric pole in blueprint (for i use medium electric pole from bob's electric), but you can easily insert one between bio-reactors.\n\n- Algae biomass 2:\n - net production\n   - algae: 1.67 units/second (100 units/minute)\n  - consume: \n    - liquid air: 0.67 units/second (40 units/minute)\n- Algae biomass 3:\n  - net production\n    - algae: 36 units/second (2160 units/minute)\n  - consume\n    - ash: 4 units/second (240 units/minute)\n    - liquid air: 4 units/second (240 units/minute)",

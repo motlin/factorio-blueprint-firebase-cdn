@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "rbWHB8UrYZf1YPo14F5Ng7ukNiE2"
 	},
 	"authorId": "rbWHB8UrYZf1YPo14F5Ng7ukNiE2",
@@ -7,7 +8,8 @@
 	"createdDate": 1617851288766,
 	"descriptionMarkdown": "This design is for fully-contained blue science production from Coal, Iron, Copper, Gas, and Water. It uses no parts above Red- and Green-level research.\n\nInputs top-to-bottom:\n- Water\n- Gas\n- Copper plates\n- Iron plates\n- Coal\n\nOutputs:\n- 30 \"chemical science pack\" per minute\n\nThe inputs are grouped together and marked with constant combinators and lights, but building them is optional; just hover over the combinator ghost to see what input goes where.\n\nOne drawback of building this before robots is that the sequence of underground belts is a bit fiddly. But it's a nice quick and compact way to get the science that will get you the robots ¯\\\\\\_(ツ)\\_/¯. It produces extra steel as a bonus. It needs only four steel furnaces for itself; I added the other four for aesthetics.\n\nThe whole thing can be upgraded by dragging the upgrade planner fully over it and adding +50% speed to the plastic plant with modules.",
 	"fileName": "Blue Science Cell (2).png",
-	"image": {
+	"image":
+	{
 		"height": 1120,
 		"id": "QA53Jto",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Blue Science Cell for early game — 30 SPM",
-	"favorites": {
+	"favorites":
+	{
 		"MsvijdKJ6fWWBCx2JDxH6fVL4Kk2": true,
 		"kPP15IZaLibt5GLTzVtsDkFPByD2": true,
 		"54CIXBMMQoaj5rLkJ6ewQyrWbar1": true,

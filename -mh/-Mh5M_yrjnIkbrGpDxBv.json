@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cmtkcZMNdfgvh2GUOiFyhdqUQus2"
 	},
 	"authorId": "cmtkcZMNdfgvh2GUOiFyhdqUQus2",
@@ -7,14 +8,15 @@
 	"createdDate": 1628973195386,
 	"descriptionMarkdown": "Tileable, dense and ratio-perfect advanced circuit production from raw materials, using unmoduled assembly machines 2.\nOne section (two rows of 19 assemblers) consumes one yellow belt (15/s) of copper plates and 6/s each iron and plastic, producing 3/s red circuits.\nRequires inserter capacity bonus >= 2.\nLeft, middle and right section blueprints included. Some assembly required.",
 	"fileName": "red-circuits-demo-day.png",
-	"image": {
+	"image":
+	{
 		"height": 1840,
 		"id": "myBKtuR",
 		"type": "image/jpeg",
 		"width": 1360
 	},
 	"lastUpdatedDate": 1628973196091,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/advanced circuit (red)/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/general/mid game/"
 	],
 	"title": "Astatide's Red Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true,
 		"o6CAtCSqaNeqTt8V5av76Ptial52": true,
 		"k5ltx6S2MAZiBqQKTnUDWM606Lt2": true

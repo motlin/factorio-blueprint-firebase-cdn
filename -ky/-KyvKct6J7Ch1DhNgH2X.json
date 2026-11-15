@@ -11,18 +11,21 @@
 	"numberOfFavorites": 4,
 	"lastUpdatedDate": 1510676532934,
 	"title": "Bot-Based Universal Tileable Smelter",
-	"author": {
+	"author":
+	{
 		"userId": "DmJw29K42MXcGRbXr7UhITZsSkP2"
 	},
 	"descriptionMarkdown": "You will need bots. \nTo add more just align the power stations.\n\nTo set whatever you want to smelt add a constant combinator and connect it via a greenwire to a powerstation. Set the combinator to for example 500 Iron ore and let the bots do their work.\n",
 	"fileName": "bot-based-smelter.png",
-	"image": {
+	"image":
+	{
 		"height": 633,
 		"id": "rBPBKn6",
 		"type": "image/jpeg",
 		"width": 1106
 	},
-	"favorites": {
+	"favorites":
+	{
 		"UpRVn2QviNeJ38KzNFHXl3lRBog1": true,
 		"8MjXDSfbbZMSj8lZ7ngCxbm79I33": true,
 		"3iT6S8MywYh26GIULWpJylB07mA2": true,

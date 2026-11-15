@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OLiDZ8JZRcVdgv9dsmyk0Ru1x5j2"
 	},
 	"authorId": "OLiDZ8JZRcVdgv9dsmyk0Ru1x5j2",
@@ -7,7 +8,8 @@
 	"createdDate": 1628623408118,
 	"descriptionMarkdown": "A simple smart refinery with automated cracking.\nPerfect 20/17/5 cracking ratio.\n\nv1.1\n- Increased storage build into blueprint\n- 1 tile decrease in width\n- 1 tile increase in length\n- Less wastefull IO\n\nv1.0\n- Initial version",
 	"fileName": "simplesmart.png",
-	"image": {
+	"image":
+	{
 		"height": 461,
 		"id": "74bi1Qv",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/oil processing/"
 	],
 	"title": "Simple Smart Refinery",
-	"favorites": {
+	"favorites":
+	{
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,

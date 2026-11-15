@@ -9,7 +9,8 @@
 		"/general/mid game/",
 		"/version/0,17/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"XezoVYwdUlf1Zpocjeu4Lfxqmg73": true,
 		"HCHPmUGeZgNcpvrxwhmbHrCBz0h2": true,
 		"8HIjZ9rfVVPyRTGtQestG4RhzPq1": true,
@@ -18,13 +19,15 @@
 		"3Dnulhg7YzM68eaqqDQicars9DA3": true,
 		"jVDnZ7TaQCUMlnjO8sov9cBmiq03": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "N8p9po8lElcznGnUYejU1C2ejNE3"
 	},
 	"createdDate": 1578315710558,
 	"descriptionMarkdown": "A somewhat simple design to give 100 blue science packs per minute. The blueprint uses all yellow belt, blue assemblers and no modules. It takes raw input so only needs to be fed steel, iron, copper, plastic and sulfur. ",
 	"fileName": "ChemScience.PNG",
-	"image": {
+	"image":
+	{
 		"id": "h9rKWo2",
 		"type": "image/jpeg",
 		"width": 864,

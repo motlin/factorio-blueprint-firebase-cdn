@@ -9,7 +9,8 @@
 		"/power/nuclear/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"esfltOaBosc6y52j0lE06bYSfaz1": true,
 		"l0l7Q91POeUe0maM2fFFzVi7zni1": true,
@@ -21,12 +22,14 @@
 		"k23EXV6CQNP76hEWfyLAcWwqOsl2": true,
 		"dts4qC7vjnM8BLXXg0JwRpk9NTh2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "11eic4StXqXMHSNE86J1KoBJ6Jg1"
 	},
 	"createdDate": 1522812760538,
 	"descriptionMarkdown": "Fuel cells are loaded every 200s if steam buffer is below the 70-80% threshold giving you maximum neighbor bonus even if your current demands are only 300MW or even lower. Reactors should never reach 1000C, my understanding is that's when you're wasting fuel.\n\nTilable and doesn't need bots.\n\nAll of the internal operational bits are sustained by a self sustained solar power grid ensuring 1.1 output even if your power needs well exceed that.\nIt also allows for an easy time getting it going (again) once you got fuel.\n\nSteam buffer indicators. Steam is automatically evenly distributed among storage tanks.\nFuel timer indicator.\n\nProps to https://www.reddit.com/r/factorio/comments/67xgge/nuclear_ratios/\n1.1 GW is the maximum theoretical power output for 8 cores.\n\nThe main trouble is getting the water into the top and bottom. The design was always around use of the waterfill mod but you can always haul water by train or nearby source. Theoretically you only need 10 pumps but I like each column to have its own pump.\n\nUse train cargo filters for getting used power cells out as you load fresh cells in.\n\nI plan on sharing different versions of my railway block that allows your trains to do a 180. I haven't seen one like this and I find it quite symmetrically pleasing and cheap to build.",
-	"image": {
+	"image":
+	{
 		"width": 2057,
 		"height": 1999,
 		"id": "f1xYTxC",

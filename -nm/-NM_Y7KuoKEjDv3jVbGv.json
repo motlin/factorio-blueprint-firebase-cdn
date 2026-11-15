@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "SATLiYF2L6Xl1oihJK39vLC21Jz1"
 	},
 	"authorId": "SATLiYF2L6Xl1oihJK39vLC21Jz1",
@@ -7,7 +8,8 @@
 	"createdDate": 1674593469895,
 	"descriptionMarkdown": "This is strictly for testing the correct ratio of big turbines, heat exchangers, and condenser turbines",
 	"fileName": "Screenshot 2023-01-24 125001.png",
-	"image": {
+	"image":
+	{
 		"height": 977,
 		"id": "Gype45l",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "space exploration big turbine test",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"SuM4t2pLv2RHPSQs87MKMbEfRAx1": true
 	}

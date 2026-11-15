@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "c8wnNnU9vUV1Z6gOT0fYvtFgAv33"
 	},
 	"authorId": "c8wnNnU9vUV1Z6gOT0fYvtFgAv33",
@@ -8,7 +9,8 @@
 		"/mods/vanilla/",
 		"/version/0,17/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"YGqCItpBpUhT6KSAPc3asOIDQpQ2": true,
 		"uHp5J8W0dLQwouSzfbK8u0RqvZf2": true,
 		"lNnOGyboF2fNJmtrQHoNXKNPRRk1": true,
@@ -23,12 +25,13 @@
 	"createdDate": 1581450315972,
 	"descriptionMarkdown": "Equal load",
 	"fileName": "Train Load.PNG",
-	"image": {
+	"image":
+	{
 		"height": 254,
 		"id": "zNOZy7M",
 		"type": "image/png",
 		"width": 300
 	},
 	"lastUpdatedDate": 1581450316755,
-	"numberOfFavorites": 7
+	"numberOfFavorites": 8
 }

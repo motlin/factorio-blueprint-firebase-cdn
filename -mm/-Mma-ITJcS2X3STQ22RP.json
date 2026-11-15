@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lk6vHhlT1ENTlLTnnibdhlRJA973"
 	},
 	"authorId": "lk6vHhlT1ENTlLTnnibdhlRJA973",
@@ -7,14 +8,15 @@
 	"createdDate": 1634872670771,
 	"descriptionMarkdown": "Tiles to the range scanned by 1 radar. Does not fully power the radar, only powers it just enough to keep 100% map coverage at all time.",
 	"fileName": "Screenshot (1962).png",
-	"image": {
+	"image":
+	{
 		"height": 615,
 		"id": "oliRVUK",
 		"type": "image/jpeg",
 		"width": 866
 	},
 	"lastUpdatedDate": 1634872670797,
-	"numberOfFavorites": 7,
+	"numberOfFavorites": 10,
 	"tags": [
 		"/power/solar/",
 		"/version/0,15/",
@@ -23,7 +25,8 @@
 		"/general/compact/"
 	],
 	"title": "Minimal Tilable Radar",
-	"favorites": {
+	"favorites":
+	{
 		"edD3c21p5USPtTIgIdqW659UNPs1": true,
 		"ewNgo3iw6LdsZ58Ek9mYEPGAEkS2": true,
 		"H3QlaVpvadfVuTpGGxs7016oR2K3": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Y1W8veMCY5X1AEwFJkfPtI5gEZI2"
 	},
 	"authorId": "Y1W8veMCY5X1AEwFJkfPtI5gEZI2",
@@ -7,21 +8,23 @@
 	"createdDate": 1617397171461,
 	"descriptionMarkdown": "iron ore x2\nsteel x1 + none\nred circuit + none\ngas\nwater",
 	"fileName": "blue.jpg",
-	"image": {
+	"image":
+	{
 		"height": 175,
 		"id": "RU4C6ch",
 		"type": "image/jpeg",
 		"width": 1919
 	},
 	"lastUpdatedDate": 1617397171673,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
 		"/production/science/"
 	],
 	"title": "Blue science 1200  spm",
-	"favorites": {
+	"favorites":
+	{
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true
 	}
 }

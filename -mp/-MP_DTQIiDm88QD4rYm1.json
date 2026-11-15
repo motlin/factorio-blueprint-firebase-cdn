@@ -1,6 +1,7 @@
 {
 	"fileName": "blueprint.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 1217,
 		"height": 677,
@@ -16,7 +17,8 @@
 		"/production/research (labs)/"
 	],
 	"title": "Sushi Lab (circuitless)",
-	"author": {
+	"author":
+	{
 		"userId": "iXibbyIgALRExemVr7kcBn2kXfZ2"
 	},
 	"createdDate": 1609089804036

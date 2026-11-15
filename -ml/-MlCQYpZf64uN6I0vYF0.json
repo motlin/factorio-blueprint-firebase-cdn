@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8X6ii3wEUFczzEElpQutCmkLB9F3"
 	},
 	"authorId": "8X6ii3wEUFczzEElpQutCmkLB9F3",
@@ -7,7 +8,8 @@
 	"createdDate": 1633386642902,
 	"descriptionMarkdown": "This is a Pseudo-random number generator created with the help of the information on this [wiki page](https://en.wikipedia.org/wiki/Linear_congruential_generator). Note the blueprint in the gif has been updated to include a [Circuit Network Timer](https://factorioprints.com/view/-MlCRVBwk6wegeSGnYHn)  instead of a conveyor timer. ",
 	"fileName": "Factorio LCG.gif",
-	"image": {
+	"image":
+	{
 		"height": 642,
 		"id": "Zs4tsEs",
 		"type": "image/gif",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Pseudo-Random Number Generator",
-	"favorites": {
+	"favorites":
+	{
 		"0rdpwQPdhgc0RFaRpodeMug1JmO2": true
 	}
 }

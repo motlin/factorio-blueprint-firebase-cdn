@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "UYjLFiXztsM1Hd8notdlffTN2SB2"
 	},
 	"authorId": "UYjLFiXztsM1Hd8notdlffTN2SB2",
@@ -7,7 +8,8 @@
 	"createdDate": 1616339811987,
 	"descriptionMarkdown": "Just electric furnance smelting",
 	"fileName": "red smelting.png",
-	"image": {
+	"image":
+	{
 		"height": 139,
 		"id": "waDTPM2",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Red belt smelting without modules",
-	"favorites": {
+	"favorites":
+	{
 		"e0wj6yYAN3OqmNTPxWX3MgTSlpk2": true
 	}
 }

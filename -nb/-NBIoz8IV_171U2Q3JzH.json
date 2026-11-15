@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "epYwkvELhHePiBMZYdheqVAVOfM2"
 	},
 	"authorId": "epYwkvELhHePiBMZYdheqVAVOfM2",
@@ -7,7 +8,8 @@
 	"createdDate": 1662485000992,
 	"descriptionMarkdown": "For when you're in a rush to ore things",
 	"fileName": "Screenshot 09-06-2022 14.22.38.png",
-	"image": {
+	"image":
+	{
 		"height": 1472,
 		"id": "0gmOAzh",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/mining/"
 	],
 	"title": "Rush Ore miner",
-	"favorites": {
+	"favorites":
+	{
 		"16EyEGKEVZXe7noopJwq3CqOy612": true
 	}
 }

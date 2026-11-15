@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YNeXjXDB8LNm7iyvBWTzJUuwJkC2"
 	},
 	"authorId": "YNeXjXDB8LNm7iyvBWTzJUuwJkC2",
@@ -7,7 +8,8 @@
 	"createdDate": 1706542648323,
 	"descriptionMarkdown": "Using Coal liquefaction to produce Rocket fuel\n\nFully balanced setup with beacons.\n\nThe Blueprint consists of 2 modules:\n* **Coal to Solid Fuel**: Consumes one blue belt of Coal and Water and produces 4k Solid fuel/min (~66.6/s)\n* **Rocket fuel Addon**: Consumes Solid fuel and Light Oil from **Coal to Solid Fuel**, and produces 500 Rocket fuel/min (~8.3/s)\n\nBy adding the **Rocket fuel Addon** module, the **Coal to Solid Fuel** module will automatically scale down the amount of Solid fuel in order to accomodate the extra need for Light oil to the Rocket fuel production.\n\nHas built in fail safe to prevent it from exhausting its Heavy oil if coal goes missing.",
 	"fileName": "coal liq.png",
-	"image": {
+	"image":
+	{
 		"height": 1008,
 		"id": "152DEGf",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/production/oil processing/"
 	],
 	"title": "Rocket Fuel from Coal",
-	"favorites": {
+	"favorites":
+	{
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true,
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"qeST7wsECohOnSkFIoAHjtNB4Wv2": true,

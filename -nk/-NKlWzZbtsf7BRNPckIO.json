@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jemWZcWYGyQbwEfDnTihNjN5TRP2"
 	},
 	"authorId": "jemWZcWYGyQbwEfDnTihNjN5TRP2",
@@ -7,14 +8,15 @@
 	"createdDate": 1672647014860,
 	"descriptionMarkdown": "3 per second (180 per minute) <br>\nupgradable to steel furnaces",
 	"fileName": "Screenshot_322steel.png",
-	"image": {
+	"image":
+	{
 		"height": 935,
 		"id": "3FUPu20",
 		"type": "image/png",
 		"width": 327
 	},
 	"lastUpdatedDate": 1672647030927,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 5,
 	"title": "Early-game steel smelting (upgradable)",
 	"tags": [
 		"/production/smelting/",
@@ -26,7 +28,8 @@
 		"/version/1,0/",
 		"/version/1,1/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"tPzfLNzaM5YMAastiZCTYlxUBqn1": true,
 		"JYPEFUj1VoWuxyX0InfZ55PMZws1": true,
 		"lyPTlzDER9ei9oDJhzTCkoQHFY52": true,

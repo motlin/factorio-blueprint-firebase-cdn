@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "LREOSaNKYAUGRHt9BNgGve3uVVk2"
 	},
 	"authorId": "LREOSaNKYAUGRHt9BNgGve3uVVk2",
 	"lastUpdatedDate": 1573454755699,
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/BP%20Station%20Request%2C%20v3.png?alt=media&token=6c2bce04-0a44-4f73-aa85-f54bf32ea099",
-	"favorites": {
+	"favorites":
+	{
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
 		"KfbDRv67nlVIqDg7mkq8W1wjpd03": true,
 		"SGaZawl94sbWCTLqNxVg0mMtNE43": true,
@@ -30,7 +32,8 @@
 	"createdDate": 1573392525091,
 	"descriptionMarkdown": "The request station has been updated in this version 3. It makes sure there is room in each group of 6 chests to unload a full load from the wagon that stops there. If not, the station gets closed and it does not send any request signal either. This check is disabled when tanks are used (U=2).\n\nIn constant combinators specify:\n- U: U=1 means chests are used, while U=2 means tanks are used.\n- Chest Size (1600 for iron chests storing iron ore)\n- Number of wagons (e.g. 4, see picture)\n- Load in each wagon (e.g. 2K iron ore)\n- Max Storage: Station total storage (e.g. 38400 iron ore)\n\nRead more details in [Version 2](https://factorioprints.com/view/-LsDygjrknqonq2TV8e6) preceding v3.",
 	"fileName": "BP Station Request, v3.png",
-	"image": {
+	"image":
+	{
 		"id": "HqOTeRW",
 		"type": "image/jpeg",
 		"width": 2938,

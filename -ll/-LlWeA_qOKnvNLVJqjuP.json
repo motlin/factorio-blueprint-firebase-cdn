@@ -1,7 +1,8 @@
 {
 	"fileName": "2019-08-05.png",
-	"numberOfFavorites": 0,
-	"author": {
+	"numberOfFavorites": 1,
+	"author":
+	{
 		"userId": "drmT0yDY7bgnKGU2M3bqCLEoiDH2"
 	},
 	"authorId": "drmT0yDY7bgnKGU2M3bqCLEoiDH2",
@@ -16,13 +17,15 @@
 	"title": "Chemical Science Beaconed 969pm 0.17 (with sulphur)",
 	"createdDate": 1565006543396,
 	"descriptionMarkdown": "Late game fully beaconed chemical science producing 969 pm. It could probably be tweaked a little to creep up to 1k spm.\n\nRatios are pretty accurate - not much waste. The final science factory in each row stalls periodically due to a slight deficit in engine unit production.\n\nMax energy consumption: 200MW\n\nInputs (p/m):\n\n* 1.7k Iron Plate\n* 1k Red Circuit\n* 495 Steel\n* 4.2k Water\n* 4.2k Petroleum\n\nOutputs (p/m):\n\n* 969 Chemical Science",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1920,
 		"height": 1080,
 		"id": "YfTE8To"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"RW6vUH3XURWzGcAR76uR3G3XACY2": true
 	}
 }

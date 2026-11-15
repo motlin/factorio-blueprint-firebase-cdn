@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pnZjI2aoKyTES5mnH0QaIGWDrum2"
 	},
 	"authorId": "pnZjI2aoKyTES5mnH0QaIGWDrum2",
@@ -7,7 +8,8 @@
 	"createdDate": 1674138402845,
 	"descriptionMarkdown": "Blueprint which converts Stone to Landfill, storing the output in passive providers. Comes with four Roboports for optimal loading of Landfiller Spidertrons.\n\nHas lights indicating how many pairs of full providers are available.",
 	"fileName": "factorioScreen.png",
-	"image": {
+	"image":
+	{
 		"height": 498,
 		"id": "LL3F1Ld",
 		"type": "image/png",

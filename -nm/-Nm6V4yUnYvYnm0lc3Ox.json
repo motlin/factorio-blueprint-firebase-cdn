@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8GM5wnSfatYUZbFNT6umnSYB2wo1"
 	},
 	"authorId": "8GM5wnSfatYUZbFNT6umnSYB2wo1",
@@ -7,19 +8,21 @@
 	"createdDate": 1703080386934,
 	"descriptionMarkdown": "Mod Required for Exampleblueprints: Editor Extensions",
 	"fileName": "Unload Logic.png",
-	"image": {
+	"image":
+	{
 		"height": 456,
 		"id": "2dWmgD4",
 		"type": "image/png",
 		"width": 587
 	},
 	"lastUpdatedDate": 1703080387406,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/unloading station/"
 	],
 	"title": "\"Bufferless\" Train Unload System -- Logic and Example Blueprints",
-	"favorites": {
+	"favorites":
+	{
 		"0N1Rcyg4GGdzUKSIMZZDbzhzuiH2": true
 	}
 }

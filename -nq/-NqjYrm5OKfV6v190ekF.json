@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2"
 	},
 	"authorId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2",
@@ -7,21 +8,23 @@
 	"createdDate": 1708047432905,
 	"descriptionMarkdown": "Uranium, Kovarex, fully beaconed, easily expandable.",
 	"fileName": "uranium1.PNG",
-	"image": {
+	"image":
+	{
 		"height": 940,
 		"id": "PLSc8h7",
 		"type": "image/jpeg",
 		"width": 1329
 	},
 	"lastUpdatedDate": 1708047433028,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/production/uranium/",
 		"/general/beaconized/"
 	],
 	"title": "Uranium, Kovarex, fully beaconed, easily expandable.",
-	"favorites": {
+	"favorites":
+	{
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true
 	}
 }

@@ -1,15 +1,17 @@
 {
 	"descriptionMarkdown": "I use a blueprint mod to mirror them for left and right versions and they all work except blue so I provided a left and right version for that one. I also tried to keep them all around the same size.\n\nThey are all tileable (you just have to remove the inputs from the bottom) except I havent done yellow yet, some of the science packs are slow and take a bit to pick up, but everything should be 100% efficient to work 24/7.\n\nSo I decided to add my little module research center I made, it can support more labs, but hopefully it'll get you started. Its not really tileable unless you mess with it a bit.\n\nIf theres any issues as I'm sure I've missed something then you can comment below.\n",
 	"fileName": "bobssciencepacks.jpg",
-	"image": {
+	"image":
+	{
 		"height": 398,
 		"id": "t89l3i2",
 		"type": "image/jpeg",
 		"width": 394
 	},
-	"numberOfFavorites": 23,
+	"numberOfFavorites": 25,
 	"title": "Bobs Science Packs / Module Research 0.17 - Tileable",
-	"favorites": {
+	"favorites":
+	{
 		"dpfShkjHiGVEwwjOdR1byUGvAMq1": true,
 		"DsrFo30lDCYxn8mTxfO1ANTusw52": true,
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
@@ -36,7 +38,8 @@
 		"AsMr9styVwRwvNbG5jeLxoyaDsZ2": true,
 		"o87zD9kBpAagaCDS0eHOr6xX8Mb2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "m8LfFSSQ85eieQ4lXnjpK8ZvtEJ2"
 	},
 	"authorId": "m8LfFSSQ85eieQ4lXnjpK8ZvtEJ2",

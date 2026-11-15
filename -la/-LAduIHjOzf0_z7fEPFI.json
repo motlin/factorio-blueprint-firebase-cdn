@@ -1,6 +1,7 @@
 {
 	"lastUpdatedDate": 1551630721965,
-	"favorites": {
+	"favorites":
+	{
 		"Nr5YvkYoMmeAIZaN44zC6W49hBr1": true,
 		"TdskFTIO3jZnvVunkJr5g90OCTw1": true,
 		"h214XJaKZtZYNHaDrToFpoFRAF43": true,
@@ -42,13 +43,14 @@
 	"createdDate": 1524342797586,
 	"descriptionMarkdown": "Tile-able blueprint capable of outputting just above 2K of plastic / minute, ratios are all calculated and are almost perfect. Uses only coal.\nThis is what you will need:\n- Per 'unit' one offshore pump of water\n- 3K+ coal delivery\n- About 250 bots per 'unit' should be enough\n- A little-bit of heavy-oil just to start the progress, once started its been designed so that refineries will (hopefully) never run out of heavy oil.\n\nUses about 60 MW when running.",
 	"fileName": "2K plastic per minute - perfect ratio.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "LfR0vOe",
 		"type": "image/jpeg",
 		"width": 1920
 	},
-	"numberOfFavorites": 33,
+	"numberOfFavorites": 35,
 	"tags": [
 		"/production/plastic/",
 		"/general/tileable/",
@@ -56,7 +58,8 @@
 		"/mods/vanilla/",
 		"/production/coal liquification/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "F4CnYtdFZFSgzGU6v0a1gEEGFi23"
 	},
 	"title": "2K plastic / minute (Coal liquefaction) - Tile-able - (almost) Perfect ratios"

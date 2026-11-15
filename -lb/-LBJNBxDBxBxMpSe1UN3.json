@@ -10,12 +10,14 @@
 		"/general/storage/",
 		"/general/late game (megabase)/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "hj3uouBGMNRzjt3d7ENByjZqEFD3"
 	},
 	"descriptionMarkdown": "Update 5/2 - NTP mkIII\n\n-requires two additional bus lines, iron and gears. \n\n-removed many unnecessary speed modules\n\n-removed redundant assemblers\n\n-reworked routing to clean up transport\n\n-added full bot-fed support. module can now be placed away from bus lines and operate via robots\n\n-previous blueprint is included but is not recommended. \n\n\nThis awesome compact module does a lot. An easy-to-use, late-game design ensuring you'll always be ready to move things from place to place.\n\n\nWorks Belt-fed or Bot-fed\n\n>Every Belt, Splitter and Underground Belt\n\n>Every Inserter\n\n>Every Assembler\n\n>Every Module (speed, productivity, efficiency)\n\n>Every Storage Chest (except wooden)\n\n>Every Power Pole (except wooden)\n\n_________________________________\n\n>This factory requires  9 belt inputs, one each of \n\n-Steel\n\n-Copper\n\n-Green Circuit\n\n-Red Circuit\n\n-Blue Circuit\n\n\n>And two each of \n\n\n\n-Iron Plates\n\n-Iron Gear wheels\n\nEverything outputs to a Passive Provider chest to fit all your logistic needs. \n\n\n",
 	"fileName": "Ness's Transport and Production Module mkIII.jpg",
-	"image": {
+	"image":
+	{
 		"id": "Lzh6xGV",
 		"type": "image/jpeg",
 		"width": 2216,
@@ -24,7 +26,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Ness's%20Transport%20and%20Production%20Module%20mkIII.jpg?alt=media&token=792b6730-b20b-4b83-a56b-b75c2313ee06",
 	"lastUpdatedDate": 1525285942887,
 	"title": "Ness's Transport, Production, and Storage Module MkIII",
-	"favorites": {
+	"favorites":
+	{
 		"VuSEdM7jIpU34xX3shJ3qH0bVrF3": true,
 		"RQp3W71UIuUjhIKqS8C9zuPm3xq1": true,
 		"qSEQydqRXxYF0w3GshaNOF9lE5g1": true,

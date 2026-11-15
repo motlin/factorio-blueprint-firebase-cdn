@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "Input is one express belt of iron ore (5/6ths of one, actually). Produces one fully compressed express belt of iron plate then smelts that to steel plate. Output is 10.8 steel/s, just shy of 1/4 express belt. Output is balanced.\n\nhttps://kirkmcdonald.github.io/calc.html#data=0-17-60&rate=s&rp=4&cp=2&min=4&fuel=nuclear-fuel&belt=express-transport-belt&dm=p3&db=s3&dbc=16&vis=box&items=steel-plate:r:54/5",
 	"fileName": "steelsmelter.png",
-	"image": {
+	"image":
+	{
 		"height": 3176,
 		"id": "ZaAAujM",
 		"type": "image/jpeg",
@@ -9,14 +10,16 @@
 	},
 	"numberOfFavorites": 5,
 	"title": "Steel Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"awtIejV1kpQZI4G2V5T2efVQF4g2": true,
 		"XezoVYwdUlf1Zpocjeu4Lfxqmg73": true,
 		"JqlhbL7q6YaxEb65ch4afApwpUl2": true,
 		"f3yBydSEjPSRE2kAW8F34KxEa7Q2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "q4Wic4uh2hSwwX7VD7NB5ezoWMA2"
 	},
 	"authorId": "q4Wic4uh2hSwwX7VD7NB5ezoWMA2",

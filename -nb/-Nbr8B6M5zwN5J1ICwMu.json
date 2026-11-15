@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9kHhEpK6SNWP3OBzQkalyCWHGgu2"
 	},
 	"authorId": "9kHhEpK6SNWP3OBzQkalyCWHGgu2",
@@ -7,14 +8,15 @@
 	"createdDate": 1692068528630,
 	"descriptionMarkdown": "A pretty horizontally tiling design for Vita production in the Space Exploration mod",
 	"fileName": "Screenshot 2023-08-14 205912.png",
-	"image": {
+	"image":
+	{
 		"height": 1310,
 		"id": "Wo0qb6T",
 		"type": "image/jpeg",
 		"width": 967
 	},
 	"lastUpdatedDate": 1692068528754,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/",
 		"/version/1,1/",
@@ -22,7 +24,8 @@
 		"/general/art/"
 	],
 	"title": "Vita Flower",
-	"favorites": {
+	"favorites":
+	{
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true
 	}
 }

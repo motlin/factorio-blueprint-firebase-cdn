@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IJuF5t5bhCQWxDxUn2XCfHnINnR2"
 	},
 	"authorId": "IJuF5t5bhCQWxDxUn2XCfHnINnR2",
@@ -7,21 +8,23 @@
 	"createdDate": 1619341129565,
 	"descriptionMarkdown": "Train supplied Kovarex Enrichment Lab. Optimised for initial speed. Expansion available to increase supply of 238 and balance IO.\n\nFrom cold each centrifuge only initially takes 40 235 allowing maximum production, this slowly increases as they all get resources. \n\nCold to full production time approximately 2 hours for all 12 centrifuges to be working. Some additional time is required to fill the centrifuges with additional resources.\n \nProduction / Consumption (10 minute average)\n* Uranium Ore \n * --- / 2700\n* Uranium 238 \n * 275 / 355 \n* Uranium 235 \n * 17 / 17\n* Iron Plate\n * --- / 165\n* Nuclear Fuel Cell\n *  185 / ---\n* Used Fuel Cell\n * --- / 36\n\nCould support approximately 90 x 796MW Power Stations!! But this is untested....\n\nStation names: \n* Nuclear Fuel In - Where nuclear products get loaded. - Train included.\n* Iron Plate Out - For delivery of Iron Plate\n* Uranium Ore Out - Delivery of Ore. \n* Train Fuel - To supply trains with fuel.\n\nRecommended additional blueprints. \n* [796MW Nuclear Power Station](https://factorioprints.com/view/-MZ7Cuh3w8TVXIMGDF4k).\n* [Train Refuelling Depot](https://factorioprints.com/view/-MZ7YNhbN-kb3rMBZiSq)\n* [Iron Plate Production*]() \n* [Enrichment Expansion](https://factorioprints.com/view/-MZ7REG-5kdEdZz7YmIL)\n\n*Coming soon...\n\nPart of my series of small train network factories.",
 	"fileName": "Enrichment.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "tWwFdHi",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1619538597920,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/mods/vanilla/",
 		"/version/1,0/"
 	],
 	"title": "Kovarex Enrichment Lab - Mark_uk98",
-	"favorites": {
+	"favorites":
+	{
 		"iGOaQ1jd6Za9H8DUyhMwfabIA4s1": true,
 		"H5lymY5ep2bcFjb6fHU8E5RcURK2": true,
 		"adqJGXvSjdVLGIHaYPd2sLIUaHK2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "s11eHjRBvaeYiKas7bGc2JJzE8m2"
 	},
 	"authorId": "s11eHjRBvaeYiKas7bGc2JJzE8m2",
@@ -7,19 +8,21 @@
 	"createdDate": 1675665980110,
 	"descriptionMarkdown": "Configured for LTN\nTried to use as less pipes as possible but haven't tried all the options",
 	"fileName": "1234.jpg",
-	"image": {
+	"image":
+	{
 		"height": 943,
 		"id": "ufs1Sjm",
 		"type": "image/jpeg",
 		"width": 850
 	},
 	"lastUpdatedDate": 1675665980545,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Core fragment processing1",
-	"favorites": {
+	"favorites":
+	{
 		"uCYgkdC5Txb7C5dgX0Cki37l2xh2": true,
 		"rYseOJtdblXP7w2OxLLlAYfBwRg1": true,
 		"wc2im6vcElVVfYGMgN1AFpygFi22": true,

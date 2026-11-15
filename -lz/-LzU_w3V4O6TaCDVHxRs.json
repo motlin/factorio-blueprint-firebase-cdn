@@ -1,14 +1,16 @@
 {
 	"createdDate": 1580004262277,
 	"lastUpdatedDate": 1580004262621,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"title": "City Square",
-	"favorites": {
+	"favorites":
+	{
 		"V0Q4SJK58phP2jEreBbaRbNCWi92": true,
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true,
 		"sc4QLETEUmP0F9pT4cLehtWVJaA3": true
 	},
-	"image": {
+	"image":
+	{
 		"width": 695,
 		"height": 862,
 		"id": "O4ByERA",
@@ -17,7 +19,8 @@
 	"tags": [
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "AupeB9qKwYef0N3FztTsxrhGCAu1"
 	},
 	"authorId": "AupeB9qKwYef0N3FztTsxrhGCAu1",

@@ -9,19 +9,22 @@
 		"/version/0,16/"
 	],
 	"title": "Pyanodon Syngas Plant",
-	"favorites": {
+	"favorites":
+	{
 		"NbuM8y7IWzN1x5nGiZd5gZ6Y3cx2": true,
 		"v7YEnQSxeYS0S7azulrYxKWsxZ32": true,
 		"W5sMU6ALsLPdAj180IGEoCRpQLF3": true,
 		"vu9x82xA5HaId4IpOEpJvnbOHDz2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "LwASv8Mm0qeOmWYCBBW0MFbw39s2"
 	},
 	"createdDate": 1526825509136,
 	"descriptionMarkdown": "This Syngas Plant will supply 57k/min if configured as in the screen shot.\nThe book contains the blueprints required to construct the columns in the array.\n<ol>\n<li>The 20 Coke Plant furnaces require feeding with 2 red belts of coal to make the coke which supplies the array.</li>\n<li>The first step of the Process is the column of Distillators whcih convert the coke into Coalgas, Tar and Ash\n<ul>\n<li>The Ash sent away for disposal or conversion. </li>\n<li>The Coalgas is sent to the next column for processing to Syngas</li>\n<li>The Tar is sent on to the column after for further processing</li>\n</ul>\n<li>The first column of Gasifiers converts the Coalgas to Syngas and Tar</li>\n<ul>\n<li>Ash is sent away for disposal</li>\n<li>Syngas is sent to the array output tanks.</li>\n<li>Tar is sent on to the next column.</li>\n</ul>\n<li>The second column of Gasifiers converts the Tar into Coalgas and Flue Gas.</li>\n<ul>\n<li>Ash is again sent away</li>\n<li>Coalgas is sent back to be converted by the first column of gasifiers</li>\n<li>Fluegas is sent on to the next column</li>\n</ul>\n<li>The column of filters uses the input of activated carbon to convert the Fluegas into Syngas</li>\n<li>The third column of Gasifiers converts surplus Coalgas using the process desribed in #3</li>\n<li>The fourth column of Gasifiers converts the tar from #6 to Coalgas and Fluegas and feeds them back into the system to make more Syngas</li>\n</ol>\n<br>\nFurther Syngas Gasifier columns can be added to process surplus Coalgas if required. I have so far added two more columns, resulting in 90+ Syngas/min and Coalgas was still backing up in the system.\nAs well as a supply of Coke and Activated Carbon, you will need to provide a water supply. Production stats suggest that 3 offshore pumps would be required to feed the array as pictured in the screenshot. Storage tanks outside the array are recommended to deal with surplus Tar and Coalgas, and to hold the water.\n",
 	"fileName": "SyngasPlant.PNG",
-	"image": {
+	"image":
+	{
 		"height": 851,
 		"id": "8oT7Kmt",
 		"type": "image/jpeg",

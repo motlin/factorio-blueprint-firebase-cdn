@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1624487074982,
 	"descriptionMarkdown": "New solar design. Three major improvements here- overlapping substations, leaves and branches with roboports that only connect on 2 sides, and a lot of extra roboports for the build phase. Having substations overlap between stamps significantly reduces how many substations you need over a typical design. Similarly, roboports that only connect on 2 sides significantly reduces how many ports you need.\n\nThe extra roboports really help the build go up fast. They are intended to be removed when construction is complete - see the image for an example of a small final deployment.\n\nLay the trunk first, then the leaves perpendicular at max distance from the trunk (again, see the image). The substations overlap between trunk pieces, and they also overlap between leaves.\n\nBot cleaners included so your construction bots don't get stuck in the array after building.\n\nSimply use the decon planner to remove the radar and cleaners and extra roboports when everything is built. One swipe per branch. It's got the right solar ratio with space where that stuff is.\n\nv2 - got rid of the buffer system. Too much of a hassle getting it to work. Included bot cleaners though.\n\nv3 - added the extra roboports.\n\ntodo - example construction train and station.",
 	"fileName": "fatsolarv3.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1316,
 		"id": "rYvTJxu",
 		"type": "image/png",

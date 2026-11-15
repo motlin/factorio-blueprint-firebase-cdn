@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "75xJAJufg6N4DHY4yGfcd3Lb4P52"
 	},
 	"authorId": "75xJAJufg6N4DHY4yGfcd3Lb4P52",
@@ -7,7 +8,8 @@
 	"createdDate": 1637301079086,
 	"descriptionMarkdown": "V. 2.05\n\n[SS] Self Sustained\n[B] Beaconed\n[T] Tilable\n\nSelf contained tile of 2 self-regulating centrifuges, both speed moduled with beacon.\n\nSelf-Regulating System: Wooden chest is used as a buffer for the output. From this the reinsert inserter brings over 40 U-235 to the input request chest (set to 10x U-238 and 40x U-235). This triggers the outflow inserters to take the remaining U-235 and U-238 from the buffer chest to the active provider chest where the finished product will be set to the logistic network.\n\nUpdate (11/03/2024): Updated to version 2.0 of Factorio. Includes the additional functionality of the 2.0 circuit conditions. This addition further ensures each module only has what it needs to start enriching, and will export the excess. Swapped out the requester and provider chests with buffer chests to make automation simpler. The central buffer chests are both the output of U-235 and the buffer for U-238. Requests made by the buffer chests are set to only request what is needed for a cycle. When running, each side will have enough to run a cycle and have enough ready for the next cycle.\n\nWill get an updated image once a functional blueprint renderer is found. The reddit bot and FBE are currently experiencing some difficulty.\n\nCredit for the original blueprint goes to: https://www.reddit.com/user/GoldenShadowGS/",
 	"fileName": "Kovarex x2 5x9 B TT SS blueprint.png",
-	"image": {
+	"image":
+	{
 		"id": "O5L3Ps6",
 		"type": "image/png"
 	},
@@ -25,7 +27,8 @@
 		"/power/nuclear/"
 	],
 	"title": "2xKovarex [SS][B][T]",
-	"favorites": {
+	"favorites":
+	{
 		"8aFgUX6S0LenU0tlu51T9yFEtcF2": true,
 		"GjWZS8bA52fvNdzyqxKfF1MaEtA3": true,
 		"M7syl4343PWRo3WcG8qxY9MylnR2": true,

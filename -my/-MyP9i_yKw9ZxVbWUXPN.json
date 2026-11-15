@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "bsjBZTF3WlVn22pRYVVxozIftYv1"
 	},
 	"authorId": "bsjBZTF3WlVn22pRYVVxozIftYv1",
@@ -7,7 +8,8 @@
 	"createdDate": 1647558977971,
 	"descriptionMarkdown": "Train loop with multi item loader and item unloader station, works fast but the unloader is not perfectly precise like the loader. (Top part is the loader, and bottom part is the unloader, and stations/signals are on the inside of the track)\n\nI did not make the loader part, and I modified the unloader part based on someone else's design. I simply divided the unloading wagons into their respective combinators, and introduced a 50% item threshold train limit setter to request the supply train.\n\nI'm not sure if the design could be slimmed down combinator wise, but for me it does the job fast, and isn't taking up too much space.\nSorry for the birds nest of wires! (I suggest using the Picker Dollies mod if you need to move combinators around without snipping wires - that is if you need to see where things are connected if you want to add more wagons)\n\nCredit for any item loader goes to Fooluaintblack's Channel on YouTube.\nCredit for the unloader multi item filter goes to u/newFactorioAcct on Reddit.\nCredit for 50% item threshold circuit goes to AklingerFray on YouTube.",
 	"fileName": "Multi item loading station.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "ODUsZpU",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Multi Item Load/Unload",
-	"favorites": {
+	"favorites":
+	{
 		"maU7je24W6cqfu9R5pdiHbhkmHA3": true,
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true
 	}

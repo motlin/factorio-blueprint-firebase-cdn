@@ -9,7 +9,8 @@
 	"createdDate": 1610664733137,
 	"descriptionMarkdown": "A simple circuit that spits out the colors of the rainbow in order.\n\nOutput comes from the rightmost combinator, and you can adjust the speed using the second combinator from the left.",
 	"fileName": "rainbow.PNG",
-	"image": {
+	"image":
+	{
 		"height": 431,
 		"id": "iv0NxyQ",
 		"type": "image/png",
@@ -17,10 +18,12 @@
 	},
 	"lastUpdatedDate": 1610664733290,
 	"numberOfFavorites": 2,
-	"author": {
+	"author":
+	{
 		"userId": "YXTfZOfNTFgckOUFC1KzEtgeZ462"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"Yb0bNvObUWZIIWTiWjbMXlMN1mk2": true,
 		"kVzvI7UEdTbTZAODDGrm9mp2XXo2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "z92VOAgI2uRXFxoNFrBeMhqsD2z2"
 	},
 	"authorId": "z92VOAgI2uRXFxoNFrBeMhqsD2z2",
@@ -7,7 +8,8 @@
 	"createdDate": 1625671983895,
 	"descriptionMarkdown": "Thats my Oil processing for endgame factory / MegaFactory\n its early stage of this layout... im gonna add Train Stops and duplicate on other side...\n\nprobably gonna optimize it too... but its fully working and good balanced\n Every refinery have between 9 and 11 Effect sources ( 11 for inside refineries and 9 for border refineries ) \n\nso they work with + 355% Speed and 3 Production Mods III \n\nProduction: ( still not perfectly calculated )\n Gas: around 100.000 / minute ( 4 full storage tanks )\n Light: Around 70.000 / minute ( 3 full storage tanks )\n Heavy: Around 40.000 / minute ( 1.5 full storage tanks ) \n\nIf nothing consume resources Storage is full in around 2 minutes ( 270.000 each fluid storage )",
 	"fileName": "412fasfasfqwr.png",
-	"image": {
+	"image":
+	{
 		"height": 535,
 		"id": "oKevpcZ",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Oil processing ( End Game / MegaBase )",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"PPZ3LAFehyN8eSL2L98RJvA4eem1": true
 	}

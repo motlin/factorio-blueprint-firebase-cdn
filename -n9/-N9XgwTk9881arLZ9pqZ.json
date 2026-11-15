@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ySd4tmj5OjaHr13RumA6I2JgppA2"
 	},
 	"authorId": "ySd4tmj5OjaHr13RumA6I2JgppA2",
@@ -7,19 +8,21 @@
 	"createdDate": 1660587067479,
 	"descriptionMarkdown": "Since everyone is sharing their Kovarex setup, I'll share mine. It's perhaps not the best, but it works for me and my needs. I've tried many designs found over internet and it always broke in some way or another (or perhaps I did not fully understand how they should be working, this is possible too lol). \n\nFiltered inserter is taking away a single piece of U-235 and then blocks \"itself\" for a bit while it's moving on conveyors. This allows filter stack inserters to swap other 40 to second centrifuge. You need to manually feed U-235 to start the process though.\n",
 	"fileName": "CmuoSyE.png",
-	"image": {
+	"image":
+	{
 		"height": 741,
 		"id": "irWrlNE",
 		"type": "image/jpeg",
 		"width": 703
 	},
 	"lastUpdatedDate": 1660587068325,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
 	"title": "Yet another Kovarex setup",
-	"favorites": {
+	"favorites":
+	{
 		"BR1wQJQElEdkY6uYh560VS9AYMf1": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"bqSNV5KeldNHhmw6ZRE34ZycNut2": true

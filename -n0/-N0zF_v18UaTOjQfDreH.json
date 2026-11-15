@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PFOjUVYrY6fvE7xnBUIsTWvkJar1"
 	},
 	"authorId": "PFOjUVYrY6fvE7xnBUIsTWvkJar1",
@@ -7,7 +8,8 @@
 	"createdDate": 1651402497882,
 	"descriptionMarkdown": "My first design in factorio, hope you like it :)\n\nIts a 300 Red Science per minute design, 380 per minute if stacked.\n\n- It takes 355-450 Iron per minute and 230-290 Copper per minute.\n- With a consumption of 20 MW.",
 	"fileName": "ea48d9ec54d99d5f81250bbe0a7de1e7.jpg",
-	"image": {
+	"image":
+	{
 		"height": 807,
 		"id": "Om5TN5M",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/science/"
 	],
 	"title": "300-380 Red Science p/min",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true
 	}
 }

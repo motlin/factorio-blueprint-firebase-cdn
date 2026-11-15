@@ -7,14 +7,16 @@
 		"/version/0,16/"
 	],
 	"fileName": "HexlandIntegratedMiningAndSmelting.png",
-	"image": {
+	"image":
+	{
 		"width": 1768,
 		"height": 1540,
 		"id": "VAjTj2g",
 		"type": "image/jpeg"
 	},
 	"lastUpdatedDate": 1525514422296,
-	"author": {
+	"author":
+	{
 		"userId": "6423V8885QVqOubr0uH1rhvPkmJ3"
 	},
 	"authorId": "6423V8885QVqOubr0uH1rhvPkmJ3",
@@ -22,7 +24,8 @@
 	"createdDate": 1524788465071,
 	"descriptionMarkdown": "Intended for use with [Guy Albertelli's Hexland](https://factorioprints.com/view/-LA-UBiIJ2_jGdAAH-cd).\n\nIntegrated Onsite Smelting one hex away from your mineral deposit.  This eliminates the needs for several bulky 1:3 trains (which can tie up multiple hex edges at once) in your Hexland Megabase, partially addresses the logistical problem of mines getting further and further away from your production as your base grows, halves ore loading/unloading time while maintaining the buffering functionality of one row of steel chests, and slightly improves UPS to boot!\n\nMost importantly, this greatly simplifies the process of scaling up plate production as your Hexland Megabase expands.  No more running around finding sites for ore, smelting and two flavors of trains separately every time your demand for iron plates grows and praying you got the ratios right.  Just stamp this at a distant ore patch and add your Iron Plate train.\n\nCopper version coming soon!",
 	"title": "Combined Iron Mining/Smelting Hex",
-	"favorites": {
+	"favorites":
+	{
 		"M76bmksp1vVT8lWLyyVOlPT1LKU2": true
 	}
 }

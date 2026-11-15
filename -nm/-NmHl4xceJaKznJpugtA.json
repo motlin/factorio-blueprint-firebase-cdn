@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uD02ngWvQoPIQAIQfFCGhapf8xO2"
 	},
 	"authorId": "uD02ngWvQoPIQAIQfFCGhapf8xO2",
@@ -7,7 +8,8 @@
 	"createdDate": 1703269392284,
 	"descriptionMarkdown": "Designed for use with my city block system, this is a 4-way conflict-free junction that helps reduce mainline congestion by including \"offramps\" for left-turning trains that get them off of the mainline while waiting for the exit to clear (works for up to 1-4 trains).\n\nIncludes roboports in the standard block configuration for my city block book. Snaps to 128x128 global grid.",
 	"fileName": "20231222131439_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1027,
 		"id": "kcXvXTC",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "4-Way \"Windmill\" Rail Junction",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}
 }

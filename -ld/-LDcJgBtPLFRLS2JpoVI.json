@@ -9,19 +9,22 @@
 		"/mods/vanilla/"
 	],
 	"title": "Tileable Coal Liquefaction",
-	"author": {
+	"author":
+	{
 		"userId": "B1CC1Ef0myNd7oxtY9oo2h6niux1"
 	},
 	"authorId": "B1CC1Ef0myNd7oxtY9oo2h6niux1",
 	"descriptionMarkdown": "Place down a start tile, then 5 middle tiles, then an extra steam tile, then 5 middle tiles, then an extra steam tile, etc. \n\nRequires water and 2 coal per second per tile.\n\nComes in yellow, red and blue belt varieties dependent on your oil based needs.",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 3072,
 		"height": 1728,
 		"id": "P9XBMHb"
 	},
-	"numberOfFavorites": 0,
-	"favorites": {
+	"numberOfFavorites": 1,
+	"favorites":
+	{
 		"YrO08DEKLHhSIOUc7akSQYD79uH2": true
 	}
 }

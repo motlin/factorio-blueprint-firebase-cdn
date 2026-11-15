@@ -2,13 +2,15 @@
 	"fileName": "Tileable Processing Unit Production.jpg",
 	"lastUpdatedDate": 1592938776529,
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"eav5eh4PPGfWR1ihTQtgY7qd7xz2": true,
 		"0d2o3kiCqQRcVIywBjeosipcVt02": true,
 		"0gCyEUhfRPSls52rGZfxBOocmtA2": true
 	},
 	"descriptionMarkdown": "[New Version Released. Check my prints for v2]\n\n\nSelf contained: input only Iron Plates, Copper Plates, and Plastic. Perfect factory ratios. However, I need to beef up the infrastructure.\nTested in 0.17: Works perfectly with a single tile. A full-red belt of copper is enough to sustain two tiles, however, the existing half-red belt of iron is only enough for one tile, defeating the purpose of it being tileable. :( I'll be working to fix this. (SEE NEW VERSION)",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1315,
 		"height": 550,
@@ -20,7 +22,8 @@
 		"/general/tileable/"
 	],
 	"title": "Tileable Processing Unit Production (Blue Circuits) v1",
-	"author": {
+	"author":
+	{
 		"userId": "IbpV4kn3HjMWyjZU8KMvIGLIPRH2"
 	},
 	"authorId": "IbpV4kn3HjMWyjZU8KMvIGLIPRH2",

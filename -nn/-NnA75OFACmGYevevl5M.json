@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "R6hqVNoOAjQIWzp6YMqx3VdIyOH2"
 	},
 	"authorId": "R6hqVNoOAjQIWzp6YMqx3VdIyOH2",
@@ -7,19 +8,21 @@
 	"createdDate": 1704214947590,
 	"descriptionMarkdown": "A compact music player I made a while ago. The song is stored in constant combinators, each signal representing two 16-bit notes. A note has 2 bits for speaker, 6 bits for pitch and 8 bits for time. The rest of the assembly is responsible for signal decoding.\n\nTo start, enable the combinator with a green checkmark.",
 	"fileName": "factorio_portal_still_alive.png",
-	"image": {
+	"image":
+	{
 		"height": 671,
 		"id": "OF72X1y",
 		"type": "image/png",
 		"width": 884
 	},
 	"lastUpdatedDate": 1704214947977,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/vanilla/"
 	],
 	"title": "Portal - Still Alive",
-	"favorites": {
+	"favorites":
+	{
 		"1v6Ja7M59KORPB8z6APCENuYJ982": true
 	}
 }

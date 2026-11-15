@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ktjztAPqtYXHyHjy539P1klFB2b2"
 	},
 	"authorId": "ktjztAPqtYXHyHjy539P1klFB2b2",
@@ -7,14 +8,15 @@
 	"createdDate": 1679472034244,
 	"descriptionMarkdown": "benched against 8 beacon setup - roughly 10% more UPS efficient, also tested against some other 12 beacon setups including one with one extra smelter but less belt merges\n\ninput grouped for less belt breaks, no extra smelters, exactly 1.005 compressed express belt with no breaks after buffer builds",
 	"fileName": "iron ore.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1100,
 		"id": "2rpX9CN",
 		"type": "image/png",
 		"width": 188
 	},
 	"lastUpdatedDate": 1716927964178,
-	"numberOfFavorites": 5,
+	"numberOfFavorites": 9,
 	"tags": [
 		"/production/smelting/",
 		"/general/late game (megabase)/",
@@ -22,7 +24,8 @@
 		"/general/ups friendly/"
 	],
 	"title": "12 Beacon Iron Smelting - UPS friendly",
-	"favorites": {
+	"favorites":
+	{
 		"H3QlaVpvadfVuTpGGxs7016oR2K3": true,
 		"1QnI3FxqTFX33pPsWbghmrQjrCd2": true,
 		"sYyb7Xw3f5bPNY53CnGzTEc0WAV2": true,

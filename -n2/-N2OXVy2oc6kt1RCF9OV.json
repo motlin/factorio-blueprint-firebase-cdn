@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QGbs2CyIYkRnwDyaxYsf5ReL1Li2"
 	},
 	"authorId": "QGbs2CyIYkRnwDyaxYsf5ReL1Li2",
@@ -7,7 +8,8 @@
 	"createdDate": 1652917145550,
 	"descriptionMarkdown": "Kovarex enrichment that can be tiled for increased production. The belts will prioritize filling one machine at a time to help the setup kickstart faster.\n\n**Important**: For this design to work you need to have uranium-238 on the outside of the input belts and uranium-235 on the inside of the input belts",
 	"fileName": "Kovarex2.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1484,
 		"id": "cLZvUBl",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/general/tileable/"
 	],
 	"title": "Tileable kovarex enrichment",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,
 		"Dt1eznZCOeOjzHD7kmK7WsupjWW2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,

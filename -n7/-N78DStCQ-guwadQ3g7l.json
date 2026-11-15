@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2SqpKs2UwVh7rpQTAtoKNUbhKmv1"
 	},
 	"authorId": "2SqpKs2UwVh7rpQTAtoKNUbhKmv1",
@@ -7,7 +8,8 @@
 	"createdDate": 1658012163781,
 	"descriptionMarkdown": "Plain ol' steam setup, 72MWs total, Please read the following:\n-\nThe letters \"P\" in the blueprint names mean pump (aka it's direction), The letter \"S\" means splitter, or the coal input, \"U\" means Up, and does \"D\" mean down, an example would be P(U) S(D), Pumps are on the top while the splitter is down, and so on.\nFeel free to use this.",
 	"fileName": "BP image number1.png",
-	"image": {
+	"image":
+	{
 		"height": 561,
 		"id": "eBYruNg",
 		"type": "image/jpeg",

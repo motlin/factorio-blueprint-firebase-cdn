@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5dslNdnI4ESNtTV0jJbSNuvElB42"
 	},
 	"authorId": "5dslNdnI4ESNtTV0jJbSNuvElB42",
@@ -7,7 +8,8 @@
 	"createdDate": 1699665147063,
 	"descriptionMarkdown": "Attach pump to any part of water contour and set it to to add water at T < 400 000.\nSends fuel by 1 per time for each reactor and only if empty cell ejected and Steam < 10 000. Credits to https://factorioprints.com/view/-MaiIsi8XHzEbB2TCQPU and https://www.factorio.school/view/-MBfGPhhS9XrbN3SU_mW",
 	"fileName": "photo_2023-11-11_04-00-59.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1280,
 		"id": "N803A41",
 		"type": "image/jpeg",

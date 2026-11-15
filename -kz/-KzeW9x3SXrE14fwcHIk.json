@@ -4,11 +4,13 @@
 	"descriptionMarkdown": "Bot-based factory for creating processing units. Uses prod3 and speed3 modules throughout to achieve high throughput (capable of sustaining well over 1 RPM). Bots/chests are needed to feed basic green circuits to the system fast enough, belts don't scale to this size.\n\nSulfuric acid is fed in through a pipe on the west side of the facility.",
 	"fileName": "cpus.png",
 	"title": "Beaconed CPU Factory (1500 cpu/minute)",
-	"author": {
+	"author":
+	{
 		"userId": "2IvZam0BeGakQNXTGqMvFYIysFS2"
 	},
 	"authorId": "2IvZam0BeGakQNXTGqMvFYIysFS2",
-	"image": {
+	"image":
+	{
 		"id": "fImxPvb",
 		"type": "image/jpeg",
 		"width": 684,
@@ -22,7 +24,8 @@
 		"/general/beaconized/",
 		"/production/processing unit (blue)/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"gpjc2uus1ITHn3GLNBHiBTwwTOx2": true
 	}
 }

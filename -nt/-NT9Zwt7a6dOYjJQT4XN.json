@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "L6aNesGuSOOvZu4ZNcLfSEuXN492"
 	},
 	"authorId": "L6aNesGuSOOvZu4ZNcLfSEuXN492",
@@ -7,14 +8,15 @@
 	"createdDate": 1681657155347,
 	"descriptionMarkdown": "Display content of storage in percentage\n\nThe signal \"information\" can be used to conditons of circuit ex of video.: disable train station if content minor 10% \n\nhttps://youtu.be/lTQ6Yhw6dLs",
 	"fileName": "storage_display.png",
-	"image": {
+	"image":
+	{
 		"height": 610,
 		"id": "srSLda8",
 		"type": "image/jpeg",
 		"width": 790
 	},
 	"lastUpdatedDate": 1681657156371,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/circuit/indicator/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/general/storage/"
 	],
 	"title": "Storage Display",
-	"favorites": {
+	"favorites":
+	{
 		"CCeilOffxwfpFvuqYCkabVjg91Y2": true,
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true
 	}

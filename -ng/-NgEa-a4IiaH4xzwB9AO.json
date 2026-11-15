@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "S6tvkuhDgbeW7MpFoAafMwhIhng1"
 	},
 	"authorId": "S6tvkuhDgbeW7MpFoAafMwhIhng1",
@@ -7,7 +8,8 @@
 	"createdDate": 1696773704198,
 	"descriptionMarkdown": "# Controlled 160MW Nuclear Reactor for Warptorio2\nThis reactor should fit into a decently upgraded boiler floor in Warptorio 2.\nIt features a steam cache to capture unused heat energy, allowing the reactor to only run to reheat and refill the cache, resulting in optimized use of fuel, as mining uranium ore can be limited.\n\n## How to setup\nPlop it down and supply fuel to logistic networks. Logistic chests can be replaced by regular chests, they do not participate in the controll logic. Recommend rewire the alert sound then to the static chests.\n\n## How it works\nThe logic consists of two parts:\n1) A timer clock counting down from 12k ticks (200s) which is the duration of the reactor burning one fuel cell, and heating up connected heat pipes. The clock is by default on value `-1` which represents an inactive reactor, causing a connected decider combinator to output an `A=1` signal, which is the first activation condition of \"not running\". The clock is reset to 12k and starting to countdown by the \"fuel cell\" signal, caused by the inserter sending the \"hand content\" in \"pulse mode\" when inserting a cell.\n2) A simple decider combinator, which compares the signal `S` to the value of Steam coming from the wired storage tanks caching the steam. If the Steam is below `S` it also sends a signal `A=1`, signaling the activation condition of \"steam low\".\n\nA dedicated combinator checks for `A=2` and output an `I=1` for an impulse signal, which is used to trigger the fuel inserters. This could be rationalized out, but I did not bother :-)\n\nThis `I=1` condition means both 1) reactor not running and 2) steam is low, which both are valid condition when the reactor is first started, therefore it requires no special actions to set it up.",
 	"fileName": "2023-10-08 16_00_16-Factorio Blueprint Editor.png",
-	"image": {
+	"image":
+	{
 		"height": 1056,
 		"id": "KBzPT4Z",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Warptorio Controlled Nuclear Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"Cd6OloiHD6bwwTMdo9UQbBbqFo52": true,
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,

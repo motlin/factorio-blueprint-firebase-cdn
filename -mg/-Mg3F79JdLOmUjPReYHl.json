@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vIKXAEAQZSRaUHVf1mJR8zgN8L83"
 	},
 	"authorId": "vIKXAEAQZSRaUHVf1mJR8zgN8L83",
@@ -7,7 +8,8 @@
 	"createdDate": 1627863941875,
 	"descriptionMarkdown": "A probably bad solar blueprint for krastorio.",
 	"fileName": "skrastadvancedsolar12312312.png",
-	"image": {
+	"image":
+	{
 		"height": 1260,
 		"id": "j2q25O9",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/power/solar/"
 	],
 	"title": "Test krastorio advanced solar",
-	"favorites": {
+	"favorites":
+	{
 		"cgkOnX3Nm3NrYWHmGnFVBRCU0Y13": true
 	}
 }

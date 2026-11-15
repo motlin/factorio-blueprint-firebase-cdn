@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "iwBlYc1if7OH1P8xsAUW94iqFse2"
 	},
 	"authorId": "iwBlYc1if7OH1P8xsAUW94iqFse2",
@@ -7,7 +8,8 @@
 	"createdDate": 1669931716458,
 	"descriptionMarkdown": "A simple production line for all modules from the 'Advanced modules' mod.\nJust connect the belts to your circuit supply and configure the amount of modules to be held in the chests with the combinators in each row. If you use the god module at some point, just slam in an assembly machiene at the end and feed it with the required modules.\n\nUpgrade or downgrade everything as you like ;)\n\n---\nV1.0 - initial creation",
 	"fileName": "Screenshot 2022-12-01 224556.png",
-	"image": {
+	"image":
+	{
 		"height": 1113,
 		"id": "WqL2tZ3",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/production/modules/"
 	],
 	"title": "Advanced Modules production",
-	"favorites": {
+	"favorites":
+	{
 		"BHOFzpIGfiSVi8Atyhw1wYe1Lqo2": true
 	}
 }

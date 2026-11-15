@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JXzQD7hENnYofbB5asjtngExLLd2"
 	},
 	"authorId": "JXzQD7hENnYofbB5asjtngExLLd2",
@@ -7,21 +8,23 @@
 	"createdDate": 1675013109408,
 	"descriptionMarkdown": "This is a circuit-less compressed sushi belt. I use it for science. It can deal with uneven pull and won't jam. The buffer chests are used to sort the belt and recombine it. Also they ensure things don't jam.\n\nThis is a designed modelled by the following reddit thread: https://www.reddit.com/r/factorio/comments/ur75px/circuitless_sushi_science_no_jamming/",
 	"fileName": "science sushi.png",
-	"image": {
+	"image":
+	{
 		"height": 1246,
 		"id": "oqLZ1KG",
 		"type": "image/jpeg",
 		"width": 1750
 	},
 	"lastUpdatedDate": 1675013109413,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/prioritizer/",
 		"/production/science/",
 		"/mods/transport drones/"
 	],
 	"title": "Science Sushi",
-	"favorites": {
+	"favorites":
+	{
 		"h0nhDkkNR9Nmk3dsi4J5D1JAihh1": true
 	}
 }

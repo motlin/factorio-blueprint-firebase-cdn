@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"id": "POHUk9L",
 		"type": "image/png",
 		"width": 979,
@@ -17,13 +18,15 @@
 		"/general/early game/",
 		"/general/tileable/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"K6RIRtF6QfQGfIcCTBVT7STIywB2": true,
 		"k7jn1ivudmRxvroUaSmMvJsf86B2": true,
 		"3pwy7S66Vbdjmd3GxDZojZdjIij1": true,
 		"HpEXxAqIyIOpLX2DqgvxTSNacZw2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "WtSUb2SGXpbsgdpW8vNZlxrKG6O2"
 	},
 	"descriptionMarkdown": "Producing 1.5 circuits per second, resource usage: 3 iron/s, 7.5 copper/s, 3 plastic/s",

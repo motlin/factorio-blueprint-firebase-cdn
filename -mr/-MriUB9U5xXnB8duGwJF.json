@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DjMPaRnJ97X0GEE95merrulnzMh2"
 	},
 	"authorId": "DjMPaRnJ97X0GEE95merrulnzMh2",
@@ -7,7 +8,8 @@
 	"createdDate": 1640383693545,
 	"descriptionMarkdown": "This is the basic tile for a hexagonal rail base. It's tile-able in all directions",
 	"fileName": "20211224170526_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "UFSzITx",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/general/late game (megabase)/"
 	],
 	"title": "Hexagonal Rail Base Framework",
-	"favorites": {
+	"favorites":
+	{
 		"DMcA8AeeETRkpTjW5pNqqsiiHGd2": true
 	}
 }

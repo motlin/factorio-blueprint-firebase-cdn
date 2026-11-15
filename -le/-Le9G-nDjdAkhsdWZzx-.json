@@ -3,12 +3,14 @@
 	"descriptionMarkdown": "This Kovarex setup sports a couple of looping belts to mesmerize you. No circuit control here and really the only required filtering is on the splitter.\n\nIt is using filter stack inserters to ensure it doesn't occasionally fail to pick up u235 that it needs to reinsert into itself, however feel free to use regular stack inserters, I ran it for hours like that and it didn't cause any problems.\n\nPS. Once the first Kovarex process is going, it is safe to pass unsorted uranium in.\n",
 	"fileName": "melin kovarex.png",
 	"title": "Beaconed Kovarex 0.17",
-	"author": {
+	"author":
+	{
 		"userId": "3q9RBx9ECyTNnkXCV4pRZLyHLrF3"
 	},
 	"authorId": "3q9RBx9ECyTNnkXCV4pRZLyHLrF3",
 	"createdDate": 1557097876755,
-	"image": {
+	"image":
+	{
 		"height": 560,
 		"id": "DLRIf1s",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/power/kovarex enrichment/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}
 }

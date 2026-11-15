@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "deOulKzJOchQtgnFwsZ3IWKiQx53"
 	},
 	"authorId": "deOulKzJOchQtgnFwsZ3IWKiQx53",
@@ -7,7 +8,8 @@
 	"createdDate": 1697748151364,
 	"descriptionMarkdown": "I tried to keep this as close to a normal ratio as possible and I think it's pretty close. From what I understood of the math, it was 4 Panels = 1 array, so you need 4x as many accumulators as usual, and I have attempted to keep that as close as possible while still allowing the design to 'tile' on a grid with as little interference as possible. I'm sure someone else out there could do a better/more efficient design, but hey, this one at least works! Includes roboports and radar and red/green circuit wires on the outside poles. (I believe the original design that I modified heavily used Nilaus' grid so just in case there's credit for him c: )",
 	"fileName": "c31edddc97ebc1da5a7b33089fd8a3e4.png",
-	"image": {
+	"image":
+	{
 		"height": 643,
 		"id": "PCw9Zms",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "47VttVu4U3aTnKillYkTy3tnHRL2"
 	},
 	"authorId": "47VttVu4U3aTnKillYkTy3tnHRL2",
@@ -7,7 +8,8 @@
 	"createdDate": 1683397676622,
 	"descriptionMarkdown": "# Why would you use it?\n\nThis helps you see if a given value is growing or shrinking and how fast it's growing or shrinking.\nIt can be rigged to alert you if a sudden drop is detected thus predicting for example a coming low steam level and you can\npreemptively take some action such as connecting backup power. \n\n# How does it work?\n\nInput is given on the bottom left decider combinator.\nIt's differentiated and then scaled using the constant combinators labeled N1 and N2.\nWhere N1 is for division and N2 is for multiplication.\n\nThe lamps turn on when their set decider is true and turn off then their reset decider is true,\nthis implements hysteresis thus eliminating flickering from quickly changing values hovering around the activation value of a lamp.",
 	"fileName": "2Screenshot 2023-05-06 210128.png",
-	"image": {
+	"image":
+	{
 		"height": 667,
 		"id": "2VM8FS9",
 		"type": "image/png",

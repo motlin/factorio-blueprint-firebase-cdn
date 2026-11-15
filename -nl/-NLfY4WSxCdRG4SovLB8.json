@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2"
 	},
 	"authorId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2",
@@ -7,16 +8,18 @@
 	"createdDate": 1673620379906,
 	"descriptionMarkdown": "Книга для мода IR3",
 	"fileName": "ir3.png",
-	"image": {
+	"image":
+	{
 		"height": 172,
 		"id": "UdwrCIn",
 		"type": "image/png",
 		"width": 170
 	},
 	"lastUpdatedDate": 1673620380318,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"title": "Book for IR3",
-	"favorites": {
+	"favorites":
+	{
 		"Pw7XXRu6AZfCwtNPUIE4KinjTax1": true,
 		"TjhsU8JBfJOCYwnDPIRfZANInuJ2": true
 	}

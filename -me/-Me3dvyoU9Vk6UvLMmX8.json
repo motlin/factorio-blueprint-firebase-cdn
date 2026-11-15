@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ipvow0uSrnM2m02pDo4tJRQQHlb2"
 	},
 	"authorId": "Ipvow0uSrnM2m02pDo4tJRQQHlb2",
@@ -7,7 +8,8 @@
 	"createdDate": 1625723224074,
 	"descriptionMarkdown": "By attenuating a full lane of each science type down to ¼ density, up to 4 item types can be merged into the same lane. (lower left)\n\nAfter passing the science labs, any remainder is split up by type, merged back into the original lanes, and fed back into the loop. (lower right)\n\nAny extraneous materials are discarded via an active provider chest.\n\nThe number of science labs it can support will vary with technologies.  It can all be upgraded for faster flow.\n\nProductivity modules recommended.",
 	"fileName": "screenshot-tick-18608612.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "chAf8yg",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/science/"
 	],
 	"title": "Circuitless Science Sushi",
-	"favorites": {
+	"favorites":
+	{
 		"lh9Sb6mMHBOem0bKqprUB71aBjD2": true,
 		"1rZVGkHs2VPTNLcwCz6r8BlyyMN2": true
 	}

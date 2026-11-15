@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2"
 	},
 	"authorId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2",
@@ -7,16 +8,18 @@
 	"createdDate": 1665042800740,
 	"descriptionMarkdown": "Еще один вариантик",
 	"fileName": "cb-i2-b.png",
-	"image": {
+	"image":
+	{
 		"height": 958,
 		"id": "BnQMM4p",
 		"type": "image/png",
 		"width": 976
 	},
 	"lastUpdatedDate": 1665042801176,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"title": "City Block - i2-b",
-	"favorites": {
+	"favorites":
+	{
 		"2FuavxfG9qWs1eYxBoBmhflWzvm2": true
 	}
 }

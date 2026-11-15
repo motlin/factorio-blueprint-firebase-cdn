@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BHrYAPXWzKS4E8rTWtFxWZy3TH32"
 	},
 	"authorId": "BHrYAPXWzKS4E8rTWtFxWZy3TH32",
@@ -7,7 +8,8 @@
 	"createdDate": 1660603452528,
 	"descriptionMarkdown": "I tried out three \"semi-sushi\" smelting concepts with great success. There is a unique schematic for each of copper, iron plate, and steel production.\n\nPros:\n\nHigher density for early game smelting setups\n\nonly consumes resources as it needs to produce a full belt 900/m\n\nsimple pass-through for coal\n\nmax throughput (yellow belt) consumes 1 full belt\n\nCons:\n\nIt can sometimes take 1-2 minutes to start up as the coal circulates initially.\n\nFor each resource type, the belts around the smelters have two circuits - one for left and one for right (so you could make this half width easily). The green circuit keeps track of #ore and #coal on the belt. I set the threshold to about 180 for ore and 25 for coal. The input conveyors for entering this loop use these values as their enable/disable threshold.\n\nFor iron each input arm to the furnaces also has a red circuit that connects only to the conveyor adjacent to it. The input arms will only pick if the conveyor does not hold any iron plates. This is to avoid requiring filter inserters. It does prevent picking on occasion but does not interfere with reaching full belt throughput.\n\nThere are two output splitters so that the conveyor can relieve itself of any built-up plate output. One of these is on the bottom and the other is at the top. They both meet in the middle. The left and right conveyors are going in opposite directions so that they can share an output going in a shared direction in the middle.",
 	"fileName": "Capturekjhgkjhgkjhgkhggjkhg.PNG",
-	"image": {
+	"image":
+	{
 		"height": 952,
 		"id": "kET7Abh",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 	],
 	"title": "Circuit Network Early Game Smart Smelters",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Capturekjhgkjhgkjhgkhggjkhg.PNG?alt=media&token=0a5f39f0-ecc6-4ab2-9f25-0b7a15713cf4",
-	"favorites": {
+	"favorites":
+	{
 		"ylmx5Ta7JyMMWcuyD6BEeTPko2W2": true
 	}
 }

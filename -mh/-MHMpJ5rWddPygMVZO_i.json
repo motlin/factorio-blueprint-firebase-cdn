@@ -9,16 +9,19 @@
 		"/train/track/"
 	],
 	"title": "Station: Item requester",
-	"favorites": {
+	"favorites":
+	{
 		"0HZOJb1AGQgp7PcKG00Aluu0YBs1": true,
 		"5Rblzwz5WpakRdsteZQ19sk9cTT2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "zcgRyttRbPZFEHXKbcvv2l6ZQPI2"
 	},
 	"authorId": "zcgRyttRbPZFEHXKbcvv2l6ZQPI2",
 	"descriptionMarkdown": "Unloads only specific amount of items, configurable through a constant combinator. Includes a storage chest to load trash items into the last car of a 3-car-train.",
-	"image": {
+	"image":
+	{
 		"height": 1076,
 		"id": "7ZKL1qT",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PLyy8O3qyHXOzEoxhpgUJPOhYY93"
 	},
 	"authorId": "PLyy8O3qyHXOzEoxhpgUJPOhYY93",
@@ -7,7 +8,8 @@
 	"createdDate": 1644353624656,
 	"descriptionMarkdown": "Automatically sets the train limit so each wagon can be filled immediately.\n\nSet \"Wagon\" to # of items in a wagon (2k for ore, 4k for plates, 8k for circuits)\nSet \"Loco\" to # of stacker parking slots +2 (max train limit +1)\nAdd more wagons by copying and changing the letter A->B->C->...",
 	"fileName": "20220208214739_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1024,
 		"id": "aC5KYa2",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/late game (megabase)/"
 	],
 	"title": "Smart Loading Station",
-	"favorites": {
+	"favorites":
+	{
 		"7cbaZC0zCFOhWYCpU5ephyALu6E2": true,
 		"RCKbm8UQ5kfdkx72BJ0muUneNkG2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true

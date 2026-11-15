@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PYuntAa1DYh9ufMutDE3FjjaotG3"
 	},
 	"authorId": "PYuntAa1DYh9ufMutDE3FjjaotG3",
@@ -7,7 +8,8 @@
 	"createdDate": 1666287770232,
 	"descriptionMarkdown": "System for supplying the remote outposts.\n\nYou do not need the sites connected via circuit network.\n\nYou can change the valuses on the constant combinators or add some other items but keep base and remote sets syncronized.\n\nYou can copy the constant combinators from base to remote without need of traveling there.\n\n* Version 2.0.1\n  * Fixed outpost station wiring\n",
 	"fileName": "suplytrain.png",
-	"image": {
+	"image":
+	{
 		"height": 415,
 		"id": "0CfYEpx",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Comcact suply train system",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true

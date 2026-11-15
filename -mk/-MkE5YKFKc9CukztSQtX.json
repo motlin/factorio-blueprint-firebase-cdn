@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "u2ViagbzLMUqn0iw0MBb838zYKm2"
 	},
 	"authorId": "u2ViagbzLMUqn0iw0MBb838zYKm2",
@@ -7,7 +8,8 @@
 	"createdDate": 1632340948347,
 	"descriptionMarkdown": "Iron/copper ore come in from the left, coal comes from from the top, iron/copper plates go out to the right.\n\nThe primary goal is to maximize the smelting capacity of a fully-loaded yellow belt of ore and maximum output capacity of a yellow belt of plates (900 items/minute for both).\n\nOther considerations:\n\n- Modularization: This array is designed to have multiples placed next to each other. I've found that a bus with 4 iron plates and 4 copper plates (assuming iron for steel is produced separately) is more than enough to reach late-game.\n- Minimized raw materials/space used: this blueprint minimizes raw building materials, then occupies the smallest footprint with those materials while staying modular.\n- Ease of building by hand. You most likely don't have construction bots yet if you're building these, so the recommended build order by hand is smelters, then belts (including input connections once the splitters are in place to start pre-loading), then inserters, then electric.\n- One belt of coal can feed 666 smelters, which is nearly 14 such arrays, so additional coal input belts are needed if you build 14 or more of these.\n- The splitters and underground belts near the end of the output belt are a slight boost to output, since inserters have trouble placing items on nearly-full belts. You can build the array without the splitters/undergrounds, but your input/output will drop by about 1-2%.\n\nSince stone bricks take two stone to make one brick, a version of this array with half the smelters can turn a full yellow belt of stone into bricks. To output one full yellow belt of bricks, place two shortened versions of this array next to each other and combine output belts with a splitter. The splitters/underground belts used in the iron/copper versions are not needed, since inserters will never be placing bricks onto a nearly-full belt if all the output is being used.",
 	"fileName": "smelter_6846848.png",
-	"image": {
+	"image":
+	{
 		"height": 439,
 		"id": "zznImyU",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Basic Early Iron/Copper Smelter Array",
-	"favorites": {
+	"favorites":
+	{
 		"FxU6lUHUFnfi9lztjY5FKFKOsW52": true
 	}
 }

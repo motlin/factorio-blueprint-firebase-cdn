@@ -4,7 +4,8 @@
 	"createdDate": 1516712692653,
 	"descriptionMarkdown": "This setup produces 646.8 red circuits per minute (bottlenecked by the single copper cable assembler working non-stop) without using belt braiding. Output flow direction can be reversed with ease, just reverse all the underground belts under the output inserters.",
 	"fileName": "rc_small_braidless.png",
-	"image": {
+	"image":
+	{
 		"height": 916,
 		"id": "8FA5HWx",
 		"type": "image/jpeg",
@@ -19,11 +20,13 @@
 		"/production/belt based/",
 		"/general/compact/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "RvEbG5NvyCTU7i46jXYURkkYjh23"
 	},
 	"authorId": "RvEbG5NvyCTU7i46jXYURkkYjh23",
-	"favorites": {
+	"favorites":
+	{
 		"7N2X7HnNLFhOMRi1F7Dyq0hnEDL2": true
 	}
 }

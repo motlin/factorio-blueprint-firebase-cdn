@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HZBZUbZYhKQ2DpHvOpZ3t9y7y2y1"
 	},
 	"authorId": "HZBZUbZYhKQ2DpHvOpZ3t9y7y2y1",
@@ -7,7 +8,8 @@
 	"createdDate": 1675928901308,
 	"descriptionMarkdown": "Basic setup for turning green algae into wood bricks on the most compact grid I could slap together.",
 	"fileName": "20230208234343_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 768,
 		"id": "48Tri2z",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/seablock/"
 	],
 	"title": "Wood Bricks for seablock",
-	"favorites": {
+	"favorites":
+	{
 		"1JnuGI3XcYdMdQcvXLZGXuNqbDm1": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true
 	}

@@ -1,6 +1,7 @@
 {
 	"title": "one blue in one blue out",
-	"favorites": {
+	"favorites":
+	{
 		"IbpV4kn3HjMWyjZU8KMvIGLIPRH2": true,
 		"4IHkst5QHgUuuqLZ7JyGZrAAem62": true,
 		"TBLIz950ZkWSXNj5Ghpt0NobkmB2": true,
@@ -19,7 +20,8 @@
 		"YiHwlHoJl6gMAoN7qjhtwkcLXAH3": true,
 		"kBKSDdujCIhXomumEznDsEjuCiA2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "FUPNuTqREVUgdpLgGwKtyYv3iKH2"
 	},
 	"createdDate": 1481587539121,
@@ -28,7 +30,8 @@
 		"/mods/vanilla/",
 		"/version/0,14/"
 	],
-	"image": {
+	"image":
+	{
 		"height": 888,
 		"id": "r7kmnZj",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tmKTVyJL2TaeWlhIL4XZqTBiIQj2"
 	},
 	"authorId": "tmKTVyJL2TaeWlhIL4XZqTBiIQj2",
@@ -7,20 +8,22 @@
 	"createdDate": 1674835624549,
 	"descriptionMarkdown": "Multi-item rocket for SEK2",
 	"fileName": "Multi-Item Rocket.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "PPVHZYc",
 		"type": "image/png",
 		"width": 2560
 	},
 	"lastUpdatedDate": 1674835624891,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/space-exploration/",
 		"/mods/krastorio/"
 	],
 	"title": "SEK2 Multi-Item Rocket",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"u87RAeLIkFfiWxLfvxnIbcRBCDA3": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zhj8W1DcNdfoK7xX6GYVPFYeG193"
 	},
 	"authorId": "zhj8W1DcNdfoK7xX6GYVPFYeG193",
@@ -7,7 +8,8 @@
 	"createdDate": 1659467151214,
 	"descriptionMarkdown": "This will use oil to make rocket fuel in balanced setup that generated 5.7 cells per minute. I use this to make fuel for trains early on (after Blue Science and Advanced oil is researched) - NOT for launching a rocket. \n\nNote that the light oil storage container is key to making this balanced. It burns any light oil production over 500, but does not over produce petroleum or allow light oil to under produce. Heavy oil is always turned into light oil.",
 	"fileName": "Rocket Fuel 5_7ppm.png",
-	"image": {
+	"image":
+	{
 		"height": 892,
 		"id": "cwqCkmv",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/oil processing/"
 	],
 	"title": "Minimal Balanced Rocket Fuel 5.7 cells per minute from oil",
-	"favorites": {
+	"favorites":
+	{
 		"FOkeJ5l45uPJGFwA7revwCBouVP2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"zaMGjBolaGSoIub6HLcXlDauoPK2": true,

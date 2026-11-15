@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zMPxgtOUcLO9nrsM44l0cPRg7gz2"
 	},
 	"authorId": "zMPxgtOUcLO9nrsM44l0cPRg7gz2",
@@ -7,7 +8,8 @@
 	"createdDate": 1629767544068,
 	"descriptionMarkdown": "This is my perception on how to unload 8 wagons of any(mix) smeltable ore to 6 belts.",
 	"fileName": "unloading.png",
-	"image": {
+	"image":
+	{
 		"height": 961,
 		"id": "SJdPGos",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/unloading station/"
 	],
 	"title": "8 wagon unloading on 6 belts, balanced, buffered",
-	"favorites": {
+	"favorites":
+	{
 		"Ddy1j6ralXO8abXBhuU6vOytugi2": true
 	}
 }

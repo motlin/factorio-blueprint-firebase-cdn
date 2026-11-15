@@ -1,14 +1,16 @@
 {
 	"createdDate": 1576060091168,
 	"descriptionMarkdown": "Smart 2x4 Nuclear Reactor based on this 2x2 smart reactor (https://imgur.com/gallery/j3mFQ).\n\nTo jumpstart this reactor: put *one* fuel cell in *all* reactors. The inserters will automatically add fuel cells if the steam buffer is too low. \n\nThe green lamps will show the amount of steam in the buffer for every 25%.\n\nThe programmable speaker will notify you (obnoxiously) to warn you for low fuel cell count. \n\nThe nuclear reactor is on a seperate powergrid to ensure it will still work if there is a power outage in your base. \n\nYou have to have two sides of lakes to connect to the reactor",
-	"image": {
+	"image":
+	{
 		"height": 855,
 		"id": "18ubhdP",
 		"type": "image/jpeg",
 		"width": 644
 	},
 	"title": "Smart 2x4 Nuclear Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"XshVHMbpurVf2g1y6HPlCOQO9Xa2": true,
 		"8sriGb3U6XcmHqkvBwFmBe0QsHF2": true,
 		"EmW4K1uAYlSTefhNFXkvXRzaJO12": true,
@@ -18,7 +20,8 @@
 	"tags": [
 		"/power/nuclear/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "MNl9uTVycWam8GMUgespWVPw5FI2"
 	},
 	"authorId": "MNl9uTVycWam8GMUgespWVPw5FI2",

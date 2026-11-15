@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mhCJPGQDegToI18iAZGpUWISqyn2"
 	},
 	"authorId": "mhCJPGQDegToI18iAZGpUWISqyn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1650337466487,
 	"descriptionMarkdown": "Requires SE as well as 100k Storage tanks Mod\n\nTanks will all hold more or less equal amounts of steam, circuit network is used to enable pumps to transfer steam between tanks, while still retaining a minimum amount in each tank.  Specifically each tank is guaranteed to have at least as much steam as the last tank, which in practice makes all tanks have an equal amount of steam\n\nthere is 2 steam inputs and 1 Combinator\n\nCombinator holds 1 signal, F\nF = 1 --> Fill Mode (Fill steam tanks evenly, steam turbines disabled)\nF = 2 --> Discharge Mode (Steam turbines are enabled, steam will not move between tanks, should last about 3.5 minutes at 2.2GW)\nF = -1 --> Fill and Discharge Mode (fills and discharges tanks at same time, experimental, not tested)",
 	"fileName": "20220418225529_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "tKLNdJI",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/steam/"
 	],
 	"title": "2.2 GW Steam Bank (SE)",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

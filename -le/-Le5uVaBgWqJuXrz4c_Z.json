@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"LDIEhCGmYYSiXqRGCPT4CrfazNj2": true,
 		"ye5gtruRXrYNm1cCzc4mUNfb6gW2": true,
 		"GtvC3PB7LSdqGZ6MBJR4h3LIZc42": true,
@@ -20,7 +21,7 @@
 	"fileName": "blueprint (38).png",
 	"title": "Blue Science 0.75/s (YAMATO) /w Steel,Sulfur&Red.C",
 	"lastUpdatedDate": 1564777466135,
-	"numberOfFavorites": 11,
+	"numberOfFavorites": 13,
 	"tags": [
 		"/version/0,17/",
 		"/mods/vanilla/",
@@ -30,12 +31,14 @@
 		"/general/tileable/",
 		"/production/science/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "QIE2KWG9txYWeZcZtcboDUSME8G2"
 	},
 	"authorId": "QIE2KWG9txYWeZcZtcboDUSME8G2",
 	"descriptionMarkdown": "0.75 Chemical science pack/s\nwith Steel,Sulfur&Red Chip\n\nhttps://kirkmcdonald.github.io/calc.html#tab=graph&data=0-17-1&rate=s&min=2&items=chemical-science-pack:r:3/4",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1216,
 		"height": 1320,

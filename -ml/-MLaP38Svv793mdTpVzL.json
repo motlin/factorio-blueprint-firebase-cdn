@@ -1,11 +1,12 @@
 {
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/krastorio/",
 		"/power/solar/",
 		"/power/steam/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"hQouHB4fCjZGA3npyyiW6MdGmfq2": true,
 		"7UQDTpiF2Wd9JSV12aVGDNiCC5m1": true,
 		"V7CD5u5SRyd54czIx20eiB5QZh42": true
@@ -15,11 +16,13 @@
 	"createdDate": 1604814652144,
 	"fileName": "Biomethanol - Energy.png",
 	"lastUpdatedDate": 1604814652576,
-	"author": {
+	"author":
+	{
 		"userId": "7Z8KuLMKdtf5FEMNpYd6gpQz2MF2"
 	},
 	"descriptionMarkdown": "Make with water and technich Energy",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1259,
 		"height": 727,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "S6tvkuhDgbeW7MpFoAafMwhIhng1"
 	},
 	"authorId": "S6tvkuhDgbeW7MpFoAafMwhIhng1",
@@ -7,20 +8,22 @@
 	"createdDate": 1700854474225,
 	"descriptionMarkdown": "# Controlled 2x4 Nuclear Reactor for Space Exploration\nUses steam buffers and control circuits to optimize fuel cell consumption.\n\nTo setup, supply:\n1. Water on the left/right side into the outer pipes\n2. Fuel cells to the INSIDE of the red belt-roundabout. Best to inject at the splitter.\n3. Remove burned fuel cells from the belts (it will stop working when fuel cells cannot be removed)",
 	"fileName": "2023-11-24 20_02_04-Clipboard.png",
-	"image": {
+	"image":
+	{
 		"height": 1317,
 		"id": "xzU8fF4",
 		"type": "image/jpeg",
 		"width": 1816
 	},
 	"lastUpdatedDate": 1700854474573,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/space-exploration/"
 	],
 	"title": "Space Exploration 2x4 Controlled Condenser Nuclear Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"5PawYgXHnhZXsdmoQj79yW3qSBq2": true
 	}
 }

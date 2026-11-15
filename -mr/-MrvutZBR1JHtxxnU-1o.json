@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "rTdHd4AIdCXW368sj2fdd6EeaQr1"
 	},
 	"authorId": "rTdHd4AIdCXW368sj2fdd6EeaQr1",
@@ -7,20 +8,22 @@
 	"createdDate": 1640609061553,
 	"descriptionMarkdown": "#### Global aligned grid\n- This way, you can drag it over the entire map and the spidertron can build as it travels across.\n- Gap of 10 between blocks (and 5 on edge for seamless grid) so the spidertron can walk diagonally with no issues\n\n---\n[Factorio bin (link)](https://factoriobin.com/post/xdbkQs3w)",
 	"fileName": "Screenshot 2021-12-27 234345.png",
-	"image": {
+	"image":
+	{
 		"height": 1239,
 		"id": "6mJkxg4",
 		"type": "image/png",
 		"width": 1240
 	},
 	"lastUpdatedDate": 1640609490598,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/version/0,15/",
 		"/mods/vanilla/"
 	],
 	"title": "Global Spidertron Landfill Grid",
-	"favorites": {
+	"favorites":
+	{
 		"knHtxh4wDXaumqgful47NygduO93": true,
 		"1v6Ja7M59KORPB8z6APCENuYJ982": true,
 		"QDOqyIKlW6ZzOocAq9Jy6BXfnn42": true

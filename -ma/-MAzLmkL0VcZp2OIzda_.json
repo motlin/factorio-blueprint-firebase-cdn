@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "iHhtt0VjClOKL7oySaUPBKGsblU2"
 	},
 	"authorId": "iHhtt0VjClOKL7oySaUPBKGsblU2",
@@ -7,7 +8,8 @@
 	"descriptionMarkdown": "Early game coal buffer as a backup, if power fails and no electric mining drills can be used. It uses only burner inserters and tries to keep the throughput of the belt consistent, by only taking from it when there is enough supply and adding when it's unstable.",
 	"fileName": "2020-06-29_11-13-20.png",
 	"title": "Coal buffer",
-	"favorites": {
+	"favorites":
+	{
 		"IbpV4kn3HjMWyjZU8KMvIGLIPRH2": true,
 		"rbPyJKUVm0MITtMrWfEKfs6Pvj93": true,
 		"oUiGLHVg7lfyt4UHU9QAOynBHsv1": true,
@@ -17,7 +19,8 @@
 		"9bVtKU2cu5hvRuW0OonRpGiGuxq1": true
 	},
 	"createdDate": 1593422064842,
-	"image": {
+	"image":
+	{
 		"height": 915,
 		"id": "OHSnw5A",
 		"type": "image/png",

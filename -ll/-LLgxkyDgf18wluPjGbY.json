@@ -1,12 +1,14 @@
 {
 	"title": "Red Circuit Production, Tileable and Compact",
-	"author": {
+	"author":
+	{
 		"userId": "YYKfFeMBCAeKcZhFL4L65sw0NMz2"
 	},
 	"createdDate": 1536205197258,
 	"descriptionMarkdown": "Compact Red Circuit production, Tileable up to 15 times. Outputs 40/45 (~0.89) per second. (IE: 15 equals a yellow belt, 45 equals a blue belt)\n\nInputs: Copper Plates, Iron Plates, Coal, and Petroleum.\n\nNote: can set how much to fill the petroleum tank via constant combinator (look for pink light) ",
 	"fileName": "Circuit Red T3 Mk3.png",
-	"image": {
+	"image":
+	{
 		"width": 928,
 		"height": 648,
 		"id": "MRP2oVX",
@@ -22,7 +24,8 @@
 		"/general/tileable/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"TXSq8gdoyJcv5q9rWec3NJHKUlv1": true,
 		"4O73WwcbzJVVyyrtqjZEwX2cvIo1": true,
 		"Vx9pXAy1nxNB9R8O1jLDUVWeZDS2": true,

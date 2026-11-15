@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HdG9rg72TMVH33epIYyBgI47gyF3"
 	},
 	"authorId": "HdG9rg72TMVH33epIYyBgI47gyF3",
@@ -7,7 +8,8 @@
 	"createdDate": 1661959060420,
 	"descriptionMarkdown": "Produces two full blue belts of plastic at around 91pm . Consumes 35 coal pm and 700 petroleum gas pm",
 	"fileName": "Beaconed_Plastic.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "QC8VXfH",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/plastic/"
 	],
 	"title": "Beaconed Plastic Tileable",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true
 	}
 }

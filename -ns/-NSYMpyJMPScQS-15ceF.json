@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "b1YwgfQmeQULzczvIttpWUHyZO62"
 	},
 	"authorId": "b1YwgfQmeQULzczvIttpWUHyZO62",
@@ -7,7 +8,8 @@
 	"createdDate": 1680999408003,
 	"descriptionMarkdown": "<b><h2>Setup</h2>\n\n- Pumps indicate where you should connect water </b>(you can remove them).<b>\n- Each water inlet is rated for one offshore pump.\n- Always balance the fuel cells on the left side of belts.</b> You can loop the belts based on your need.\n\n<h3>Properties</h3>\n\n- This design is fully balanced (water, heat, steam) if you follow the notes above.\n- It has a separate grid for inserters (solar powered), so an overwhelmed grid will not cut off fuel supply.\n- At 100% power consumption it takes roughly 5m to reach 1.7GW and roughly 45m to be fully saturated (1760MW).\n\n<h3>Disclaimers</h3>\n\n- Theoretically you could replace one of the solar panels with a robo port, but the you would have to connect the power from the other side.\n- You could alter things as you need, but I do not guarantee proper balancing afterwards.\n- <b>This blueprint was not specifically designed to fit into a standard cityblock</b>. But do as you want.",
 	"fileName": "2x6_compact_reactor.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1555,
 		"id": "Xx5LFxU",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "Compact 2x6 Reactor - 1760MW - 100x80 tiles",
-	"favorites": {
+	"favorites":
+	{
 		"wMOHZ7lMkRfvIuBDF1leBfC7PBe2": true
 	}
 }

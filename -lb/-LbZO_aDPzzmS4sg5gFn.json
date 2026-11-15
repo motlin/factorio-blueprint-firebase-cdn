@@ -1,7 +1,8 @@
 {
 	"numberOfFavorites": 2,
 	"title": "8 to 8 side merger using blue belts",
-	"author": {
+	"author":
+	{
 		"userId": "acLgSI11vdZA6NKkLhuYPAU4cV82"
 	},
 	"authorId": "acLgSI11vdZA6NKkLhuYPAU4cV82",
@@ -9,7 +10,8 @@
 	"createdDate": 1554315106887,
 	"fileName": "03-04-2019 18_57_46-Factorio 0.16.51.png",
 	"descriptionMarkdown": "Merges 8 lanes from 2 8 lanes, one from the bottom and from the right, it should work with latest version, not the most efficient but it works",
-	"image": {
+	"image":
+	{
 		"height": 313,
 		"id": "9jLHRgD",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 	"tags": [
 		"/belt/balancer/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"KUafRsGImnQqqGD9L0EM5Lcn5CC2": true,
 		"gzlqHtZj6ycci2BZ0RmUJdp6Uhx1": true
 	}

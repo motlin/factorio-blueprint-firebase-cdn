@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "NeCUQci2OMfwSjkeGQA0AybLm0o1"
 	},
 	"authorId": "NeCUQci2OMfwSjkeGQA0AybLm0o1",
@@ -7,7 +8,8 @@
 	"createdDate": 1642446940428,
 	"descriptionMarkdown": "8 centrales.\n-> 9 refroidisseurs / 1 centrale.\n-> 3 turbines / 1 refroidisseur.\n",
 	"fileName": "Centrale Nucléaire X8.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "btF7j0t",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Centrale Nucléaire X8",
-	"favorites": {
+	"favorites":
+	{
 		"SkyOTgyK5cbV96j0OlArnODVCJD2": true
 	}
 }

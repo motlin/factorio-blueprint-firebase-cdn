@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "X0tie8tmQqgftG6saPWRiu3BU5l1"
 	},
 	"authorId": "X0tie8tmQqgftG6saPWRiu3BU5l1",
@@ -7,7 +8,8 @@
 	"createdDate": 1631920222322,
 	"descriptionMarkdown": "This blueprint produces 4300 red circuits/min (enough for 500 spm + mall). It fits within a 2 x 2 chunk area for city block-based factories.",
 	"fileName": "2sq Chunk Beaconed RC build.png",
-	"image": {
+	"image":
+	{
 		"height": 931,
 		"id": "48DhH8P",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "Beaconed Red Circuits for 2Chunk City Block",
-	"favorites": {
+	"favorites":
+	{
 		"SuM4t2pLv2RHPSQs87MKMbEfRAx1": true
 	}
 }

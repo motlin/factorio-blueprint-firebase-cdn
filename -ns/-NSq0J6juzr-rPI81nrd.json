@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0rdpwQPdhgc0RFaRpodeMug1JmO2"
 	},
 	"authorId": "0rdpwQPdhgc0RFaRpodeMug1JmO2",
@@ -7,7 +8,8 @@
 	"createdDate": 1681312269051,
 	"descriptionMarkdown": "Подсчитывает предметы каждую минуту. На опоре MINUTE - сколько за минуту, на опоре SECOND - делит результат с MINUTE на 60, целую часть выводит на красный провод, дробные до сотен - на зеленый. Пример: если на красном 14, а на зеленом = 91, значит по конвееру проходит 14,91 предмета в секунду.",
 	"fileName": "Counter per second.png",
-	"image": {
+	"image":
+	{
 		"height": 341,
 		"id": "zlJcG18",
 		"type": "image/png",
@@ -27,7 +29,8 @@
 		"/production/mining/"
 	],
 	"title": "Counter per second/minute! (Счетчик ресурсов в секунду/минуту)",
-	"favorites": {
+	"favorites":
+	{
 		"9Fh254pLFSRFLIPOYoRcLYTqDEy1": true,
 		"ioE9vifbPAMEzmV7Tmnvs4RkXIL2": true,
 		"esvNuxWxJlfpeJRdIUYJRq0Uiwa2": true,

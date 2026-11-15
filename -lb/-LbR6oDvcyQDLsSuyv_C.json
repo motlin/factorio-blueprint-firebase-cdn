@@ -1,7 +1,8 @@
 {
 	"createdDate": 1554176230538,
 	"descriptionMarkdown": "Place and forget.   1x1.5 chunk.\n\nFast start:\n- Starts automatically and runs the first Kovarex centrifuge with exactly 40 U-235.  \n- Excess U-235 from Uranium or Kovarex is split between producing fuel cells and the additional Kovarex centrifuges.  This lets you use reactors much sooner.\n\nFully automatic:  \n- Place the blueprint, build, feed Uranium Ore and Iron Plate.\n- No manual feeding of centrifuges, no manual placing of centrifuges in order to minimize the time to produce fuel cells.\n\nInputs and Outputs:\n- Uranium Ore input belt\n- Iron Plate input belt and requester.   Use the the requester instead of belt if you want robot delivery from train to fuel cell assembler.\n- U-235 output belt and passive provider\n- U-238 output belt and passive provider\n- Fuel Cell passive provider, to deliver them to nearby nuclear power plants or to a train.\n- Robot trash collection storage chests for U-235, U-238, Fuel Cells.\n- Spent Fuel Cell requester chest, to receive spent fuel cells from nearby nuclear power plants or `train.\n\nRoboports pads:\n\n- If you chunk-align this 1x1.5 chunk pad, the yellow concrete roboport pads at the perimeter are at the perfect distance for roboports, along chunk borders\n\nBeacons:\n\n- The blueprint has the beacons positioned but not filled with modules.  This is to reflect that initially (as at the time in the map when I designed this blueprint) you probably want to conserve power.  At that stage I would even recommend not placing the beacons.  You can overlay the blueprint and insert modules later, once you have significant module production and plenty of power.\n\nPOWER NOTE:\n\n- As all combinator-based designs, this design might be vulnerable to brownouts.  There is an empty area near the Uranium Ore input where you could place a shutdown mechanism for brownouts, but as fuel cells are essential to running reactors I do not recommend it.  Instead I recommend using a circuit that shuts down your other factories at various % levels, so that fuel cell production never stops.  You can use this design for that:   https://factorioprints.com/view/-LOOQbz6NZoOI4hjPCtl\n\nUpdates:\n\n2019.04.09: Discovered that this factory strained under some circumstances.  For example it wasn't too gracious if there was too little consumption.  I first resolved those issues but it looked messy, so I kept the principles but completely restructured it for cleaner flow.",
-	"image": {
+	"image":
+	{
 		"height": 1565,
 		"id": "KBnsSsl",
 		"type": "image/jpeg",
@@ -17,7 +18,8 @@
 		"/mods/vanilla/",
 		"/power/nuclear/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "RDhBatqCXUcqMPbhcr3WtbKBFBn2"
 	},
 	"authorId": "RDhBatqCXUcqMPbhcr3WtbKBFBn2",
@@ -25,8 +27,9 @@
 	"title": "Bulldog Complete Kovarex Uranium Processing - Fast start, high productivityqq",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/BulldogKovarex.png?alt=media&token=62baa4e5-8efc-4c03-a99d-f50ffbc40b35",
 	"fileName": "BulldogKovarex.png",
-	"numberOfFavorites": 16,
-	"favorites": {
+	"numberOfFavorites": 15,
+	"favorites":
+	{
 		"e9quzsWkqaTtNKW2e6nx2l5WVvl2": true,
 		"Xm5gIKQOpGbOe5JxfG1EWralwYF2": true,
 		"30zH8cZUM2ZbHn2mk2T8qLccDTs2": true,

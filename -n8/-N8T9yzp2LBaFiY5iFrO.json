@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lspvYOAUhDS94cG46hJIjorazjD2"
 	},
 	"authorId": "lspvYOAUhDS94cG46hJIjorazjD2",
@@ -7,21 +8,23 @@
 	"createdDate": 1659437314196,
 	"descriptionMarkdown": "A compact blueprint that takes iron/copper plates, produces green/red science, and chests all the basic items that you might need in the beginning of the game. You can build everything sequentially left-to-right, with defense prioritized if you need it on a deathworld.\n\n\nThe blueprint is not the most optimal in terms of ratios, but is very simple and convenient to set up to get the essentials automated quickly. Besides, iron/copper/steel/gear/green circuit lines follow through on the other side, so you can make an improvised main bus from those.",
 	"fileName": "red-green-mall-quickstart.png",
-	"image": {
+	"image":
+	{
 		"height": 811,
 		"id": "pICRbS7",
 		"type": "image/jpeg",
 		"width": 1270
 	},
 	"lastUpdatedDate": 1659443813136,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/vanilla/",
 		"/production/mall (make everything)/",
 		"/production/science/"
 	],
 	"title": "Quickstart red/green science and mall",
-	"favorites": {
+	"favorites":
+	{
 		"FOkeJ5l45uPJGFwA7revwCBouVP2": true,
 		"9WV5duQ8gQdZdl9OvlglxF45fY42": true,
 		"VHsJmkVLcQYzQCmBDwIEdoBb77x1": true

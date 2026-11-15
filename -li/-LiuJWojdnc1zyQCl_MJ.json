@@ -1,10 +1,11 @@
 {
-	"numberOfFavorites": 17,
+	"numberOfFavorites": 18,
 	"tags": [
 		"/version/0,17/",
 		"/belt/balancer/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"0toDbbJcWXSAxOc7ldflT9zCCA13": true,
 		"KHYeyqAvq0aTJLImH1gW3sG4atB3": true,
 		"7vTV4Qik4lgHhPJJO8Rli0Ub9Y82": true,
@@ -29,11 +30,13 @@
 	"createdDate": 1562199072272,
 	"fileName": "8 to 8 Balancers, Gap 2, by Impatient, Fv0.17.png",
 	"title": "Balancers 8-8, Gap 2",
-	"author": {
+	"author":
+	{
 		"userId": "PgXEkjZnmhZzM0t2DaoLHmB3wng1"
 	},
 	"descriptionMarkdown": "This is a standard 8-8 balancer, with its elements rearranged to fit the most common bus system that has its belts grouped in group sizes of four and a gap of two tiles inbetween (hence the abbreviation 88G2).\n\nAs it behaves like a standard 8-8 balancer, the items from each of the input belts are evenly distributed to each of the eight output belts and it has no loss of throughput. The space between the two groups of belts has been used for the balancers elements, so it is shorter than the standard version.\n\nTrying to make it as tightly packed as possible, it resulted in a design, that is one tile shorter in one belt group than in the other. I know, uniform designs are the most popular ones, but after I weighed uniformity against most tight packaging, I went with the latter one. This one tile extra space might be crucial to players who try to pack as tightly as possible themselfs. Thus the blueprints include two mirrored designs for each belt color. I am sorry for this inconvenience.\n\nThe blueprints also include a test setup which uses mods [Creative Items](https://mods.factorio.com/mod/CreativeItems)  and [Miniloader](https://mods.factorio.com/mod/miniloader),  in case you want to test it or fiddle arround with it yourself.",
-	"image": {
+	"image":
+	{
 		"height": 516,
 		"id": "GEAqD8X",
 		"type": "image/png",

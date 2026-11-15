@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2o0b3tkAlNQnbeCqP0fzyW6bA5h2"
 	},
 	"authorId": "2o0b3tkAlNQnbeCqP0fzyW6bA5h2",
@@ -7,7 +8,8 @@
 	"createdDate": 1642385733304,
 	"descriptionMarkdown": "This interlocking is for multiple trains running on both tracks in both directions. The signaling allows for a train from any direction, any track, any time. However, in order to ensure maximum efficiency, DO NOT USE any other rail signals in between the interlockings. This could result in train binding in an unpredictable way. I recommend putting an interlocking on both sides of a station instead of traditional rail signals so that the trains can bypass the station.",
 	"fileName": "Screen Shot 2022-01-16 at 6.14.50 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 1642,
 		"id": "9KVKFN3",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Bi-directional Interlocking",
-	"favorites": {
+	"favorites":
+	{
 		"dKODuSYcovXizxj35jj50cbJWlz2": true,
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true

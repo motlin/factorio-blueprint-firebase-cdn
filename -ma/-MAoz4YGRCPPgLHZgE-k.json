@@ -1,13 +1,15 @@
 {
 	"descriptionMarkdown": "Produces a compressed blue belt of batteries",
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"title": "Beaconed Battery (compressed blue belt out)",
-	"author": {
+	"author":
+	{
 		"userId": "NakWn0HsWLMY3ZLlCsIhfO5d3Bk1"
 	},
 	"authorId": "NakWn0HsWLMY3ZLlCsIhfO5d3Bk1",
 	"fileName": "beaconedbatteries.png",
-	"image": {
+	"image":
+	{
 		"width": 3611,
 		"height": 627,
 		"id": "v7e7zOn",
@@ -21,7 +23,8 @@
 		"/version/0,17/",
 		"/general/tileable/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"VFh1c0NEWmdA2t4uUPIXttfL8hF3": true,
 		"UQJD7Zd3nChS589kuPwvOhFocQn2": true,
 		"f25rnggq8YSD145l4wU3FSALG2i1": true,

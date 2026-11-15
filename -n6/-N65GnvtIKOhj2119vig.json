@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "azB4OzlOHCZ5bRW4xh8WTvHHIf73"
 	},
 	"authorId": "azB4OzlOHCZ5bRW4xh8WTvHHIf73",
@@ -7,7 +8,8 @@
 	"createdDate": 1656888966966,
 	"descriptionMarkdown": "Train Circuit loading station. \n\nThis blueprint allows you to define the number of wagons on the train, the amount each wagon can carry, and the amount in the storage chest before the station will allow incoming trains. If the amount in the chests is below the requested amount (the check mark variable) the train station will remain closed.\n\nEdit the variables in the constant combinators based on the trains coming into this station along with how much each wagon can carry of the material. connect all chests using a green wire.\n\nCargo wagon: Number of Wagons on train\n\nCyan: Amount each wagon can hold\n\nTrain: Trains to have incoming to this station\n\nCheck mark: Amount in chest before the train station will open",
 	"fileName": "train station.png",
-	"image": {
+	"image":
+	{
 		"height": 362,
 		"id": "xjOjtNU",
 		"type": "image/png",

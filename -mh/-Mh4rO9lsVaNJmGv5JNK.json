@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6QrnfqXIffQcWgHC6Xs4uHv1BGg2"
 	},
 	"authorId": "6QrnfqXIffQcWgHC6Xs4uHv1BGg2",
@@ -7,7 +8,8 @@
 	"createdDate": 1628964754161,
 	"descriptionMarkdown": "This blueprint is part of the \"Dense City Blocks\" blueprint book. ([HQ Album](https://photos.app.goo.gl/kkHRgdKJk7AE9yLy5), [Complete Book String](https://pastebin.com/raw/UDCQ6JEU)).\n\nSmelts nearly seven express belts of iron ore into two express belts of steel.\n\nThe middle input belt is consumed at a rate of 42/sec; the others are consumed fully.",
 	"fileName": "Steel-City-Block.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1600,
 		"id": "b0iddZD",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "Steel City Block",
-	"favorites": {
+	"favorites":
+	{
 		"ub0iEtNIVqVuJDIIVHdezrooiVY2": true,
 		"dKfLsv9iWzdCAff2FlKJnxkmFPA2": true,
 		"1rZVGkHs2VPTNLcwCz6r8BlyyMN2": true,

@@ -6,13 +6,15 @@
 		"/production/oil processing/"
 	],
 	"title": "Single Liquid System",
-	"author": {
+	"author":
+	{
 		"userId": "KG53vmQQOMY7CJKjH0ZgeT5QbzH2"
 	},
 	"authorId": "KG53vmQQOMY7CJKjH0ZgeT5QbzH2",
 	"descriptionMarkdown": "single liquid train system\n\nsystem for trains containing one liquid tank\ntrain stations for water, lube. oil, acid\n\n- needs a train station named \"single charge\" to fill up train fuel\n\n",
 	"fileName": "single liquid getput.png",
-	"image": {
+	"image":
+	{
 		"width": 2107,
 		"height": 1711,
 		"id": "f0rirEo",

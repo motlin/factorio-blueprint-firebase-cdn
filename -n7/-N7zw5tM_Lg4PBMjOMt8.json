@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ZJeJcRslk5MDhPWuoqnw5Dttgmj2"
 	},
 	"authorId": "ZJeJcRslk5MDhPWuoqnw5Dttgmj2",
@@ -7,14 +8,15 @@
 	"createdDate": 1658930097922,
 	"descriptionMarkdown": "**early game steam power**\n\nsimply hook up *****two***** offshore pumps and start generating power",
 	"fileName": "steam power.png",
-	"image": {
+	"image":
+	{
 		"height": 371,
 		"id": "bfORUhK",
 		"type": "image/png",
 		"width": 936
 	},
 	"lastUpdatedDate": 1658931792212,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/steam/",
 		"/general/early game/",
@@ -22,7 +24,8 @@
 		"/version/1,0/"
 	],
 	"title": "early game steam power",
-	"favorites": {
+	"favorites":
+	{
 		"PlWMNWnq9SW3pLmNVkpJaOxVOmU2": true
 	}
 }

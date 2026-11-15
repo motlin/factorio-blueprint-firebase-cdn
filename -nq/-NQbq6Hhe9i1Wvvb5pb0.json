@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,21 +8,23 @@
 	"createdDate": 1678926968187,
 	"descriptionMarkdown": "A factory that produces module3 from ore.\n\nCoal liquefaction does not require crude oil\n\n*To start, manually put 5 heavy oil drums into the assembly machine on the bottom left and start up*\n\n[input]\n\nCopper ore: 27.5/s (0.917 redbelt)\n\nIron ore: 20.56/s (0.685 redbelt) \n\nCoal: 14.05/s (0.9yellowbelt)\n\nWater: 556/s\n\n[output]\n\nSpeed & ProductivityModule3  1~2/min\n\n[power consumption]\n\n131MW\n",
 	"fileName": "oretoModu.png",
-	"image": {
+	"image":
+	{
 		"height": 601,
 		"id": "eDv15cv",
 		"type": "image/png",
 		"width": 927
 	},
 	"lastUpdatedDate": 1678926968727,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/production/modules/",
 		"/general/beaconized/",
 		"/general/mid game/"
 	],
 	"title": "ore to Module3 Factory",
-	"favorites": {
+	"favorites":
+	{
 		"Pw7XXRu6AZfCwtNPUIE4KinjTax1": true,
 		"ZIRzLwPXf1PCVgsjOgkkLBGc6pX2": true,
 		"Es9SdnBkfgZ0wer6kfxc210yryS2": true,

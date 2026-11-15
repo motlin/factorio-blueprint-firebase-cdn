@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "So you're launching 1 rocket per minute right? That's 1,000 space science packs per minute. You need to match that with 1,000 of all the other science packs per minute.\n\nI've already uploaded a build for 1,000 Red and Green Science per minute. Here's another for 1,000 Blue Science per minute\n\nNotes:\n\n- This uses approximately 5 times more iron plate than copper plate, so consider this when planning deliveries\n- The iron and copper plate input stations are designed for 4 wagon deliveries\n- The steel plate and plastic inputs are designed for 2 wagon deliveries\n- The science output is designed for 1 wagon. If you don't restrict the pickup wagon, it will load 8 minutes worth of Blue Science\n- From top to bottom of the screenshot, deliver steel plate, iron plate, more iron plate, copper plate and plastic\n- Take away blue science from the bottom rail\n- An excess of copper wire, gears, pipes, engines, electric miners and advance circuits is produced. These will eventually backup, but won't stop the science being made. You could reduce their production by approximately 40% if you want to try to minimise backup.\n- I recommend that you use 1,000 logistics bots at the maximum robot speed achievable before infinite research begins",
-	"image": {
+	"image":
+	{
 		"height": 993,
 		"id": "5YYDWrx",
 		"type": "image/jpeg",
@@ -20,10 +21,12 @@
 		"/mods/vanilla/"
 	],
 	"title": "1,000 Blue Science per minute",
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"ONj7fQM8xkZrphgYlQnC0sHiOBe2": true,
 		"6gfbNYgyzKhl4hGASCxF7195r1l1": true,
 		"WejPl795pgdM7DPB3hkFHrqeCWP2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1630815956274,
 	"descriptionMarkdown": "Combinator logic (left to right):\n\nStation is enabled if:\n1) Storage = 0, OR\n2) ALL other station's storages are NOT empty.\nStation is disabled if:\n3) Storage >= 50.\n\nConstant combinators simulate having 1, 25, 50 fish in storage.\nRed wire on substation represents global circuit network.",
 	"fileName": "image_2021-09-05_142455.png",
-	"image": {
+	"image":
+	{
 		"height": 399,
 		"id": "F5Tc7Kw",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Prioritise Empty Stations Prototype",
-	"favorites": {
+	"favorites":
+	{
 		"GpBOo1BaSUMilqHPnQ7ZE7WKwVC2": true,
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true
 	}

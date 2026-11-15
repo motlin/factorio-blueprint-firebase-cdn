@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2"
 	},
 	"authorId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2",
@@ -7,7 +8,8 @@
 	"createdDate": 1641151540448,
 	"descriptionMarkdown": "The Stations book from the [Made to Measure](https://youtube.com/playlist?list=PLT-wONWTI6U_rLaVxqAShuphqmc0MNKVk \"Videoseries using the blueprints\") Blueprint books.\n\n[Album](https://imgur.com/a/CH93VcX),\n[Reddit Post with explenation](https://www.reddit.com/r/factorio/comments/rujrzs/factorio_made_to_measure_blueprints/)\n\nThe Stations book contains blueprints for a set of standardised stations for loading and unloading at different capacities and states of matter.",
 	"fileName": "Stations_anrond.png",
-	"image": {
+	"image":
+	{
 		"height": 1344,
 		"id": "n0dBrwO",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/version/1,0/"
 	],
 	"title": "Factorio Made to Measure Stations",
-	"favorites": {
+	"favorites":
+	{
 		"DDATVObozBOtqtSn2YDdDJPDogJ2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

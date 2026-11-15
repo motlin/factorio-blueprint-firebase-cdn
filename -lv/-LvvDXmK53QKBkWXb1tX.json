@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "p4da3ucwkUeGic92Jo6dhqV36xq2"
 	},
 	"authorId": "p4da3ucwkUeGic92Jo6dhqV36xq2",
@@ -8,7 +9,8 @@
 	"createdDate": 1576172924174,
 	"descriptionMarkdown": "This is a tileable, minimal UPS reactor setup. It isn't to ratio, but instead minimises the number of fluid components which means you can stamp many more of these down and get much more power out before it impacts your world. You may want to rip out the belts and replace with a bot feed. No smarts. No tanks. No frills.",
 	"fileName": "Screenshot_nuke4_reactor.png",
-	"image": {
+	"image":
+	{
 		"height": 1058,
 		"id": "eodb3ae",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "4 Reactor 480MW low UPS",
-	"favorites": {
+	"favorites":
+	{
 		"XshVHMbpurVf2g1y6HPlCOQO9Xa2": true,
 		"RLfp1ZGf16RFT2MSXVzB9eGTtmC3": true,
 		"o84J2EtwXAMWytkGagfGyL2cYso1": true

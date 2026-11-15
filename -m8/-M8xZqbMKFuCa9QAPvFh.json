@@ -1,6 +1,7 @@
 {
 	"fileName": "FactorioDFF.jpg",
-	"image": {
+	"image":
+	{
 		"height": 223,
 		"id": "5nsD7G3",
 		"type": "image/jpeg",
@@ -13,7 +14,8 @@
 		"/version/0,15/"
 	],
 	"title": "D-flip flop (with ~0.4 Hertz clock)",
-	"author": {
+	"author":
+	{
 		"userId": "Q8f67CGYXVSaMJ8TPKBmyy9mvXP2"
 	},
 	"authorId": "Q8f67CGYXVSaMJ8TPKBmyy9mvXP2",
@@ -21,7 +23,8 @@
 	"createdDate": 1591244712581,
 	"descriptionMarkdown": "Put a copper wire on the belt for it to start working.\n\nLeftmost decider's output is the clock input if you want to change the clock input.\nClock input must be connected to both decider's inputs which have S == 2",
 	"lastUpdatedDate": 1591244713107,
-	"favorites": {
+	"favorites":
+	{
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true
 	}
 }

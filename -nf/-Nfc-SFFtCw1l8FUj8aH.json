@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1HxXHY4GquXO2Qv1gu9GZqsnrXS2"
 	},
 	"authorId": "1HxXHY4GquXO2Qv1gu9GZqsnrXS2",
@@ -7,7 +8,8 @@
 	"createdDate": 1696109548688,
 	"descriptionMarkdown": "Usually we want specific train station to be enable only when a threshold has been reach. For example, when we have the right amount of items to fill a wagon.\n\nUsing this simple blueprint, you can set the parameters of the station (number if wagons, number of item slots in the wagon in case of modded ones with different capabilities...). \n\nYou can also specify the max number of trains you want in the station (M signal).\n\nRemember that, when you change parameters, it's better to \"disable\" the train station by enabling the last constant combinator. It will set the limit to -10k, so in case you have more than 10k trains in that station, just increase the value ;)\n\nEnjoy",
 	"fileName": "Station block with queue.png",
-	"image": {
+	"image":
+	{
 		"height": 1032,
 		"id": "WgIiiCE",
 		"type": "image/png",
@@ -24,7 +26,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Vanilla train station enable/disable with queues",
-	"favorites": {
+	"favorites":
+	{
 		"OpxkcwfQQKXWYIk3Z28s6IYtPcH3": true
 	}
 }

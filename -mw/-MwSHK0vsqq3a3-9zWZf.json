@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1UBikQ8KURRDNW6Cpj4lCaC4Igu1"
 	},
 	"authorId": "1UBikQ8KURRDNW6Cpj4lCaC4Igu1",
@@ -7,7 +8,8 @@
 	"createdDate": 1645463818376,
 	"descriptionMarkdown": "Steam power plant to replace accumulators in a solar setup. If coupled with 2000 solar panels it has 120 MW continious output using 540 coal/min.",
 	"fileName": "Skärmbild 2022-02-21 151357.jpg",
-	"image": {
+	"image":
+	{
 		"height": 739,
 		"id": "yFadLE0",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Steam storage for solar",
-	"favorites": {
+	"favorites":
+	{
 		"oUiGLHVg7lfyt4UHU9QAOynBHsv1": true,
 		"udHlvZwtdRNAieUUoh09UDmXMqv1": true
 	}

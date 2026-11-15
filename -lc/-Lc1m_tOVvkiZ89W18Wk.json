@@ -1,7 +1,8 @@
 {
 	"createdDate": 1554824978012,
 	"descriptionMarkdown": "miyabi用バックアップ青写真\n\n\nパッシブチェストの合計が100を超えた場合バッファーチェストが鉄板を4000要求する。\nこれを鉱床の脇に設置して駅を備えることにより鉱床から優先して鋼材を作り出し余った鉄板も搬出可能になる。",
-	"image": {
+	"image":
+	{
 		"height": 1050,
 		"id": "49E1qRR",
 		"type": "image/jpeg",
@@ -9,7 +10,8 @@
 	},
 	"lastUpdatedDate": 1554824978761,
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"6xpJkBb1CcahGsWJ9s65vzViYms2": true
 	},
 	"authorId": "jFv9Vzk9UtcM1RpFLunJCayV3n93",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Steel_and_Iron",
-	"author": {
+	"author":
+	{
 		"userId": "jFv9Vzk9UtcM1RpFLunJCayV3n93"
 	}
 }

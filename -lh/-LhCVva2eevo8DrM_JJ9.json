@@ -1,12 +1,14 @@
 {
-	"image": {
+	"image":
+	{
 		"id": "viu6z9Q",
 		"type": "image/jpeg",
 		"width": 1792,
 		"height": 1848
 	},
 	"numberOfFavorites": 8,
-	"favorites": {
+	"favorites":
+	{
 		"yEkV5AJi4TdlypuvUIb1yqbiznG3": true,
 		"cfcjNxozIlYgv1RF6fTDKQsA6dE3": true,
 		"ixiLbU9OWbZCHnp4DB6pPDHR6O73": true,
@@ -28,7 +30,8 @@
 		"/version/0,17/"
 	],
 	"title": "Roboport-optimized Solar Tile",
-	"author": {
+	"author":
+	{
 		"userId": "8uNTm2OapHatD8M9Kz3P02D4R383"
 	}
 }

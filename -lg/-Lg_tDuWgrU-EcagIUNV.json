@@ -3,7 +3,8 @@
 	"createdDate": 1559708888819,
 	"lastUpdatedDate": 1604440092460,
 	"title": "Fishbook - Filtered Rail Cars Book",
-	"favorites": {
+	"favorites":
+	{
 		"Pow2Zpqe0zgYevOQnenOx0CjkuO2": true,
 		"380fyTAxsuWlshFBUy1atMRJE7o2": true,
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true,
@@ -24,13 +25,15 @@
 		"TRKjBqcVAXhxpFvEVkq880S9kES2": true
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Fishbook.png?alt=media&token=c7d31c1b-d7be-4e79-9400-2988fea1301c",
-	"author": {
+	"author":
+	{
 		"userId": "tHd3vAOpPmUyqQSirTi49faLnDF3"
 	},
 	"authorId": "tHd3vAOpPmUyqQSirTi49faLnDF3",
 	"descriptionMarkdown": "A blueprint book with filtered train cars and a station prototype",
 	"fileName": "Fishbook.png",
-	"image": {
+	"image":
+	{
 		"id": "LYP3Zni",
 		"type": "image/png",
 		"width": 559,

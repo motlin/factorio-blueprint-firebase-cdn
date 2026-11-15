@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CI3AUQ6pb4d3FK4YdG7MaEYWlSB2"
 	},
 	"authorId": "CI3AUQ6pb4d3FK4YdG7MaEYWlSB2",
@@ -7,7 +8,8 @@
 	"createdDate": 1623681388310,
 	"descriptionMarkdown": "I've made this design a couple of years ago. It still works but I don't exactly know how anymore. It's fairly cheap to build and for me a nice tool to speed up the process of building outposts in the mid-game.\n\nHow to use:\n\nEnter with your vehicle through the bottom center and exit on the belts. Leave through the top left gate and wait for it to close. Car will then be aligned and filled with whatever you request via the blue chests left to the car. Triggering the top right gate will stop the loading process. Make sure your cars inventory is entirely tagged with filter slots or it will overload with random shit.\n\nThe filter inserter will check for any excess items that the stack inserters hold and allow those to be inserted into the car by taking such items out of the car to make space. There may be a better workaround for this but whatever. I could reduce the stack size of the green inserters to one but that would make loading significantly slower.",
 	"fileName": "wcqik7dmctq61.png",
-	"image": {
+	"image":
+	{
 		"height": 720,
 		"id": "qsZYfIh",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Car Loading Station",
-	"favorites": {
+	"favorites":
+	{
 		"wXoK238AFugG96DSw5IJj2FfG082": true,
 		"yuOBtFcr0KXhOuQnIjjOzWsL6eP2": true
 	}

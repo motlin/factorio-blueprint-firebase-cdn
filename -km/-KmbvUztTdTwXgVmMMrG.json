@@ -1,6 +1,7 @@
 {
 	"lastUpdatedDate": 1497717470402,
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"authorId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3",
@@ -9,7 +10,8 @@
 	"descriptionMarkdown": "Update 14-Jun-2017: I got the maths wrong on this. The good news is that it actually produces 1,100 Production Science per minute!\n\nSo you're launching 1 rocket per minute right? That's 1,000 space science packs per minute. You need to match that with 1,000 of all the other science packs per minute.\n\nThis is the 5th of the 6 science production blueprints. Red, Green, Blue and Military Science Production has been uploaded already.\n\nNotes\n\n- On the rails from top to bottom deliver steel plate, iron plate, copper plate, plastic, and stone bricks\n- You also need to provide lube. The pipes for this are part of the blueprint\n- From the very top rail (not shown on screen shot) take away the Production Science\n- You will need around 1100 logistics bots to make this work at 1,000 Science per minute\n- It overproduces the electric furnaces, level 1 assemblers and electric engines needed to build the science, so it will eventually back up, however this will NOT stop science production",
 	"title": "1,000 Production Science per minute",
 	"fileName": "1production.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1095,
 		"id": "sVPtoYG",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/general/beaconized/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"ONj7fQM8xkZrphgYlQnC0sHiOBe2": true,
 		"u7ow34gdnqXBWmbQeVg2Yv9jmER2": true,
 		"WejPl795pgdM7DPB3hkFHrqeCWP2": true,

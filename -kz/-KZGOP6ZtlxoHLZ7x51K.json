@@ -2,7 +2,8 @@
 	"authorId": "IJeRHjOutkUArJr9FgbCnBuBNY42",
 	"createdDate": 1482055590502,
 	"descriptionMarkdown": "A simple green circuit layout for early game",
-	"image": {
+	"image":
+	{
 		"width": 1313,
 		"height": 662,
 		"id": "4S9EjGL",
@@ -16,12 +17,14 @@
 		"/mods/vanilla/"
 	],
 	"title": "Green Circuits (Early Game)",
-	"author": {
+	"author":
+	{
 		"userId": "IJeRHjOutkUArJr9FgbCnBuBNY42"
 	},
 	"lastUpdatedDate": 1498344520053,
 	"numberOfFavorites": 197,
-	"favorites": {
+	"favorites":
+	{
 		"Jo2ixi1dHTaK2Kod9Kos3inH7qg2": true,
 		"INdKT7tDXGVAO46GmvttuK64Swq1": true,
 		"Trl32J15yHd3bT8CxGeKASCIRcA2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "W4XNtkx9NbXW46ksJ8qrmb6jJys1"
 	},
 	"authorId": "W4XNtkx9NbXW46ksJ8qrmb6jJys1",
@@ -7,7 +8,8 @@
 	"createdDate": 1636080309720,
 	"descriptionMarkdown": "Extremely simple snapping blueprint that will place a single landfill creating the farthest gap that a spidertron can step across.\n\nMakes crossing large bodies of water a breeze.",
 	"fileName": "Spiderstep2.png",
-	"image": {
+	"image":
+	{
 		"height": 814,
 		"id": "WhAxGeA",
 		"type": "image/jpeg",

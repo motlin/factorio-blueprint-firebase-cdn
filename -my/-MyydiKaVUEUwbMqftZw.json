@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2OOxn9GCF2WhHCORRgnKGAuAI3e2"
 	},
 	"authorId": "2OOxn9GCF2WhHCORRgnKGAuAI3e2",
@@ -7,19 +8,21 @@
 	"createdDate": 1648171083149,
 	"descriptionMarkdown": "Using the switches to turn on/off drone production. Signals read available drones and power up or down assemblers as drone capacities change..",
 	"fileName": "Drone maintainer.PNG",
-	"image": {
+	"image":
+	{
 		"height": 460,
 		"id": "C4dWLGQ",
 		"type": "image/png",
 		"width": 630
 	},
 	"lastUpdatedDate": 1648171083592,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/production/robots/"
 	],
 	"title": "Available Drones Maintainer",
-	"favorites": {
+	"favorites":
+	{
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"NtqVQ4BkKjNPe5YOW5BM8KcarnA2": true,
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true,

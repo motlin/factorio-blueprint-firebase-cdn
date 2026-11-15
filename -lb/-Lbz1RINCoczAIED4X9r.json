@@ -1,6 +1,7 @@
 {
 	"createdDate": 1554762024345,
-	"image": {
+	"image":
+	{
 		"height": 2059,
 		"id": "tOIH0Ej",
 		"type": "image/jpeg",
@@ -21,7 +22,8 @@
 	"descriptionMarkdown": "A simple and compact 480MW \"setup and forget\" power plant.\n\n- It will start automatically once it has fuel.\n- It will run only when needed, conserving fuel.\n- Designed to be chunk alignable and tileable, with well positioned roboports to support fuel delivery.\n- Receives all of its water from one side, to conveniently place an array of these on the edge of a large lake.\n\nBest use:\n- Place near your Uranium processing plant, for rapid delivery of fuel by bots.\n- Extend roboport coverage to your train station delivering construction materials.  That way you can build additional plants on the map view..\n- Only a few robots are needed.\n\nRelated blueprints:\n- Complete Kovarex Uranium processing:   https://factorioprints.com/view/-LbR6oDvcyQDLsSuyv_C\n\nCredits:  The basic concepts come from BlakeMW's great design (https://forums.factorio.com/viewtopic.php?f=208&t=48532).  I only made it more conveniently laid out so that it can be tiled and used easily.\n\nUpdates:  2019-04-09 Added a couple of forgotten wires.",
 	"fileName": "BulldogNuclearPower.png",
 	"title": "Bulldog Nuclear Power - 480MW automatic, compact, tileable, fuel conserving, chunk alignable (2x1.5 chunks), water on one side.",
-	"favorites": {
+	"favorites":
+	{
 		"fdq0xaZ52PQDfKGL2RQZdqFf2i53": true,
 		"MzULrpdZngY1YbMEmAIihXt4TLd2": true,
 		"fSogiiSwkFS9rANVMlhtEAuE9772": true,
@@ -31,7 +33,8 @@
 		"Xm5gIKQOpGbOe5JxfG1EWralwYF2": true,
 		"KZ3FDZCJuKVpjuQ5zdoeLZVfXhk2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "RDhBatqCXUcqMPbhcr3WtbKBFBn2"
 	}
 }

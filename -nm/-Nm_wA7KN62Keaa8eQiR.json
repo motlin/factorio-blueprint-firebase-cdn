@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "emoHeBAnYQcVcY2zlU38xVnS68m2"
 	},
 	"authorId": "emoHeBAnYQcVcY2zlU38xVnS68m2",
@@ -7,19 +8,21 @@
 	"createdDate": 1703591064153,
 	"descriptionMarkdown": "Tilable Chemical Plant blueprints for all Recipes in Krastorio (including Vanilla recipes).\n\nTitles of Prints correspond to number and type of inputs/outputs (Formatted as [Inputs]-[Outputs]). \n\nExample: 2S1L-1S means 2 Solid & 1 Liquid Input to 1 Solid Output\n\nMods Required: Miniloaders",
 	"fileName": "Chem Plant Templates.png",
-	"image": {
+	"image":
+	{
 		"height": 1304,
 		"id": "LarYOgB",
 		"type": "image/jpeg",
 		"width": 1130
 	},
 	"lastUpdatedDate": 1703592317062,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/krastorio/"
 	],
 	"title": "Tilable Krastorio Chemical Plant",
-	"favorites": {
+	"favorites":
+	{
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true
 	}
 }

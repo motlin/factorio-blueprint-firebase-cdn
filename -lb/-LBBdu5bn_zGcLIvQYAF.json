@@ -3,7 +3,8 @@
 	"createdDate": 1524925702619,
 	"descriptionMarkdown": "Small footprint, BYOP.  Turn barrels of gas and water into batteries and barrels of acid.  Requires logistic network.",
 	"fileName": "BarrelsToBatteriesV1.gif",
-	"image": {
+	"image":
+	{
 		"height": 508,
 		"id": "Q4TmvLw",
 		"type": "image/gif",
@@ -18,13 +19,15 @@
 		"/version/0,16/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"TXSq8gdoyJcv5q9rWec3NJHKUlv1": true,
 		"j2lMcYCNCBQIiJu0OF36iRn8H3C2": true,
 		"cs1wuiMRlybXp19OIpFGBp7H0xF2": true,
 		"0lqDvOWstyfCzc5SpBYkhwyqDs02": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "LyrgNIs5RffNRrluhH02lU09B3K3"
 	}
 }

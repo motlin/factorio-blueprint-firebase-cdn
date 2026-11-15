@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gWtKpulxhCY1aayqCrsB3GPgN7J3"
 	},
 	"authorId": "gWtKpulxhCY1aayqCrsB3GPgN7J3",
@@ -7,7 +8,8 @@
 	"createdDate": 1695862668367,
 	"descriptionMarkdown": "Grid Snapping solar tile with roboports and accumulators.\n\nProduction: 14.5MW\nStorage: 155MJ",
 	"fileName": "solar_tile_v1.png",
-	"image": {
+	"image":
+	{
 		"height": 526,
 		"id": "L46Nixj",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/general/tileable/"
 	],
 	"title": "solar tile v1",
-	"favorites": {
+	"favorites":
+	{
 		"vNxmhmWkjGTkLBMIcRlQ5CeVb272": true
 	}
 }

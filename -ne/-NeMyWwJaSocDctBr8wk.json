@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ei8gYTDaIAUQk09QcrqAk4ZguQ62"
 	},
 	"authorId": "ei8gYTDaIAUQk09QcrqAk4ZguQ62",
@@ -7,21 +8,23 @@
 	"createdDate": 1694766866401,
 	"descriptionMarkdown": "Creator: `Delta5861`\n\nA simple, cheap, one-core reactor for your first foray into nuclear. Includes circuit logic on the inserters to never waste fuel. Intended as a remote power solution for outposts or as a stop-gap nuclear plant whilst you prepare for a larger-scale build.\n\nUsage: Pipe water into the two underground pipes on the right (requires up to 412 water/second, so 1 offshore pump is more than sufficient). Supply nuclear fuel by belt on the topmost underground, and export used fuel cells from the underground beneath. Alternatively, if you're a fan of *robotics*, feel free to replace the underground exits closest to the reactor with requester and provider chests, respectively.  ",
 	"fileName": "cute_reactor.png",
-	"image": {
+	"image":
+	{
 		"height": 622,
 		"id": "KDns7Md",
 		"type": "image/jpeg",
 		"width": 877
 	},
 	"lastUpdatedDate": 1694766867015,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/version/1,1/",
 		"/mods/vanilla/",
 		"/power/nuclear/"
 	],
 	"title": "Single-core 40MW fuel-saving reactor",
-	"favorites": {
+	"favorites":
+	{
 		"WtHOWeFT5vTtLILTMAgIl6sFJjq2": true,
 		"Xz6lPibNIGOyZOQ5zCYOhHos5bv1": true,
 		"gPqFJsV9mQSCYnpDKYG5xqrrrT23": true

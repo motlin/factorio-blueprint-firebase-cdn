@@ -4,14 +4,16 @@
 		"/production/electronic circuit (green)/",
 		"/general/beaconized/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2"
 	},
 	"authorId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2",
 	"createdDate": 1542924060403,
 	"descriptionMarkdown": "This design takes advantage of the most Beacon coverage possible. Each Factory has a coverage of 8 Beacons. Using Productivity modules allows for a near perfect 1-1 ratio of copper coil assembly to Electronics parts assembly.",
 	"fileName": "ep2.png",
-	"image": {
+	"image":
+	{
 		"height": 936,
 		"id": "ZPfX5bm",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/ep2.png?alt=media&token=cf46cb5f-cc60-4e1e-a2be-eda80e858a83",
 	"numberOfFavorites": 4,
 	"title": "Advanced Modular electronics assembly Array",
-	"favorites": {
+	"favorites":
+	{
 		"uZTsZ2txX2WV85XB6I3183ocAsw2": true,
 		"t3Yf4AQSxDRCeXh8nBoYbSyKDAh1": true,
 		"hdeaigamkgcIomybwhfKwpcW3De2": true,

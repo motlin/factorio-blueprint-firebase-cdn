@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Pragmatic tileable N*116MW reactor setup. \n\nOther extendable reactor designs use N\\*2 Nuclear Reactor columns and try to maximize efficiency or largeness. On the other hand N*116MW reactor is trying to minimize usage of an resource far more valuable than uranium - player attention. To achieve this goal the reactor is simple to build and simple to operate.\n\nDifficulty in building N\\*2 setups comes from complicated water logistics. Delivering water to N*2 reactors requires either:\n- Placing water pumps on two sides of the reactor. This greatly limits suitable locations for the power plant - it must be located between bodies of water separated by a correct distance. Finding such water bodies and placing super long N*2 reactor column correctly in between them demands great attention. What's more drawing water in this manner also introduces significant number of additional liquid entities - water must be routed along the turbine block.\n- Using water wells which necessitates the usage of mods or very careful and multistaged landfilling operation.\n- Placing water pumps on the side of reactor which makes it not really extendable.\n- Some other mods.\n\nAt the same time delivering water to N\\*1 reactor is quite simple. One needs just a sufficiently long and relatively straight lake shore. Just place additional reactor units along the shore, put water pumps and it's ready. What's more the entire setup can fit on one screen! All this makes the Nx1 reactor easy to build in comparison to N*2 designs. \n\nSimplicity in operation comes from lack of features - the design contains no buffers, circuit networks, displays, uranium saving features, etc.\n\nAdditionally the design makes some trade offs in efficiency for aesthetics - e.g. placing substations inside turbine block instead of gaps between adjacent turbine blocks.",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 2451,
 		"height": 507,
@@ -16,11 +17,13 @@
 		"/power/nuclear/",
 		"/general/tileable/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "jwzzC6v65eegzsrgJvS1N8o1lxt2"
 	},
 	"authorId": "jwzzC6v65eegzsrgJvS1N8o1lxt2",
-	"favorites": {
+	"favorites":
+	{
 		"KW6jRGAkKgQpfHUz34ZN1Q13B1Q2": true,
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true,
 		"cL9OStxFCScc6InHoJI8QD9oPQi2": true,

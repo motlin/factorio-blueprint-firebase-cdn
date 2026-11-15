@@ -1,7 +1,8 @@
 {
 	"createdDate": 1523091814027,
 	"descriptionMarkdown": "Requires one yellow belt of compressed ore and outputs one yellow belt of smelt.\nBalanced draw from both lanes of each input. Requires Splitter Filtering. No Filter Version: https://factorioprints.com/view/-L9XT66hdlApjh4CrbnM",
-	"image": {
+	"image":
+	{
 		"height": 1400,
 		"id": "rzJau6O",
 		"type": "image/jpeg",
@@ -9,7 +10,8 @@
 	},
 	"lastUpdatedDate": 1523144254525,
 	"numberOfFavorites": 9,
-	"favorites": {
+	"favorites":
+	{
 		"g9hE5Toln9Rgow0DLnlvDXm3Yv63": true,
 		"CBF79Lc1P9P5dAXMNGLWDotAaRu1": true,
 		"sd1Phz4lAQSbFhUd0s3KV894Trz1": true,
@@ -29,7 +31,8 @@
 		"/version/0,16/"
 	],
 	"title": "Early Game Compressed Smelting",
-	"author": {
+	"author":
+	{
 		"userId": "8BTJsswZBaR6VEIe4tIHP7UzWJg2"
 	},
 	"fileName": "EarlyGameSmeltingCompressedYellowBetl.PNG"

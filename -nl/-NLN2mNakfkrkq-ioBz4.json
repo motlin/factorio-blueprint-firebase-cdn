@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "odvU1j7mmAWlp5P0U6XuyNv4mTk1"
 	},
 	"authorId": "odvU1j7mmAWlp5P0U6XuyNv4mTk1",
@@ -7,19 +8,21 @@
 	"createdDate": 1673293407824,
 	"descriptionMarkdown": "Dark Uranium input on right and chest fills when < 50\nLight Uranium output on left when chest > 100",
 	"fileName": "kova.PNG",
-	"image": {
+	"image":
+	{
 		"height": 382,
 		"id": "tkYskxo",
 		"type": "image/png",
 		"width": 391
 	},
 	"lastUpdatedDate": 1673293408071,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
 	"title": "Simple Kovarex",
-	"favorites": {
+	"favorites":
+	{
 		"Mq1c2mtuWWZF0OHccB6B9iL6NcS2": true,
 		"gB7XXB6dxbTLpY8kciOqBnhhHaP2": true
 	}

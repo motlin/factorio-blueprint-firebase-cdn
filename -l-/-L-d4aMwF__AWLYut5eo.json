@@ -3,7 +3,8 @@
 	"createdDate": 1512517821959,
 	"fileName": "Purple Circut.png",
 	"lastUpdatedDate": 1512517821959,
-	"author": {
+	"author":
+	{
 		"userId": "N8lIi0dTEWdpR3t3YgM2mWcScCD2"
 	},
 	"authorId": "N8lIi0dTEWdpR3t3YgM2mWcScCD2",
@@ -16,13 +17,15 @@
 	],
 	"title": "Purple Circuit Tileable",
 	"descriptionMarkdown": "Tileable factory for production circuits.",
-	"image": {
+	"image":
+	{
 		"height": 716,
 		"id": "AwQKisU",
 		"type": "image/png",
 		"width": 455
 	},
-	"favorites": {
+	"favorites":
+	{
 		"TXSq8gdoyJcv5q9rWec3NJHKUlv1": true
 	}
 }

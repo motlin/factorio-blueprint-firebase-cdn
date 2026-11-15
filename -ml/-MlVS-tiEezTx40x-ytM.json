@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hVv3CzJesCNrxIzwAe1fiLydd2X2"
 	},
 	"authorId": "hVv3CzJesCNrxIzwAe1fiLydd2X2",
@@ -7,7 +8,8 @@
 	"createdDate": 1633705791277,
 	"descriptionMarkdown": "Simple configurable alarm for missing coal on belt :) ",
 	"fileName": "alarm.png",
-	"image": {
+	"image":
+	{
 		"height": 490,
 		"id": "rKPtog5",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/power/steam/"
 	],
 	"title": "Seo's alarm book",
-	"favorites": {
+	"favorites":
+	{
 		"XpbVDF3rW7ez96gBvvAlC1qhTOF2": true
 	}
 }

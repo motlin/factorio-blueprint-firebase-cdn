@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4MGCAwvOY2Pp8XKRad4HeONKoxp2"
 	},
 	"authorId": "4MGCAwvOY2Pp8XKRad4HeONKoxp2",
@@ -7,7 +8,8 @@
 	"createdDate": 1636202243690,
 	"descriptionMarkdown": "Производство военной науки с модом SE",
 	"fileName": "military-science-pack.png",
-	"image": {
+	"image":
+	{
 		"height": 64,
 		"id": "82WmMW3",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/science/"
 	],
 	"title": "Weapon science production",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"WOxfQOzEsPf8xQjCmfRDM2q0Pda2": true
 	}

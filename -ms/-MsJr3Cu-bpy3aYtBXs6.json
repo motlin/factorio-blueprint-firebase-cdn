@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,20 +8,22 @@
 	"createdDate": 1641027486788,
 	"descriptionMarkdown": "Automatically loads cargo rockets with items",
 	"fileName": "image_2022-01-01_185754.png",
-	"image": {
+	"image":
+	{
 		"height": 597,
 		"id": "oW9nOZJ",
 		"type": "image/png",
 		"width": 626
 	},
 	"lastUpdatedDate": 1641027488009,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/circuit/counter/",
 		"/mods/other/"
 	],
 	"title": "Rocket Item Request System",
-	"favorites": {
+	"favorites":
+	{
 		"rYseOJtdblXP7w2OxLLlAYfBwRg1": true,
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true
 	}

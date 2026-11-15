@@ -5,7 +5,8 @@
 	"numberOfFavorites": 3,
 	"createdDate": 1611533004405,
 	"descriptionMarkdown": "Barrels and sends to active provders any fluids input from the right.  The train must be set to Automatic once the blueprint is laid. Can be used at a depot to empty any fluids left in trains.",
-	"image": {
+	"image":
+	{
 		"height": 796,
 		"id": "frXTJhL",
 		"type": "image/jpeg",
@@ -14,12 +15,14 @@
 	"tags": [
 		"/version/1,0/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"ub0iEtNIVqVuJDIIVHdezrooiVY2": true,
 		"myKkEdt0hhOHWsNcLz8YB00q37B2": true,
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "FM7pkoFRvSfbywmzI4RndGvteIg2"
 	},
 	"authorId": "FM7pkoFRvSfbywmzI4RndGvteIg2",

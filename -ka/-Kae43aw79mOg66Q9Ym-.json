@@ -4,11 +4,13 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Beaconed%20Oil.png?alt=media&token=5e7a59f0-1696-476f-8abc-8c46ea50cd10",
 	"lastUpdatedDate": 1484617173671,
 	"title": "Beaconed Oil",
-	"author": {
+	"author":
+	{
 		"userId": "3BNc6O52hROTajo7h3JEhcK14GN2"
 	},
 	"authorId": "3BNc6O52hROTajo7h3JEhcK14GN2",
-	"image": {
+	"image":
+	{
 		"height": 617,
 		"id": "aWw3VeY",
 		"type": "image/png",
@@ -17,7 +19,8 @@
 	"numberOfFavorites": 2,
 	"descriptionMarkdown": "This is a pretty good beaconed oil design... I don't really know what else to say. Only use in rows of about 10 to ensure fluid throughput.",
 	"fileName": "Beaconed Oil.png",
-	"favorites": {
+	"favorites":
+	{
 		"9gqFDiAFACRKi2dh3ix7mU9I1xt2": true,
 		"WvzpBbEL0RWx70SFbEh2QfJlALA2": true
 	}

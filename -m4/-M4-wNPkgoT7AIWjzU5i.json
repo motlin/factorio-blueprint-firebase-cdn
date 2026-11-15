@@ -1,12 +1,14 @@
 {
-	"image": {
+	"image":
+	{
 		"width": 1604,
 		"height": 837,
 		"id": "SCfC28D",
 		"type": "image/jpeg"
 	},
 	"lastUpdatedDate": 1586097448411,
-	"author": {
+	"author":
+	{
 		"userId": "pDED5f33sYbvGUo95pcdFtfaFZB2"
 	},
 	"descriptionMarkdown": "Hi!\n\nMy name is Einer and this is my first public blueprint.\nRecently I started a playthrough of Krastorio2 and I found out so little BP for it. I found out that starter bases are really useful in the game, and I missed that a lot in my first scrambles. So I spent some time, I built my own, and now I'm sharing it in case anyone finds it useful.\n\nI tried to make it as compact and optimized as possible, but It's really far from perfect. It's just the first iteration, and should contain everything you might need in the early stages of the game including **Automation Tech Cards** and **Basic Tech Cards**\n\nThe design is heavily inspired from one of the Early Game Bases and blueprints from ***KatherineOfSky***. She is awesome and you can find all her content in her [YouTube channel](https://www.youtube.com/channel/UCTIV3KbAvaGEyNjoMoNaGtQ)\n\nI hope you find it useful and thank you!\n\nEDITS:\nv 0.2 Fixed a disconnected belt near the greenhouse AM.",
@@ -19,7 +21,8 @@
 		"/general/early game/"
 	],
 	"title": "Krastorio 2 Starter Base",
-	"favorites": {
+	"favorites":
+	{
 		"i5KVjN5EtygYrR5hYywRARDLJt63": true,
 		"H5lymY5ep2bcFjb6fHU8E5RcURK2": true,
 		"Uc5je0C7SKhJMdptwBwhkvmJGUK2": true,

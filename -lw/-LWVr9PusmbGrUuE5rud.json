@@ -1,6 +1,7 @@
 {
 	"fileName": "ItemCounter.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1018,
 		"id": "h8oJyHF",
 		"type": "image/jpeg",
@@ -11,7 +12,8 @@
 		"/circuit/indicator/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true,
 		"AWlpVlK4Ivgv059cW9W5vzc8fiu1": true,
 		"zoH8eabtWyfhW7zINKxDJSmOFn43": true
@@ -22,7 +24,8 @@
 	"descriptionMarkdown": "This is used for using colored lights to keep track of items in storage, \nThis is setup for 1k input base but can be adjusted depending on the total amount of resources you have in storage\n\nUp the Amount in intervals of 10* For accurate indication, \nEg. 10/100/1000/10K/100k/1Mil\n\nThis setup has 11 lights in total, only the last 10 need to be noted for item count as the first light just means Empty.\nUse The Arithmetic Combinator to change the item you want to track storage amount, Input only. **Do not Change The output!** Change The Number Accordingly.\n\nAlso only change the green wire that is connected to the chests to what ever storage item you want it to connect to.\nThis does work with tanks and trains.\n\nAlso Note if there is 1.8k in a chest it will only display 1 light not 2. \n\nIf used correctly this is how it will display,\n\nBased off 1k input with 11 lights. L= Light 0 = on F = Off\n\nL L L L L L L L L L L\n\n0 0 0 0 0 0 F F F F F\n\nThis Setup totals 5k in storage\n",
 	"lastUpdatedDate": 1547813300097,
 	"title": "Item Counter With Lights",
-	"author": {
+	"author":
+	{
 		"userId": "b2oGGg75e8agyanmLMns2MUk9Sd2"
 	}
 }

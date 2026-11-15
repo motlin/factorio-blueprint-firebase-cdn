@@ -1,7 +1,8 @@
 {
 	"fileName": "defenses.png",
 	"lastUpdatedDate": 1552769189452,
-	"favorites": {
+	"favorites":
+	{
 		"sg4fF4J3INUAlbov2z9EcgKLRnY2": true,
 		"wJTgxTSUSTW8pxP8gHJORPznqE52": true,
 		"Fmnc6f6KZLcDraKEssqCJ5dh1Vf1": true,
@@ -21,11 +22,13 @@
 		"/version/0,17/"
 	],
 	"title": "Standardized defenses",
-	"author": {
+	"author":
+	{
 		"userId": "gQ0FAhEdGIeW1p0p55DTFhX792c2"
 	},
 	"descriptionMarkdown": "These are my standard \"defensive line\" blueprints.\n\nThe laser-only blueprints are good for the early-to-mid game. Once I have a personal roboport, I can quickly throw these up anywhere that I need a wall. The asymmetry of the \"corner\" blueprint is intentional: It allows constructing rectangles without breaking the pattern.\n\nI recommend building these walls so that the turrets are aligned with the railroad grid, so that rail lines may be sent through the wall with a minimum of disruption.\n\nThe \"heavy\" blueprints are designed to be dropped in-place over the laser-only blueprints. They provide a defensive line sufficient for the late game (at least in vanilla), when paired with a logistic network for supplying ammo, as well as a supply of fuel for the flamethrower turrets. (I recommend light oil.)",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "G4E6GrN",
 		"type": "image/jpeg",

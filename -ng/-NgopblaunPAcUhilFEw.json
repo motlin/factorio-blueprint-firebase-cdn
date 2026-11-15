@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RtnZPjq31perNzFSxcjSDYQpmvB3"
 	},
 	"authorId": "RtnZPjq31perNzFSxcjSDYQpmvB3",
@@ -7,14 +8,15 @@
 	"createdDate": 1697398553867,
 	"descriptionMarkdown": "## Motivation\n\nI would like to propose a four-lane balancer where each lane is balanced independently on both the left and right sides. This ensures that stacking only occurs when all four lanes are full.",
 	"fileName": "Screenshot 2023-10-15 at 21.22.38.png",
-	"image": {
+	"image":
+	{
 		"height": 617,
 		"id": "VaGEPfP",
 		"type": "image/jpeg",
 		"width": 1897
 	},
 	"lastUpdatedDate": 1697398554194,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/belt/balancer/",
 		"/belt/transport belt (yellow)/",
@@ -22,7 +24,8 @@
 		"/belt/express transport belt (blue)/"
 	],
 	"title": "Perfect Balancer 4x4 Book (Yellow / Red / Blue)",
-	"favorites": {
+	"favorites":
+	{
 		"EQWo2AotpXOMAPiR15tIobRv2KZ2": true,
 		"dMSvS2gH1RYPXMozLeIzUQicEg52": true,
 		"fg14QK41Igg9OQpTsKJiASpHrA33": true,

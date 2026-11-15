@@ -1,13 +1,15 @@
 {
 	"lastUpdatedDate": 1580951093755,
 	"title": "rarrmonkey's Balencers",
-	"author": {
+	"author":
+	{
 		"userId": "X6SSF6c5lafkFzWywraJ8Pmcczi1"
 	},
 	"createdDate": 1580951037607,
 	"descriptionMarkdown": "I designed these myself, any resemblance to other people balencers is convergence not plagiarism.\n\n2 Full throughput 4 belt balencers.\nFor when 2 belts come from each side like mining arrays, or when 2 belts leave each side like furnace arrays.\n\n3 Input and output lane balencers.\nUnder most circumstances they will fully balence one or two input belts with full throughput.\nHowever if over 75% of two inputs is on one side of belt it can't fully input balence.\n\nLeft and Right handed are great on mining arrays feeding into my other balancer.\n\nPicture is for show, you would not need to balence the 4 belts twice in a situation like this.",
 	"fileName": "Factorio Balancers.png",
-	"image": {
+	"image":
+	{
 		"width": 804,
 		"height": 903,
 		"id": "WUQKv1w",
@@ -21,7 +23,8 @@
 		"/belt/fast transport belt (red)/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"30zH8cZUM2ZbHn2mk2T8qLccDTs2": true,
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true
 	}

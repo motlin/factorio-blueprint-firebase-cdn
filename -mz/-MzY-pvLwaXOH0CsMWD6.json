@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "p6eZE7IAiGP0ELLSa2OauKA2QEo2"
 	},
 	"authorId": "p6eZE7IAiGP0ELLSa2OauKA2QEo2",
@@ -7,7 +8,8 @@
 	"createdDate": 1648781123587,
 	"descriptionMarkdown": "This blueprint book contains 3 blueprints for Kovarex processing which does NOT require any circuit conditions. The blueprints are designed to be tileable so you can slowly ramp up U235 production as needed. The designs are as follows:\n\n1. Kovarex (No Beacon): A mid-game design intended for players who don't wish to mess with beacons. You can of course still put modules in the centrifuges themselves, but this design is intended to provide throughput via sheer mass of centrifuges.\n2. Kovarex (Pre Beacon): A mid-game design intended to be placed after gaining access to Kovarex, but before getting access to beacons. This blueprint works alongside #3 below. Utilizes yellow belts.\n3. Kovarex Beacons: Intended to be a late-game standalone OR upgrade for #2 (just place it on top of an existing #2, or place in an empty spot). Utilizes blue belts and beacons, with each centrifuge operating at 600% speed (8 beacons each).\n\nEach blue print has 2 inputs and 1 output. In the screenshot, input A should come from your uranium processing centrifuges (lanes are marked by a constant combinator). Input B should be left empty or connected to the output of another array. Output is where excess U235 comes out.\n\nDue to the nature of Kovarex processing, please be aware that this will operate VERY slowly at first. As time passes and more centrifuges kick on, it will speed up exponentially.e",
 	"fileName": "Picture3.png",
-	"image": {
+	"image":
+	{
 		"height": 1015,
 		"id": "jXKYopx",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/general/tileable/"
 	],
 	"title": "Circuitless & Tileable Kovarex Enrichment Processing",
-	"favorites": {
+	"favorites":
+	{
 		"lTGBGm4oeqd3DmDDKoN2WTFba0f2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"cwQFmnmxveT0I0pDFRxeoipRfbE3": true,

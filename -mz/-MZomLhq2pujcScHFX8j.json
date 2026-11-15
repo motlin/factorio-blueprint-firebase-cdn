@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "3kc5pngpgcNKscqeWG2kWd2Bo072"
 	},
 	"authorId": "3kc5pngpgcNKscqeWG2kWd2Bo072",
@@ -7,7 +8,8 @@
 	"createdDate": 1620088286223,
 	"descriptionMarkdown": "Reactor design with building outposts on waterless planets in mind. Krastorio2/Space Exploration dependent, can still use without K2, but will need to periodically deliver water to it.",
 	"fileName": "rx.png",
-	"image": {
+	"image":
+	{
 		"height": 823,
 		"id": "55CS5QN",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Outpost Rx",
-	"favorites": {
+	"favorites":
+	{
 		"jbQ4TOhNJ7Qgrd8x7Z5tey3soTB2": true
 	}
 }

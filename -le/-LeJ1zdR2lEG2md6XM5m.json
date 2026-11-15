@@ -9,15 +9,18 @@
 		"/mods/vanilla/"
 	],
 	"title": "Coal Liquification to petroleum gas",
-	"favorites": {
+	"favorites":
+	{
 		"N2GeTuTnoWX4sQe5DYLUHSPFnDE2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "8pPVLlNCZGfUTkmHNL2YURDQSos2"
 	},
 	"createdDate": 1557261974277,
 	"descriptionMarkdown": "Perfect ratios to turn coal into nothing but petroleum gas (220/s)\nYou need to use an initial barrel of heavy oil and unit of solid fuel to get steam. After that remove the extra power pole and the assembly machine it powers and replace that power pole with a pipe to connect heavy oil to the heavy oil cracking.",
-	"image": {
+	"image":
+	{
 		"height": 896,
 		"id": "m2WXIvr",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Cl7iZEP3OoaMKxkAKOZhfLAwHRW2"
 	},
 	"authorId": "Cl7iZEP3OoaMKxkAKOZhfLAwHRW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1645954074772,
 	"descriptionMarkdown": "Compact fuel refinery.  Updated (cleaned up and pushed by ~15 fuel/m).\n\nOutputs 765-770 Rocket Fuel/m (so solid 1RPM up to 1k white science/m), some petroleum, and enough lube for 1k SPM base (or two).\n\nInputs indicated with signal generators.",
 	"fileName": "jghghg.bmp",
-	"image": {
+	"image":
+	{
 		"height": 934,
 		"id": "yTXXpz7",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 	],
 	"title": "Compact Refinery 1RPM+",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/jghghg.bmp?alt=media&token=13b58243-2a0d-4bde-b3e2-6d8b6815c671",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

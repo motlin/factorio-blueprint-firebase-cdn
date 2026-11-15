@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yiuEwz2NBDZDnd4j0PafN15Tzdn2"
 	},
 	"authorId": "yiuEwz2NBDZDnd4j0PafN15Tzdn2",
@@ -7,19 +8,21 @@
 	"createdDate": 1689749801580,
 	"descriptionMarkdown": "Tileable cryocooling. Leftmost lane is for Cryonite slush, next to it is for -10C thermofluid. Middle is for 25C thermofluid and pipes in-between the coolers for -100C. At the right end is -273C.",
 	"fileName": "cryocooling.PNG",
-	"image": {
+	"image":
+	{
 		"height": 811,
 		"id": "hTHtAOB",
 		"type": "image/png",
 		"width": 659
 	},
 	"lastUpdatedDate": 1689749801774,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Tileable Cryocooling",
-	"favorites": {
+	"favorites":
+	{
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true,
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true
 	}

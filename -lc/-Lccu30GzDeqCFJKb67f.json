@@ -1,11 +1,13 @@
 {
-	"numberOfFavorites": 7,
-	"author": {
+	"numberOfFavorites": 8,
+	"author":
+	{
 		"userId": "hDwUtJFLipdCKpv0m4TfuSWS6A02"
 	},
 	"authorId": "hDwUtJFLipdCKpv0m4TfuSWS6A02",
 	"descriptionMarkdown": "manufacturer of plastic bar as efficiently as possible",
-	"image": {
+	"image":
+	{
 		"height": 768,
 		"id": "O2bN6Sg",
 		"type": "image/jpeg",
@@ -17,7 +19,8 @@
 		"/general/compact/"
 	],
 	"title": "plastic bar compact",
-	"favorites": {
+	"favorites":
+	{
 		"PFSltFZfeSUyighFCrcKp703tsr1": true,
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true,
 		"xJC3GUUBDvehSarD9UQc8DVneDt2": true,

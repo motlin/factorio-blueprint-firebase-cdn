@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "SylcqaSrAtV8qys7bdQS2ydoF5R2"
 	},
 	"authorId": "SylcqaSrAtV8qys7bdQS2ydoF5R2",
@@ -7,20 +8,22 @@
 	"createdDate": 1678460077072,
 	"descriptionMarkdown": "Single cargo wagon unloading station with Circuit conditions to disable the stop unless there is space in the buffer to accept a full wagon.\ni-signal is what material you are unloading, dot signal is stack size, Wagon signal is stacks per train, and chest signal is stacks in buffer. Made using Space Exploration, so you may need to edit variables.",
 	"fileName": "DoubleHeadUnloader1.png",
-	"image": {
+	"image":
+	{
 		"height": 1044,
 		"id": "PC0VE6C",
 		"type": "image/jpeg",
 		"width": 781
 	},
 	"lastUpdatedDate": 1678460077245,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/unloading station/",
 		"/mods/space-exploration/"
 	],
 	"title": "Double head train unloading station",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true,
 		"bmm1xBjLHOSvuHM0aIVLp8nEMdV2": true
 	}

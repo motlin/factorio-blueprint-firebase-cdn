@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1623286877386,
 	"descriptionMarkdown": "Train station design with stacker for both incoming and outgoing trains. Also includes fuel outpost with automatic robot supply.\n\nThe book contain the components to build stations of any width, and the design can be adapted to allow larger trains. Use the screenshot as a guide if needed. Notice that the outgoing stacker can be completely removed if not necessary.\n\nThe screenshot shows two independent stations, with trains moving in clockwise and counter-clockwise fashion. The book contains mirrored versions for the necessary components.\n\nI use trains with up to 6 cars, organized as L-W-W-W-W-L (L for locomotive, W for wagon). These can be one or two way trains.\n\nThe uppermost station is a nuclear fuel and robot outpost, it's only turned on when low on fuel or robots. The blue chests (aligned with the locomotives) request nuclear fuel. One of the deciders keeps the station enabled while the train is there, the others check how much fuel or robots are left. These components should be changed if you use other fuel types. The base station with the train is also included.\n\nIt's also possible to tweak the robot inserter condition and decider input to allow automatic supply of large quantities of robots for robot based factories. It's not set up like that by default to avoid triggering the station when fuel is moved, but should not happen often if there is a lot of robots in system.",
 	"fileName": "factorio_station_2.png",
-	"image": {
+	"image":
+	{
 		"height": 869,
 		"id": "qEPRkp3",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Train Station Book",
-	"favorites": {
+	"favorites":
+	{
 		"iK2kVinIQQP3vx2H1Q2yKX62JEB2": true,
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true,
 		"5wSu2wrBTdanqyClOZmGGNyoEeq1": true,

@@ -6,13 +6,15 @@
 		"/version/0,16/",
 		"/general/late game (megabase)/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"fZcqlQRI7wbMDzewMJyIFmGc9iR2": true,
 		"LBXRUnKdqHM856wIfhYVrVeeevz2": true,
 		"x737lAhQ3Fcc8KAF6f2NLu8kWlm2": true,
 		"ye5gtruRXrYNm1cCzc4mUNfb6gW2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "GKHy6bHjyGa9ZU2rV4wXZd3Ovr23"
 	},
 	"authorId": "GKHy6bHjyGa9ZU2rV4wXZd3Ovr23",
@@ -22,7 +24,8 @@
 	"title": "Bots mass production",
 	"descriptionMarkdown": "Compact bot based factory for creating more bots. Full beacons and modules because an army of bots can get expensive fast.\n\nCreates about 250 bots per minute. When demand drastically changes, output may vary from 125 bots/min to 500 bots/min, but it will eventually settle on a stead-state production of around 250. Place down 4 copies for 1000 bots/min.\n\nInputs: Iron, copper, plastic, sulfuric acid and lubricant. \nOutputs either type of bot via the logistic network. ",
 	"fileName": "20181001001732_1.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1218,
 		"height": 1201,

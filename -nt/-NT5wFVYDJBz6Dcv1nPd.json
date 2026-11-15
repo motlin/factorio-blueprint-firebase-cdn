@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "SWrLEYttGBciwVPECL8SNJ2mIZr2"
 	},
 	"authorId": "SWrLEYttGBciwVPECL8SNJ2mIZr2",
@@ -7,14 +8,15 @@
 	"createdDate": 1681596156105,
 	"descriptionMarkdown": "This mall is designed to provide a mall that can be built in 4 stages. I designed it so that all finished products are in a straight line.\n\nFor ease of building and to not lose track, the inputs are marked with filter inserters; do not build this, just attach the mall to your ressources.\n\nPart 1: Early-game stuff featuring belts, inserters, miners, assemblers, and labs. Requires green chips and iron plates.\nPart 2: Base building. Includes tier 2 assemblers, upgraded inserters, red belts, steel furnaces and upgraded power lines. Requires all 6 types of resources: Iron and Copper plates, Green Chips, Steel, Stone and Coal.\nPart 3: Let's build some trains! All signals and train cars, as well as landfill. Requires Iron plates, Green Chips, Steel and Stone.\nPart 4: Oil drilling, transporting, storage and processing. Requires Iron plates, Green Chips, Steel, Stone and Coal.\n\nPart 3 can be skipped. Please terminate the steel/copper belt in the top right of part 2 and connect the iron plates instead.\n\nI know this mall would be severely input starved on iron plates if you built it in one go and let it do its thing. However with the incremental building and limited storage space in the output-chests it catches up in a couple of minutes.",
 	"fileName": "Mall complete.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1024,
 		"id": "cQfOd3u",
 		"type": "image/jpeg",
 		"width": 349
 	},
 	"lastUpdatedDate": 1681596347445,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/production/mall (make everything)/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/general/mid game/"
 	],
 	"title": "Early to Midgame expendable Mall",
-	"favorites": {
+	"favorites":
+	{
 		"vMroT2GQt6NBNs8kIgEhZmegmoF3": true,
 		"kQwRxnGC7FXPUymx2qDYjIu1PKf2": true,
 		"sWLyNeioICbBy0PWImGhY3RUUoP2": true,

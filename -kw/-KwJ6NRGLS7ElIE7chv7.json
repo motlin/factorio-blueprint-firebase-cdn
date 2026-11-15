@@ -3,7 +3,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Spawn%20point%20welcome.fw.png?alt=media&token=bb395948-60de-4791-8bdd-4113c745c2d0",
 	"numberOfFavorites": 4,
 	"title": "Spawn Point Welcome Station",
-	"favorites": {
+	"favorites":
+	{
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
 		"AWlpVlK4Ivgv059cW9W5vzc8fiu1": true,
 		"OOZ2GywnJ4X2N52aXX8l4JhMssJ3": true,
@@ -19,11 +20,13 @@
 		"/version/0,15/",
 		"/train/pax/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "qZeMchEZzuXWhCGlg2v1wo4vcpz1"
 	},
 	"fileName": "Spawn point welcome.fw.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1920,
 		"height": 1080,

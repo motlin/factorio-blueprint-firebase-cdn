@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IGEt3A4UAnejiWdQcEZNrVUYGzQ2"
 	},
 	"authorId": "IGEt3A4UAnejiWdQcEZNrVUYGzQ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1618082361402,
 	"descriptionMarkdown": "Ok, so this is my first blueprint release!\n\nFor one \"medium to large\" iron/copper resource patch, This blueprint will provide you ultra fast synced & balanced loading for 2 stations, with a total capacity of 9 trains.\nWhat makes this blueprint awesome is every loader box gets 100% evenly loaded at 24 ore per second... Basically the maximum green inserter speed.\n\nThis is not some 4-channel or even 8-channel belts getting \"balanced\" into 24 boxes for a 4-wagon train... this is 24 full blue belts getting 50/50 split into 48 total channels/boxes. (2 stations x 4 wagons x 6 inserters)\nWith those old 4 or 8 to 24 lane balancers you never get 100% throughput. The system I'm using will have each inserter swing at exactly the same time, in SYNC. No trains waiting for that last wagon to fill!\n\nNo guarantees this will work on poorly researched Mining Productivity - This is an endgame build with fully loaded beacons/etc.\nNote: This BP is designed to maintain good FPS/UPS by keeping the belts 100% full with a very short Mine > Wagon setup.\n\nInstructions:\n1. Build Blueprint\n2. Connect Power to one of the 4 Big Electric Poles.\n3. Wait about 10 or so seconds for the belts to fill up.\n4. Upgrade the 2 small power poles near the loaders to medium power poles, to get the inserters started. They should be 100% in sync.",
 	"fileName": "BlutoMining.png",
-	"image": {
+	"image":
+	{
 		"height": 976,
 		"id": "rZ2i6Gq",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/train/loading station/"
 	],
 	"title": "Blutonium Mining V1.0",
-	"favorites": {
+	"favorites":
+	{
 		"N59uu6x3QmVbgjZLdhAOMfsVvxv2": true,
 		"i4r9UoGRXGa6Fh076ItTPvQQryI3": true,
 		"74eMIRrPa2N8CCpYH75aWxYyoNn1": true,

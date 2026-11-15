@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Creates 0,5 robots per second. This design is ideal if you prefer a thin design (good to not take too much space going out from your main bus). Blueprint caps logistic and construction robot production at 1000, just change the number on each of the inserters going out from the robot assember to increase/decrease this. Design includes lights and has markings with constant combinators on all inputs for easy setup",
-	"image": {
+	"image":
+	{
 		"id": "Uj1ftne",
 		"type": "image/jpeg",
 		"width": 2716,
@@ -8,7 +9,8 @@
 	},
 	"lastUpdatedDate": 1525471995274,
 	"numberOfFavorites": 39,
-	"author": {
+	"author":
+	{
 		"userId": "c8dxZktllvSYKrze79Q0x1J0vWy2"
 	},
 	"authorId": "c8dxZktllvSYKrze79Q0x1J0vWy2",
@@ -22,7 +24,8 @@
 	],
 	"fileName": "Screen Shot 2018-05-04 at 23.14.52.png",
 	"title": "Automated robots in long thin line ",
-	"favorites": {
+	"favorites":
+	{
 		"SWFBEjQvP7aHu91wPxwryXXflTf2": true,
 		"8Qd3gWeTBDdbpT0uJSy8HF2flRN2": true,
 		"EmW4K1uAYlSTefhNFXkvXRzaJO12": true,

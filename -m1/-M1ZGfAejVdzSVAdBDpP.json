@@ -2,16 +2,18 @@
 	"createdDate": 1583304062187,
 	"descriptionMarkdown": "After finding the excellent work by Raynquist here: https://www.reddit.com/r/factorio/comments/a3awpa/finally_a_smaller_1616_balancer/ I decided I wanted a red belt version of his 16x15 inline balancer.\n\nMost of it translated just fine, but there were two undergroundies that stretched just a little too far for red belts.\n\nOne was a trivial fix, but the other gave me some trouble - I eventually had to extend the length of the whole balancer by one tile so that it's now square at 16x16 tiles.\n\nThis is the result of that effort.",
 	"fileName": "screenshot-20200304-143735.png",
-	"image": {
+	"image":
+	{
 		"height": 716,
 		"id": "3tSHZYd",
 		"type": "image/png",
 		"width": 712
 	},
 	"lastUpdatedDate": 1583304063784,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 9,
 	"title": "Red Belt 16x16 Inline Balancer",
-	"author": {
+	"author":
+	{
 		"userId": "WGLcRY6xh6fT9GIOP6i3ejblBcx2"
 	},
 	"authorId": "WGLcRY6xh6fT9GIOP6i3ejblBcx2",
@@ -20,7 +22,8 @@
 		"/belt/balancer/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"dpfShkjHiGVEwwjOdR1byUGvAMq1": true,
 		"Lm6ubqPirbZlf6t2HBH8PqBLMTi2": true,
 		"N382F0QaJFU620TkYGXjAHPQqeM2": true,

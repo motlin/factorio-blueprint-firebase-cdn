@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "U0TGMwGcwEXcwHjNneM47jgXZ4y1"
 	},
 	"tags": [
@@ -12,7 +13,8 @@
 	"createdDate": 1554386317287,
 	"descriptionMarkdown": "60 samples (easily expandable) each sample is N ticks(1 or 2 to whatever). Also is a [linear feedback shift register](https://en.wikipedia.org/wiki/Linear-feedback_shift_register) with a nice light show :D\n\n````\nSignals used:  \n    A - output from lfsr  \n    T - clock signal, doesn't make it into memory cells  \n    N - size of each sample in ticks (held in memory and in \n        last memory cell is number of ticks covered by buffer)\n",
 	"fileName": "Untitled-1 copy.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 505,
 		"height": 828,
@@ -21,7 +23,8 @@
 	"lastUpdatedDate": 1554387126330,
 	"numberOfFavorites": 1,
 	"title": "Buffer of all signals + output of delta of 1st and last sample",
-	"favorites": {
+	"favorites":
+	{
 		"wJTgxTSUSTW8pxP8gHJORPznqE52": true
 	}
 }

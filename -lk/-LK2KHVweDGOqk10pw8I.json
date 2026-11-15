@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "dw8RPbC8dzLZTxD64Er3w3iqIvB3"
 	},
 	"authorId": "dw8RPbC8dzLZTxD64Er3w3iqIvB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1534432978964,
 	"descriptionMarkdown": "Power toggled beaconed production of all chips.  \nHas a configurable threshold to start/stop producing.\n\nThresholds can be defined in the 3 combinators near the power hookup. If one of them is true this thing will come to life.\n\nBased on https://factorioprints.com/view/-KpHVRhfB2clmn3lI70j and enriched with logic to enable and disable it.\n\n\n### Production per minute:\nGreen: 56k  \nRed: 5.6k  \nBlue: 1k  \n\n### Consumption per minute:  \nCopper: 51k  \nIron: 40k  \nPlastic: 8.1k  \n\n750MW of power\n\n",
 	"fileName": "factorio_2018-08-16_17-21-43.png",
-	"image": {
+	"image":
+	{
 		"width": 488,
 		"height": 688,
 		"id": "DmFbpcl",

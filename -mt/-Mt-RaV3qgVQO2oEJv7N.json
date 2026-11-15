@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2"
 	},
 	"authorId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2",
@@ -7,16 +8,18 @@
 	"createdDate": 1641758746711,
 	"descriptionMarkdown": "A blueprint book for an artillery fort and supporting builder and artillery trains and Spidertron loadout.\n\nUse a Spidertron to build the skeleton station in the target area, and the fort will automatically build and arm itself before calling the artillery train. Once the area is clear, follow the deconstruction book to pack the fort back onto the train.\n\nFeatures:\n\nOne click clearing, place the blueprint and come back in ~10 minutes to a bug free area\n\nReal world tested at 0.97 evolution\n\nOff the grid self powered fort\n\nEasy to set up and use (I hope!)\n\nLeave no trace (materials pack back onto the train and spidertron for re-use)\n\nHow to deconstruct:\nMove Spidertron away! She will become clogged with items if she stays and she'll have to return to the Factory. Once she is clear, then follow the 6 steps in the deconstruction book, applying each one to the whole area and then waiting for it to finish before moving to the next step. Line up the blueprints with the roboports when placing those (steps 2 and 4). Spidertron then returns for steps 5 and 6 so that she can pick up the skeleton station for re-use, and the tracks once the train is gone.\n\n\n\nImportant Notes:\n\nImmediately set builder train to automatic upon building! (or else the dumb inserters will overload the train)\n\nMake sure you have all materials available in logistic supply to load the train before placing an artillery fort\n\nDon't forget to hook up light oil and steam (must be 500 degree steam from heat exchangers!)\n\nBe sure to move Spidertron away before starting deconstruction\n\nBest used in conjunction with a mall recycling system (loading system will unload excess items to active providers)",
 	"fileName": "20220109130414_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "FDUeqfR",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1641759536860,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 6,
 	"title": "AFK Artillery Fort",
-	"favorites": {
+	"favorites":
+	{
 		"BOIqg2z8ujg63YmEqQnvnQYi6Xv1": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true,

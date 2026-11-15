@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "I6YX1Ar1cWUwhbQgMcW4nyZkDs52"
 	},
 	"authorId": "I6YX1Ar1cWUwhbQgMcW4nyZkDs52",
@@ -7,19 +8,21 @@
 	"createdDate": 1682383760503,
 	"descriptionMarkdown": "v1.3 - 2023/04/07\nBy Jepakazol\n\nLandfill factory \n- Input: 8 Belts of stone\n\nBased on: https://www.factorio.school/view/-M9FTW4l_Xe5uINX-kRl\n\nOriginal blueprint claimed to use 6 full belts of stone. However, that's inaccurate. This improved design duplicates the original and enables consumption of 8 belts of stone.\n\nLoaders and infinity chests included for simplified testing - remove them for actual gameplay.",
 	"fileName": "render-fa71b8a94745e19e.jpg",
-	"image": {
+	"image":
+	{
 		"height": 838,
 		"id": "H1dLosy",
 		"type": "image/jpeg",
 		"width": 1024
 	},
 	"lastUpdatedDate": 1682383760760,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/vanilla/"
 	],
 	"title": "Landfill Factory - 8 Belts of stone",
-	"favorites": {
+	"favorites":
+	{
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true,
 		"r14ziXVdSINBLObQU1tcwxhWCYw2": true
 	}

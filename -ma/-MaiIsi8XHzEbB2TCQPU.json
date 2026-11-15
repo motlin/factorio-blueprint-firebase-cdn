@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pocQb1EV4IQsVPcxZE0apBAO1vj1"
 	},
 	"authorId": "pocQb1EV4IQsVPcxZE0apBAO1vj1",
@@ -7,7 +8,8 @@
 	"createdDate": 1622127119588,
 	"descriptionMarkdown": "## 4 Reactor Design 480MW incl. self-regulation\n## easy to build / no bots / start itself\n## tile-able. put in a row\n\n\nincl. solar backup for circuitry + inserters. immune to external power shortage\n\ncontrol layer: automatic shut off single reactors if too much energy\n\n## how to use:\n* build via bots or manually\n* connect power\n* connect 4 offshore pumps. 2 at bottom row, 2 at top row\n* feed fuel cells via belt\n\n## best for:\n- the first reactor in your base\n- alleviate power spikes in your mega base with lots of other power plants",
 	"fileName": "bbq4xnuclear 3.3.png",
-	"image": {
+	"image":
+	{
 		"height": 870,
 		"id": "7OIaU7A",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 	],
 	"title": "4\" Nuclear Reactor Automatic",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/bbq4xnuclear%203.3.png?alt=media&token=0c5ce7c0-fea8-4416-92c9-4a38e3cf949e",
-	"favorites": {
+	"favorites":
+	{
 		"pmUKxGbhJQZckhG2WfhhKsj2CEj2": true,
 		"3kOljLXzQ4UiOGRyNojqbMn5CVy2": true,
 		"b2lWBzxMJjfgJtZzwwfjcm42kKt1": true,

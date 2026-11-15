@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ESl5GTGQhMSEQpuJz9vux33j1Uf1"
 	},
 	"authorId": "ESl5GTGQhMSEQpuJz9vux33j1Uf1",
@@ -7,7 +8,8 @@
 	"createdDate": 1641149596817,
 	"descriptionMarkdown": "Hexagonal RHD train grid system, featuring:\n* Chunk-aligned\n* Lit\n* Landfilled\n\nAdjust cell size by varying the number of straight (north-south) and diagonal (west-east) connectors between nodes.\n\nLast updated: 2021-01-01\n\nVersion 1.0",
 	"fileName": "Hex Grid 1.png",
-	"image": {
+	"image":
+	{
 		"height": 871,
 		"id": "g4COa8D",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/version/1,0/"
 	],
 	"title": "2-Lane RHD Hex Rails by PulsatingSteel",
-	"favorites": {
+	"favorites":
+	{
 		"thlbXSd5B1bqHuXZrgaoGBhQoMz1": true,
 		"we7GMANN5SYFeddgkztRoERAX3n2": true,
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wBRHt1JAayWMWrbUHa304wo7QeF3"
 	},
 	"authorId": "wBRHt1JAayWMWrbUHa304wo7QeF3",
@@ -7,7 +8,8 @@
 	"createdDate": 1657965431387,
 	"descriptionMarkdown": "It is a solar array with a ratio of 21 accumulators per 25 solar panels. There are 2 blueprints one as 1/4 of the whole grid (1,5 MW 21:25) and another as a whole structure consisting of 84 accumulators and 100 panels (6MW) + a drone station.\n",
 	"fileName": "Screenshot 2022-07-16 115611.png",
-	"image": {
+	"image":
+	{
 		"height": 708,
 		"id": "dbLddQ1",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/tileable/"
 	],
 	"title": "Tileable Solar Grid ",
-	"favorites": {
+	"favorites":
+	{
 		"seEu6snZN5dlDdYOXjo2VKiSJRE2": true,
 		"PFPJt7XKyRXtaS9pvLP1NL6i7nv1": true,
 		"8TUyd4Dm1TOQ6QkmHvXyhqhudc43": true,

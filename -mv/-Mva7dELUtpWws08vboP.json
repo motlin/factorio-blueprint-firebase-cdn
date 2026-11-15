@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vYPEAUoUa8acTlfIYyqnlpc4bkG3"
 	},
 	"authorId": "vYPEAUoUa8acTlfIYyqnlpc4bkG3",
@@ -7,7 +8,8 @@
 	"createdDate": 1644538532947,
 	"descriptionMarkdown": "This blueprint is designed to limit the U-235 input to 40 at the beginning and extract exactly one U-235 in each enrichment cycle. The next centrifuge automatically uses the extracted U-235 and stacks it to exactly 40 to also start the enrichment process. This continues until all centrifuges are supplied, which triggers a mechanism that stacks another 40 U-235 to increase the processing speed of all centrifuges. The build plan can stacked indefinitely.\n",
 	"fileName": "kovarex.PNG",
-	"image": {
+	"image":
+	{
 		"height": 639,
 		"id": "CYP4L7v",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/general/mid game/"
 	],
 	"title": "Kovarex Enrichment with exactly 40 U-235",
-	"favorites": {
+	"favorites":
+	{
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}

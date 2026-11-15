@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "v1SeQRdbZbVIHdqTD9XgXVpK98S2"
 	},
 	"authorId": "v1SeQRdbZbVIHdqTD9XgXVpK98S2",
@@ -7,14 +8,15 @@
 	"createdDate": 1537918316014,
 	"descriptionMarkdown": "It isn't exactly perfect in terms of starting time, but it will nontheless correctly fully activate in some time. Has built in overflow protection. Buffer limits are set at exacly 40 U-235 to 1 cenrifuge as I like to keep as fewer unused uranium as possible. You can change it to as many as you want (double the desired amount by 2 and set in the combinator)\n\nIMPORTANT: For first start DO NOT put the existing U-235 directly into cenrifuges!!!\n\nFeed it to the start of the output belt line with yellow inserter set to 1 item per swing.",
 	"fileName": "Kovarex build 5.png",
-	"image": {
+	"image":
+	{
 		"height": 352,
 		"id": "dXtWD8l",
 		"type": "image/png",
 		"width": 1060
 	},
 	"lastUpdatedDate": 1537918376206,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/general/compact/",
 		"/general/tileable/",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Very Compact Self Starting Tileable Kovarex Build",
-	"favorites": {
+	"favorites":
+	{
 		"GqgSn4HFVoaEDuHCiuQo0g7J6d42": true,
 		"VWLRKEAf5rXYUs57cbHpV5OtIWq1": true,
 		"dz6mWosYmjhHcWMrppOdR8DWUIB2": true,

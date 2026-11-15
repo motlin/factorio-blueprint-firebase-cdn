@@ -7,11 +7,13 @@
 	"createdDate": 1546946661005,
 	"fileName": "800 MW Nuclear.png",
 	"numberOfFavorites": 1,
-	"author": {
+	"author":
+	{
 		"userId": "yslYSjlEaRUWl2yQ6c1jNNt9mHq2"
 	},
 	"descriptionMarkdown": "2x3 Nuclear Reactor \n\nPros: \n\n-Symmetric around the central heat pipe line and aesthetically pleasing. \n\n-Mostly on grid except for the packed heat exchangers, which do not require grid power.\n\n-Logistic Network for feeding reactors, with included internal roboports.\n\n-Water balanced to ensure each heat exchanger line is supplied with the proper amount of water on it's own discreet line. \n\n-500k steam accumulation.\n\n-Ample room to walk around reactors and down the heat exchanger lines. \n\n-Precisely 138 Turbines, 80 Heat Exchangers with room to expand HEX lines further in length. Right now there's 8 lines of 10. \n\n-Potential for expanding this to 2xN reactor length as long as there is enough water supply. 2x3 set up drinks 10,000 water/s. ( ~130 per HEX). \n\nCons:\n\n-Not symmetric with respect to the grid. 5x5 reactor tile made this difficult :/.\n \n-Water supply is a pain to wire especially keeping in mind balancing the water lines. I don't have a good water source at my base so my piping is janky. \n\n-Not able to tile it as it stands. Need to shorten the steam tank accumulation and move some turbines around. Not troublesome, but I do not have the need for a larger power supply currently. ",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "GTlQKnP",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 	},
 	"lastUpdatedDate": 1546946661005,
 	"title": "2x3 Nuclear Reactor 800 MW",
-	"favorites": {
+	"favorites":
+	{
 		"10Qm5uLjSjOdDN303CINxe3Dxh32": true
 	}
 }

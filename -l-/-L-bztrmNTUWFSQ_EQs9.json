@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "+ 21 accumulators, 25 solar panels (perfect .84 ratio)\n+ 11 unused tiles (96.6% space efficiency)\n+ Tileable in both vertical and horizontal directions\n+ Accumulators are insulated by solar panels to reduce noise\n+ Minimal resource usage (no concrete, lights, etc.)",
 	"fileName": "18xsolararray.png",
-	"image": {
+	"image":
+	{
 		"width": 537,
 		"height": 528,
 		"id": "f5SUp1G",
@@ -9,7 +10,8 @@
 	},
 	"numberOfFavorites": 1,
 	"title": "18x Perfect Solar Array",
-	"author": {
+	"author":
+	{
 		"userId": "0ccRvVfCkZSFHrz2BB66YRSeBSr1"
 	},
 	"authorId": "0ccRvVfCkZSFHrz2BB66YRSeBSr1",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"dGrfuhhZ07SfYGuetqJvBINJFlW2": true
 	}
 }

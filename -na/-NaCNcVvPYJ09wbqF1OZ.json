@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MxXNf7MiXfevFddFv7zN3n4ILty2"
 	},
 	"authorId": "MxXNf7MiXfevFddFv7zN3n4ILty2",
@@ -7,14 +8,15 @@
 	"createdDate": 1690294192504,
 	"descriptionMarkdown": "# Run your base with the power of nuclear friendship!\n\nFor building on lakes (or anywhere with a water well mod). All water intakes are internally connected, allowing it to be run off a single offshore pump when placed on land. There are 4 designated water intake spots, one at each corner, near a substation.  \nDesigned for continuous 800 MW load, and optimized for minimal bot activity and even fuel distribution. A chain of 10 power plants (netting continuous 8 GW) can be serviced by 8 logistic robots at maximum, non-infinite research.\n## Tiling\nTile along the long edge to get the tiling as shown in the top of the image. The power grids and logistic networks will then connect properly. The four outer substations are shared by two adjacent power plants.\n## Startup\nIn a power void, start the power plant with 1 uranium fuel cell per reactor. If outside power is present, simply provide fuel cells via the logistic network.\n### BP Version\nv5.0 for Factorio 2.0\n\n## Screenhot note\nThe Screenshot is from Factorio 1.1 and still shows the previously-included radar and 8 offshore pumps. These components are no longer present in blueprint version 5.0.",
 	"fileName": "800mw friendship reactor v4.3-3.png",
-	"image": {
+	"image":
+	{
 		"height": 2164,
 		"id": "Bqxp2f9",
 		"type": "image/jpeg",
 		"width": 1167
 	},
 	"lastUpdatedDate": 1730929461194,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 13,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/vanilla/",
@@ -24,7 +26,8 @@
 	],
 	"title": "800MW nuclear friendship reactor",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/800mw%20friendship%20reactor%20v4.3-3.png?alt=media&token=bf13282a-558e-4f59-bf46-8195aa6e6e64",
-	"favorites": {
+	"favorites":
+	{
 		"PlWMNWnq9SW3pLmNVkpJaOxVOmU2": true,
 		"zES0dwDn70ZCq1PmMVw9Ja8hjjp2": true,
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,

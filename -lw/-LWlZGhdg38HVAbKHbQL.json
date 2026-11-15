@@ -1,14 +1,16 @@
 {
 	"descriptionMarkdown": "Ore2Science blueprints are fully integrated research facilities. They receive ore trains, and provide completed research, with no outbound logistics. This blueprints is intended to be used in clusters to provide higher research rates, and is designed for compactness, modularity. This blueprint is intended for late, non-infinite research technologies, prior to mass mass availability of level 3 modules.\n\nThis blueprint is tuned for 0.16 default recipes. Trains should be LCCC - single locomotive, quad cargo. Coal liquefaction is exclusively used.\n\nProduction: 6 basic science packs (1, 2, 3, Military, Production, High Tech)\n\nProduction Rate: 10 science pack/minute (~11 research/minute due to +8% prod bonus)\n\nTotal Power Consumption: ~23.9 MW\n\nTotal Resource Consumption: 1300 ire ore/min, 960 copper ore/min, 730 coal/min, 100 stone/min, ~4k water/min.\n\nUsage Instructions:\n\n1) Route in iron ore train, copper ore train, coal train, stone train.\n\n2) Route in LCC water train, or connect 'Water Drop' station directly to offshore pump.\n\n3) Prime Heavy Oil via 'Empty Heavy Oil Barrel' Assembler, and add logistics bots.\n\n4) (optional) Auto-fuels trains with coal. Remove locomotive coal inserter to disable auto-fueling.\n\n5) Enjoy!",
 	"fileName": "Ore2Science - 10SPM (Default) v1.1.jpg",
-	"image": {
+	"image":
+	{
 		"id": "W8pL5zj",
 		"type": "image/jpeg",
 		"width": 1453,
 		"height": 1853
 	},
 	"numberOfFavorites": 8,
-	"favorites": {
+	"favorites":
+	{
 		"8x3mu9FFMDND5wPV1H6P9ct2dtf2": true,
 		"kcRuexny20RE5gVWwzjns5PyZvH3": true,
 		"x3wC2LCmBOSicFs5bJepNzVFgdw1": true,
@@ -19,7 +21,8 @@
 		"2PQbMMX6VDSEM3OsayoBS67Y5mf2": true
 	},
 	"title": "Ore2Science - Fully Integrated 10 SPM (0.16 Default)",
-	"author": {
+	"author":
+	{
 		"userId": "cCXWjky3yKOpYJQuKiFv0mpZCXd2"
 	},
 	"authorId": "cCXWjky3yKOpYJQuKiFv0mpZCXd2",

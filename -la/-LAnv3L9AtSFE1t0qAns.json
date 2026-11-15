@@ -10,20 +10,23 @@
 		"/production/oil processing/"
 	],
 	"title": "Crude Oil to Solid Fuel",
-	"author": {
+	"author":
+	{
 		"userId": "iSUOZbPSKGgYxZZzpjAcToJjmtn2"
 	},
 	"authorId": "iSUOZbPSKGgYxZZzpjAcToJjmtn2",
 	"createdDate": 1524510771424,
 	"descriptionMarkdown": "Just input oil and output enough solid fuel for at least 40 boilers",
-	"image": {
+	"image":
+	{
 		"height": 813,
 		"id": "NAtWbdp",
 		"type": "image/png",
 		"width": 678
 	},
 	"numberOfFavorites": 4,
-	"favorites": {
+	"favorites":
+	{
 		"BAj383r6WofomyLKM1DNR1zz8Nn1": true,
 		"Bjse76JoUKeLOuLmWbhUKyWG7wJ2": true,
 		"iojvCUYbjqX2dgfxmlAbtcSuZ843": true,

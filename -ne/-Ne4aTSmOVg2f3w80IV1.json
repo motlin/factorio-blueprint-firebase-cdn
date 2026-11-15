@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "aBKWofpQC8M9611L2LgNH1yOobD3"
 	},
 	"authorId": "aBKWofpQC8M9611L2LgNH1yOobD3",
@@ -7,7 +8,8 @@
 	"createdDate": 1694458570650,
 	"descriptionMarkdown": "A very simplistic, narrow, grid train base blueprint set, with roundabout intersections, train stop offshoots, signals, depot access, templates for blocks. Intended for point to point train networks WITHOUT stackers (smart-depots, like IVTN)\n\nWastes very little space for train instrastructure, I have another set that has MORE rails, but with IVTN all of those extra tracks and redundancies were unnecessary thanks to reduced overall traffic, and no stackers\n\nYou can see it used here: https://youtu.be/JW8aEgfaRgY?si=IHNGzACPGkNLqUGB\n\nHere is basic setup: https://youtu.be/JW8aEgfaRgY?si=IHNGzACPGkNLqUGB&t=248",
 	"fileName": "Screenshot at 2023-09-11 13-52-59.png",
-	"image": {
+	"image":
+	{
 		"height": 586,
 		"id": "3ko0lnU",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/train/roundabout/"
 	],
 	"title": "Narrow track layout for Grid block bases",
-	"favorites": {
+	"favorites":
+	{
 		"OOmUvjyc8WYJNWNVznPLyX3QyAn1": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "knHtxh4wDXaumqgful47NygduO93"
 	},
 	"authorId": "knHtxh4wDXaumqgful47NygduO93",
@@ -7,7 +8,8 @@
 	"createdDate": 1635765121194,
 	"descriptionMarkdown": "### Small logistics based Mini-Mall\nCreates some gadgets in a layout that I prefer. Takes ages to kickstart ~and probably overproduces~.  Nice to plonk down\n\n#### Setting limits\nSet desired amounts in the combinator at the top. Keep in mind it will overproduce a bit.\n \n#### Changelog :\n- added combinator",
 	"fileName": "gadget-minimall-v2.png",
-	"image": {
+	"image":
+	{
 		"height": 1749,
 		"id": "EwHladE",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 	],
 	"title": "Gadgets Mini-Mall",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/gadget-minimall-v2.png?alt=media&token=37c5e4e1-b0f0-4915-8ad3-ec7f88aeaf84",
-	"favorites": {
+	"favorites":
+	{
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true
 	}
 }

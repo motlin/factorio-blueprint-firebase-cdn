@@ -5,7 +5,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/pipes.PNG?alt=media&token=9ae13ef1-8fce-49da-bde4-9a705f28b30b",
 	"numberOfFavorites": 11,
 	"title": "Pipes to Ground (1/s)",
-	"favorites": {
+	"favorites":
+	{
 		"W3SObEod8PVZM2Df2YH8ySJKtF02": true,
 		"93fbpaEiA4SJilO4kmvpeLka2z83": true,
 		"r4vc3vnFOjgKzZ5TuE1Je8rTAIw1": true,
@@ -18,11 +19,13 @@
 		"RsS5Fqu3sXWNMudbFh2k79iF1eI2": true,
 		"n0Nh3dOsWKZ6Jermv1Q6MhL68nH2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "XMdabdf3hxcsQMNZShpESAUIdx33"
 	},
 	"descriptionMarkdown": "You know what you need? Pipes to ground.\nSet this up early game and by late-game you'll have all the pipes to ground you could ever want to transport your fluids around the map.\nProvide 7.5 iron/s to run at full capacity.",
-	"image": {
+	"image":
+	{
 		"height": 393,
 		"id": "YdvShXF",
 		"type": "image/png",

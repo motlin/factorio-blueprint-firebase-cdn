@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RJKwaaGyEhONoW71jAz17XKUyUm2"
 	},
 	"authorId": "RJKwaaGyEhONoW71jAz17XKUyUm2",
@@ -7,7 +8,8 @@
 	"createdDate": 1699511658691,
 	"descriptionMarkdown": "SE locks logistic chests behind space science, so here's a way to get 24 item types out of a 2x2 requester box that you get a few of before space science.",
 	"fileName": "crazy mall.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "PBt436q",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "24 item types out of one requester strongbox, for Space Exploration",
-	"favorites": {
+	"favorites":
+	{
 		"aYB2yefWJXaSTlzFj0sE6csteGj2": true
 	}
 }

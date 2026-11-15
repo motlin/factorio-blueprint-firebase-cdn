@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hai0u8QeCNNZZE6kCBXTOiKtUtN2"
 	},
 	"authorId": "hai0u8QeCNNZZE6kCBXTOiKtUtN2",
@@ -7,14 +8,15 @@
 	"createdDate": 1493437360716,
 	"descriptionMarkdown": "a neat looking, roboport-enabled solar array unit. looks cool, pretty efficient.",
 	"fileName": "malokin-solar-arrays.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "pHcfs2K",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/malokin-solar-arrays.png?alt=media&token=5d6def25-7859-4985-8762-1145b512a2f0",
-	"numberOfFavorites": 7,
+	"numberOfFavorites": 8,
 	"lastUpdatedDate": 1499376730882,
 	"tags": [
 		"/version/0,15/",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "\"malokin\" solar array with roboport",
-	"favorites": {
+	"favorites":
+	{
 		"ro9d31Zv6vW5F2SyfTa0bP6zwfi2": true,
 		"61c4iW1tz1ZTv7VumqllnHHhJR73": true,
 		"W4sZA3WnBnduKIzGqm0VpyqHNg13": true,

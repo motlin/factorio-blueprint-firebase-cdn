@@ -1,9 +1,11 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vMeJ6y1jw1MlbiFrYOb4DOZNQvG2"
 	},
 	"createdDate": 1577195180857,
-	"image": {
+	"image":
+	{
 		"id": "ujXGi7b",
 		"type": "image/png",
 		"width": 695,
@@ -16,7 +18,8 @@
 		"/general/beaconized/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"6MGWC2v8imePCNkKPnZehgDGG113": true,
 		"KfbDRv67nlVIqDg7mkq8W1wjpd03": true,
 		"LH9ofZZu0DTAcwQ49fomgIq1j6Q2": true,
@@ -39,6 +42,6 @@
 	"descriptionMarkdown": "### This is a Blueprint Book of a full beaconed Science station.\n\n![Basic](https://s19.directupload.net/images/191224/3eentxq4.png)\n\n##### __It comes as a basic science train station with 3 science labs.__\n---\n\n![Fully beaconed](https://s19.directupload.net/images/191224/6zmqbm2l.png)\n\n##### __Each lab is supported by 12 beacons (=maximum)__\n---\n\n![expansion pack](https://s19.directupload.net/images/191224/baopc74p.png)\n\n##### __This is the expansion pack__\n---\n\n![expand leftwards](https://s19.directupload.net/images/191224/r94zhxb3.png)\n\n##### __Its easy to expand__\n---\n\n__Update: version 2:__ I optimized the science pack transport by the belts\n\n##### ___Notes:___ \nThe labs are feeded by one full blue belt per science pack so the maximum size is limited. For science that needs 30s per science pack and with an acceleration of +2245% (by the beacons) the maximum number of labs that can be feeded is 60.13 (6x10 or 8x8). For 60s science packs its 120 labs, so\n* _the maximum grid size what can feed the labs is_ __10 x 12__\n",
 	"fileName": "science_station.png",
 	"lastUpdatedDate": 1577199116810,
-	"numberOfFavorites": 13,
+	"numberOfFavorites": 16,
 	"title": "Science station \"the brain\"; full beaconed; expandable"
 }

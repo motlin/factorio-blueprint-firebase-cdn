@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ue00EuqYexcqAHaGiVv7wqE5sQN2"
 	},
 	"authorId": "ue00EuqYexcqAHaGiVv7wqE5sQN2",
@@ -7,19 +8,21 @@
 	"createdDate": 1695422962817,
 	"descriptionMarkdown": "City block",
 	"fileName": "Screenshot 2023-09-22 184844.png",
-	"image": {
+	"image":
+	{
 		"height": 1255,
 		"id": "e7yjozY",
 		"type": "image/png",
 		"width": 1258
 	},
 	"lastUpdatedDate": 1695422962971,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/tileable/"
 	],
 	"title": "100 by 100 blueprint",
-	"favorites": {
+	"favorites":
+	{
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true
 	}
 }

@@ -2,7 +2,8 @@
 	"lastUpdatedDate": 1538131519273,
 	"numberOfFavorites": 1,
 	"title": "[EXPENSIVE] 1 Military Science per second with benefits",
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"authorId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3",
@@ -10,7 +11,8 @@
 	"createdDate": 1538131519273,
 	"fileName": "expensive military science.PNG",
 	"descriptionMarkdown": "This build produces 1 Military Science per second using expensive recipes. In this particular build, there is little difference than normal recipes, the major difference being the amount of plate required to make gears.\n\nThe recipe ingredients of turrets and armor piercing rounds are made at exactly 30 per minute. The grenades are made at approximately 33 per minute, and therefore will slowly back up on the belt..\n\nAt the top-right  of the build there are filter inserters to collect a stack of each of the ingredients if the science making ever stops. Remove them if you don't want them. :)\n\nThe build is all on-site, and requires supplies of only iron plate, copper plate, steel plate and coal. It works without requiring any inserter capacity bonuses to be researched.\n\nThe screenshot shows you what to supply on each belt.",
-	"image": {
+	"image":
+	{
 		"height": 988,
 		"id": "tPFu9tV",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/production/science/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"KByaFH6ZfoecaRBQU84QKHuvbsh1": true
 	}
 }

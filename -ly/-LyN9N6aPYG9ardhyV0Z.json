@@ -3,12 +3,14 @@
 		"/production/mining/"
 	],
 	"title": "simple mining array",
-	"favorites": {
+	"favorites":
+	{
 		"4x3FiHGpbjOLt9JjvcIZrfgaO9i2": true,
 		"iob00nSOSwMTweH8A9xYK3CvKSn2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "fEN4xw3mHoMG6URDWSj2d1M0eOG2"
 	},
 	"authorId": "fEN4xw3mHoMG6URDWSj2d1M0eOG2",
@@ -18,7 +20,8 @@
 	"createdDate": 1578805854779,
 	"descriptionMarkdown": "literally a miner",
 	"fileName": "simple mining array.PNG",
-	"image": {
+	"image":
+	{
 		"height": 261,
 		"id": "g7Gl73f",
 		"type": "image/png",

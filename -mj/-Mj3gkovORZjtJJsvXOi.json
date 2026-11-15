@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "oFqnuTnk6YNTjcCvbFz7c23IYKs2"
 	},
 	"authorId": "oFqnuTnk6YNTjcCvbFz7c23IYKs2",
@@ -7,20 +8,22 @@
 	"createdDate": 1631092674057,
 	"descriptionMarkdown": "Integrity - 800. Mod Space exploration. Automatic check water, fuel, cargo before launch. To start , switch \"Engine\" to the \"On\" position",
 	"fileName": "ShipAuto800v1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1797,
 		"id": "FLmkSYm",
 		"type": "image/jpeg",
 		"width": 1933
 	},
 	"lastUpdatedDate": 1631093648885,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/other/"
 	],
 	"title": "Spaceship Аutologistics",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/ShipAuto800v1.jpg?alt=media&token=1f597932-71f6-4a51-ba04-a8bfb2d26ed6",
-	"favorites": {
+	"favorites":
+	{
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true
 	}
 }

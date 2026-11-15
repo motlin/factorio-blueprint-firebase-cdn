@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,14 +8,15 @@
 	"createdDate": 1698621311071,
 	"descriptionMarkdown": "input: 0.48 BluBelt (21.6/s) ore, 9/s Pyroflux.\n\noutput: 1bluBelt (45/s) plate.\n\nCopper is also ok",
 	"fileName": "スクリーンショット 2023-10-30 075226.png",
-	"image": {
+	"image":
+	{
 		"height": 487,
 		"id": "b79lwpc",
 		"type": "image/png",
 		"width": 1805
 	},
 	"lastUpdatedDate": 1698621323113,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/space-exploration/",
 		"/production/smelting/",
@@ -22,7 +24,8 @@
 		"/general/tileable/"
 	],
 	"title": "【SE】Iron ingot to plate from ore 45/s",
-	"favorites": {
+	"favorites":
+	{
 		"q6szEyQgjSPmtfqfO7xa86No1dE3": true,
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,
 		"bXqb3CgM9YYlPE9Og60HrFmhtI23": true

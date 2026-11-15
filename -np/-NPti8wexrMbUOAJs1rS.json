@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "C4I8JuciCdOkpij2a9qZC1EHbx72"
 	},
 	"authorId": "C4I8JuciCdOkpij2a9qZC1EHbx72",
@@ -7,20 +8,22 @@
 	"createdDate": 1678153129809,
 	"descriptionMarkdown": "Because we can. RS-latches must be reset upon pasting; to do so, toggle a flickering combinator to output \"input value,\" then switch back.",
 	"fileName": "superpoo.png",
-	"image": {
+	"image":
+	{
 		"height": 424,
 		"id": "UZgy1bU",
 		"type": "image/png",
 		"width": 480
 	},
 	"lastUpdatedDate": 1678153130095,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/",
 		"/belt/transport belt (yellow)/"
 	],
 	"title": "Spliterless Splitter",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true
 	}
 }

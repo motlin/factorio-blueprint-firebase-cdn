@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6S4OWMWoosYT7UMLM4HJO1m3cB92"
 	},
 	"authorId": "6S4OWMWoosYT7UMLM4HJO1m3cB92",
@@ -7,14 +8,15 @@
 	"createdDate": 1637539274421,
 	"descriptionMarkdown": "Fast train intersection, for right-hand-drive railway, 4 tiles spacing.",
 	"fileName": "intersection2.jpg",
-	"image": {
+	"image":
+	{
 		"height": 864,
 		"id": "vxWHMsm",
 		"type": "image/jpeg",
 		"width": 833
 	},
 	"lastUpdatedDate": 1637584142430,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/train/junction/",
 		"/train/roundabout/",
@@ -23,7 +25,8 @@
 	],
 	"title": "Fast Train Intersection",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/intersection2.jpg?alt=media&token=e28ba823-9739-4b5d-9483-b63194699c36",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"PzGzosjPBZSr5GBUGvcfYXvDjjx2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,

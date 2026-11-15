@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WtgSfEcGjhYEGJXfqugw1mfy7062"
 	},
 	"authorId": "WtgSfEcGjhYEGJXfqugw1mfy7062",
@@ -7,14 +8,15 @@
 	"createdDate": 1688776104327,
 	"descriptionMarkdown": "Description:\n\nCopper smelter with each smelter being affected by 9 beacons. Smelters contain 2 level 3 productivity modules each, and each beacon contains 2 level 3 speed modules. The end of the line is buffered with 6 passive provider chests. \n\nPower to the entire smelter/beacon line is controlled by a switch which turns off power to the system when the 6 buffer chests are full. Care should be made when placing the blueprint near existing power lines to ensure that undesired power connections are avoided.\n\nGeneral Stats:\n\n- Input:     0.8B   Copper Ore\n- Output: 1.0B   Copper Plate\n- Buffer:   28.8k Copper Plate\n\nPower:\n\n- 47.100 MW (First Line)\n- 40.380 MW (Additional Line)\n- 1.596 MW (Resting)",
 	"fileName": "Screenshot 2023-07-07 182524.png",
-	"image": {
+	"image":
+	{
 		"height": 1909,
 		"id": "2vy7RY9",
 		"type": "image/jpeg",
 		"width": 921
 	},
 	"lastUpdatedDate": 1688776501368,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
@@ -23,7 +25,8 @@
 		"/belt/express transport belt (blue)/"
 	],
 	"title": "Copper Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"M0136mWGueMMeqLcbygZEy2b54j2": true,
 		"ugsQBdW9hOXZeARDHVO0ueRYZIz1": true,
 		"tZK3n9K18Vf7hZCgVnxmR6wtORZ2": true,

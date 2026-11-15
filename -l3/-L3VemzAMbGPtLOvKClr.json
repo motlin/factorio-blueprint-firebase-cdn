@@ -1,24 +1,27 @@
 {
 	"descriptionMarkdown": "Each Character is its own individual blueprint in the book.\n\nI wanted some numbers and letters to use with my city block blueprint, ones that were nice and visible in the map view as well as looked good in person (please forgive the Q, it bothers me...) \n\nThe screenshot shows on the left how it looks on the map, and on the right of course how it looks up close.\n\nThe hazard concrete is a 9x7 block while the characters themselves are stone brick 7x5. This allows for a nice little border around the characters. I only went so far as having 0-9 and A-Z. I was going to add some characters, but as they didn't have those for the label, I just left them out for now. \n\nCheers",
-	"image": {
+	"image":
+	{
 		"width": 1637,
 		"height": 865,
 		"id": "eVh0gHo",
 		"type": "image/jpeg"
 	},
-	"numberOfFavorites": 17,
+	"numberOfFavorites": 16,
 	"tags": [
 		"/version/0,16/"
 	],
 	"title": "9x7 Alphanumerics Book",
-	"author": {
+	"author":
+	{
 		"userId": "nIbxRg4yjvcgSv8Ts0ZJFHOZt383"
 	},
 	"authorId": "nIbxRg4yjvcgSv8Ts0ZJFHOZt383",
 	"fileName": "Screen Shot 2018-01-22 at 19.41.21.png",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screen%20Shot%202018-01-22%20at%2019.41.21.png?alt=media&token=e4856c64-db6c-48fa-8976-e98a954349d2",
 	"lastUpdatedDate": 1516671836308,
-	"favorites": {
+	"favorites":
+	{
 		"I9GirenZGPaLXo4tW2vV1YHLRf62": true,
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
 		"Puk8h8K8n1XUxaHSiSPHULT2Ed22": true,

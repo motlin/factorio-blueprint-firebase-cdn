@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KwYhwNDXC1WNnlc9Bw5tF2eSSJl2"
 	},
 	"authorId": "KwYhwNDXC1WNnlc9Bw5tF2eSSJl2",
@@ -7,7 +8,8 @@
 	"createdDate": 1663525248785,
 	"descriptionMarkdown": "A 4-sided railway junction compatible with a straight section (see my blueprints). There is two-way, two-lane traffic in each of the 4 sides. The junction is connected to the power grid and illuminated. The train can turn in any direction. The recommended length of the train is not limited.\n\nSpecifications: \n\n       Size: 78 x 78;\n       Traffic: four sides, two-lane;\n       Recommended number of train elements: < 11;\n       Power grid: Yes;\n       Lighting: yes;",
 	"fileName": "перекресток.png",
-	"image": {
+	"image":
+	{
 		"height": 527,
 		"id": "oCiMPg9",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "4-sided railway junction",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"GF9TuIBPvjSERDMZqufGed2rmcv2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true

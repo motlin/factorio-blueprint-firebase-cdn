@@ -5,12 +5,14 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/New%20Bitmap%20Image.bmp?alt=media&token=25f9c813-371b-493e-a5a2-3722bc6a6139",
 	"lastUpdatedDate": 1504651378376,
 	"numberOfFavorites": 4,
-	"author": {
+	"author":
+	{
 		"userId": "53QzJnzyIaZTLr3Z94TdwK9FPRO2"
 	},
 	"createdDate": 1503668085312,
 	"fileName": "New Bitmap Image.bmp",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1325,
 		"height": 398,
@@ -23,7 +25,8 @@
 		"/version/0,15/"
 	],
 	"title": "128 turbine reactor tile",
-	"favorites": {
+	"favorites":
+	{
 		"MPXpep5GQKWLMp1V90CfgkAupAA2": true,
 		"4F2Yv0GAOlVGwP1EK7eaLOQFWQE2": true,
 		"M7syl4343PWRo3WcG8qxY9MylnR2": true,

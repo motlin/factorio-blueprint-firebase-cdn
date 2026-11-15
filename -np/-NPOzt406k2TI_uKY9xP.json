@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hLWn1zcvEAMiO3Ahsea24sQj4PI2"
 	},
 	"authorId": "hLWn1zcvEAMiO3Ahsea24sQj4PI2",
@@ -7,21 +8,23 @@
 	"createdDate": 1677620908493,
 	"descriptionMarkdown": "A blueprint for tileable solar and accumulator.\nGenerates 3 solar panels and 2 accumulators every 10 seconds.",
 	"fileName": "factorio_xUYfDhXOUV.png",
-	"image": {
+	"image":
+	{
 		"height": 536,
 		"id": "VS8uQWq",
 		"type": "image/png",
 		"width": 627
 	},
 	"lastUpdatedDate": 1677620908786,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/general/tileable/",
 		"/power/accumulator/",
 		"/power/solar/"
 	],
 	"title": "Tileable solarpanel and accumulator",
-	"favorites": {
+	"favorites":
+	{
 		"3ZSB0xTXl8RWe00Ayr3FnKDN40P2": true,
 		"GlABljA7Y8XOU5rOOU7oD3VpB182": true,
 		"7sQtFroCgmcgizw6FD7w0LQfvok2": true,

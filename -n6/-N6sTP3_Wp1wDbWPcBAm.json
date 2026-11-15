@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2yhigPGxl3ca85v8evjk0wNsZv23"
 	},
 	"authorId": "2yhigPGxl3ca85v8evjk0wNsZv23",
@@ -7,7 +8,8 @@
 	"createdDate": 1657731129762,
 	"descriptionMarkdown": "Tileable Green Circuits with beacon walls for use with Krastorio2.\n\nProduces 15 Circuits/s per block.\n\nFeed it with 2 belts of copper plates (on the side that feeds the wire factory) and one belt each of wood and iron plates. Opposite of the copper plate input are 2 output belts.",
 	"fileName": "Screenshot 2022-07-13 185428.png",
-	"image": {
+	"image":
+	{
 		"height": 669,
 		"id": "OoXy0D3",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 	],
 	"title": "K2 Tileable Green Circuits",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screenshot%202022-07-13%20185428.png?alt=media&token=58493584-6782-4552-a24f-e9ce886e016e",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"3DkLuYBmTMdKiF2X33sZSlwWHND3": true
 	}

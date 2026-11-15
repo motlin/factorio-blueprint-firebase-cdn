@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HSRT76cc7sd1xeqDNV6MZhzyfp72"
 	},
 	"authorId": "HSRT76cc7sd1xeqDNV6MZhzyfp72",
@@ -7,20 +8,22 @@
 	"createdDate": 1701252667225,
 	"descriptionMarkdown": "Enriched Iron 1500/min",
 	"fileName": "RichIron.png",
-	"image": {
+	"image":
+	{
 		"height": 1271,
 		"id": "yHTsEbU",
 		"type": "image/jpeg",
 		"width": 1899
 	},
 	"lastUpdatedDate": 1701253490386,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/space-exploration/",
 		"/production/smelting/"
 	],
 	"title": "Enriched Iron 1500/min",
-	"favorites": {
+	"favorites":
+	{
 		"M0KdcgGSzmOVA23Bcmp8exNwO8F2": true,
 		"DuykYHtYmzUDYAJ1x9bMgMsnR1r2": true
 	}

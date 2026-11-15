@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1"
 	},
 	"authorId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1",
@@ -7,7 +8,8 @@
 	"createdDate": 1633823643015,
 	"descriptionMarkdown": "The initial ore processing uses counters to give a statistical view of this stage.  The spent fuel processing does NOT use efficiency modules as there is already enough U-238.  The Kovarex enrichment process is controlled by circuit networks.  First, U-238 is only added when the input inserter believes there is zero U-238 on the belt. Each U-235 created in the process is ejected through the use of a decider combinator counter.  The forty U-235 seed is fed back into the centrifuge.",
 	"fileName": "Uranium Enrichment (All Stages).png",
-	"image": {
+	"image":
+	{
 		"height": 983,
 		"id": "2NYwJJU",
 		"type": "image/jpeg",

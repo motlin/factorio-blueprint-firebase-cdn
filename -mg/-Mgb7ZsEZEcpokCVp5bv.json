@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1628449164983,
 	"descriptionMarkdown": "Super efficient nuclear power plant core.\n\nA set of nuclear reactors to produce up to 480MW of power. Can be tweaked for more power.\n\nFor maximum efficiency, should be connected to enough steam storage (~1.5M), and the amount stored in the tanks must be added to the circuit network in either of the substations using the red wire. Tweak the steam decider combinator (rightmost in the image) for the minimum amount of steam to start the reactors (too low and there may be power failure, too high and you may need more storage), default value is 2500 (should be ok if connecting only one of the ~60 evenly full storage tanks to the circuit network).\n\nThe reactors are fed at the same time to ensure neighborhood bonus is always enabled. To make sure of that, the constant combinator is initially disabled, and should only be enabled once the power plant is complete. Two values can be tweaked in the constant combinator: the number of reactors (N) and the minimum time between fuel insertion (T), in ticks (default value is 12000 ticks: the 200s it takes for the reactors to use a fuel cell).\n\n\n\n",
 	"fileName": "image_2021-08-08_155146.png",
-	"image": {
+	"image":
+	{
 		"height": 813,
 		"id": "zCHqrtS",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Super Efficient Nuclear Power Plant Core",
-	"favorites": {
+	"favorites":
+	{
 		"8eykGBPH6JQLp4xRV04K3IAI3423": true
 	}
 }

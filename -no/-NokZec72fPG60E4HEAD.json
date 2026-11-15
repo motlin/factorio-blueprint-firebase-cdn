@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cqyzraQaTVe4GPJyC217gCj1amv2"
 	},
 	"authorId": "cqyzraQaTVe4GPJyC217gCj1amv2",
@@ -7,16 +8,18 @@
 	"createdDate": 1705916934848,
 	"descriptionMarkdown": "фабрика на 5 компонент. масштабированная",
 	"fileName": "фабрика масштаб 5.jpg",
-	"image": {
+	"image":
+	{
 		"height": 768,
 		"id": "sPOI4cY",
 		"type": "image/jpeg",
 		"width": 710
 	},
 	"lastUpdatedDate": 1705916935132,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"title": "fabric 5 components",
-	"favorites": {
+	"favorites":
+	{
 		"ekZyVTQ16BSRHJeKdTjO9ug4KAI3": true,
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true
 	}

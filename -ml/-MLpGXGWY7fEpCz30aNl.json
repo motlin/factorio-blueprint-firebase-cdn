@@ -1,8 +1,10 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2"
 	},
-	"image": {
+	"image":
+	{
 		"width": 1920,
 		"height": 1080,
 		"id": "C0DWz7w",
@@ -19,7 +21,8 @@
 	"createdDate": 1605064074414,
 	"descriptionMarkdown": "Drop any item into any chest to activate the corresponding signal for a set duration. Time is controlled in seconds in the constant combi top left! Timer starts when any item is in any chest.",
 	"fileName": "20201110200356_1.jpg",
-	"favorites": {
+	"favorites":
+	{
 		"yaT1NaqrrahrlGN6ZzDO08XDnlc2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "GtrQK5PgWJat8vJRdpmBDhpklef1"
 	},
 	"authorId": "GtrQK5PgWJat8vJRdpmBDhpklef1",
@@ -7,14 +8,15 @@
 	"createdDate": 1678221507293,
 	"descriptionMarkdown": "A compact, self-sufficient single-lane setup for enriching uranium.\n238 goes on the inner lane (right), 235 on the outer. Blueprint can be freely rotated/swapped around.",
 	"fileName": "Shirakami Koavax.PNG",
-	"image": {
+	"image":
+	{
 		"height": 534,
 		"id": "gUwhJ6r",
 		"type": "image/jpeg",
 		"width": 1993
 	},
 	"lastUpdatedDate": 1678221507712,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/general/tileable/",
@@ -23,7 +25,8 @@
 		"/production/uranium/"
 	],
 	"title": "Scaleable Kovarex enrichment",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true,
 		"LFFGZo8B59Z7CZ4Gsmnl0auUuSK2": true,

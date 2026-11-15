@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YNeXjXDB8LNm7iyvBWTzJUuwJkC2"
 	},
 	"authorId": "YNeXjXDB8LNm7iyvBWTzJUuwJkC2",
@@ -7,7 +8,8 @@
 	"createdDate": 1706311645121,
 	"descriptionMarkdown": "## Balanced and Beaconed Modules\n\nBalanced and beaconed modules, that will produce 17.5 modules per minute (or about 0.3/s).\n\nCan be placed one by one, or tiled in favour of sharing beacons\n\n#####  Consumes (roughly)\n* **Electronic circuit**: 29/s\n* **Advanced circuit**: 37/s\n* **Processing unit**: 9/s",
 	"fileName": "beaconed modules.jpg",
-	"image": {
+	"image":
+	{
 		"height": 921,
 		"id": "U9AAyoN",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "Modules (Beaconed)",
-	"favorites": {
+	"favorites":
+	{
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true,
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"koAghxFRYiSBA2wMRYJ2gRahyHI2": true

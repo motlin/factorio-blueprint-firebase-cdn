@@ -1,6 +1,7 @@
 {
 	"title": "Lubricant Facility",
-	"author": {
+	"author":
+	{
 		"userId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2"
 	},
 	"authorId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2",
@@ -14,13 +15,15 @@
 	"createdDate": 1583591567658,
 	"descriptionMarkdown": "A compact Lubricant Facility using roughly correct ratio's 10:8:4",
 	"fileName": "Advanced Oil Lubricant Facility.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1222,
 		"id": "uoiP86d",
 		"type": "image/png",
 		"width": 397
 	},
-	"favorites": {
+	"favorites":
+	{
 		"F5KCsRfPdVbT4176Wo4eOMqdCLt1": true,
 		"yLlG9fRAqiRCyvjk2Hk9WEk3mCo1": true,
 		"AWXVB0E6gfQeIrVuS5OWi4XSVXn1": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OMgN05iwBDSRWXqAJwvUs9B2CP02"
 	},
 	"authorId": "OMgN05iwBDSRWXqAJwvUs9B2CP02",
@@ -7,7 +8,8 @@
 	"createdDate": 1620503633630,
 	"descriptionMarkdown": "Consumption /sec : 4 iron plate, 5 copper plate, 1 steel plate.\n\nProduces /sec : 1.25 Uranium rounds",
 	"fileName": "awdawadwawd.PNG",
-	"image": {
+	"image":
+	{
 		"height": 753,
 		"id": "7nIBjYB",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "75 Uranium rounds /min",
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true
 	}
 }

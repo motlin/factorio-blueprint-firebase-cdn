@@ -5,7 +5,8 @@
 	"fileName": "Reactor - 2x2.jpg",
 	"numberOfFavorites": 1,
 	"authorId": "YbVo5uIVqTeyHiAB6SZ7cZnpgMz2",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1148,
 		"height": 442,
@@ -19,10 +20,12 @@
 		"/production/robots/"
 	],
 	"title": "[WIP] 2x2 Nuclear Reactor - Tileable/Bots",
-	"favorites": {
+	"favorites":
+	{
 		"LHCGos5sfzNIgLs9cV2Zn1iBNi82": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "YbVo5uIVqTeyHiAB6SZ7cZnpgMz2"
 	}
 }

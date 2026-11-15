@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1p5z3dNwZtP88fQlJtfi3lU127G2"
 	},
 	"authorId": "1p5z3dNwZtP88fQlJtfi3lU127G2",
@@ -7,7 +8,8 @@
 	"createdDate": 1657626094841,
 	"descriptionMarkdown": "Two programmable timers to remind you to put the game down for a moment to eat, go to the toilet, or just go outside. Change the H signal on the combinator to set the duration of the timer in hours.\n\nThe first timer assumes your game is running at 60 UPS.\nThe second timer allows you to set an estimate for the UPS of your current save by changing the U signal on the combinator.",
 	"fileName": "Screenshot 2022-07-12 134109.png",
-	"image": {
+	"image":
+	{
 		"height": 502,
 		"id": "vWxe5Eg",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Touch Grass Timers",
-	"favorites": {
+	"favorites":
+	{
 		"tppVUr51ucQJY4YfntvNW9yhrHx2": true
 	}
 }

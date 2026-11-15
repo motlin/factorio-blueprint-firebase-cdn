@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03"
 	},
 	"authorId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03",
@@ -7,7 +8,8 @@
 	"createdDate": 1667992783208,
 	"descriptionMarkdown": "超高速搬送ベルト、4本分を超える生産力の限界突破を目指したBPです。\n\nただし鉄道への積み込みは構成の都合で、半分の速度しか出せません。\n\n87秒で16K個の作成ができるので、きっと誤差です。\n\n本BPは貨物列車4両編成を念頭に製作しています。",
 	"fileName": "線路.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "QUwuuor",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/other/"
 	],
 	"title": "毎分11Kの線路を生産する工場",
-	"favorites": {
+	"favorites":
+	{
 		"9hJLNNHcGbbHFt3TIp4ZZvXxqQ52": true
 	}
 }

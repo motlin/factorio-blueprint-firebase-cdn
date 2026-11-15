@@ -1,12 +1,14 @@
 {
 	"lastUpdatedDate": 1606222744442,
 	"title": "Simple Ghost ",
-	"favorites": {
+	"favorites":
+	{
 		"AqmwX0N6McbIKCeR8aM0LTTF1wR2": true,
 		"HthGYnAQUpVKfzc3rPsseHuFOfd2": true,
 		"qtCtD6N6IPVllLvNhjxbJgVK7eD2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "f4HVvifhB3fOyCpA5jsxPkMsJmH3"
 	},
 	"authorId": "f4HVvifhB3fOyCpA5jsxPkMsJmH3",
@@ -17,7 +19,8 @@
 	],
 	"createdDate": 1603463784621,
 	"descriptionMarkdown": "Simple Ghost made from lamps and constant combinators to change the colours.\nThe original design was on reddit but I couldn't find a blueprint for it so i made my own and changed it a bit.\nhttps://www.reddit.com/r/factorio/comments/6yo873/factorio_pixel_art/\nThere is coal on the transport belt of the green ghost to give it a black outline.\nTo change the colour just go to a combinator and change the selected colour.\n",
-	"image": {
+	"image":
+	{
 		"id": "kxD7vwe",
 		"type": "image/jpeg",
 		"width": 1920,

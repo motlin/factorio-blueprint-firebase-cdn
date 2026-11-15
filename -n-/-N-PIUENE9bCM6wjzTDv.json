@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QNpmNFTheoQNKELsG2k1Yz4YLt02"
 	},
 	"authorId": "QNpmNFTheoQNKELsG2k1Yz4YLt02",
@@ -7,17 +8,19 @@
 	"createdDate": 1649708758022,
 	"descriptionMarkdown": "Artillery outpost for late game expansion.\n\nWill automatically open the supply train station and stop firing when supplies run low. An artillery train station is there to allow temporarily parking extra firepower there.\n\nOne mod is used in the blueprint: \"More Long Inserters\". The long handed stack filter inserters help get good throughput when unloading the mixed supply wagon. Regular filter inserters would work too if you drop some of the less critical supply boxes that rarely get used but with this setup it can autonomously repair any item in the outpost.",
 	"fileName": "2022-04-14 17_42_55-Factorio 1.1.57.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "XFotBGD",
 		"type": "image/jpeg",
 		"width": 2560
 	},
 	"lastUpdatedDate": 1649980419893,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 8,
 	"title": "Artillery Outpost",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/2022-04-14%2017_42_55-Factorio%201.1.57.png?alt=media&token=5a72db3a-03ec-4a04-9256-24dc34ac0253",
-	"favorites": {
+	"favorites":
+	{
 		"udHlvZwtdRNAieUUoh09UDmXMqv1": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"8TUyd4Dm1TOQ6QkmHvXyhqhudc43": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,19 +8,21 @@
 	"createdDate": 1659479119325,
 	"descriptionMarkdown": "Connect one of the power stations to a robotport and set the robotport to read logistic network content.\n\nPlace down the blueprint: (Science buffer and content reader) for each of the seven science and make sure the robotport covers the passive provider chests.\n\nThis is a part of my City Watch blueprint. check it out: https://factorioprints.com/view/-N98bRHLoS0cWnI9RMUg\n\nMods Used: https://mods.factorio.com/mod/Dectorio\n\nCan easily change too vanilla colors, just change to output signal from the constant combinators to any desired color.",
 	"fileName": "Skärmavbild 2022-08-03 kl. 00.14.43.png",
-	"image": {
+	"image":
+	{
 		"height": 301,
 		"id": "9WGOkEb",
 		"type": "image/jpeg",
 		"width": 1505
 	},
 	"lastUpdatedDate": 1660166285023,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/circuit/indicator/"
 	],
 	"title": "Science Indicator",
-	"favorites": {
+	"favorites":
+	{
 		"lEPYdC58rvhWCgVGvgeoUBREKXf2": true,
 		"q9VzeT3cMeVAfsx8wDfWfjJ03h12": true,
 		"K7Uaemqxb6dFLdNq1pVlx8aUcLG3": true,

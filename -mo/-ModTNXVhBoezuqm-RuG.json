@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03"
 	},
 	"authorId": "TkZthH9T7XWu7BBk0uAbGUNNBQ03",
@@ -7,19 +8,21 @@
 	"createdDate": 1637078370621,
 	"descriptionMarkdown": "原発を１台で運用するよりも、２台で運用すれば隣接ボーナスで４倍お得です。\nウランの有効活用を第一に考え、燃料節約と自動復旧機能の制御回路が付属しています。\nマルチ環境のお供にいかがでしょうか。\n（参考までに、ボイラー88.8台分の発電量です。）",
 	"fileName": "原発2.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "gBCnPgt",
 		"type": "image/png",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1637078974819,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/nuclear/"
 	],
 	"title": "2 Nuclear reactor",
-	"favorites": {
+	"favorites":
+	{
 		"mgMfSWnWTzaNYmsKnuJV7PxgVVi1": true,
 		"KdRKWFy4TmXomOq2SZ8oTxIY3G12": true
 	}

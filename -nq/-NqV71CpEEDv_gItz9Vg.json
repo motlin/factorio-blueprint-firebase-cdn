@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HBjlBjUlyHOiOxsFzphgMADc0dJ3"
 	},
 	"authorId": "HBjlBjUlyHOiOxsFzphgMADc0dJ3",
@@ -7,19 +8,21 @@
 	"createdDate": 1707788482185,
 	"descriptionMarkdown": "a description:\n\nthis is just a test, SE 2nd space cience starter space base",
 	"fileName": "Capture du 2024-02-12 20-37-10.png",
-	"image": {
+	"image":
+	{
 		"height": 651,
 		"id": "vy2LwcD",
 		"type": "image/png",
 		"width": 329
 	},
 	"lastUpdatedDate": 1707788493444,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "a tittle this is just a test",
-	"favorites": {
+	"favorites":
+	{
 		"2hOapF2wfFRegXXfXsnyW6ecrmV2": true
 	}
 }

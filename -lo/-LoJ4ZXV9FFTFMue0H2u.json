@@ -1,6 +1,7 @@
 {
 	"numberOfFavorites": 10,
-	"author": {
+	"author":
+	{
 		"userId": "ZhBhxX51lDQoid0dfAFAMH55uIj1"
 	},
 	"authorId": "ZhBhxX51lDQoid0dfAFAMH55uIj1",
@@ -8,7 +9,8 @@
 	"createdDate": 1568000067836,
 	"descriptionMarkdown": "Compact and efficient smelting array for early game.<br>\n\nStone Furnace: Creates 2x fully saturated yellow belts<br>\nSteel Furnace: Creates 4x fully sutured yellow belts<br>\n\n<b>Inputs:</b><br>\n1x Lane of Coal<br>\n4x Lane Ore\n\n<b>Outputs:</b><br>\n1x Lane of Coal<br>\n2x Lane Plate (Stone Furnace) OR 4x Lane Plate (Steel furnace)",
 	"fileName": "0eNqdndtuXsdyh.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 1568,
 		"height": 1320,
@@ -24,7 +26,8 @@
 	],
 	"title": "Early game smelting (4-lanes)",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/0eNqdndtuXsdyh.png?alt=media&token=782e22a0-5c78-42a4-a265-13192a2b3ee4",
-	"favorites": {
+	"favorites":
+	{
 		"W3SObEod8PVZM2Df2YH8ySJKtF02": true,
 		"kp8VeiZpTEeubNoQWYebTNjEbdg2": true,
 		"wYexbdihmdg9U8DOP5G0yV7HpHj2": true,

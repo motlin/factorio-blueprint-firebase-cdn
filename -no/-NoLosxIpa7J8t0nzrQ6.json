@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4WJPvjTYJFRqraXcJ1TUTqpLPPU2"
 	},
 	"authorId": "4WJPvjTYJFRqraXcJ1TUTqpLPPU2",
@@ -7,19 +8,21 @@
 	"createdDate": 1705484980177,
 	"descriptionMarkdown": "I kicked off this project as a visualization exercise to show myself in real terms how much of which resources are going where.\n\nStarted with the number of structures required (assemblers/furnaces/cracking/etc) then laid out a pattern - in this case triangles of 9.\n\nThen let the spaghetti flow. Plates, stone, coal and crude oil (and water) in = purple science out\n\nAnd it works!",
 	"fileName": "Screenshot 2024-01-14 094428.png",
-	"image": {
+	"image":
+	{
 		"height": 1992,
 		"id": "i8EyWPN",
 		"type": "image/jpeg",
 		"width": 1665
 	},
 	"lastUpdatedDate": 1705485061502,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/science/"
 	],
 	"title": "Purple Science Spaghetti Pod 45 SPM",
-	"favorites": {
+	"favorites":
+	{
 		"MSvVzxizk8NhN8ETqzsOtMOgZag2": true,
 		"whRZSEdzupMC2x8usCsLtM1VLXz2": true
 	}

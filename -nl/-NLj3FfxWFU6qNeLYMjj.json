@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1673679408147,
 	"descriptionMarkdown": "8 rocket silos with two different set of launch options.\n\nThe first option is for the four silos in the middle to be launched together.\nThe second is for all the silos launch all together. \n\nBelow is how to do it:\n\nTurn on the constant combinator with output R2 to activate the rocket launch in the middle row. Turn on the constant combinator with output R8 to activate all the silos simultaneously.\n\nThe two lamps next to the constant combinators turn from red to green to indicate the launch is options is turned on.\n\nThe lights around the silos turns cyan / green when there is sufficient satelites.\n\nMod used:\n[Miniloader](https://mods.factorio.com/mod/miniloader).\n\nUpdates:\n-  March 12 2023 Added a splitter above the storage.\n-  March 5 2023 Updated the programmable speaker with the right configuration.\n-  March 4 2023 Updated the constant combinator to output a signal with R8 instead of R6 to enable all the silos launch simultaneously. The previous signal with R6 was dependent on the signal R2 to launch all 8 silos at once. The R2 signal had to be active and when the R6 was turned on all the rockets ( inner and outer ) was not synced when launched. \n- March 4 2023 Fixed yellow inserters in the middle row, right side, to read hand content to enable the programmable speaker to give an alarm when the 4 silos is launching. ",
 	"fileName": "Skärmavbild 2023-01-14 kl. 07.14.41.png",
-	"image": {
+	"image":
+	{
 		"height": 748,
 		"id": "XL9kKFT",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/beaconized/"
 	],
 	"title": "8 Rocket silos",
-	"favorites": {
+	"favorites":
+	{
 		"Pw7XXRu6AZfCwtNPUIE4KinjTax1": true,
 		"Dpg00JpLj5dryzwpMoZiqFBtxPw2": true,
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,

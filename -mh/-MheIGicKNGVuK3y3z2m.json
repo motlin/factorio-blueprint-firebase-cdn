@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mQm1hXU3ZNesnZ6MLWfHOS6EVp52"
 	},
 	"authorId": "mQm1hXU3ZNesnZ6MLWfHOS6EVp52",
@@ -7,7 +8,8 @@
 	"createdDate": 1629576043604,
 	"descriptionMarkdown": "Simple outpost Provider and Request station set with 1-4 train \nfor the construction of self-deploying bases.\n\n1. Setup the \"Building provider station\" in your base/mall\n2. Setup the \"Building requester stations\" near the site of the planned construction\n3. In the marked combinators, indicate the number of items required for transportation. (it is desirable to set the same values in the combinators of both stations). In order not to enter the number of items manually, you can use the \"BlueprintSignals\" mod (https://mods.factorio.com/mod/BlueprintSignals)\n4. Use the \"Reset\" combinator to reset the inventory counter\n\n",
 	"fileName": "Building train.jpg",
-	"image": {
+	"image":
+	{
 		"height": 711,
 		"id": "fXqQGZq",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Building train",
-	"favorites": {
+	"favorites":
+	{
 		"SS0ivWSelScggoritSCjMW2VOo32": true,
 		"YB1QeDGfTsU7j7Xk6vyU7uxs5SB3": true,
 		"ph81bAKnzSTPWTcokY5pLF0j6zi2": true

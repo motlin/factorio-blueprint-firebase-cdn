@@ -5,19 +5,22 @@
 		"/production/mall (make everything)/"
 	],
 	"title": "Nice Factory - low level mall that looks like a dick",
-	"favorites": {
+	"favorites":
+	{
 		"Rx05tVc1bXTsEg9epp4keX78h7A3": true,
 		"ZSo3cTYFKzXGLh6rKQpKqklfAWg2": true,
 		"7i9Oh5qiAvMdiy0Z1bGl97dTzG43": true,
 		"kX2ghFV7gAVebNBHRokcmXuNG6G2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "EQP9Tum6ShYzqrg9f9JoQ1K6AqB2"
 	},
 	"createdDate": 1604697757483,
 	"descriptionMarkdown": "- Only filter inserter needs to be researched (no circuits, no bots)\n- Supports producing 73 different items\n- Each ball shuffles and balances 4 items one side of track\n- Inputs: metal plates + coal, stone + coal, copper plates\n- Can be started small, and extended (grown) when needed\n- Any number of items can be requested by changing size of chests\n- Highly customizable, easy to build, easy to remember shape\n\n",
 	"fileName": "Screen Shot 2020-11-06 at 22.21.57.png",
-	"image": {
+	"image":
+	{
 		"width": 2174,
 		"height": 812,
 		"id": "fQNaGzx",

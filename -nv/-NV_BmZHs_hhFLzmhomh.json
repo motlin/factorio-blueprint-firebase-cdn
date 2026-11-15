@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "C5FJF6yasiRPYlpJqvWlouhTBKm2"
 	},
 	"authorId": "C5FJF6yasiRPYlpJqvWlouhTBKm2",
@@ -7,19 +8,21 @@
 	"createdDate": 1684251289930,
 	"descriptionMarkdown": "Only use the end segments once, the center segment can be used as many times inbetween as needed",
 	"fileName": "Screenshot 2023-05-16 103416.jpg",
-	"image": {
+	"image":
+	{
 		"height": 405,
 		"id": "rZbg00z",
 		"type": "image/jpeg",
 		"width": 462
 	},
 	"lastUpdatedDate": 1684251290103,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
 	"title": "Kovarex Enrichment",
-	"favorites": {
+	"favorites":
+	{
 		"EjSHhVgEQqXSW0Gzsop0tOowR153": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "LQdRSCAgo4Z9NcSY1JKKVB85bEV2"
 	},
 	"authorId": "LQdRSCAgo4Z9NcSY1JKKVB85bEV2",
@@ -7,7 +8,8 @@
 	"createdDate": 1617813155516,
 	"descriptionMarkdown": "One depot for all trains. Single trains are dispatched per incoming signal. \nIf requested trains aren't availiable the signals are saved in a memory cell and sent through the depot again every few seconds until suitable trains arrive.  \n\n\nSetup:\n\n* Depot: Place main part, as many segments as you want, and top part. Connect Depot (IN) and requester stations with green wire.\n\n* Requester station: The constant combinator defines the item that is going to be requested and the amount that activates the station. Example: Copper Plate (1000) is going to activate the station and send one copper plate signal when plate supply is below 1000.\nTo set it up you can use your normal stations, connect all chests with red and paste the requester blueprint over it. Set the combinator. Turn it on when depot is ready and connected. Don't forget the turn on part.\n\n* Trains: Check the train included in the Blueprint. You could also name all stations requesting the same item the same. Try what works best. Wait condition for the depot is [If [item] > 0].\nhttps://mods.factorio.com/mod/TrainSkipFulfilledStation makes empty/full trains skip active requester/provider stations which might give you more options to scedule your trains.\n\n",
 	"fileName": "Depot.jpg",
-	"image": {
+	"image":
+	{
 		"height": 964,
 		"id": "kTYce65",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/mods/other/"
 	],
 	"title": "Smart Train Depot",
-	"favorites": {
+	"favorites":
+	{
 		"V72kQS5lbLWSjObhJ5MwzNuHVHk2": true,
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true,
 		"5wSu2wrBTdanqyClOZmGGNyoEeq1": true,

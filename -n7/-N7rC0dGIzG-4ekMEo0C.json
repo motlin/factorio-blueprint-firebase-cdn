@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JiNiK0d5JYUgMIJl5kCiMQCBbgJ3"
 	},
 	"authorId": "JiNiK0d5JYUgMIJl5kCiMQCBbgJ3",
@@ -7,7 +8,8 @@
 	"createdDate": 1658783537914,
 	"descriptionMarkdown": "Insert iron plates to splitters and green circuits to tunnel. This blueprint is not balanced, but better than nothing. Works for K2+SE. Reiqures tons of iron (as always). If you wish, you can replace yellow inserters to blue.",
 	"fileName": "red logistics.png",
-	"image": {
+	"image":
+	{
 		"height": 921,
 		"id": "Did3EuB",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/belt/fast transport belt (red)/"
 	],
 	"title": "K2 red logistics",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true
 	}
 }

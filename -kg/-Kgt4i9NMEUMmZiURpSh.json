@@ -6,12 +6,14 @@
 		"/mods/vanilla/",
 		"/version/0,14/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "JPSc9gpwBBSo5or5CAXrzE0VUOk1"
 	},
 	"descriptionMarkdown": "10-tall full inserter production.\n\nInputs:\n - 1 belt of Iron Plate\n - 1 50/50 belt of green and red circuits\n\nOutputs passive provider chests for:\n - 200x Stack Filter inserter\n - 200x Stack inserter\n - 200x Fast inserter\n - 200x Filtered inserter\n - 100x Long Handed inserter\n\nRequests yellow inserters from the logistics network, if any, and produces them if not.\nThere are no ratios or anything here, it's just produced when it can be produced. All production is staggered so the next inserter in the chain won't be produced unless there's at least some of the previous one present.",
 	"fileName": "bp-inserters-fs8.png",
-	"image": {
+	"image":
+	{
 		"height": 980,
 		"id": "HRI2lOx",
 		"type": "image/png",
@@ -23,7 +25,8 @@
 	"createdDate": 1491311452986,
 	"lastUpdatedDate": 1499474812408,
 	"title": "Beaconed Inserter Stack",
-	"favorites": {
+	"favorites":
+	{
 		"SaeqbpTV6SV1cNDNj8ma31f43y93": true,
 		"x737lAhQ3Fcc8KAF6f2NLu8kWlm2": true,
 		"jAkdXy5WbcR7jxFHObSZ3JQDnyr2": true,

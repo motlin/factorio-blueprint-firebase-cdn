@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Van39hhfMBewyp3OnNyYmLCzKGx2"
 	},
 	"authorId": "Van39hhfMBewyp3OnNyYmLCzKGx2",
@@ -7,7 +8,8 @@
 	"createdDate": 1644644520847,
 	"descriptionMarkdown": "Compressed version of https://factorioprints.com/view/-LwNUKulPX0qx-HORanl\n\nYou input item counts on the red wire on the power pole, the circuit outputs stack counts on both wires on the leftmost constant combinator.\n\ne.g. put in 500 iron plate and 7 locomotive, get out 5 iron plate and 2 locomotive (the number of stacks those items would make).\n\nYou could eliminate two more constant combinators by rearranging the signals more. I stopped here because it looks nice and the signals are still mostly sorted.",
 	"fileName": "counter_of_stacks_compressed.png",
-	"image": {
+	"image":
+	{
 		"height": 272,
 		"id": "aGWZfm1",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/other/"
 	],
 	"title": "Calculator of Stacks (compressed)",
-	"favorites": {
+	"favorites":
+	{
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true
 	}
 }

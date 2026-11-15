@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RagIosMBQDZroFFgRFm9VC4RV4f1"
 	},
 	"authorId": "RagIosMBQDZroFFgRFm9VC4RV4f1",
@@ -7,20 +8,22 @@
 	"createdDate": 1680098987423,
 	"descriptionMarkdown": "Concrete maker. 10 concrete per second.",
 	"fileName": "concrete maker.png",
-	"image": {
+	"image":
+	{
 		"height": 1266,
 		"id": "tlQHpUL",
 		"type": "image/png",
 		"width": 567
 	},
 	"lastUpdatedDate": 1680098987789,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/",
 		"/mods/krastorio/"
 	],
 	"title": "Krastorio/Space exploration Concrete maker 10/s",
-	"favorites": {
+	"favorites":
+	{
 		"sE16XWAM00RtbuJljr7cSpGvj5m2": true
 	}
 }

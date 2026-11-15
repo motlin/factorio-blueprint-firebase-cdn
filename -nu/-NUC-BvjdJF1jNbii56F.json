@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,20 +8,22 @@
 	"createdDate": 1682771595311,
 	"descriptionMarkdown": "#### A wall defense system inspired by:\n##### [Bladjomir](https://www.youtube.com/@BladjomirGaming/featured) [Ultimate Alert/Alarm System](https://www.youtube.com/watch?v=76VP47JOjZg) I founded on youtube.\n\nThe wall is tileable and divided into segments. Each segment has its own warning system when there is ammunition delivered to the gun turrets. When the filtered inserters delivers ammunition to the metal boxes a countdown timer is activeded and the green lights starts to flash red.\n\nThe filtered inserters has an easy priority changer based on how much each metal box contains the different type of ammunition. Can be changed thru the combinators.\n\nThe wall system is easiest to build with my [Smart supply system ](https://factorioprints.com/view/-NUC-JWRM9mfkyjgv7zQ)",
 	"fileName": "Skärmavbild 2023-04-29 kl. 13.00.49.png",
-	"image": {
+	"image":
+	{
 		"height": 1125,
 		"id": "eN4qwy1",
 		"type": "image/jpeg",
 		"width": 1451
 	},
 	"lastUpdatedDate": 1682771640524,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Wall defense system",
-	"favorites": {
+	"favorites":
+	{
 		"xzpFbvqX3Dh9tNPNTEB0EUzhvM13": true,
 		"hgWBHVLsWjOWQfgG5mJjioaokb32": true,
 		"FZBtFEpS13N87hKr26AjNJlgda92": true

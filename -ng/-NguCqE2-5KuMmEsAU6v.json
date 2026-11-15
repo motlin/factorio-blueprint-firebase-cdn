@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "aNJ7pBYFysRc6WFAhYBQPVoFsz32"
 	},
 	"authorId": "aNJ7pBYFysRc6WFAhYBQPVoFsz32",
@@ -7,7 +8,8 @@
 	"createdDate": 1697488790585,
 	"descriptionMarkdown": "Save 1 U-235 from the Kovarex Enrichment output and store it in a container.\nIt is basically a separation proces based on a count from the belt + robotarm. Also with an extra reset function (using the constant combinator).\nYou will get 1x U-235 in a container from the 41x U-235 output total and the Kovarex Enricher will keep working happily.",
 	"fileName": "Kovarex_Enrichment_Separate_1_U-235.png",
-	"image": {
+	"image":
+	{
 		"height": 856,
 		"id": "8LAR6fR",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/kovarex enrichment/"
 	],
 	"title": "Save 1 U-235 from Kovarex output",
-	"favorites": {
+	"favorites":
+	{
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}

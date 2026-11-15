@@ -1,6 +1,7 @@
 {
 	"title": "Red Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"3s44Y9RFMIcpXAoCqrBoSNRhoJt2": true,
 		"BVlMCttjcbSxTm6XWqDyIy2vBWU2": true,
 		"78H2kadyj0cdigv7rjQFxXPbdXx1": true,
@@ -235,13 +236,15 @@
 		"/version/0,15/"
 	],
 	"numberOfFavorites": 223,
-	"author": {
+	"author":
+	{
 		"userId": "4POMqXHwmtatNNqubcNRuFoCYml2"
 	},
 	"createdDate": 1500145871172,
 	"descriptionMarkdown": "2 Modular variants of Red Circuit production\n- Modular design to fill a Red Belt\n- Modular design to fill a Blue Belt\n\nThis blueprint is part of the \"Base-in-a-Book\" Tutorial series by Nilaus: https://goo.gl/rGdWWV",
 	"fileName": "12.PNG",
-	"image": {
+	"image":
+	{
 		"id": "T5WlY0M",
 		"type": "image/jpeg",
 		"width": 1027,

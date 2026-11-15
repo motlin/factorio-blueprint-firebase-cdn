@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eJU58zAmn2bNmzq1KbVvlKmXy9a2"
 	},
 	"authorId": "eJU58zAmn2bNmzq1KbVvlKmXy9a2",
@@ -7,7 +8,8 @@
 	"createdDate": 1621946605892,
 	"descriptionMarkdown": "robo rush but it's SUSHI.\n\n- will slowly produce robots and feed them in your network.\n- only requires basic materials (Iron plates, Copper plates, Coal, Crude oil, Water)\n- has fully beacon + module version, with an update planner. (produce a handful of robots per minute when updated)\n- sushi belt is managed by circuit network. everything added/withdrawn from the belt tracked.\n- pipe spaghett' will ensure no deadlock comes from oil processing\n- does NOT require more than necessary blue science\n- have a special \"build-it yourself\" chest that contains all necessary materials for crafting modular armor + 11 solar panels + 3 personal batteries MKI + 2 portable roboports\n\nnotes : \n- do not feed the sushi belt until the blueprint is fully built. otherwise IT WILL NOT WORK :)\n- use of separate power (solar) for combinators, they are sensitive to black-outs, do NOT connect them to the power grid.\n\n",
 	"fileName": "Untitled-1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 842,
 		"id": "jDlLVIl",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/beaconized/"
 	],
 	"title": "robo rush (SUSHI edition)",
-	"favorites": {
+	"favorites":
+	{
 		"rOf2UdMQ2fOUVMX2Pf6mzRQmbx22": true,
 		"pmUKxGbhJQZckhG2WfhhKsj2CEj2": true
 	}

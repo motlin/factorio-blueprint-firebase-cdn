@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9x0jv3nuObRrM4Tkg0h00dmAws83"
 	},
 	"authorId": "9x0jv3nuObRrM4Tkg0h00dmAws83",
@@ -7,7 +8,8 @@
 	"createdDate": 1659672104632,
 	"descriptionMarkdown": "A safe railway crossing for players.\nAuto-prioritizes - if a person is there, the train will stop. If a train is about to pass, the gate will lock.\nCan be expanded to add more gates.\n\nContains a blueprint book with all 4 variations of the blueprint.",
 	"fileName": "Safe railway crossing.png",
-	"image": {
+	"image":
+	{
 		"height": 363,
 		"id": "5Zb9JtK",
 		"type": "image/png",
@@ -24,7 +26,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Auto-Prioritizing Safe Railway Crossing",
-	"favorites": {
+	"favorites":
+	{
 		"hxTZuEEgETSkPjmuO9llg2T7bQe2": true,
 		"4zZAl7jOquQV8O11N7DUfviD3MH3": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true

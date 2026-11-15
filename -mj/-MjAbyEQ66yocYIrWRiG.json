@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fEwVca6SlZYoqFIfh81R8L0ZK742"
 	},
 	"authorId": "fEwVca6SlZYoqFIfh81R8L0ZK742",
@@ -7,7 +8,8 @@
 	"createdDate": 1631208859704,
 	"descriptionMarkdown": "Offload Station for a train with 4 cargo wagons\nNo station in blueprint for ez rotate",
 	"fileName": "Screenshot 2021-09-09 193354.png",
-	"image": {
+	"image":
+	{
 		"height": 944,
 		"id": "dJZcr1x",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "Offload Station 4x",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true
 	}
 }

@@ -3,7 +3,8 @@
 	"createdDate": 1576273983198,
 	"descriptionMarkdown": "A different take on Kovarex. Both Tileable and stackable. No circuit networks. \nJust add *Minimum* of 80 U-235 to the steal chest for one set of 4 centrifuges but that will have the slowest ramp up time to get all centrifuges working. I'd suggest 486 U-235 to get them all spun up initially.. \nThe centrifuge section (From underground belt to underground belt) can be stacked. I've tested it up to 16 sets and works great. Though the initial minimum U-235 will need to be increased. Tested at 240 and is ok but REALLY takes a while to get all of them spun up. About 4k should spin all 16 sets up initially.\nI've used requestor chests for the U-238 just for building and testing. Can supply it anyway you'd like.\nThe input/processing/output sections as a whole can be tiled. I'll add another blueprint for a large scale LTN tied version later.\nLet me know if you have questions.\n\n\n",
 	"fileName": "Kovarex_Recirculator.PNG",
-	"image": {
+	"image":
+	{
 		"height": 494,
 		"id": "ZMms0GI",
 		"type": "image/png",
@@ -13,14 +14,16 @@
 		"/power/kovarex enrichment/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2"
 	},
 	"authorId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2",
 	"lastUpdatedDate": 1576273983679,
 	"numberOfFavorites": 3,
 	"title": "Kovarex Recirculator",
-	"favorites": {
+	"favorites":
+	{
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true,
 		"Nyd6o7pm2oTX6Mvk3ntq2kxehOB3": true,
 		"37OYl37SGwP89oJfYqKrYXnFcqh2": true

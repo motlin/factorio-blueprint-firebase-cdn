@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "S9KWVdfq1PeX0JgdNrtICQNGbMq2"
 	},
 	"authorId": "S9KWVdfq1PeX0JgdNrtICQNGbMq2",
@@ -7,14 +8,15 @@
 	"createdDate": 1655067946756,
 	"descriptionMarkdown": "This blueprint produces 3/s of either saphirite, stiratite, rubyte, or bobmonium ore a second (though it does saphirite by default) through slag slurry processing. It's also slightly sulfur positive and I couldn't fit in a clarifier, so extra sulfur is stored in a chest that will have to be cleared every 46 hours. The only inputs are 0.3 charcoal/s, 1 offshore pump of water, and 13MW of power. These can be tiled by overlapping the left and right water pipes.\n\n**Setup:** Put 8 filter frames in each assembler, put some sulfur in the topmost chemical plant, connect the belts to charcoal, and connect the pipes to an offshore pump. These can be tiled by overlapping the left and right water pipes.",
 	"fileName": "screenshot-tick-9551347.png",
-	"image": {
+	"image":
+	{
 		"height": 6000,
 		"id": "buBuBb1",
 		"type": "image/jpeg",
 		"width": 600
 	},
 	"lastUpdatedDate": 1655068077440,
-	"numberOfFavorites": 7,
+	"numberOfFavorites": 11,
 	"tags": [
 		"/general/early game/",
 		"/mods/angels/",
@@ -25,7 +27,8 @@
 		"/mods/bobs/"
 	],
 	"title": "[Seablock] Tileable 3/s Ore Early Game",
-	"favorites": {
+	"favorites":
+	{
 		"3uXmhXaifFTr6LiEUsahOoO0EEa2": true,
 		"we7GMANN5SYFeddgkztRoERAX3n2": true,
 		"WxUodqZd1GUsMpRGeuNvb4Mv0L72": true,

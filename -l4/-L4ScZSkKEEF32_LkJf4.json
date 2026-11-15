@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 142,
 		"id": "4oaJFWm",
 		"type": "image/png",
@@ -8,7 +9,8 @@
 	"lastUpdatedDate": 1517695458560,
 	"numberOfFavorites": 2,
 	"title": "Beaconed Smelting",
-	"author": {
+	"author":
+	{
 		"userId": "dc23CnC0kOPtsqgexHp47HcGm7s2"
 	},
 	"authorId": "dc23CnC0kOPtsqgexHp47HcGm7s2",
@@ -21,7 +23,8 @@
 		"/production/smelting/",
 		"/general/beaconized/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"GE6dWRZP5ocPZDzAiXVkaSpyJzi2": true,
 		"NudzcqZdMsTY6kjJdxb9JMtRZKQ2": true
 	}

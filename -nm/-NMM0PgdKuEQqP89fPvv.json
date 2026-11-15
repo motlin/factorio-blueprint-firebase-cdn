@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "XkkMZ4DFtxd2811mHi15GddKkzi2"
 	},
 	"authorId": "XkkMZ4DFtxd2811mHi15GddKkzi2",
@@ -7,7 +8,8 @@
 	"createdDate": 1674349751152,
 	"descriptionMarkdown": "A train unloading station that only takes six tiles and unload four cart trains into four lanes, designed for busses.",
 	"fileName": "6 tiles 4 lane unloading.png",
-	"image": {
+	"image":
+	{
 		"height": 1371,
 		"id": "5YhbFbj",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Six tiles four lane train unloading.",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true
 	}
 }

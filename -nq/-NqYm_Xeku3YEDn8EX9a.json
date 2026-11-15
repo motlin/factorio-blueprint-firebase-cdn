@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "iwLYtbixrxMVaaJle8He9xwlGut2"
 	},
 	"authorId": "iwLYtbixrxMVaaJle8He9xwlGut2",
@@ -7,21 +8,23 @@
 	"createdDate": 1707849963732,
 	"descriptionMarkdown": "#### Fundamental building blocks of digital circuits for storing and synchronizing data\n\n- Clock\n- One Pulse Signal\n- SR Latch\n- Gated D Latch\n- Synchronized D Latch\n- Shift Registers\n\nIf you have any requests, let me know! ",
 	"fileName": "20240213114359_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1246,
 		"id": "CgjbJDx",
 		"type": "image/jpeg",
 		"width": 1677
 	},
 	"lastUpdatedDate": 1707850812857,
-	"numberOfFavorites": 7,
+	"numberOfFavorites": 8,
 	"tags": [
 		"/mods/vanilla/",
 		"/circuit/indicator/",
 		"/circuit/counter/"
 	],
 	"title": "Fundamentals of Digital Circuitry",
-	"favorites": {
+	"favorites":
+	{
 		"1v6Ja7M59KORPB8z6APCENuYJ982": true,
 		"cIlo0D7b08MLYmeuFIv67HSSK862": true,
 		"Pow2Zpqe0zgYevOQnenOx0CjkuO2": true,

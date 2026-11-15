@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "AsGlduNeQBZVb52NBdoW4aCRhwu1"
 	},
 	"authorId": "AsGlduNeQBZVb52NBdoW4aCRhwu1",
@@ -7,7 +8,8 @@
 	"createdDate": 1657278038755,
 	"descriptionMarkdown": "Latency tester how it works. it reads the signal pulse and it will tell you what is the latency on that signal.\nThare is 2 inputs on latency tester Arithmetic combinator and constant combinator. Arithmetic combinator input is only for pulse signals,constant combinator for constant singnals.\n\n",
 	"fileName": "latency meter.PNG",
-	"image": {
+	"image":
+	{
 		"height": 811,
 		"id": "5p46deg",
 		"type": "image/png",

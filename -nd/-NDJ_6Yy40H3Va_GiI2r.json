@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pkwfh0sQyiaU8knuqrLpR7Uhbm83"
 	},
 	"authorId": "pkwfh0sQyiaU8knuqrLpR7Uhbm83",
@@ -7,7 +8,8 @@
 	"createdDate": 1664645101950,
 	"descriptionMarkdown": "Detects if a train is stuck (for example because it has been attacked) and reports it by enabling an alter speaker.",
 	"fileName": "factorio_cW4oGlc4QY.png",
-	"image": {
+	"image":
+	{
 		"height": 806,
 		"id": "WEQYVFw",
 		"type": "image/jpeg",

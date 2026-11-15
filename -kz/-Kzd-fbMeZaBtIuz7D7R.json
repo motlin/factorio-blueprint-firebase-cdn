@@ -1,6 +1,7 @@
 {
-	"numberOfFavorites": 42,
-	"author": {
+	"numberOfFavorites": 47,
+	"author":
+	{
 		"userId": "YO8PFuUK12N6j2jaZZUzcPQjvD92"
 	},
 	"authorId": "YO8PFuUK12N6j2jaZZUzcPQjvD92",
@@ -8,7 +9,8 @@
 	"createdDate": 1511442791009,
 	"descriptionMarkdown": "This is just a edited version of Nilaus's \"Main Bus splitting\" \n\nIt has the same blueprints as the original but i added the other direction so you can split either side and either direction.\n\nand i also added a red belt and blue belt alternative.",
 	"fileName": "2017-11-23 13_01_18-Factorio 0.15.37.png",
-	"image": {
+	"image":
+	{
 		"height": 716,
 		"id": "4hY1b4C",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Main bus splitters",
-	"favorites": {
+	"favorites":
+	{
 		"lPwPVK5Z07bgzrcQqsXJ1q8I3hp2": true,
 		"xY9rEKNEQMbXOOplxstm479GMBc2": true,
 		"045KdRXaUxRheTe5vlrxfvnZlC22": true,

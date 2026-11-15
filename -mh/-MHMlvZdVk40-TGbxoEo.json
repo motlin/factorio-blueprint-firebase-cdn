@@ -1,11 +1,12 @@
 {
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/train/track/",
 		"/train/right-hand-drive/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"EZzuXBc9DqeGYraggmwhloVCSP12": true,
 		"doFKe9zfXYbmzJTM5vjWrdgOzPO2": true,
 		"n87XMdzsh4Uw1AaxWEhwqErWk7H2": true
@@ -15,11 +16,13 @@
 	"createdDate": 1600274282968,
 	"fileName": "Screen Shot 2020-09-16 at 18.36.31.png",
 	"lastUpdatedDate": 1600328237091,
-	"author": {
+	"author":
+	{
 		"userId": "zcgRyttRbPZFEHXKbcvv2l6ZQPI2"
 	},
 	"descriptionMarkdown": "Simple straight wall with laser turrets, including 2-lane-rails with right-hand-driving. Block signals at the beginning of the blueprint. Includes large power poles with light and red and green circuits, radar and robo ports. Three power poles long.",
-	"image": {
+	"image":
+	{
 		"height": 1032,
 		"id": "w0Fxpm2",
 		"type": "image/jpeg",

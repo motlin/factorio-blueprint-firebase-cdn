@@ -5,18 +5,21 @@
 	"createdDate": 1572157189166,
 	"fileName": "MirroredOil.png",
 	"lastUpdatedDate": 1572158058545,
-	"favorites": {
+	"favorites":
+	{
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
 		"M76bmksp1vVT8lWLyyVOlPT1LKU2": true,
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"f3yBydSEjPSRE2kAW8F34KxEa7Q2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "q4Wic4uh2hSwwX7VD7NB5ezoWMA2"
 	},
 	"descriptionMarkdown": "Input:  1826 Water/s, 1110 Oil/s\n\nOutput:  1660 PG/s\n\nhttps://kirkmcdonald.github.io/calc.html#data=0-17-60&rate=s&rp=4&cp=2&min=4&fuel=nuclear-fuel&belt=express-transport-belt&dm=p3&db=s3&dbc=16&items=petroleum-gas:f:20.92&modules=advanced-oil-processing:;s3:20",
-	"image": {
+	"image":
+	{
 		"id": "ypfe7yh",
 		"type": "image/jpeg",
 		"width": 1824,

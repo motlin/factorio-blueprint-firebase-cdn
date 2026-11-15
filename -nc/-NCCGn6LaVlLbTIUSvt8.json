@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CPjJMIMpKcViWz5lPqjidUT0Zu12"
 	},
 	"authorId": "CPjJMIMpKcViWz5lPqjidUT0Zu12",
@@ -7,7 +8,8 @@
 	"createdDate": 1663448855058,
 	"descriptionMarkdown": "constant combinator = max train limit\nfirst arithmetic = total number of  resources held by one train ",
 	"fileName": "Screenshot 2022-09-17 170720.png",
-	"image": {
+	"image":
+	{
 		"height": 487,
 		"id": "BrwBXMB",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/train/loading station/"
 	],
 	"title": "Dynamic Train Limit",
-	"favorites": {
+	"favorites":
+	{
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
 		"fjiDOvTIwuZynsDOq75Kf3qcG2n2": true
 	}

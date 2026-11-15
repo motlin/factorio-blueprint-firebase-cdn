@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "joTBR0dVWZNmtWJSHrBK3bBejhT2"
 	},
 	"authorId": "joTBR0dVWZNmtWJSHrBK3bBejhT2",
@@ -7,7 +8,8 @@
 	"createdDate": 1661253943132,
 	"descriptionMarkdown": "##### [EN] Modular production of Logistic (GREEN) science packs.\n- Inputs: metal plate, copper plate (see filter inserters)\n- Outputs: Green Science Pack (Excelsior!)\n\nI suggest connecting it to a ring belt where one side has metal and the other side is copper plates.\n<br/>\n<br/>\n##### [RU] Модуль производства ~Логистических Исследовательский Пакетов~ Зеленых Банок.\n- Вход: железная плита, медная плита (см. фиолетовые манипуляторы)\n- Выход: зеленые банки (Восхитительно!)\n\nЗавод можно подключить к закольцованной ленте, где на одной стороне железо, а на другой медь.\n\nAuthor: [hyper_boar on twitch.tv](https://www.twitch.tv/hyper_boar)",
 	"fileName": "Logistic_Science_Pack_Green_03.png",
-	"image": {
+	"image":
+	{
 		"height": 511,
 		"id": "nVaGeWi",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/production/science/"
 	],
 	"title": "Logistic (GREEN) science pack [EN,RU]",
-	"favorites": {
+	"favorites":
+	{
 		"nDbXSZ0ZBEOYUsryUakZHolRS7g1": true,
 		"a0dYpep1dsWYHwMvrOhKQWwg7J92": true,
 		"Z3v1YwwuMOUJtvLfnsqrJKQV4Ua2": true,

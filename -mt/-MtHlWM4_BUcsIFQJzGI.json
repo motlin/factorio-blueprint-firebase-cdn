@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OicZPUTZZkVULGMiEgIEforwpSo2"
 	},
 	"authorId": "OicZPUTZZkVULGMiEgIEforwpSo2",
@@ -7,7 +8,8 @@
 	"createdDate": 1642066220691,
 	"descriptionMarkdown": "Credit to `u/NeoVortexUltimate` for this on [this thread](https://www.reddit.com/r/factorio/comments/kb3xdy/beaconed_module_3_production_layout/).\n\nI implemented this from their image, and made a couple of changes:\n\n1. This is now symmetrical along the vertical beacon axis.\n1. The inputs are specified in the constant combinators - this includes the position on the belt for the purple circuits (left or right half-belt)!",
 	"fileName": "Screenshot 2022-01-13 202934.png",
-	"image": {
+	"image":
+	{
 		"height": 1450,
 		"id": "50AEsI0",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Beaconed Modules [17.5/min]",
-	"favorites": {
+	"favorites":
+	{
 		"ueNR3iTMlaYhMquZne8o8zweUDS2": true,
 		"DDATVObozBOtqtSn2YDdDJPDogJ2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,

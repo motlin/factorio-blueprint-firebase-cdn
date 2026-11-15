@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ZuDcf14m2EeZ0BZ7kcKzMsBECHF2"
 	},
 	"authorId": "ZuDcf14m2EeZ0BZ7kcKzMsBECHF2",
@@ -7,7 +8,8 @@
 	"createdDate": 1636407496738,
 	"descriptionMarkdown": "My current best 2 lane intersection, designed for a balance of throughput and compactness. It has an extra left turn lane to improve throughput on left turns, since that's generally the bottleneck of an intersection.\n\nTest results on v4.1 of Hans Joachim's throughput tester: 1: 91, 2: 66, 3: 68 or 78 (depending on whether the trains settle into two directions going and the others stuck waiting or all directions going in alternating pairs).\n\nThe design cannot be converted to LHD because of signal positions.",
 	"fileName": "Junction1_78451017_1440x1440.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "mQ6dobn",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 	],
 	"title": "High-ish throughput 2 lane intersection",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Junction1_78451017_1440x1440.png?alt=media&token=da6aeef9-995e-487e-9675-5f76452d2cfd",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true
 	}
 }

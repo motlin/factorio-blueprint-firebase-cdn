@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fnGDSMx6A8fD5QxKdlwUewZVGdg1"
 	},
 	"authorId": "fnGDSMx6A8fD5QxKdlwUewZVGdg1",
@@ -7,7 +8,8 @@
 	"createdDate": 1616889748995,
 	"descriptionMarkdown": "# Infinitely Tileable Reactor Array\nEach cell contains 16 reactors, 2.4 GW power output (2.56 GW theoretical maximum, 2.3~2.4 GW actual due to wierd fluid mechanics)\n\nRequires landfill or inland pumps, pumps not included in blueprint, but spaces for pumps were allocated (see screenshot)\n\n*Infinitely tileable*\n\n*Rectangle shaped*\n\n*No power pole spaghetti*",
 	"fileName": "20210328075612_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1278,
 		"id": "V2WAGak",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/general/tileable/"
 	],
 	"title": "2.4 GW Infinitely Tileable Reactor Array",
-	"favorites": {
+	"favorites":
+	{
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true
 	}
 }

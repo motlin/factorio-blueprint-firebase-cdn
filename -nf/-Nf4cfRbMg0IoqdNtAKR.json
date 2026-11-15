@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "v5QVvKs2qQZ5zfXzSupB4lRgNZI3"
 	},
 	"authorId": "v5QVvKs2qQZ5zfXzSupB4lRgNZI3",
@@ -7,7 +8,8 @@
 	"createdDate": 1695532891377,
 	"descriptionMarkdown": "This is a run at a all in one station for Vanilla. You can drop any manufacturing here and it will work. Set the Combinator with negative values for the ingredients and positive value for the result.  Drop the manufacturing device and set trains up to pick up from the feeder sites. 2 exceptions, time is needed for Kovarex as well as having the pickup train visit the Export station and for Satelite, simplify the formula down (Recipe total items needed is over 240 which doesn't play well with set Combinators)",
 	"fileName": "Ultra_Station.png",
-	"image": {
+	"image":
+	{
 		"height": 808,
 		"id": "deSTHuw",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/other/"
 	],
 	"title": "All in one",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true
 	}
 }

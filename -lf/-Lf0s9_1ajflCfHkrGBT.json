@@ -1,19 +1,21 @@
 {
 	"fileName": "mall.jpg",
-	"image": {
+	"image":
+	{
 		"width": 1621,
 		"height": 1957,
 		"id": "oL68diz",
 		"type": "image/jpeg"
 	},
 	"lastUpdatedDate": 1559498770478,
-	"numberOfFavorites": 12,
+	"numberOfFavorites": 11,
 	"tags": [
 		"/production/mall (make everything)/",
 		"/version/0,17/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"mTiuvlps0JPVw3tHfnnB64K9LLf1": true,
 		"LIKibBUM2ggS8zqXtt09PJoef592": true,
 		"kqobDbZQs2eGcP7i3q4eN8Ouob93": true,
@@ -30,7 +32,8 @@
 	"descriptionMarkdown": "Mall. Work in progress.",
 	"createdDate": 1558030887454,
 	"title": "Production Mall",
-	"author": {
+	"author":
+	{
 		"userId": "oFqnuTnk6YNTjcCvbFz7c23IYKs2"
 	},
 	"authorId": "oFqnuTnk6YNTjcCvbFz7c23IYKs2"

@@ -1,6 +1,7 @@
 {
 	"createdDate": 1586920753847,
-	"image": {
+	"image":
+	{
 		"height": 932,
 		"id": "ku8sEWi",
 		"type": "image/png",
@@ -9,7 +10,8 @@
 	"lastUpdatedDate": 1586920879925,
 	"numberOfFavorites": 4,
 	"title": "trains for everyone, diagonals",
-	"favorites": {
+	"favorites":
+	{
 		"w7xcx8QWxjYgvqHWjPsRBn3n8Qp2": true,
 		"Y7JipAsSRAShT2mPn4ZxWr15MZG2": true,
 		"qkeFa1DV9BS4lrpu3kRWxrIj2kh2": true,
@@ -25,7 +27,8 @@
 		"/mods/vanilla/",
 		"/train/track/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "VcsHdLoWOWXaNCFUbK5nMwpmbP22"
 	}
 }

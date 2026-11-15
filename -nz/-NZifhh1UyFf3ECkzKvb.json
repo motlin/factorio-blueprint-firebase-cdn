@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JxslpagPO2XEl7et3YQbvreQ5IQ2"
 	},
 	"authorId": "JxslpagPO2XEl7et3YQbvreQ5IQ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1688705358725,
 	"descriptionMarkdown": "Outpost supply request. Choose items to supply in constant combinator. Station will enable if any items in the logistic network are below par, filer inserter will only grab missing items out of supply train.",
 	"fileName": "Simple Supply Request.png",
-	"image": {
+	"image":
+	{
 		"height": 1621,
 		"id": "ynCu7Xk",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Outpost Supply Request",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2"
 	},
 	"authorId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2",
@@ -7,19 +8,21 @@
 	"createdDate": 1671220969097,
 	"descriptionMarkdown": "Universal \"Mesh\" Station with auto trashing",
 	"fileName": "cybersyn_outpost_statiaon.png",
-	"image": {
+	"image":
+	{
 		"height": 1468,
 		"id": "RG0vbii",
 		"type": "image/jpeg",
 		"width": 2780
 	},
 	"lastUpdatedDate": 1671220969514,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/loading station/"
 	],
 	"title": "Cybersyn Outpost Station",
-	"favorites": {
+	"favorites":
+	{
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true
 	}
 }

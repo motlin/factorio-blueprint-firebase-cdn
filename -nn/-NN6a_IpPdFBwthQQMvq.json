@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8khRB5MIBbYEZDBp1SIsuiZ0Yat1"
 	},
 	"authorId": "8khRB5MIBbYEZDBp1SIsuiZ0Yat1",
@@ -7,7 +8,8 @@
 	"createdDate": 1675164800534,
 	"descriptionMarkdown": "A bootstrap base kludge for the Space Exploration mod. Based on VonFlaffenhausen's [Space Exploration Starter Base](https://factorioprints.com/view/-M_m0AcWOwtIgK1TrKZn) and expanded to include Chemical Science, trains and bots for ease of construction when building a proper base. Everything is based on guestimates, and there's no shortage of spaghetti.\n\nSteel smelting requires medium electric pole, which requires steel to build. You figure it out. Oil refinery includes circuits to ensure sufficient lubricant production for bots. Upgrade planner to upgrade wooden chests to provider chests included, but I'll leave it up to you to figure out where to fit the roboports.\n\nVersion 1.2\n- Fixed some left-over kludge and broken pathing of stuff\n- Added extra ore input for steel",
 	"fileName": "Screenshot 2023-02-02 at 00.07.17.png",
-	"image": {
+	"image":
+	{
 		"height": 1368,
 		"id": "dzg8LK0",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	],
 	"title": "Space Exploration Bootstrap",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screenshot%202023-02-02%20at%2000.07.17.png?alt=media&token=7af16647-cf1c-41d8-9d90-f3a2be7be22b",
-	"favorites": {
+	"favorites":
+	{
 		"i8fKg0kPRoOQUZULMoJJPSh433m1": true,
 		"wZmpyKkt3vPzIW1ViUFiZFn3Yw03": true,
 		"00c8BwcMlla5WdiSbWmn98SAYDl2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ttMVkFLJ6QaNciKkfcCu7U7C6of2"
 	},
 	"authorId": "ttMVkFLJ6QaNciKkfcCu7U7C6of2",
@@ -7,19 +8,21 @@
 	"createdDate": 1666080276761,
 	"descriptionMarkdown": "No setup for the lights needed anymore. Whatever is on the belt will be converted into an universal signal and counted with the lamps.",
 	"fileName": "Factorio 1.1.69 10_18_2022 9_59_27 AM.png",
-	"image": {
+	"image":
+	{
 		"height": 1512,
 		"id": "6kt92Ut",
 		"type": "image/jpeg",
 		"width": 2688
 	},
 	"lastUpdatedDate": 1666080277210,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/"
 	],
 	"title": "Belt utilization visualization V2",
-	"favorites": {
+	"favorites":
+	{
 		"1QnI3FxqTFX33pPsWbghmrQjrCd2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "bXMw3msRIXRzN4APJkZQT2IzmET2"
 	},
 	"authorId": "bXMw3msRIXRzN4APJkZQT2IzmET2",
@@ -7,7 +8,8 @@
 	"createdDate": 1629663362529,
 	"descriptionMarkdown": "Improved Nilaus design\n3 Lanes Laser Turrets\nLess Robo Ports\nSubstations instead power poles\n\nPlace an Artillery Turret, leave 3 Robo Ports of space, then place the next Artillery Turret to stop Biters from spawning new colonies.",
 	"fileName": "20210822221508_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "IVTmAkR",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/tileable/"
 	],
 	"title": "Laser Turret Defense ",
-	"favorites": {
+	"favorites":
+	{
 		"GhZ6OynKe9dfqjprzvE8MEU2s0A2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

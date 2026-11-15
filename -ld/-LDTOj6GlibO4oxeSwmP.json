@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fhLPBRATSaaWEsMLSu2mCkT6ns13"
 	},
 	"authorId": "fhLPBRATSaaWEsMLSu2mCkT6ns13",
 	"numberOfFavorites": 25,
 	"title": "4x Green, Compact",
-	"favorites": {
+	"favorites":
+	{
 		"JCDu19n05zTsCABLNroLXCi7gtv2": true,
 		"WQpjQ2x862TFa7MWfG0fzQAz8So2": true,
 		"awtIejV1kpQZI4G2V5T2efVQF4g2": true,
@@ -40,7 +42,8 @@
 	"createdDate": 1527370936618,
 	"descriptionMarkdown": "Based on a Clusterio 60k build by Ralp.\n\nUPDATE: THIS WAS A 0.16 BUILD and no longer makes a full belt in 0.17. Don't use it.\n\nImprovements are 25% fewer inserters, no hiccups with decompressed belts, more compact, nicer wires. 25% fewer inserters is the big one since it impacts UPS. The 3rd assembly machine in each set draws from the back lane of the belt. This reduces competition with machines #1 and #2, and makes all three of them need fewer inserters to get full throughput. **This technique may be useful in other belt builds, so keep it in mind!**\n\nBeacons are optimized; the #1 and #6 assembly machine in each block only need 7 beacons. The middle 4 use 8 beacons. If you use partial builds for only 1 or 2 belts of circuits, make sure to preserve this to save beacons.",
 	"fileName": "4-belt-green-circuit.png",
-	"image": {
+	"image":
+	{
 		"width": 709,
 		"height": 2099,
 		"id": "MiOlpaZ",

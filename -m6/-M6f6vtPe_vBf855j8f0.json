@@ -2,8 +2,9 @@
 	"authorId": "TPzkmVjnIiMlixomMAKVdlvs8Hq1",
 	"fileName": "unknown (12).png",
 	"lastUpdatedDate": 1588787660330,
-	"numberOfFavorites": 6,
-	"favorites": {
+	"numberOfFavorites": 7,
+	"favorites":
+	{
 		"ZzgF7CEHsfUQZWcWOVZEOsG8Yr12": true,
 		"OMoBMSH3ahRFD6VqqYxZtPboKMq2": true,
 		"8ykp14LWlVUEgtFE9QcnxkIzRSi2": true,
@@ -12,12 +13,14 @@
 		"xK6TyWNGfqeIjTsYcidH8AAJ7Uh2": true,
 		"PXrgxtSxYphtPnYzzehApOr6DTD3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "TPzkmVjnIiMlixomMAKVdlvs8Hq1"
 	},
 	"createdDate": 1588787659064,
 	"descriptionMarkdown": "Item to be smelted goes on top.\nBottom carries coal.",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 242,
 		"height": 859,

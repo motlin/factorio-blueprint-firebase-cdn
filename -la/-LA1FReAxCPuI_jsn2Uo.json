@@ -1,7 +1,8 @@
 {
 	"lastUpdatedDate": 1523677514513,
 	"title": "Main Bus Balanced Splitter / Pull",
-	"favorites": {
+	"favorites":
+	{
 		"jagPPcgsm0ar4vmWdS6WMOHRn393": true,
 		"KHYeyqAvq0aTJLImH1gW3sG4atB3": true,
 		"u62gXRdkkqZDsp8l9Kz3fZvKyZa2": true,
@@ -76,7 +77,8 @@
 	"createdDate": 1523677514513,
 	"descriptionMarkdown": "Pulls from each lane and belt equally.\n\n*3-way may not be perfect as size limited.",
 	"fileName": "MainBusBalancedSplitter.PNG",
-	"image": {
+	"image":
+	{
 		"width": 1063,
 		"height": 1144,
 		"id": "th97yZ5",
@@ -87,7 +89,8 @@
 		"/mods/vanilla/",
 		"/belt/balancer/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "8BTJsswZBaR6VEIe4tIHP7UzWJg2"
 	},
 	"authorId": "8BTJsswZBaR6VEIe4tIHP7UzWJg2"

@@ -1,9 +1,11 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2IvZam0BeGakQNXTGqMvFYIysFS2"
 	},
 	"fileName": "refineries.png",
-	"image": {
+	"image":
+	{
 		"height": 1106,
 		"id": "cDBukra",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	"createdDate": 1511563484831,
 	"descriptionMarkdown": "20 refineries with threaded piping.\n\nIt is recommended that you use the associated [refinery tankage](https://factorioprints.com/view/-KzkCWiQopu4EIw1vGvL) blueprint to store the output buffer.",
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"5p8g3ZKHjJh40KHdKoDOMK10Q6t1": true
 	}
 }

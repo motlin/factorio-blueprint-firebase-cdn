@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nVhzMZ5a9WggfOZNc2eKUcIRlF93"
 	},
 	"authorId": "nVhzMZ5a9WggfOZNc2eKUcIRlF93",
@@ -7,21 +8,23 @@
 	"createdDate": 1667832796776,
 	"descriptionMarkdown": "Battery production",
 	"fileName": "Capture d’écran 2022-11-07 155259.png",
-	"image": {
+	"image":
+	{
 		"height": 570,
 		"id": "kC5FTHV",
 		"type": "image/png",
 		"width": 460
 	},
 	"lastUpdatedDate": 1667832797168,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/batteries/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Battery production",
-	"favorites": {
+	"favorites":
+	{
 		"30uVQqdTcMXlRixDI20F6cwA7rM2": true,
 		"WEiCSdvzyzbqxulPokkIMCTWWF32": true
 	}

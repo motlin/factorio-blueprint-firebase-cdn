@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HwQ50ltegFf56N7nxt5nNkSKlPX2"
 	},
 	"authorId": "HwQ50ltegFf56N7nxt5nNkSKlPX2",
@@ -7,7 +8,8 @@
 	"createdDate": 1676737467880,
 	"descriptionMarkdown": "Given x output belts that route to stoarge. This halts all except 1 belt until each storage unit contains at least the minimum required goods. It rotates to the next storage unit on a timer until it finds an empty one. Once all units are full, it continuously rotates which belt is on, splitting elements between all storage locations until it finds a storage unit that has fallen below the threshold.",
 	"fileName": "Rotating Belt.png",
-	"image": {
+	"image":
+	{
 		"height": 1012,
 		"id": "zkqHQoN",
 		"type": "image/png",

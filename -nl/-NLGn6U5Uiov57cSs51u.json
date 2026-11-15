@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "h7UyMLFIiuNK3QjeIOijHhVDxnu2"
 	},
 	"authorId": "h7UyMLFIiuNK3QjeIOijHhVDxnu2",
@@ -7,7 +8,8 @@
 	"createdDate": 1673188374603,
 	"descriptionMarkdown": "Simple wired rail crossing - no combinators",
 	"fileName": "Screenshot 2023-01-08 153123.png",
-	"image": {
+	"image":
+	{
 		"height": 178,
 		"id": "9zwuZ66",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Simple rail crossing",
-	"favorites": {
+	"favorites":
+	{
 		"rKXwycxs3APymiQr644tYwfnKPG3": true
 	}
 }

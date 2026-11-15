@@ -7,22 +7,25 @@
 	"createdDate": 1495346795414,
 	"descriptionMarkdown": "This factory creates 1 green sciene pot /s. At the powerswitch you can set the amount of pots that should be stockpiled. If the threshold is reached the complete factory shuts down itself to save energy. If dont have the the powerswitch or network logic yet, just replace the switch with a pole or manually set the amount of useable slots of the chest.",
 	"title": "Green science pots",
-	"author": {
+	"author":
+	{
 		"userId": "LjatVpOxUCTnFDuqQ6O93iVUT643"
 	},
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "rBLA4as",
 		"type": "image/jpeg",
 		"width": 1920
 	},
-	"numberOfFavorites": 15,
+	"numberOfFavorites": 14,
 	"tags": [
 		"/production/science/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Pjx0e9kXReguas2LBeWmChvRSqH3": true,
 		"eiceIMLyTbfCkXB19g0FOXW9TWF3": true,
 		"JyD07FOrNKXH0UI6NIoodzDWBdn1": true,

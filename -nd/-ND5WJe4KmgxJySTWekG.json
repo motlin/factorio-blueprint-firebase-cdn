@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "T2naBmzq7tRSg0BokfyZUJzYnrn1"
 	},
 	"authorId": "T2naBmzq7tRSg0BokfyZUJzYnrn1",
@@ -7,20 +8,22 @@
 	"createdDate": 1664409225895,
 	"descriptionMarkdown": "Early factory setup for single cylinder engines in Space Exploration modpack.",
 	"fileName": "Factory.png",
-	"image": {
+	"image":
+	{
 		"height": 460,
 		"id": "M34Qry1",
 		"type": "image/png",
 		"width": 396
 	},
 	"lastUpdatedDate": 1664409242269,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/aai/",
 		"/version/0,17/"
 	],
 	"title": "Space Exploration - Stackable Single Cylinder Engine",
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}
 }

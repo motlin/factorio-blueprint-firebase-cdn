@@ -10,19 +10,22 @@
 	],
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/22-07-2017%2010-20-15%20PM.png?alt=media&token=1ae92b76-8eba-4d2f-a622-de3aaef25619",
 	"title": "Power Charge Indicator",
-	"author": {
+	"author":
+	{
 		"userId": "nflOSfC5nWfzYyKkIGG2bTyht6R2"
 	},
 	"authorId": "nflOSfC5nWfzYyKkIGG2bTyht6R2",
 	"descriptionMarkdown": "Visually Indicates the current accumulator charge rate.\n\nGreen = above 66%\n\nYellow = 66%-33%\n\nRed = 33% and below\n\nAn audible tone and map alert are triggered when it is below 30% charge.",
 	"fileName": "22-07-2017 10-20-15 PM.png",
-	"image": {
+	"image":
+	{
 		"width": 641,
 		"height": 730,
 		"id": "SsGtMrX",
 		"type": "image/png"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"MPXpep5GQKWLMp1V90CfgkAupAA2": true,
 		"b4ccsf03ZifakAm0jVGF6kCFlOr2": true,
 		"7N2X7HnNLFhOMRi1F7Dyq0hnEDL2": true,

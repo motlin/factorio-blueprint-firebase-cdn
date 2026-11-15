@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IQ1T1WgRo6QazS4oMRQgo9sqWqN2"
 	},
 	"authorId": "IQ1T1WgRo6QazS4oMRQgo9sqWqN2",
@@ -7,20 +8,22 @@
 	"createdDate": 1708643638015,
 	"descriptionMarkdown": "Adds 2 fuel cells at start up, then only one at a time whenever steam drops below 10k.",
 	"fileName": "Screenshot_20240222_181235.png",
-	"image": {
+	"image":
+	{
 		"height": 666,
 		"id": "lR7i921",
 		"type": "image/png",
 		"width": 618
 	},
 	"lastUpdatedDate": 1708643638213,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/vanilla/"
 	],
 	"title": "40MW Single Core Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"7L2cQZ16Ycbuy65CXZUAUXbLw1i1": true,
 		"vB0AMZFJi3UDvrdtyEAa1DSDftA2": true,
 		"Ds9T8XDwiQOLZd58xANyQqcGcqI3": true,

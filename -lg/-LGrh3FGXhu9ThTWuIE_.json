@@ -1,6 +1,7 @@
 {
 	"fileName": "S5ZNTkO[1].png",
-	"image": {
+	"image":
+	{
 		"height": 843,
 		"id": "XvJS1Eu",
 		"type": "image/png",
@@ -12,7 +13,8 @@
 		"/version/0,16/"
 	],
 	"title": "T.Bootstrap (Production)",
-	"favorites": {
+	"favorites":
+	{
 		"V0Q4SJK58phP2jEreBbaRbNCWi92": true,
 		"rsD3RssFJhVX3AQ14FJKgvidUeT2": true,
 		"wy1phRzu68NuP0ofN7tF8TtCdUJ2": true,
@@ -25,7 +27,8 @@
 	"descriptionMarkdown": "Angels/Bobs Bootstrap base meant to get you to Tier2 (Basic Electronic Boards) with little fuss.\nThis is quite modified from a few blueprints I've found with my own changes.\n\nI intend to tighten this upwhere I can as one of my main fusses with similar things I've found is that they're so expensive that I've found myself hard pressed to get any of it up early enough to be called a bootstrap, but I fear that I've fallen for the same trap.\n\nMods you should have for this to work:\n- Bobs (All)\n- Angels (All)\n\nRows should be labeled but if they aren't, from the top:\n- Iron, Copper, Steel\n- Wood, Coal, Stone, Stone Bricks\n- Lead, Tin, Coke, Carbon\n- Basic circuit board, Basic electronic board, Electronic Component\n\nI'll most likely make a new one when I've got it setup for ECB(T3 circuits).\n\nI've tried where possible to make things as tileable as possible, as you will certainly need to increase production on both chips as you make a higher tier to ensure you still have decent production.\n\nThere is a matching production bootstrap meant for early ore setup as well, just enough to get me going.\n\nRaw ore input to match: https://factorioprints.com/view/-LGrhmO1nl_XOPBWGpdz",
 	"lastUpdatedDate": 1531016868925,
 	"numberOfFavorites": 5,
-	"author": {
+	"author":
+	{
 		"userId": "gPSdSrAmzKcN1BmVK2me9XvDKgu2"
 	}
 }

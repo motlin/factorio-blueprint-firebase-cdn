@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "F8i2MGllweRApowhbLPJ4nTiCI23"
 	},
 	"authorId": "F8i2MGllweRApowhbLPJ4nTiCI23",
@@ -7,7 +8,8 @@
 	"createdDate": 1651889211000,
 	"descriptionMarkdown": "Set the time using the S/M/H constant combinator at the top right.\nFeed the signal (E) into the bottom right decider combinator.  Usually use E > 250 to detect a half full cargo rocket (SE). While the clock is running, the lamp will be yellow.\nWhen the clock time runs out, the lamp will turn green and an output of green signal will be sent to the top right power pole.  Usually, this signal should connect to the cargo rocket silo so it can be launched on demand",
 	"fileName": "combinator_clock.png",
-	"image": {
+	"image":
+	{
 		"height": 388,
 		"id": "ZggFXba",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Configurable Clock with Constant Signal Input",
-	"favorites": {
+	"favorites":
+	{
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true
 	}
 }

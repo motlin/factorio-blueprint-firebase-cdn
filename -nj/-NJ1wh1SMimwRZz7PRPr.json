@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tpNaK2TqWObcGmTwoojy4ufinH23"
 	},
 	"authorId": "tpNaK2TqWObcGmTwoojy4ufinH23",
@@ -7,7 +8,8 @@
 	"createdDate": 1670791745730,
 	"descriptionMarkdown": "This blueprint has thresholds set at the SUPPLY side, so it includes a check for accumulator power > 50%. You need to wire one accumulator into a roboport at the DESTINATION side to get this signal.",
 	"fileName": "Capture212.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1026,
 		"id": "MiafhTK",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/other/"
 	],
 	"title": "SE Updated mixed rocket",
-	"favorites": {
+	"favorites":
+	{
 		"96scKksgGvSLlD12ApyoyA6CEFC3": true,
 		"rYseOJtdblXP7w2OxLLlAYfBwRg1": true
 	}

@@ -1,6 +1,7 @@
 {
 	"lastUpdatedDate": 1541437406329,
-	"author": {
+	"author":
+	{
 		"userId": "W59sIXvaJTWGeUaHKYcHkCxnDqF3"
 	},
 	"authorId": "W59sIXvaJTWGeUaHKYcHkCxnDqF3",
@@ -8,7 +9,8 @@
 	"createdDate": 1541437349084,
 	"descriptionMarkdown": "CURRENT UPLOAD FEATURES ASSEMBLY 3\n\nA single cell of red circuit production which will product 1.5 red circuits/s per cell. Design is meant to be extendable as need increases up to a full red belt with 18 total cells.\n\nTakes as input:\n\n-2 belts Iron\n\n-2 belts Plastic\n\n-5 belts Copper Plate\n\nFeatures:\n\n-Each cell has belt balancing to keep the belts compressed where used to optimize production.\n\n-Ideal resource and assembly machine ratios",
 	"fileName": "Screenshot from 2018-11-05 09-01-40.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "xvbL7EW",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/belt/fast transport belt (red)/"
 	],
 	"title": "Tillable Advanced (Red) Circuits - 1.5/s - v1",
-	"favorites": {
+	"favorites":
+	{
 		"H5lymY5ep2bcFjb6fHU8E5RcURK2": true,
 		"k7jn1ivudmRxvroUaSmMvJsf86B2": true,
 		"DpH4k6f0YnSKZAnLeBMMoMjXBdn2": true,

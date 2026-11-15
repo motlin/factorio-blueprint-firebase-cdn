@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "SmfXw9y5CpM2YR0I4f0Q1CMJGcT2"
 	},
 	"authorId": "SmfXw9y5CpM2YR0I4f0Q1CMJGcT2",
@@ -8,7 +9,8 @@
 	"fileName": "tmp.JPG",
 	"title": "Power from oil (rocket fuel)",
 	"descriptionMarkdown": "Advanced power from oil. Requires 35 oil/second to keep the refinery fed, generates net 20MW of power.",
-	"image": {
+	"image":
+	{
 		"height": 914,
 		"id": "xjwkM7x",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/",
 		"/production/oil processing/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"5p8g3ZKHjJh40KHdKoDOMK10Q6t1": true,
 		"RWrGNoogcpUhRFFuAd5LNgNTpMf2": true,
 		"VSi7wP6IPFZPWSUgjb4G2dNqnFu2": true

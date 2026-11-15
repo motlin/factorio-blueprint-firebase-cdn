@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ZtG0LhcyevS9D7BeI44vfQJHSwB3"
 	},
 	"authorId": "ZtG0LhcyevS9D7BeI44vfQJHSwB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1676753513378,
 	"descriptionMarkdown": "Load a car with a specified number of up to three items.\n\nTo set up, each Blue Requester chest is configured to contain the items you want loaded into your car, one item type per chest.\n\nNext, you have to configure the Decider Combinator that is closest to each Blue chest with the same item that you specified for the Requester chest and the number of those items you want to have loaded in the car. \n\nNOTE: The steel chest can only hold 58 stacks. Please insure that the total number of requested item stacks, plus three more stacks to allow for overflow, does not exceed 58.\n\nWhen the gate is closed/up, the specified number of items will be loaded into the Steel chest.\n\nWhen you drive up (have a repair kit handy, as I usually bang into a few walls doing this :-) ), the gate will lower and you should stop when it is next to the inserter. The inserter will proceed to load all of the items in the Steel chest into your car's storage. Once the car has been loaded, you back out and let the gate rise/close. Once this has occurred, the steel chest will be reloaded and you are ready to fill another car load!",
 	"fileName": "Screenshot 2023-02-22 6.17.08 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 587,
 		"id": "VbkJCzJ",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/general/storage/"
 	],
 	"title": "Automatic Car Loader",
-	"favorites": {
+	"favorites":
+	{
 		"bT1uh4MXybTn1mNEikQMoTheiUr2": true
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screenshot%202023-02-22%206.17.08%20PM.png?alt=media&token=120af6a2-3994-4b4e-b9bf-ce7f165bcf35"

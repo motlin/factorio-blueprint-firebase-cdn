@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1639910109746,
 	"descriptionMarkdown": "Train station that loads a precise count of items (unless >1 cargo wagons and not multiple of # of cargo wagons). Mostly loads fast and switches to stack size 1 and 1 inserter per wagon once <24 items remaining.",
 	"fileName": "image_2021-12-19_203456.png",
-	"image": {
+	"image":
+	{
 		"height": 260,
 		"id": "3Rdak7u",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Precise Loader (robust)",
-	"favorites": {
+	"favorites":
+	{
 		"hxT0z5l5qxTtC9LJiUj834Pogsy1": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}

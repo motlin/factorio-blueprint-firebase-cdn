@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "aLRhUD3AQNYm1uJs8U7XrZojNgt2"
 	},
 	"authorId": "aLRhUD3AQNYm1uJs8U7XrZojNgt2",
@@ -7,7 +8,8 @@
 	"createdDate": 1694323864846,
 	"descriptionMarkdown": "This sounds a short alert to notify you that the game will autosave in a few seconds. This means you aren't caught unawares by the autosave \"freeze\" while doing something precise/technical.\n\nThis uses [**Display Plates**](https://mods.factorio.com/mod/textplates) and [**Nixie Tubes**](https://mods.factorio.com/mod/nixie-tubes) mods for displaying information but **it can work in vanilla games as well** (just ignore the errors you get when you import the blueprint string).\n\nInstructions:\n1. Set Alarm Duration Value in D (e.g. 5 seconds). This is how long the alarm will sound.\n2. Set Autosave Interval according to your game's setting in I (e.g. 10 minutes).\n3. Turn ON the Start/Stop timer then turn it off after about 3 seconds.\n4. Wait for the next autosave. (Stay close to this part of the factory when the time for autosave is near).\n5. As soon as autosave is done, turn ON the Start/Stop combinator to start the timer.\n\nThere's a reset button to reset the timer in case something goes wrong with the configuration and you want to try again. Click it on and off to reset the clock.\n\nNotes for Space Exploration:\nSpeakers only sound on their own surface so if you're on another planet, this will display a flashing sign as usual, but you will not hear the alarm sound. One solution is to place this blueprint on each new planet but that can be a bit tedious with having to configure each one. \n\nSecond option is to use the signal transmitter building to send the signal to other surfaces. To do that, connect the green wire going into the speaker to a signal transmitter. Make a special \"Alarm\" channel on the transmitter to keep the alarm signals separate from your other stuff. On other surfaces, use a signal receiver, have it listen to the Alarm channel, connect it using a green wire to a speaker and copy paste the speaker settings from the blueprint to the new speaker. Now the alarm will sound at the same time on the new surface as well. Repeat this process for any other planets.",
 	"fileName": "Autosave_Alert.png",
-	"image": {
+	"image":
+	{
 		"height": 678,
 		"id": "S9jav0M",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "Autosave Alert",
-	"favorites": {
+	"favorites":
+	{
 		"pLOICaq6gKOwhKjnQWY2er3YOD73": true,
 		"N1hzyGm2C8cC45yONqpJ8V9CBLw1": true
 	}

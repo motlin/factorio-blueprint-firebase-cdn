@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RiEdUzZoKhUYNnZG1X44X4AAkha2"
 	},
 	"authorId": "RiEdUzZoKhUYNnZG1X44X4AAkha2",
@@ -7,14 +8,15 @@
 	"createdDate": 1695350406628,
 	"descriptionMarkdown": "* A 100×100 base grid with roboports, electric poles and a concrete path.\n* A solar array which fits the grid.",
 	"fileName": "screenshot_469995_3840x3840.png",
-	"image": {
+	"image":
+	{
 		"height": 3072,
 		"id": "Z65WXO3",
 		"type": "image/jpeg",
 		"width": 3072
 	},
 	"lastUpdatedDate": 1695405096372,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/vanilla/",
 		"/version/0,15/",
@@ -22,7 +24,8 @@
 		"/power/solar/"
 	],
 	"title": "ion's Base Grid",
-	"favorites": {
+	"favorites":
+	{
 		"q2nT2i6whtPNOdaNRNkm1OQ38l22": true,
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true,
 		"twSThkJF4jZcIPGprsTjhPnLjam2": true

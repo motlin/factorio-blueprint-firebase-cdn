@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "p6eZE7IAiGP0ELLSa2OauKA2QEo2"
 	},
 	"authorId": "p6eZE7IAiGP0ELLSa2OauKA2QEo2",
@@ -7,7 +8,8 @@
 	"createdDate": 1679491399507,
 	"descriptionMarkdown": "I got tired of getting murdered by my trains, so I made a thing! Simply run through the central area with the gates. Trains are given priority, but will reroute to the outer tracks if it is not too late. Otherwise the gates come up and prevent the player from moving any further until the train is gone.\n\nI've tested with and without exosuits and it seems to work really well as long as you don't spam back and forth trying to get hit. The player detection depends on the gate's detection, so if you move too quickly it may make the trains stop rather than rerouting them (this is because high speeds allows you to trigger many sets of gates at once). \n\nNote: This is version 2, as someone mentioned that they had trouble with the first version. I wasn't able to reproduce the issue, but I made a tweak to the design. Now with fewer rail signals! This system should be more robust for everyone. Version 1 can be found here\n\nhttps://factorioprints.com/view/-NR8WR_hftwHVbTW-aLG",
 	"fileName": "safe train crossing v2.png",
-	"image": {
+	"image":
+	{
 		"height": 826,
 		"id": "xI83SVY",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Safe Train Crossing (V2)",
-	"favorites": {
+	"favorites":
+	{
 		"HMgrWIhln6SL6KIS90krOLTCTMd2": true,
 		"3K1FotdCgTbEoDPlz0gnGCmwVmk1": true,
 		"8h5ajI4QNla7bVslJrJXOgRiNbz1": true

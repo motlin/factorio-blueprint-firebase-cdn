@@ -6,14 +6,16 @@
 		"/version/0,15/",
 		"/train/loading station/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "zQJsQjeYMWTezrCpYnraGjfO2Nz2"
 	},
 	"authorId": "zQJsQjeYMWTezrCpYnraGjfO2Nz2",
 	"createdDate": 1548028613211,
 	"descriptionMarkdown": "Because i like trains and my source of water was pretty far from my nuclear reactors i made this.\nIt can supply the same amount of water that 9 (maybe 10) pumps would provide.\nIf you see the indicator in yellow or red add new locomotives and spaces to the waiting section.\n\nWaiting conditions on locomotives\n\nLoading Station: Wait until cargo is full\n\nUnloading Station: Wait until cargo is empty.\n\nNeeds 6 trains or more depending on the distance. Carbon as fuel in locomotives reduces perfomance.",
 	"fileName": "Screenshot_5.jpg",
-	"image": {
+	"image":
+	{
 		"width": 952,
 		"height": 614,
 		"id": "Yu7EERu",
@@ -22,7 +24,8 @@
 	"lastUpdatedDate": 1548028894043,
 	"numberOfFavorites": 5,
 	"title": "Water Station - 9 Pumps (Alarm + Risk Indicator)",
-	"favorites": {
+	"favorites":
+	{
 		"AWlpVlK4Ivgv059cW9W5vzc8fiu1": true,
 		"wYexbdihmdg9U8DOP5G0yV7HpHj2": true,
 		"mBOWy4VgnzfVZ55jqVy1zePWUcd2": true,

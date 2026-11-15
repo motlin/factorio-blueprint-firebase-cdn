@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 2326,
 		"id": "L3zxe8x",
 		"type": "image/jpeg",
@@ -14,14 +15,16 @@
 		"/version/0,17/",
 		"/general/tileable/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "NakWn0HsWLMY3ZLlCsIhfO5d3Bk1"
 	},
 	"descriptionMarkdown": "This isn't original, but I fixed a few bugs after .17 so I'm saving it here.\n\nOld less compact version: https://pastebin.com/XddRNHWE",
 	"createdDate": 1593232353600,
 	"fileName": "56smelting.png",
 	"title": "5->6 Iron/Copper Smelting",
-	"favorites": {
+	"favorites":
+	{
 		"y5rTKW5Mw4ZvtLCcYVrbARqa1C82": true
 	},
 	"authorId": "NakWn0HsWLMY3ZLlCsIhfO5d3Bk1",

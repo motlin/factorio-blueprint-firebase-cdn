@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1623700146916,
 	"descriptionMarkdown": "Blueprint book containing nuclear power plant node (4 reactors in line).\n\nWater is pumped from small lakes near the reactors, so the central column must be built over lakes or oceans. Blueprint book also contain landfill with the correct shape.\n\nThe power plant in the picture consists of 24 nodes, containing 96 nuclear reactors (I added an extra 4 to test the steam flow at maximum capacity), and produces ~15.36GW of electricity.\n\nBy themselves the nodes produce 400MW, with enough pumps, heat exchangers and turbines to produce 640MW. A pair of nodes with 4x2 nuclear reactors produces 1.12GW. A four pairs (8x2 nuclear reactors) power plant produces 2.4GW. Each additional pair of nodes adds 1.28GW of power to the power plant.\n\n",
 	"fileName": "factorio_huge_nuclear.png",
-	"image": {
+	"image":
+	{
 		"height": 882,
 		"id": "nMcRNVn",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Scalable Nuclear Power Plant",
-	"favorites": {
+	"favorites":
+	{
 		"yuOBtFcr0KXhOuQnIjjOzWsL6eP2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}

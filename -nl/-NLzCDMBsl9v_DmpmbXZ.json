@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,20 +8,22 @@
 	"createdDate": 1673950193243,
 	"descriptionMarkdown": "Tileable Uranium-235 process. \n\nTakes 40 uranium 235 from the middle belt and then stops. The centrifuge is self feed with its own materials and the extra 235 is transported back to the middle belt.",
 	"fileName": "Skärmavbild 2023-01-17 kl. 10.59.04.png",
-	"image": {
+	"image":
+	{
 		"height": 800,
 		"id": "y36qsmQ",
 		"type": "image/png",
 		"width": 818
 	},
 	"lastUpdatedDate": 1674808113108,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/general/beaconized/"
 	],
 	"title": "Tileable Kovarex Enrichment Process",
-	"favorites": {
+	"favorites":
+	{
 		"gH7hJZRCfccwrtZ9tmxBPY3z5Ax1": true
 	}
 }

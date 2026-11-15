@@ -6,7 +6,8 @@
 		"/mods/vanilla/"
 	],
 	"fileName": "work.png",
-	"image": {
+	"image":
+	{
 		"height": 612,
 		"id": "ATxp7L6",
 		"type": "image/png",
@@ -14,13 +15,15 @@
 	},
 	"lastUpdatedDate": 1531857164061,
 	"title": "Packets (red, green)",
-	"author": {
+	"author":
+	{
 		"userId": "6hlFrpNDiTXmr97iQzW7bPOYdpB3"
 	},
 	"authorId": "6hlFrpNDiTXmr97iQzW7bPOYdpB3",
 	"createdDate": 1531857164061,
 	"descriptionMarkdown": "Automation of red and green research packages",
-	"favorites": {
+	"favorites":
+	{
 		"E9f9uNDeyycwsBpbUtagxUNsRf53": true,
 		"2CdSeiZnayfQdDIXqg9E0nkHRUr2": true
 	}

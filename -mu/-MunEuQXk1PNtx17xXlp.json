@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "NZtjs8uG73gWW6jkkFVphdw39sy1"
 	},
 	"authorId": "NZtjs8uG73gWW6jkkFVphdw39sy1",
@@ -7,7 +8,8 @@
 	"createdDate": 1643684800286,
 	"descriptionMarkdown": "This is an improvement on the original design by vasek7 [here](https://factorioprints.com/view/-KjmRXj1uY-0VKIPzJuB), which I've used myself over several runs but often tweak to my own liking.\n\nThis version features the following:\n1. Upgradable book so that you can get running as quickly as possible without the need for Logistics 3/blue belts.\n2. More compact, fitting more machines within the beacon area\n3. Overflow mechanism for excess Uranium-238\n4. Prioritizes Uranium-238 from used uranium fuel cells to prevent backups\n5. Also includes nuclear rocket fuel production\n6. Will not get stuck™",
 	"fileName": "20220130203317_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1254,
 		"id": "Z7Oxt2T",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/version/2,0/"
 	],
 	"title": "Uranium Enrichment Process (2.0)",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"gPqFJsV9mQSCYnpDKYG5xqrrrT23": true,
 		"sJXXbMLBU2NZwoY119QC2xf9IQF3": true,

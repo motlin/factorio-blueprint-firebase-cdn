@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1623418879007,
 	"descriptionMarkdown": "This is a simple and easily upgradable coal / solid fuel power setup.\nIt progressively uses a single yellow belt of coal, a red belt of coal split, a single yellow belt of solid fuel and 2 yellow belts of solid fuel (or a  red belt split). No pumps are used.\n\nSome stats:\n\n33 boilers - 66 steam engines - 2 offshore pumps- 59 MW\n66 boilers - 132 steam engines - 4  offshore pumps- 119 MW\n99 boilers - 198 steam engines - 6  offshore pumps- 178 MW\n198 boilers - 396 steam engines - 12 offshore pumps- 356 MW\n\n\n\n",
 	"fileName": "Factorio Screenshot 2021.06.11 - 16.13.35.50.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "sXqiGBu",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/production/belt based/"
 	],
 	"title": "Coal / Solid Fuel Power (Belt Based - Easy Upgrade).",
-	"favorites": {
+	"favorites":
+	{
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true
 	}
 }

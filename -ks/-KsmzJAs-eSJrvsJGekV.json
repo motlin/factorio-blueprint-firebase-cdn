@@ -1,7 +1,8 @@
 {
 	"numberOfFavorites": 1,
 	"title": "All kinds of light colors",
-	"author": {
+	"author":
+	{
 		"userId": "vr7KKs68NhObzNMJhQkRhlZA7YX2"
 	},
 	"authorId": "vr7KKs68NhObzNMJhQkRhlZA7YX2",
@@ -10,7 +11,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/20170830133934_1.jpg?alt=media&token=5dfeac64-00ba-4f2a-a500-0a91c6d0704a",
 	"createdDate": 1504094012325,
 	"fileName": "20170830133934_1.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 200,
 		"height": 112,
@@ -22,7 +24,8 @@
 		"/mods/lighted-electric-poles/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"MYx3kXIdWdaB1Zsm9mvWF3sEY8J3": true
 	}
 }

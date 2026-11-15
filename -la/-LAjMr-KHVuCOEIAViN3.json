@@ -1,6 +1,7 @@
 {
-	"numberOfFavorites": 6,
-	"author": {
+	"numberOfFavorites": 7,
+	"author":
+	{
 		"userId": "p4da3ucwkUeGic92Jo6dhqV36xq2"
 	},
 	"authorId": "p4da3ucwkUeGic92Jo6dhqV36xq2",
@@ -9,7 +10,8 @@
 	"lastUpdatedDate": 1524434432268,
 	"createdDate": 1524434432268,
 	"fileName": "Ammo_Foundry.png",
-	"image": {
+	"image":
+	{
 		"height": 1808,
 		"id": "9o3sXOj",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/guns and ammo/"
 	],
 	"title": "Ammo Foundry",
-	"favorites": {
+	"favorites":
+	{
 		"7cbaZC0zCFOhWYCpU5ephyALu6E2": true,
 		"M1WxVkVoNuP3AFASuh14knMkFmS2": true,
 		"m07C5mwI17acIxJ8phHH9WSsqsZ2": true,

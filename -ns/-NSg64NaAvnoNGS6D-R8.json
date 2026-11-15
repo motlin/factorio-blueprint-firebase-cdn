@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wgiPD8dymTPg0Ka7wlnO9SpZDn83"
 	},
 	"authorId": "wgiPD8dymTPg0Ka7wlnO9SpZDn83",
@@ -7,7 +8,8 @@
 	"createdDate": 1681146009313,
 	"descriptionMarkdown": "2.4k solars + 9 dron halls",
 	"fileName": "notafreakingsolars.png",
-	"image": {
+	"image":
+	{
 		"height": 487,
 		"id": "hpcbupQ",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/power/solar/"
 	],
 	"title": "Auto build solar energy producer",
-	"favorites": {
+	"favorites":
+	{
 		"4kKW3vkrtzelzR7pLDPpJ8MSRfU2": true
 	}
 }

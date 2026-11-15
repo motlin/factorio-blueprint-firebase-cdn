@@ -8,7 +8,8 @@
 	],
 	"descriptionMarkdown": "**This is a perfect ratio all in one science factory!**\n--\n______\nFeatures/how to use\n--\n- It creates all science packs equally and perfectly at a rate of 90 packs per minute (1.5/s) in a small 64x80 footprint.\n-There's individual buffer chests for each pack in case you forget to pick a research (production won't stop)\n-The way the buffer chests unload themselves on the output lines is something I'm super proud of. I'm just learning the about the circuit network and it's purely cosmetic but looks hella cool.\n-Hovering over the BIG power pole (top left in pic) will show you all the science packs you have in storage\n-Inputs are labeled for the whole print on the constant combinators all along the top of the print showing you what hooks up where.\n-I've also included a simple ON/OFF switch. This is the constant combinator Immediately to the left of the big power pole. All you need to do to start flowing science is click the on box inside it's inventory.\n-All the circuit stuff is just for fun/cause it's cool. Feel free to just get rid of the top little corner of your print if it confuses you, it won't effect any function of the factory.\n-I've done my research, done my time playing, and done my testing. All my prints are compact, perfect ratio, and pleasing to look at. Please leave feedback of what you think, this is my first ever print upload!\n\n*As a tiny bonus I've included a drag-and-run-tileable lab setup that's pleasing to look at*\n___\n**Stuggy**",
 	"fileName": "Stuggy's Science.png",
-	"image": {
+	"image":
+	{
 		"height": 923,
 		"id": "mDCC5eQ",
 		"type": "image/jpeg",
@@ -16,12 +17,14 @@
 	},
 	"numberOfFavorites": 21,
 	"title": "All Science packs 1.5/s",
-	"author": {
+	"author":
+	{
 		"userId": "MxunOxQcT4UaebwyjZgzqyKGEmL2"
 	},
 	"authorId": "MxunOxQcT4UaebwyjZgzqyKGEmL2",
 	"createdDate": 1549764709334,
-	"favorites": {
+	"favorites":
+	{
 		"Qa5GcHTn3ZPfmddjLhmJmbIinwK2": true,
 		"7sjEGYbU4FdCzifigV2vxaXcteF2": true,
 		"8zsYALXxMcf1ZPJkj2XYrCz5RH52": true,

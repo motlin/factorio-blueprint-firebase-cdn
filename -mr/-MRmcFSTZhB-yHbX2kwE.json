@@ -4,7 +4,8 @@
 	"createdDate": 1611462150088,
 	"descriptionMarkdown": "Turn coal into explosives and plastics (artillery shell!) via liquefaction. 1000/min each.\n\n\n\n",
 	"fileName": "Screenshot 2021-01-23 202003.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1816,
 		"height": 533,
@@ -17,11 +18,13 @@
 		"/production/plastic/"
 	],
 	"title": "Coal to explosives and plastics via liquefaction",
-	"author": {
+	"author":
+	{
 		"userId": "i3tuKk4UukVWjIFlGXzeO8RTwmf1"
 	},
 	"numberOfFavorites": 2,
-	"favorites": {
+	"favorites":
+	{
 		"nDbXSZ0ZBEOYUsryUakZHolRS7g1": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eBv3leO69cc6votM7cDUp0scawI3"
 	},
 	"authorId": "eBv3leO69cc6votM7cDUp0scawI3",
@@ -7,14 +8,15 @@
 	"createdDate": 1691165924025,
 	"descriptionMarkdown": "A not so pretty yet relieable source of mineral sludge, or how i call it ore juice. The ratios work pretty well, but im not sure how much it produces exactly. It uses the fast dirt water electrolysis to make sludge. To kickstart it insert a couple hundred electrolyser electrodes into the electrolysers. 300 to 400 should suffice to make sure they are running all the time.\n\nAlso the assembler at the top needs a couple of filter frames. The top belt is for inserting charcoal to refresh the filters. The underground belt coming from the top to the liquefier is to recycle stone from the ore crushing process. Also there is a pipe to recycle sulfur dioxide gas which you get from some ores. On the top left side is some space where you can tap in easily on the excess oxygen if you need it for ore processing.",
 	"fileName": "2023-08-04 17_47_34-Factorio 1.1.87.png",
-	"image": {
+	"image":
+	{
 		"height": 1268,
 		"id": "oiNyzNm",
 		"type": "image/jpeg",
 		"width": 627
 	},
 	"lastUpdatedDate": 1691165968754,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/seablock/",
 		"/mods/bobs/",
@@ -22,7 +24,8 @@
 		"/general/tileable/"
 	],
 	"title": "[Seablock] tileable Mineral Sludge production in earlygame",
-	"favorites": {
+	"favorites":
+	{
 		"ItpfwZnxmWTyGXT9pQorNFgTMPI2": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true
 	}

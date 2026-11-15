@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "S6cDXuvoLhPmxAc0Ia7vzYWgiMB2"
 	},
 	"authorId": "S6cDXuvoLhPmxAc0Ia7vzYWgiMB2",
@@ -7,19 +8,21 @@
 	"createdDate": 1621931760199,
 	"descriptionMarkdown": "Blueprint for personal use uploaded to share with other players. Probably not useful to anyone else",
 	"fileName": "Iv.Compact Blue Science.png",
-	"image": {
+	"image":
+	{
 		"height": 1441,
 		"id": "t8a0pbg",
 		"type": "image/jpeg",
 		"width": 1546
 	},
 	"lastUpdatedDate": 1621931760909,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/version/unknown/"
 	],
 	"title": "Iv.Compact Blue Science",
-	"favorites": {
+	"favorites":
+	{
 		"D8VNS46cr1QM2cSX9vQGGsyfhAI2": true
 	}
 }

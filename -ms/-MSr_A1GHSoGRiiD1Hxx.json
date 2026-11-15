@@ -1,14 +1,16 @@
 {
 	"lastUpdatedDate": 1612619574443,
-	"numberOfFavorites": 0,
-	"author": {
+	"numberOfFavorites": 1,
+	"author":
+	{
 		"userId": "ukWmoBGq3gX4paEDxXs7cAfIBep1"
 	},
 	"authorId": "ukWmoBGq3gX4paEDxXs7cAfIBep1",
 	"createdDate": 1612618969399,
 	"descriptionMarkdown": "Outputs:\n\n➤ Sulfuric-acid - 1166.750/s\n\n\nInputs:\n\n➤ Iron-plate - 17.950/s\n\n➤ Sulfur - 89.750/s\n\n➤ Water - 1795.000/s\n\n\n\nПродукция:\n\n➤ Серная кислота - 1166.750/с\n\nПотребление:\n\n➤ Железные плиты - 17.950/сек\n\n➤ Сера - 89.750/сек\n\n➤ Вода - 1795.000/сек\n\nбрух, я заебался уже играть в факторио, но это интересно! :З",
 	"fileName": "acid.png",
-	"image": {
+	"image":
+	{
 		"height": 904,
 		"id": "5ahje3a",
 		"type": "image/png",
@@ -24,7 +26,8 @@
 		"/production/belt based/",
 		"/general/beaconized/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"D8VNS46cr1QM2cSX9vQGGsyfhAI2": true
 	}
 }

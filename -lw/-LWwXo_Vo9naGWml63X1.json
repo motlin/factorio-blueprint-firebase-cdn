@@ -1,9 +1,11 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HtWSaQehpxbaaU60hpYGpGmiusZ2"
 	},
 	"descriptionMarkdown": "# Tileable Red Circuit Production from Primitive Input\nThis stackable blueprint is ideal for mid game expansion to increase Advanced Circuit (Red) production. Most other available blueprints demands Green Circuit and/or Plastic input, which leaves the burden on you to setup the other production lines to supply these intermediate products. This blueprint aims to create a factory that takes only primitive materials  (Water, Crude Oil, Coal, Copper Plates, Iron Plates).\n\n- 2 Variations (Red Belt / Blue Belt for Copper)\n- Each blueprint contains **12 Red Factory **for Red Circuit Production\n- Tileable up to **3x tile (Red Belt) / 5x tile (Blue Belt)**\n- Use primitive Input only - From left to right **(Water, Crude Oil, Coal, Copper Plates, Iron Plates)**\n- Output on the right hand side\n- 90 Red Circuits Per Minute\n- All Input and Output are labeled using Filter Inserter. Please delete them when you make the belt and pipe connections. Use Shift-Click to place blueprint when stacking to avoid the Filter Inserters.\n\n## Calculated Ratios\nRefer to these ratios to see how many belts of raw materials are needed.\n\n[Red Belt Version @ kirkmcdonald Calculator](https://kirkmcdonald.github.io/calc.html#belt=fast-transport-belt&items=advanced-circuit:f:12)\n\n[Blue Belt Version @ kirkmcdonald Calculator](https://kirkmcdonald.github.io/calc.html#belt=express-transport-belt&items=advanced-circuit:f:12)\n\n## Technology Requirements\n- Logistics 2 (Red Belt) / Logistics 3 (Blue Belt)\n- Advanced Oil Processing\n- Plastics\n\n## Optimization / Module\nThis blueprint is designed to be a self contained factory that operates from primitive input, thereby reducing your workload to balance the production quantities of intermediate products. Effort is made to optimize factory ratios. However, it is not an ideal ratio. The limiting factor is set to allow all Red Circuit Factories to be fully operational at all times. For details please see the Calculator Results.\n\nNo modules are included in this blue print as this is intended for mid game. Feel free to modify this blue print to suit your needs.",
-	"image": {
+	"image":
+	{
 		"height": 799,
 		"id": "EopSt8Q",
 		"type": "image/jpeg",
@@ -16,7 +18,8 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Fdrul8nNRPZ0eXOJ40ajtQWZVvj2": true,
 		"VsqE9yREfAetCTQKB7VFzOZahdm1": true,
 		"GcUPJTGN8gR3Tc9XxxS9zDpdAZB3": true,

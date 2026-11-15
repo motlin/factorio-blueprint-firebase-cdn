@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "This can be rotated to create big squares with 8 train stations with 1 train 4 cargo wagons.\nIf one square is not enough you can then easily duplicate it to increase production.\nMore images in https://imgur.com/gallery/DqSDM",
 	"fileName": "Captura de ecrã 2017-11-19, às 19.38.00.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 3096,
 		"height": 1558,
@@ -13,7 +14,8 @@
 		"/train/right-hand-drive/",
 		"/train/track/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"0KqcmX1S84WvyMK15qTySEK4NlA2": true,
 		"yZIIGymC7MdnplmIoNS3OnFPqWf2": true,
 		"39aV08xdEid5kQfc0YyPH0rcxHB3": true,
@@ -32,7 +34,8 @@
 	"createdDate": 1511121695664,
 	"lastUpdatedDate": 1511121741211,
 	"title": "Base Unit for a Train grid",
-	"author": {
+	"author":
+	{
 		"userId": "EhIEM33WG6Tr6WxHrnnbl43xAgv2"
 	}
 }

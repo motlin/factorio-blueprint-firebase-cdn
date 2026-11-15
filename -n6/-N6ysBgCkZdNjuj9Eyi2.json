@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cfTrDvfqCwPqhOM1KcKhLL861ND3"
 	},
 	"authorId": "cfTrDvfqCwPqhOM1KcKhLL861ND3",
@@ -7,7 +8,8 @@
 	"createdDate": 1657838553936,
 	"descriptionMarkdown": "Used to make a hopefully fool proof artillery outpost. Required power from a main base, and must use the 1-4 train included. Also, a spidertron with construction bots should be following the train.\n\nStep 1) Establish your skeleton where you would like to have the outpost. Send the included train + spidertron to this skeleton area. \n\nStep 2) Paste the main blueprint, and wait for its construction to finish up. Send an artillery train once it is finished.\n\nStep 3) Commsion the first deconstruction round. This will put evreything back in the train, and it should be sent back (along with the artillery train) once its done. \n\nStep 4) Commision a spider tron (or yourself) to perform the second round of deconstruction. This will leave the yellow chests, which ethier have spare artillery shells, or other resources that were gathered during construction.",
 	"fileName": "dffefqfefqe.png",
-	"image": {
+	"image":
+	{
 		"height": 1411,
 		"id": "StjMvGV",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/version/1,0/"
 	],
 	"title": "Book O Death",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true

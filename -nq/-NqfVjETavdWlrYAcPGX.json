@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gp5jp0awTPTx4eof6r4THxMlTzI2"
 	},
 	"authorId": "gp5jp0awTPTx4eof6r4THxMlTzI2",
@@ -7,7 +8,8 @@
 	"createdDate": 1707979502638,
 	"descriptionMarkdown": "This blueprint removes the new U-235 created from the Kovarex Enrichment Process and adds it into the Logistics Network. The remaining products of the enrichment process are fed back into the centrifuge before any new U-238 is added from the miners. The SR Latch reads the input of the right steel chest for U-235 and U-238, then adds the two quantities and stores the value as C. If C=42, the \"Set\" Decider Combinator will output a value of 1 stored as S. If C=0, the \"Reset\" Decider Combinator will output a value of 1 stored as R. The SR Latch Decider Combinator will store S=1 and keep the inserter activated until R=1. I'm sure there are much better ways to do this, but why not overcomplicate things?",
 	"fileName": "Cursed Single CentrifugeKovarex Enrichment With SR-Latch.PNG",
-	"image": {
+	"image":
+	{
 		"height": 717,
 		"id": "NVtT8kO",
 		"type": "image/png",

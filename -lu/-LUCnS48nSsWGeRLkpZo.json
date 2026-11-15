@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 792,
 		"height": 787,
@@ -11,7 +12,8 @@
 		"/general/tileable/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"qJP1Pt2LIgOfWGVKnTNSRmOeeX42": true,
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true,
@@ -22,7 +24,8 @@
 	"createdDate": 1545346077126,
 	"descriptionMarkdown": "Using this blueprint is quite simple. The substation is the \"input\" for the digit, the output of the combinators on the far left is the \"output\" if you wish to chain or \"tile\" many of these together.\n\nThe input is keyed to signal zero on the GREEN channel, the display will show the number of \"zero\" inputs.\n\nTo display larger numbers place down the number of digits you need first. Route your input to the right-most substation on the green \"zero\" channel. Connect the green output of the left-most combinator to the substation of the next digit to the left. No extra circuitry is needed.\n\nThe way it works is it takes the input and gets its modulus of 10. It displays this result. Next, it divides the initial input by 10 and passes the result to the output on the left. If the input is less than 10 it will turn off the digits to the left, as they are not needed (this prevents it from displaying \"001,\" for example).",
 	"fileName": "Screenshot from 2018-12-20 15-38-44.png",
-	"author": {
+	"author":
+	{
 		"userId": "h9PCrwAW0xPwoLosKsQ6oTqa6vE3"
 	},
 	"authorId": "h9PCrwAW0xPwoLosKsQ6oTqa6vE3",

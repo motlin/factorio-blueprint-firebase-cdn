@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nAZNs9tpXdcRm00XhATpK9eAz8q1"
 	},
 	"authorId": "nAZNs9tpXdcRm00XhATpK9eAz8q1",
@@ -7,7 +8,8 @@
 	"createdDate": 1691545388097,
 	"descriptionMarkdown": "Confuses biters by continually opening and closing gates. Must snap to absolute grid so that turrets aren't within the same map chunk as the wall. Connect entire wall to one Biter Beater Control blueprint to activate.",
 	"fileName": "Screenshot 2023-08-08 at 8.40.43 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 1336,
 		"id": "va58ejd",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Biter Beater Wall",
-	"favorites": {
+	"favorites":
+	{
 		"OWkLQJFCUiUEp5XakNPrch9F0Bs2": true
 	}
 }

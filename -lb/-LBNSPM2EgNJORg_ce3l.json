@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "msckiXGw6BhPE5nVxoXExQFig3D3"
 	},
 	"authorId": "msckiXGw6BhPE5nVxoXExQFig3D3",
 	"descriptionMarkdown": "I recently completed a massive built where I developed a series of blueprints I called \"bricks\".    These were standard builds that allowed me to easily construct almost anything that could be made with an assembler or created in a furnace.     I developed some very standard bricks that can be used for almost anything, plus some more specialized ones for different scenarios.  This is a blueprint book that contains all my brick blueprints that I used there.  Just drop down the blueprint that fits, assign the assemblers to the right recipe, set the requester chests and watch it go.  \n\nThese tile very well - Just drop one down and lay another right next to it, overlapping the common edge beacons and power.   \n\nNo guarantees that it is 100% perfect or absolutely optimized, but they work great for me.  \n\nAssumes full 'bots (sorry belters!).  You're going to need a lot of roboports, especially for the higher-throughput items like green circuits, wires, etc.    ",
 	"fileName": "bwb.JPG",
-	"image": {
+	"image":
+	{
 		"height": 272,
 		"id": "xUYZmME",
 		"type": "image/jpeg",
@@ -28,7 +30,8 @@
 		"/production/processing unit (blue)/"
 	],
 	"title": "Building With Bricks - End Game Modular, tileable assemblers and furnaces that can be used for almost anything",
-	"favorites": {
+	"favorites":
+	{
 		"OhUuhEuUJof3ZXb6dWfZHtJvHao2": true,
 		"0FQ6QbYrklh7J63JwAQx68Xpazp1": true,
 		"fYqH46isjAQf6IFDvdzfVxgYer03": true,

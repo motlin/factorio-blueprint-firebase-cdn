@@ -10,11 +10,13 @@
 		"/version/0,16/",
 		"/power/kovarex enrichment/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "Dpao822gmUMHlnAiFtlAA14dovo1"
 	},
 	"descriptionMarkdown": "No chests needed. The filter inserters pick up the materials needed, the combinators keep track of how much material has been placed into the centrifuge and only grabs the materials necessary.\n\nVideo: https://youtu.be/2hRcrum249A\n\nBlueprint is 4x4 tiles, not including the belt... but it's a very simple setup and easy to rearrange to suit your needs.\n\n---\n**Notice:** The U-238 must be on the side of the belt next to the centrifuge. Otherwise the output inserter will not be able to remove materials from the centrifuge once your U-238 is backed up.",
-	"image": {
+	"image":
+	{
 		"height": 628,
 		"id": "XrdSP6a",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 	},
 	"lastUpdatedDate": 1531698628342,
 	"title": "Kovarex - 40ct",
-	"favorites": {
+	"favorites":
+	{
 		"WoYxBrvtsyXlHxLTL8ftQww63yl2": true,
 		"tXkqwrqISYOHqXDxqEIKl2pdFEI2": true,
 		"k9RV6V6iYpTdJPsr8wKf38oPDUZ2": true,

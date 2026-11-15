@@ -4,12 +4,14 @@
 	"fileName": "MProduction.jpg",
 	"lastUpdatedDate": 1523352812507,
 	"numberOfFavorites": 10,
-	"author": {
+	"author":
+	{
 		"userId": "jqO5dnwaSpcti4GLb68t0HgHUP52"
 	},
 	"authorId": "jqO5dnwaSpcti4GLb68t0HgHUP52",
 	"descriptionMarkdown": "A group of designs based around the size of the substation, i know it can be more efficient etc, but i wanted something that can look nice.\n\nEverything is tile-able and most designs you can set a number to how much of an item you want to produce.\n\nChange the Decider Combinator to the item you want to produce, and then the number in the Constant Combinator for A to how much of the item you want in your system.\n\n1 ~Meerkats Green Chips~Green Chips tile-able (good for loading to trains)\n\n2 ~Meerkats Red Chips~Red Chips (Good for loading to trains)\n\n3 ~Meerkats Gears~ Metal gear Factory\n\n4 ~Meerkats Factory+Cu~Factory for items that require copper (best used for 1 item)\n\n5 ~Meerkats Factory+RP~Factory for items (best used for 1 item)\n\n6 ~Meerkats Factory+Pipe~Factory for items that requite Liquids (best used for 1 item)\n\n7 ~Meerkats Smelter+Beac~Smelter full robot functional, beacond and tile-able (Great for steel)\n\n8 ~Meerkats Factory+ RP BE~Same as 5 with Beacons\n\n9 ~Meerkats Factory+CU BE~Same as 4 with Beacons\n\n10 ~Meerkats Factory+Pi BE~Same as 6 with Beacons",
-	"image": {
+	"image":
+	{
 		"width": 1351,
 		"height": 767,
 		"id": "TmpJtPe",
@@ -27,7 +29,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "Meerkats Production",
-	"favorites": {
+	"favorites":
+	{
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true,
 		"t3Yf4AQSxDRCeXh8nBoYbSyKDAh1": true,
 		"tXkqwrqISYOHqXDxqEIKl2pdFEI2": true,

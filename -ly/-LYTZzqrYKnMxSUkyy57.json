@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "**Factorio Version Required**\n\n0.16 is required because in 0.17 [biters are still affected by belts, but it doesn't completely bug them anymore](https://www.factorio.com/blog/post/fff-283)\n\n**How it worked**\n\n![Video](https://i.imgur.com/e6WtCk4.gif)\n\n**Defence Potential**\n\n* Under testings conditions described below this setup can deal with **200** mixed behemoths horde several times without taking damage. All natives dead.\n* Offcourse this defence is not impenetrable. 200+ behemoths could damage belts or turrets sometimes. Use robots to mitigate the risk (robots can be damaged too).\n\n**Testing conditions:**\n\n* unlocked **Laser turret shooting speed 7**\n* unlocked **Laser turret damage 7**\n\n**Requirements**\n* Lazer turrets consume up to **~20 MW** with no tech bonuses and up to **60 MW** with **Laser turret shooting speed 7**\n* **NB!** do not use flamethrower turrets because they damage belts\n\n**Links:**\n* This blueprint is derived from [this one](https://factorioprints.com/view/-LS1bNMN-8bhvU_EmK0m)",
-	"image": {
+	"image":
+	{
 		"height": 830,
 		"id": "RFKfcdJ",
 		"type": "image/jpeg",
@@ -19,7 +20,8 @@
 		"/version/0,15/",
 		"/version/0,16/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"kOht14bSMCc1Lz86TALpXSERIdV2": true,
 		"FHBmlbRQyQfCXEqoofKWmZ7fuPm1": true,
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true,
@@ -32,7 +34,8 @@
 		"vNI80FwpQeWj5b4PwRMSvj8SCPM2": true,
 		"TdskFTIO3jZnvVunkJr5g90OCTw1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "KHiVNgd8hhOuc9SwS2OqGYE00JA3"
 	}
 }

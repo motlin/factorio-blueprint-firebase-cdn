@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hdf9oNh0qQe2Td6lMWyEs8sbBdv2"
 	},
 	"authorId": "hdf9oNh0qQe2Td6lMWyEs8sbBdv2",
@@ -7,16 +8,18 @@
 	"createdDate": 1691493321734,
 	"descriptionMarkdown": "Pros: only requires iron input, no byproducts\n\nCons: consumes 250 MW, requires 100 Electrolysis and 33 chemical plants",
 	"fileName": "RocketLiquid2.png",
-	"image": {
+	"image":
+	{
 		"height": 1249,
 		"id": "PcFm8S6",
 		"type": "image/jpeg",
 		"width": 1525
 	},
 	"lastUpdatedDate": 1691493535534,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"title": "Simple Rocket Fuel: SE + K2",
-	"favorites": {
+	"favorites":
+	{
 		"C1nU3iSTUVf6nCm7vyI9Zy5mkGq1": true
 	}
 }

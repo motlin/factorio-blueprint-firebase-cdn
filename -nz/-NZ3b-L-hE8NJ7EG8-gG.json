@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2"
 	},
 	"authorId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2",
@@ -7,14 +8,15 @@
 	"createdDate": 1687999481271,
 	"descriptionMarkdown": "Four of these is enough for 2700 science per minute",
 	"fileName": "frames168pm.png",
-	"image": {
+	"image":
+	{
 		"height": 772,
 		"id": "AFp9ZV8",
 		"type": "image/jpeg",
 		"width": 2296
 	},
 	"lastUpdatedDate": 1687999481507,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/beaconized/",
 		"/mods/vanilla/",
@@ -24,7 +26,8 @@
 		"/general/tileable/"
 	],
 	"title": "Flying Robot Frames - 168 / min",
-	"favorites": {
+	"favorites":
+	{
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true,
 		"ywlOvhX2mZS8RgA8Ly0UN2c99tu2": true
 	}

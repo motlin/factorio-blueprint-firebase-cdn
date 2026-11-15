@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "az3Rha1ImzYOcDPuQpcN1BRIKPc2"
 	},
 	"authorId": "az3Rha1ImzYOcDPuQpcN1BRIKPc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1693674870105,
 	"descriptionMarkdown": "Used to detect ore collected in [rhizome mining cells](https://factorioprints.com/view/-NdLp8qxC4fEIOjBPp79) and inject into appropriate side of appropriate belt into [rhizome](https://factorioprints.com/view/-NdLYGqTmRBCCk8ujps2). In all four directions. Terminates mining cells line from Western side.\n\nRhizome ore can flow through in all directions.\n\nNorthern, Southern and Western interfaces are compatible with other normal cells. Eastern interface is only compatible with mining cell.\n\nWell, to be logical, it is compatible with Eastern mining injector too, but there is no point to do so. Will work almost the same as two [rhizome patch cells](https://factorioprints.com/view/-NdLeNK-HfderSsrLGgo), but consume much more resources to be built.",
 	"fileName": "Rhizome Western injector.jpg",
-	"image": {
+	"image":
+	{
 		"height": 695,
 		"id": "Q98Sia7",
 		"type": "image/jpeg",

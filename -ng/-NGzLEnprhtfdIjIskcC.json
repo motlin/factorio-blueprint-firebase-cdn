@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "B4x1e8GTSKhqur4dL6GgZ80nvAe2"
 	},
 	"authorId": "B4x1e8GTSKhqur4dL6GgZ80nvAe2",
@@ -7,7 +8,8 @@
 	"createdDate": 1668583849432,
 	"descriptionMarkdown": "A steel smelter that should fill one yellow belt",
 	"fileName": "Steel Smelter.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1266,
 		"id": "ef9C44U",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "Steel Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,
 		"EvvLy0X4djV7aASV7bWUkmglmBX2": true
 	}

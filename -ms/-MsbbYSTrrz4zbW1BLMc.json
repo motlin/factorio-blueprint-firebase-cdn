@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "PhWFfKHEDBVRlyXU6GRF95ebZJH2"
 	},
 	"authorId": "PhWFfKHEDBVRlyXU6GRF95ebZJH2",
@@ -7,7 +8,8 @@
 	"createdDate": 1641342187507,
 	"descriptionMarkdown": "- Uses 4 Nuclear  Reactors and a set of Steam Turbines\n- Needs water and Nuclear Fuel Cells as input.\n- Puts all used cells into a chest.",
 	"fileName": "Screenshot 2022-01-05 012240.png",
-	"image": {
+	"image":
+	{
 		"height": 877,
 		"id": "U7lRvj1",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "Nuclear Power",
-	"favorites": {
+	"favorites":
+	{
 		"HBaDj2FIQoSxVQrtwOz1cSziGrr2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"dKfLsv9iWzdCAff2FlKJnxkmFPA2": true,

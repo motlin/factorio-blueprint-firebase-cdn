@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 1832,
 		"id": "CNnHf4z",
 		"type": "image/png",
@@ -11,7 +12,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Nuclear Power - Turbines",
-	"favorites": {
+	"favorites":
+	{
 		"TKt9f0W6c9XuH552MEmZVFtc0Xu1": true,
 		"f3yBydSEjPSRE2kAW8F34KxEa7Q2": true
 	},
@@ -20,7 +22,8 @@
 	"descriptionMarkdown": "Nuclear power can be tiled infinitely with 2N reactors. This is the turbine layout for such a setup. Empty spaces can be easily filled with accumulators (and maybe tanks?). The blueprint is intended to be oriented such that the end with the roboport on it is farthest from the heat exchangers (but it will work either way).",
 	"lastUpdatedDate": 1570943583453,
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/NuclearTurbines.png?alt=media&token=f0b94d85-4d2b-4343-aa01-d8cd4e6aa3e4",
-	"author": {
+	"author":
+	{
 		"userId": "q4Wic4uh2hSwwX7VD7NB5ezoWMA2"
 	},
 	"createdDate": 1569096308915,

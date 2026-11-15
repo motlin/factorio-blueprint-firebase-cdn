@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9T5MIQQAyWRTD2ySxKP1iYq8OAE2"
 	},
 	"authorId": "9T5MIQQAyWRTD2ySxKP1iYq8OAE2",
@@ -7,7 +8,8 @@
 	"createdDate": 1629860865483,
 	"descriptionMarkdown": "Attach the output of your uranium ore processers on the left.  Attach Iron plate on the bottom right.  It will start itself once connected.  Output is to a Active Provider chest.",
 	"fileName": "large.PNG",
-	"image": {
+	"image":
+	{
 		"height": 496,
 		"id": "LgNngg0",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/power/kovarex enrichment/"
 	],
 	"title": "Kovarex Large output to Fuel Cell",
-	"favorites": {
+	"favorites":
+	{
 		"yuOBtFcr0KXhOuQnIjjOzWsL6eP2": true,
 		"chZ2tb6IrkRVFI3IuHQqemil8h62": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true

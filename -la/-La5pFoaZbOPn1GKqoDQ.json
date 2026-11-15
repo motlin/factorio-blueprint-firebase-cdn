@@ -4,11 +4,13 @@
 	"lastUpdatedDate": 1553418745258,
 	"numberOfFavorites": 4,
 	"title": "Bobs Hydrazine Powerplant 396MW",
-	"author": {
+	"author":
+	{
 		"userId": "nCEGs9uGGHNTX7hFn9EipVygS113"
 	},
 	"createdDate": 1552745303518,
-	"image": {
+	"image":
+	{
 		"height": 838,
 		"id": "zdakJHg",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/power/steam/",
 		"/power/accumulator/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true,
 		"v7YEnQSxeYS0S7azulrYxKWsxZ32": true,
 		"RSUniHYhthYrz4WmwrPF5cqg97C3": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "NVZ5wcU6IAczU8vFnvC3XgDxxs92"
 	},
 	"authorId": "NVZ5wcU6IAczU8vFnvC3XgDxxs92",
@@ -7,19 +8,21 @@
 	"createdDate": 1658643544324,
 	"descriptionMarkdown": "Ore Enrichment with  crushers to handle the byproducts. Supply chemical to the right side, water to the tanks, and Ore to the filtration. \nWhen using other ores, be sure to update/change the filter inserters on the filtration plants. ",
 	"fileName": "enrichment.jpg",
-	"image": {
+	"image":
+	{
 		"height": 840,
 		"id": "VSZCp2E",
 		"type": "image/jpeg",
 		"width": 1216
 	},
 	"lastUpdatedDate": 1658643544579,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/krastorio/"
 	],
 	"title": "Krastorio Enrichment",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,
 		"IFpVIpvhMaaLWG6REfVu3t6Atf12": true
 	}

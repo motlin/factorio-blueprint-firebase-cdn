@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "A way to maintain supplies at outposts.  Set the supply levels in the constant combinator, It will also ship “junk” items from the outpost to the main base.\nTo work the green wire at each unloading station needs to be connected to the green wire at the loading station.\n\nRequires Green wire from all the outposts to the sending/filling station.  The filling station will take all outpost requests together for loading onto the train.\n\nThe train schedule should be:\n“Outpost Auto Load” (the station in your main base near your mall that the train will load at)\n-\tCircuit R >= 1 \n-\tAND \n-\t5s of inactivity\n-\tOR \n-\tFull cargo inventory\n\n“Outpost Auto Unload” (the station(s) in your outpost(s) to receive supplies)\n-\tCircuit R = 0 \n-\tOR \n-\t5s of inactivity\nAll the outposts to be serviced should be named the same.\nOutpost stations that need no supplies will be disabled and bypassed by the train, so only one “Outpost Auto Unload” stop in the schedule is needed for as many Outposts as you have.\nIf you want to speed up service when multiple outposts need supplies at the same time add multiple “Outpost Auto Unload” stops in the schedule.  \n\nThe constant combinator next to “REQ” is the setting for what the receiver logistic networks will maintain, asking for anything that is missing.  The blueprint has 3 combinators providing input requests.\n\nTips\n-\tThere are two roboports on the receiving side.  One reports supply levels in the logistics network, the other reports bot levels.  \n-\tKeep the bot requests low on the constant combinator – this is for the # of bots in storage.  Set the # of active bots on the two inserters inserting into the roboport.\n-\t“Outpost Auto Unload” train stop can be repeated to have the train stop at more than one station per run.\n\nVersion\n-\t1.0 - used filter inserters - didn't work right with large number of required items.\n-\t2.0 - CURRENT - uses regular inserters and signals to enable/disable.  No know bugs.  Let me know if you find any.\n",
 	"lastUpdatedDate": 1566748101265,
-	"favorites": {
+	"favorites":
+	{
 		"zRZ569azMxcT2b0Fbw8qkJaBQyl1": true,
 		"qZeMchEZzuXWhCGlg2v1wo4vcpz1": true,
 		"Kc5le0UiDiUh2LxFgjxR6rEDyh83": true,
@@ -15,12 +16,14 @@
 		"awtIejV1kpQZI4G2V5T2efVQF4g2": true,
 		"0YkeZbxxNVdVQWAeREIj9vxrGWf1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "kxFsItHQfkRQRwdKGhw50UGHc1h2"
 	},
 	"createdDate": 1558297125440,
 	"fileName": "Factorio supply via trains.png",
-	"image": {
+	"image":
+	{
 		"width": 1886,
 		"height": 931,
 		"id": "5GiTJ9b",

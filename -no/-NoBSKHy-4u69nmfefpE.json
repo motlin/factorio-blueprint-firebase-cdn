@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zGZoELyCPLT2NkLsbDvV2MvnVZD3"
 	},
 	"authorId": "zGZoELyCPLT2NkLsbDvV2MvnVZD3",
@@ -7,20 +8,22 @@
 	"createdDate": 1705311032796,
 	"descriptionMarkdown": "## These are some basic building blocks for circuit network.\n\n### Included examples:\n- diode\n- delay\n- filter (white and blacklist)\n- counter\n- memory cell\n- logic gates\n  - and\n  - or\n\n### Mods used (QOL only):\n- [pushbutton](https://mods.factorio.com/mod/pushbutton)\n- [nixie-tubes](https://mods.factorio.com/mod/nixie-tubes)\n- [textplates](https://mods.factorio.com/mod/textplates)",
 	"fileName": "circuit_examples.png",
-	"image": {
+	"image":
+	{
 		"height": 695,
 		"id": "Km6vtiU",
 		"type": "image/jpeg",
 		"width": 2439
 	},
 	"lastUpdatedDate": 1705311033097,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/",
 		"/circuit/counter/"
 	],
 	"title": "Circuit network examples",
-	"favorites": {
+	"favorites":
+	{
 		"nUofLvmvD3Sz0uU3d9yjontmG9u1": true
 	}
 }

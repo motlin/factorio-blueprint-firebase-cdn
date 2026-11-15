@@ -3,7 +3,8 @@
 	"descriptionMarkdown": "This is a blueprint for theoretically infinite recursive smelting in the Factorissimo mod. The theory is, most of the input is passed to the next level while a small amount is done on each level. This blueprint is far from perfect, but can handle up to 16 blue belts of Iron/copper input/output with 32 nested levels.",
 	"lastUpdatedDate": 1524138417526,
 	"numberOfFavorites": 24,
-	"favorites": {
+	"favorites":
+	{
 		"oB9nz2YQpHevR0NGMqUe6MD42Nj2": true,
 		"XwJ1xzX7bQRaeJ6lI2UvjlFIzNj2": true,
 		"n1iXr0NC25OfMlBIdI040SJ5lyD2": true,
@@ -30,13 +31,15 @@
 		"OxQHHiTZVUORx7q4GpTESgBq3IF3": true
 	},
 	"title": "Recursive Factorissimo",
-	"author": {
+	"author":
+	{
 		"userId": "Rd35Rpa2goYZGzxMGECdyOuubN62"
 	},
 	"authorId": "Rd35Rpa2goYZGzxMGECdyOuubN62",
 	"createdDate": 1524138417526,
 	"fileName": "Recursive Factorissimo.PNG",
-	"image": {
+	"image":
+	{
 		"height": 662,
 		"id": "UakJ2vc",
 		"type": "image/png",

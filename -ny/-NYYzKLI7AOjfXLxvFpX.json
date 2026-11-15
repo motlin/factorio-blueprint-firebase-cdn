@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tPugSW8JamY9x743f1mXZfly6L52"
 	},
 	"authorId": "tPugSW8JamY9x743f1mXZfly6L52",
@@ -7,20 +8,22 @@
 	"createdDate": 1687452210723,
 	"descriptionMarkdown": "Sulfur leftmost, crushed vulcanite inner and enriched middle. This utilizes splitters to prioritze dropping off created enriched vulcanite by dropping it onto the prioritized side of the splitter. When a inserter drops of the enriched vulcanite the belt gets overflowed causing the splitter at the top to take enriched vulcanite off the belt.",
 	"fileName": "qSnNxfs.png",
-	"image": {
+	"image":
+	{
 		"height": 867,
 		"id": "TgH0Nkb",
 		"type": "image/jpeg",
 		"width": 1181
 	},
 	"lastUpdatedDate": 1687452210949,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/space-exploration/",
 		"/mods/krastorio/"
 	],
 	"title": "K2+SE Vulcanite Enrichment blueprintable",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"4qCpggCt7OhoLVrsStG3lukWuxE2": true
 	}

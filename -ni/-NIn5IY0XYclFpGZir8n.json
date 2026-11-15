@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Fb8iGMQquWg8I9hsZ3KsqfqajQr2"
 	},
 	"authorId": "Fb8iGMQquWg8I9hsZ3KsqfqajQr2",
@@ -7,14 +8,15 @@
 	"createdDate": 1670525827318,
 	"descriptionMarkdown": "This system will automatically balance out the production of petro, light oil, heavy oil, and lube.\n\nFrom a cold start with all petro being used right away, 5k light oil/heavy oil/lube will be stored before extra petro production starts.\n\nIf no petro is used and the petro storage tanks are empty, a large quantity of light oil, heavy oil, and lube can be stored before the petro storage fills up and oil refining stops.\n\n## Rate of production\n\nThis all assumes no modules have been inserted and you can provide 13k oil per minute, and that the stockpile of all the products has run out. Also no modules.\n\n**Heavy oil** and **lube** have the same effect on these ratios. The only change would be if you need both, in which case an even amount of _surplus_ of heavy oil and lube will be produced.\n\n+ Petro: 13k/min\n+ Petro & light oil:\n    - Petro: 7.3k/min\n    - Light oil: 8.5k/min\n+ Petro & heavy oil:\n    - Petro: 11k/min\n    - Heavy oil: 3.3k/min\n+ Petro & light oil & heavy oil:\n    - Petro: 7.3k/min\n    - Light oil: 5.9k/min\n    - Heavy oil: 3.3k/min",
 	"fileName": "Screenshot from 2022-12-08 13-40-33.png",
-	"image": {
+	"image":
+	{
 		"height": 644,
 		"id": "OfHhqUt",
 		"type": "image/jpeg",
 		"width": 868
 	},
 	"lastUpdatedDate": 1670525827643,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/production/oil processing/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "(Simple) Smart Oil Refining",
-	"favorites": {
+	"favorites":
+	{
 		"Eb1y6l5U8WPXL2bhUzvCQjuiiuq1": true,
 		"sL3p6IqTDsZgxZofBYc4f92S8aN2": true,
 		"KpKSTcanO2Mcnx4m37dZut6i1aC3": true,

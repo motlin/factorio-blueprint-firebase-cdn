@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8WUfSovrY5UbwIU5IwnXechiADc2"
 	},
 	"authorId": "8WUfSovrY5UbwIU5IwnXechiADc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1672440262439,
 	"descriptionMarkdown": "Balances arcospheres in Factorio SE (tested with 100+ spheres). Inversion gravimetrics facilities keep one of each sphere in reserve for the sake of simplicity. Faster is better, but use whatever speed module / beacon setup you can afford.",
 	"fileName": "arcosphere balancer.png",
-	"image": {
+	"image":
+	{
 		"height": 1077,
 		"id": "QD1uU5F",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	],
 	"title": "Arcosphere balancer (space exploration 0.6)",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/arcosphere%20balance.png?alt=media&token=e89ca0cf-b294-402c-8731-4ac86c4ef869",
-	"favorites": {
+	"favorites":
+	{
 		"NoRpVMjBKmYPmcF3Do1z9H37kcg1": true,
 		"jcIudgDhBKamK17FAyDleKZA05n1": true,
 		"s5PnC1JZNeZDWP8YctgHkC44xBA3": true,

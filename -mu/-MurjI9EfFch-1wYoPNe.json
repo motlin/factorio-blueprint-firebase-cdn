@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nOtB522MKDVT10igkxl9kwB9y8b2"
 	},
 	"authorId": "nOtB522MKDVT10igkxl9kwB9y8b2",
@@ -7,7 +8,8 @@
 	"createdDate": 1643760136977,
 	"descriptionMarkdown": "Improved compact oil processing 2.0\n\nAfter feedback for my first blueprint this is the new improved oil processing\n\n- now with balanced modules, still works fine without them\n- more compact and more beautiful design without warts on the side\n- fluid levels now easily readable by adjacent tanks or power pole\n- no need for heavy oil tank anymore\n- straight powerline instead of zigzag\n\n- no manual flushing of tanks required\n- buffer for lube and light oil\n- tilable upscaling\n\nCircuit Logic:\n\nHeavy oil gets consumed by Lube until Lube fills over 24900 units in tank,\nthen water is supplied to heavy cracking.\n\nLight oil is stored for flamethrowerturrets or solid fuel,\nexcess over the 24900 units buffer triggers water supply for light cracking.\n\n\nAfterthought:\n\nIf petroleum gas ever rises over storage limits, then the excess could be converted to solid fuel.\nThis petro solid fuel should be used with prority over light solid fuel for rocket fuel crafting to keep light oil flowing.",
 	"fileName": "factorio_G8mGLP0Wje.png",
-	"image": {
+	"image":
+	{
 		"height": 1348,
 		"id": "OhdhH6e",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/general/tileable/"
 	],
 	"title": "Improved compact oil processing 2.0",
-	"favorites": {
+	"favorites":
+	{
 		"gPqFJsV9mQSCYnpDKYG5xqrrrT23": true,
 		"4HqNu356u8YfVyOjr460rzK8o6g1": true,
 		"JAC2y6ETdlRoPT7WMWdgCXnms4K2": true,

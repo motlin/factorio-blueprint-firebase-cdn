@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "az3Rha1ImzYOcDPuQpcN1BRIKPc2"
 	},
 	"authorId": "az3Rha1ImzYOcDPuQpcN1BRIKPc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1698584379474,
 	"descriptionMarkdown": "[Rhizome](https://factorioprints.com/view/-NdLYGqTmRBCCk8ujps2) mining injectors usually do a great job of dispatching ore to an appropriate belt side, but stuff happens. Rhizome may eventually get some junk inside belts.\n\n1. Player builds an artillery.\n1. Artillery shoots at some hive or worm.\n1. Explosion deconstructs nearest big rock into plenty of tiny rocks lying on the ground.\n1. Player keeps building rhizome over all the area.\n1. Eventually player advances to the place where big rock has exploded and builds conveyor on top of tiny rocks.\n1. Conveyor belts lift tiny rocks from the ground and carry them on the wrong belt or wrong side of belt.\n\nAnother source of junk is a mere building error.\n\nThis junk starts travelling infinitely unless someone takes care of it. Wrong ore or not ore at all, cleaning cell can help. Place them in the rhizome grid here and there, and they will start collecting junk. Magenta box requires roboport nearby, so usually it requires placing [roboport](https://factorioprints.com/view/-NdLvl68N5kSpOWvK5ae), then kidney cell nearby within brown range of roboport.",
 	"fileName": "Rhizome kidney cell.jpg",
-	"image": {
+	"image":
+	{
 		"height": 863,
 		"id": "rlyOp2f",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Rhizome cleaning cell",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}
 }

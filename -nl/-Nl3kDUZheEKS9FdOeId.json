@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1UhRYcwWpGYajSI4jJGSGTutP3q1"
 	},
 	"authorId": "1UhRYcwWpGYajSI4jJGSGTutP3q1",
@@ -7,7 +8,8 @@
 	"createdDate": 1701960542350,
 	"descriptionMarkdown": "Unlike other signal filters, this build is less compact but can handle any signal value.\n\nUses [signal multiplication logic 🔗](https://wiki.factorio.com/Tutorial:Combinator_tutorial#Multiplier_and_Dictionaries/Arrays) to filter signal (bottom comb) with the whitelist (top comb).\nThe left-most DCs are not required if both signals are matching conditions:\n * Both signals use only one wire\n * Both signals use wires of different colors\n * Filter signal has a value of 1 for all sub-signals\n\nOtherwise, these DCs are required.\n",
 	"fileName": "Screenshot from 2023-12-07 17-48-15.png",
-	"image": {
+	"image":
+	{
 		"height": 497,
 		"id": "WBp9qqn",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "Signal Filter",
-	"favorites": {
+	"favorites":
+	{
 		"bkWAmc2dhcZCsTAY8id93S2Xmmt2": true
 	}
 }

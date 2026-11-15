@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cBL6IuC5kebr9tIiPZIyPAG52Zc2"
 	},
 	"authorId": "cBL6IuC5kebr9tIiPZIyPAG52Zc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1695101832756,
 	"descriptionMarkdown": "Book of rails and stations",
 	"fileName": "Screenshot 2023-09-19 073608.png",
-	"image": {
+	"image":
+	{
 		"height": 784,
 		"id": "olGJRng",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Rails stations",
-	"favorites": {
+	"favorites":
+	{
 		"kVzvI7UEdTbTZAODDGrm9mp2XXo2": true
 	}
 }

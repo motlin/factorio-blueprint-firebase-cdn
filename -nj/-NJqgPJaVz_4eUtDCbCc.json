@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WVQWOAef3VfVGQrTZdLVZ1oLcJB3"
 	},
 	"authorId": "WVQWOAef3VfVGQrTZdLVZ1oLcJB3",
@@ -7,14 +8,15 @@
 	"createdDate": 1671659890564,
 	"descriptionMarkdown": "8x9.4 speed + 6x7.4 speed 120% production electric furnaces per line = 44.85 items/sec. Can be improved to above 45 items/sec with 1 or 2 more beacons/less prod modules.\nMax power draw is 29.688MW per line + 6.72MW",
 	"fileName": "1 blue.png",
-	"image": {
+	"image":
+	{
 		"height": 498,
 		"id": "gu6Ykjz",
 		"type": "image/png",
 		"width": 1406
 	},
 	"lastUpdatedDate": 1671659891333,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
@@ -24,7 +26,8 @@
 		"/version/0,15/"
 	],
 	"title": "1 Blue Belt Compact Tileable Furnace Block",
-	"favorites": {
+	"favorites":
+	{
 		"H0OVd48PdpR5tnvLJ9W33wNaN612": true,
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true
 	}

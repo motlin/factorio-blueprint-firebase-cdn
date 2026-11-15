@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "b6oViI0Mkwdfa4j0a8yUjn9xca42"
 	},
 	"authorId": "b6oViI0Mkwdfa4j0a8yUjn9xca42",
@@ -7,7 +8,8 @@
 	"createdDate": 1695161102436,
 	"descriptionMarkdown": "by snozzlebert based off GrumpyJoe.\n\nPrime with 40 enriched. Feed with full belt of unenriched. 0 enriched will sit in factory queue. Factory will cycle its products back into itself.\n\nBug: if output belt is saturated the input will begin to saturate.",
 	"fileName": "OtfO1QIO7rirxLIk82wXl3olAT69iw98.PNG",
-	"image": {
+	"image":
+	{
 		"height": 852,
 		"id": "CZuPumP",
 		"type": "image/jpeg",

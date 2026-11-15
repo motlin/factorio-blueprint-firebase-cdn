@@ -1,7 +1,8 @@
 {
 	"createdDate": 1596291068034,
 	"descriptionMarkdown": "A train station that queues 6 trains at a time to 2 stops, with a train length of 14 (3-8-3).  The 16 train cars are unloaded into 16 balanced lanes travelling opposite directions.",
-	"image": {
+	"image":
+	{
 		"id": "ihmw30m",
 		"type": "image/jpeg",
 		"width": 1364,
@@ -16,12 +17,14 @@
 	"tags": [
 		"/train/unloading station/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"QFPQJle6KveMndWikzAMKEeWZ3D2": true,
 		"2NiZfy8LZVSNhM0vsDT4RNuIUdh2": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "MubUKSIdlYSvxtyINNdZBDQ9Zpq2"
 	}
 }

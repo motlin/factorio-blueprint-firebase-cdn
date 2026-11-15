@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uaXjKmGnqhMDkCkPQDJc5UI7j4u2"
 	},
 	"authorId": "uaXjKmGnqhMDkCkPQDJc5UI7j4u2",
@@ -7,7 +8,8 @@
 	"createdDate": 1650151356503,
 	"descriptionMarkdown": "The boiler is very important since the nuclear plant cannot function without it.",
 	"fileName": "Efficient compact nuclear.png",
-	"image": {
+	"image":
+	{
 		"height": 805,
 		"id": "ZuXKuQK",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "99.425% efficient shoreside nuclear reactor.",
-	"favorites": {
+	"favorites":
+	{
 		"ck0yRbsMBbgRXFkksrGK4ySdcDa2": true,
 		"2YnotwJC1xSI4FmOYinNljsjHbI3": true
 	}

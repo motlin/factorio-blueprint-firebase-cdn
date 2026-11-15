@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "b3dW7UgI2UeuZ0CHG299NqOBHhn2"
 	},
 	"authorId": "b3dW7UgI2UeuZ0CHG299NqOBHhn2",
@@ -7,20 +8,22 @@
 	"createdDate": 1691371555519,
 	"descriptionMarkdown": "Self-ordering logistics core for outposts.  Works with my K2SE Cargo Delivery System.  Configure items on the constant combinators you want to return back with negative values, the number indicates the maximum you want to keep in your logistics network.  Also self-loads bots and maintains a set number of bots.\n\nSystems sends a green signal when the pad is clear and powered, and a pink signal when any of the items in the decider combinators are low.  The pink signal orders an immediate launch, which is useful for some critical items like fuel cells, meteor ammo and so-on.  Yellow indicates that the delivery cannon chest is empty.\n\n    Requires: Krastorio2, Space Exploration, AAI Transmission.\n\nIf you don't have Krastorio2, you can still use this. Replace the requester warehouse with normal requester chests. If you want multiple chests, add an arithmetic combinator to divide the output going into the chest by the number of chests you have and send that into the chests.\n\nIf you tie in other logistics systems into the green wire, ensure those systems do not send negative values, this could cause malfunctioning.",
 	"fileName": "pad.png",
-	"image": {
+	"image":
+	{
 		"height": 929,
 		"id": "Jb30tVX",
 		"type": "image/jpeg",
 		"width": 961
 	},
 	"lastUpdatedDate": 1691371599026,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/mods/krastorio/",
 		"/mods/space-exploration/"
 	],
 	"title": "K2SE Outpost Logistics Core",
-	"favorites": {
+	"favorites":
+	{
 		"Sqtfs4ywXIdMUI2PBZiCgoew3qq2": true,
 		"EHq6ScQTiEQ5eA17OCvRtoZzC323": true,
 		"Q6OecEH6j1PTvo1OSidt5N6QkAB3": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4ugNSzQiSDP3cD68NIqIAD3Tz4A2"
 	},
 	"authorId": "4ugNSzQiSDP3cD68NIqIAD3Tz4A2",
@@ -7,7 +8,8 @@
 	"createdDate": 1696877160247,
 	"descriptionMarkdown": "## Produces 1 blue belt of engines\n\n45.29 engines/s inherently balanced.\n\n**Input belts**:\n* pipe\n* steel\n* pipe\n* gears\n\nAs long as pipes belts are separated by steel/gears, the order does not matter.\n\nOverproduction is reduced by lowering the speed of machines at the corners by removing beacons. There's a slight overproduction compared to the 45/s speed of a blue belt but its difficult to get closer without using a fraction of an assembler/beacon.",
 	"fileName": "bluebeltengines.png",
-	"image": {
+	"image":
+	{
 		"height": 558,
 		"id": "c4DQLMo",
 		"type": "image/png",

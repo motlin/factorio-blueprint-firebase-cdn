@@ -1,12 +1,13 @@
 {
 	"descriptionMarkdown": "Source: https://forums.factorio.com/viewtopic.php?f=208&t=53659. I am simply uploading it here so we can see a preview.\n\nA minimalistic setup for autonomous radar stations with 100% terrain coverage and zero downtime.",
 	"fileName": "PHek4Cp.jpg",
-	"numberOfFavorites": 35,
+	"numberOfFavorites": 36,
 	"title": "Minimal Autonomous Radar Setup",
 	"createdDate": 1525884037337,
 	"authorId": "vyh3EJgsCgMI9sTUNm5A7qbcgib2",
 	"blueprintString": "0eNqlVFtu2zAQvEqxQL8qBSL1cK3f3CC/QWBQMlMToEiCDzuGoQPkILlYT9IlHViqrSJN+yNoVzuzuzMiT9DJwI0VykN7AtFr5aB9PIETPxSTMeePhkMLwvMBMlBsiJHTktncMMUljBkIteUv0JIx+xBp2ZbZGYaOTxlw5YUX/Nw6BceNCkPHLZJeoEYfuM3dQfh+h4RGOwRpFVshUV7c1Rkc8YXc1ciPq3ir5abjO7YX2sayXtg+CL/Bb9sL9llY5zc3Y++F9QEz086pIn+AM7nzLIpG6mbVNGXRlDE7GGaZj83g5+sbjOdSxfvYzEV2Eh+Wb+erCowi/H26GJLxCbH3obiuqzI4CMvTexG1uw/kumb1e80YbblSlV7WYn0fhiDT1DeikrmmCzTlRGOF3w3ciz5HGTqhlgnLjyyaeCaX3P/bVK3rsqbf1xlow9GiNBF8Q5gO3oTPEf+7rXSm4WQz/ft/YsmEahpxYFLmXOJgFo0wWvKFg1IlD4olqvrqnN6CSQKTJXCzeD3cUNA/M6w+t8llETwG6ZZpZ9dZBpJ12L+Fh7jKF1IUXzG559YlhqaqaLMuK7qi4/gLsYKukw==\n",
-	"image": {
+	"image":
+	{
 		"width": 421,
 		"height": 300,
 		"id": "zJ0nEut",
@@ -18,7 +19,8 @@
 		"/power/solar/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"MzULrpdZngY1YbMEmAIihXt4TLd2": true,
 		"wJTgxTSUSTW8pxP8gHJORPznqE52": true,
 		"Trl32J15yHd3bT8CxGeKASCIRcA2": true,
@@ -56,7 +58,8 @@
 		"zC5MyQdIwueOWJM5obOWpBTTEW83": true,
 		"GgM5tMnuXIf4Deig8GIxhfoWWns2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "vyh3EJgsCgMI9sTUNm5A7qbcgib2"
 	}
 }

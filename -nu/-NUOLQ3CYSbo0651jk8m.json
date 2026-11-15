@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "E3FlAZfctrOzD1tlxfb4bn5YT8T2"
 	},
 	"authorId": "E3FlAZfctrOzD1tlxfb4bn5YT8T2",
@@ -7,16 +8,18 @@
 	"createdDate": 1682978746765,
 	"descriptionMarkdown": "simple red circuit\n1 full copper\n(0,5 plastic, 0,5 green circuit) split in 2 ",
 	"fileName": "redcircuitzeby.PNG",
-	"image": {
+	"image":
+	{
 		"height": 517,
 		"id": "SoJcxaz",
 		"type": "image/png",
 		"width": 417
 	},
 	"lastUpdatedDate": 1682978747221,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"title": "Red Circuit",
-	"favorites": {
+	"favorites":
+	{
 		"XPrHyuSD83dkg96B62pObqJmlnk1": true
 	}
 }

@@ -1,18 +1,20 @@
 {
 	"fileName": "Smelters_2.jpg",
-	"image": {
+	"image":
+	{
 		"height": 544,
 		"id": "3qvFnPW",
 		"type": "image/jpeg",
 		"width": 848
 	},
-	"numberOfFavorites": 8,
+	"numberOfFavorites": 11,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
 		"/general/tileable/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "OcBvLHMi5QRbuSul7nFtRgG5uZG2"
 	},
 	"authorId": "OcBvLHMi5QRbuSul7nFtRgG5uZG2",
@@ -21,7 +23,8 @@
 	"descriptionMarkdown": "- Late game smelters for iron/copper plates.\n- Input: 1 blue belt of iron/copper ore (consumes about 83% of a blue belt).\n- Output: 1 blue belt of iron/copper plates (at full capacity).\n- Tileable.\n- The lane balancer is optional.\n- Book with same/opposite output blueprints.",
 	"lastUpdatedDate": 1530491122750,
 	"title": "Tileable Beaconized Smelter (Blue Belt Iron/Copper Plates)",
-	"favorites": {
+	"favorites":
+	{
 		"YP99nxzLdIWLopNQfxAwcps0qtj2": true,
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true,
 		"A2aUARzpLkd8If3uaGFjxLktGUh2": true,

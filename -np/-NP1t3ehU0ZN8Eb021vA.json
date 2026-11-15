@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wBtUMexBFUbPrLi1vW4qUtF8qNk1"
 	},
 	"authorId": "wBtUMexBFUbPrLi1vW4qUtF8qNk1",
@@ -7,7 +8,8 @@
 	"createdDate": 1677233245048,
 	"descriptionMarkdown": "v1.1.0\n\nChangelog:\n* v1.1.0 [23.02.2023] - Added new blueprint",
 	"fileName": "factorio_1677232326_OgLc6m19xt.png",
-	"image": {
+	"image":
+	{
 		"height": 600,
 		"id": "lthjP9q",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/power/steam/"
 	],
 	"title": "Tileable steam power",
-	"favorites": {
+	"favorites":
+	{
 		"oMQdWpiZ2Kbq2ApwCVIBpEpbm9y1": true,
 		"IqA7mqeukEdkGP4JOxzRRq7jxGs1": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TD2JWp7u9vXK0xTATRdfWhDfDUh2"
 	},
 	"authorId": "TD2JWp7u9vXK0xTATRdfWhDfDUh2",
@@ -7,19 +8,21 @@
 	"createdDate": 1676094387389,
 	"descriptionMarkdown": "421.2 megawatts, bot refuelled.",
 	"fileName": "Screenshot 2023-02-11 004123.png",
-	"image": {
+	"image":
+	{
 		"height": 841,
 		"id": "xcETDua",
 		"type": "image/jpeg",
 		"width": 1034
 	},
 	"lastUpdatedDate": 1676094387404,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/nuclear/"
 	],
 	"title": "2x2 Tileable Nuclear Power Plant",
-	"favorites": {
+	"favorites":
+	{
 		"Cd0VvqlQcHPHMAVyBAb66nboZDP2": true
 	}
 }

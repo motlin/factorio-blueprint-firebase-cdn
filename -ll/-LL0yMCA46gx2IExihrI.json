@@ -4,7 +4,8 @@
 		"/general/beaconized/",
 		"/general/tileable/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"8N4gXv7KWGM29n1nFeTivQv6EO32": true,
 		"8h61JwZfW0Ng4AlgXXQgsgDGJ0p2": true,
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true,
@@ -19,7 +20,8 @@
 		"gikbOCGvWwY7hiFgsIoZrxMh4x93": true
 	},
 	"descriptionMarkdown": "Tileable red circuit build. Each blueprint will produce one fully compressed blue belt of red circuits. The screenshot shows it tiled twice to produce 2 blue belts of reds - to give an idea of how the inputs would look on a larger build (the blueprint is now updated to include these neater inputs). If you are going to connect both the left and right hand side of the build to your power network the medium power poles can be omitted by updating the blueprint or passing a filtered deconstruction planner over it.\nThe filtered inserters in the blueprint are not part of the build and are purely to indicate how the inputs should be hooked up. ",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "uqJrxWb",
 		"type": "image/jpeg",
@@ -30,7 +32,8 @@
 	"fileName": "20180829143513_1.jpg",
 	"numberOfFavorites": 12,
 	"title": "Red circuits",
-	"author": {
+	"author":
+	{
 		"userId": "26nkU8gXYJVnFvbREyFpsj0vF0K2"
 	},
 	"authorId": "26nkU8gXYJVnFvbREyFpsj0vF0K2",

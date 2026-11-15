@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 344,
 		"id": "eXiokPx",
 		"type": "image/png",
@@ -10,7 +11,7 @@
 	"fileName": "green.png",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/green.png?alt=media&token=5af02d41-bc61-4127-9315-d471cf79ec71",
 	"lastUpdatedDate": 1498569983689,
-	"numberOfFavorites": 11,
+	"numberOfFavorites": 10,
 	"tags": [
 		"/production/electronic circuit (green)/",
 		"/general/beaconized/",
@@ -18,12 +19,14 @@
 		"/version/0,14/"
 	],
 	"title": "Green circuits, 1 blue belt output",
-	"author": {
+	"author":
+	{
 		"userId": "q4O7HqsaMTTYRSEdtZUd8kN4gIo1"
 	},
 	"authorId": "q4O7HqsaMTTYRSEdtZUd8kN4gIo1",
 	"descriptionMarkdown": "Can output 1 full blue belt, is completely belt based.",
-	"favorites": {
+	"favorites":
+	{
 		"qwz6UcnJj9PAxHC0kE8sfkweirH2": true,
 		"1W7UveBgEsN574xSN5hcvszQSIn1": true,
 		"FhVNg7Dv1yQjFy5QNtAaKWBma5E3": true,

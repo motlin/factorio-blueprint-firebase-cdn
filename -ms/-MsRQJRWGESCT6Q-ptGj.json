@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2"
 	},
 	"authorId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2",
@@ -7,7 +8,8 @@
 	"createdDate": 1641154431751,
 	"descriptionMarkdown": "The Supply Trains book from the [Made to Measure](https://youtube.com/playlist?list=PLT-wONWTI6U_rLaVxqAShuphqmc0MNKVk \"Videoseries using the blueprints\") Blueprint books.\n\n[Album](https://imgur.com/a/CH93VcX),\n[Reddit Post with explenation](https://www.reddit.com/r/factorio/comments/rujrzs/factorio_made_to_measure_blueprints/)\n\nThe Supply Trains book contains blueprints for a set of trains and their stations to automatically supply outposts and facilitate the construction of new outposts.\n*\tRails: Rails for the stations. The wall within the blueprint is placed above the left wall in the left most pair of walls in upper edge of the production bus.\n*\tPlayer Train: Contains the Player Train and its home station.\n*\tBuilding Train: Contains the Construction Train and its home station. The train contains and requests all items to build outposts. The filters and the requests in the requester chests are set to work together. Also contains a Player Train that automatically dumps its cargo into the factory logistics network. Also adds roboport coverage for the requester and active provider chests.\n*\tSupply Train. Contains the Supply Train and its home station. The train supplies the outposts with piercing ammunition, bots, walls and repair packs. The station name and the train schedule are set to work with the Supply Station and Uranium Station in the Outposts book.\n*\tUranium Ammo Upgrade: Upgrades the Supply Train to supply uranium ammo.\n*\tUranium Fuel Upgrade: Upgrades the wooden chests with requester chests requesting nuclear fuel.",
 	"fileName": "Supply Trains_anrond.png",
-	"image": {
+	"image":
+	{
 		"height": 4704,
 		"id": "RPmtZUZ",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "Factorio Made to Measure Supply Trains",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KTdSU9I8sfgAqUUELrHhOtM87NV2"
 	},
 	"authorId": "KTdSU9I8sfgAqUUELrHhOtM87NV2",
@@ -7,7 +8,8 @@
 	"createdDate": 1660089493065,
 	"descriptionMarkdown": "This is a song schema",
 	"fileName": "note.png",
-	"image": {
+	"image":
+	{
 		"height": 1280,
 		"id": "03tcvOi",
 		"type": "image/png",
@@ -16,7 +18,8 @@
 	"lastUpdatedDate": 1660089493739,
 	"numberOfFavorites": 1,
 	"title": "[SONG] Albatross - Serdtze",
-	"favorites": {
+	"favorites":
+	{
 		"GBZ2ove6fCZIdwnZFn0cxIEniBh2": true
 	}
 }

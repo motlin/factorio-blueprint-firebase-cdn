@@ -1,7 +1,8 @@
 {
 	"authorId": "hTKKa3Ho2QUBNMHqxoS2JZ1Ro4h1",
 	"createdDate": 1551729676104,
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "KonL0F1",
 		"type": "image/jpeg",
@@ -13,13 +14,15 @@
 		"/mods/vanilla/"
 	],
 	"title": "Personal Blueprint book 1",
-	"author": {
+	"author":
+	{
 		"userId": "hTKKa3Ho2QUBNMHqxoS2JZ1Ro4h1"
 	},
 	"descriptionMarkdown": "Personal book for personal usage",
 	"fileName": "20190304205508_1.jpg",
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"Ql65HCEd9lYi4tHwa1DlDOrQoZH3": true,
 		"w0Ce9dFrlnVxDADCb49BTBNSlN43": true,
 		"LyuswPg6n4ZTavgTgM9P1BrGaBk1": true

@@ -1,7 +1,8 @@
 {
 	"createdDate": 1570578878258,
 	"numberOfFavorites": 1,
-	"author": {
+	"author":
+	{
 		"userId": "isgLlLMs0ddV2kVrWheZBGsc2Lx1"
 	},
 	"authorId": "isgLlLMs0ddV2kVrWheZBGsc2Lx1",
@@ -11,12 +12,14 @@
 		"/production/research (labs)/"
 	],
 	"title": "kastorio labs",
-	"favorites": {
+	"favorites":
+	{
 		"Durj91RzExb4LxWiBGofUvWQJpv1": true
 	},
 	"descriptionMarkdown": "kastorio science labs",
 	"fileName": "kastorio_labs.png",
-	"image": {
+	"image":
+	{
 		"width": 761,
 		"height": 952,
 		"id": "9LKBDgI",

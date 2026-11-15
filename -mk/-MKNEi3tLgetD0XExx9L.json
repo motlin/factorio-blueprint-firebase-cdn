@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HEKlWEIDDyaUhiJlG5NK8sMor6l2"
 	},
 	"authorId": "HEKlWEIDDyaUhiJlG5NK8sMor6l2",
 	"descriptionMarkdown": "This blueprint provides a tileable set of factories that are intended to work with robots. I use them as rows of 4. This means I'll make each row build the same thing -- more rows if I need more of that item.",
-	"image": {
+	"image":
+	{
 		"height": 673,
 		"id": "y3UicnZ",
 		"type": "image/png",
@@ -12,7 +14,8 @@
 	},
 	"lastUpdatedDate": 1603503317494,
 	"numberOfFavorites": 2,
-	"favorites": {
+	"favorites":
+	{
 		"NueDJGY7Z5UyNMTv1Y5tJkfw46v1": true,
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true
 	},

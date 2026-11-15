@@ -1,11 +1,13 @@
 {
 	"title": "Beaconed Circuitless Kovarex",
-	"favorites": {
+	"favorites":
+	{
 		"gwKhsvFLfEf6mRjDQWa2B2eyD7q1": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	},
 	"descriptionMarkdown": "U-235 input on the top half of the top belt, U-238 input on the bottom half of the bottom belt. ",
-	"image": {
+	"image":
+	{
 		"height": 469,
 		"id": "8sJour9",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/power/kovarex enrichment/",
 		"/general/beaconized/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "8eAJSB4bVWNdU9pSRF1Ha89m0eM2"
 	},
 	"authorId": "8eAJSB4bVWNdU9pSRF1Ha89m0eM2",

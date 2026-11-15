@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "luPgSsmr5ecj23VSWslvgXQv6Fm1"
 	},
 	"authorId": "luPgSsmr5ecj23VSWslvgXQv6Fm1",
@@ -7,20 +8,22 @@
 	"createdDate": 1641991946063,
 	"descriptionMarkdown": "Allows trains to automatically divert to bypass each other when traveling in opposite directions.",
 	"fileName": "Untitled 3.png",
-	"image": {
+	"image":
+	{
 		"height": 942,
 		"id": "NfN42OQ",
 		"type": "image/png",
 		"width": 3032
 	},
 	"lastUpdatedDate": 1641991946773,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/junction/",
 		"/train/roundabout/"
 	],
 	"title": "Train Bypass [3x lanes]",
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}
 }

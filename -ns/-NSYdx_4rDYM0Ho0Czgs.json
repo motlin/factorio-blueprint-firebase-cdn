@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "b1YwgfQmeQULzczvIttpWUHyZO62"
 	},
 	"authorId": "b1YwgfQmeQULzczvIttpWUHyZO62",
@@ -7,14 +8,15 @@
 	"createdDate": 1681004157531,
 	"descriptionMarkdown": "<h2>Setup</h2>\n\n- Feed U-235 on the belt from below\n- Feed U-238 on the belt from right\n- <b>Do not insert U-235 by hand!!!</b>\n\n<h3>Properties</h3>\n\n- Produces 1x U-235 every 5s by average which can feed 400 reactors.\n- Consumes 11-12MW of power\n- Autostart/Saturation mechanism\n  - Once the first 40x U-235 are consumed it will start saturating itself\n  - Needs 120x U-235 in total for saturation to finish\n- Zero production downtime\n- Tileable in both directions (remove the 3 belts from the side you are tiling it to, to reuse the beacons from the other tile)\n- Can automatically recover from being clogged up\n\nA thanks to Nilaus on Youtube for the inspiration.",
 	"fileName": "advanced-kovarex.jpg",
-	"image": {
+	"image":
+	{
 		"height": 947,
 		"id": "Ye6Th9g",
 		"type": "image/jpeg",
 		"width": 968
 	},
 	"lastUpdatedDate": 1681076118620,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/general/beaconized/",
@@ -24,7 +26,8 @@
 		"/general/compact/"
 	],
 	"title": "Compact Tileable Kovarex Enrichment - 1/5s - Advanced design",
-	"favorites": {
+	"favorites":
+	{
 		"YrO08DEKLHhSIOUc7akSQYD79uH2": true,
 		"TbOkLLzL19WbvBilPAXFoga7aQG2": true
 	}

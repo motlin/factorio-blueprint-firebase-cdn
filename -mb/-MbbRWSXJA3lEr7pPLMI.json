@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hV8WHkWTJkSQLWUGyqpf7Ms9scy2"
 	},
 	"authorId": "hV8WHkWTJkSQLWUGyqpf7Ms9scy2",
@@ -7,14 +8,15 @@
 	"createdDate": 1623085684638,
 	"descriptionMarkdown": "1GW atomic reactor that fits neatly inside a tier 3 Factorissimo2 building\n\nBe sure to set power to \"output\" mode with a 2GW max after it warms up!  (Use the yellow arrow below the substation; press R to set transfer outbound, then Shift-R to increase throughput to 2GW.)  It also helps to set the fluid direction to \"inbound\" on each of the water intake connections.\n\nAlso, four intake pipes per side is kind of overkill -- each side requires (max) 3600 water/s, which you could (barely) accomplish with three pumps and bridging all of the input-side water connectors together; or, two if you can get at least 1500 water/sec to each.  Having four allows you to be somewhat sloppy with the plumbing (as no input requires more than 960 water/sec) and makes the plumbing more linear, which should keep the cpu load down, resulting in better fps.",
 	"fileName": "20210607120532_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 981,
 		"id": "SPJluez",
 		"type": "image/jpeg",
 		"width": 967
 	},
 	"lastUpdatedDate": 1623096605058,
-	"numberOfFavorites": 5,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/angels/",
@@ -22,7 +24,8 @@
 		"/mods/factorissimo/"
 	],
 	"title": "Bobs/Angels Factorissimo2 1GW Atomic Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true,

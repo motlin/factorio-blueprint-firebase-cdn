@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Xn26eZ6cUfTnz9UoCSFKO3O1rYW2"
 	},
 	"authorId": "Xn26eZ6cUfTnz9UoCSFKO3O1rYW2",
 	"createdDate": 1505345198880,
-	"image": {
+	"image":
+	{
 		"height": 837,
 		"id": "cfjOSOm",
 		"type": "image/jpeg",
@@ -16,9 +18,10 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"numberOfFavorites": 7,
+	"numberOfFavorites": 8,
 	"title": "Tileable Wall With Turrets.  Flamethrower, Machine gun, Laser.",
-	"favorites": {
+	"favorites":
+	{
 		"bSM3uXMmAIURI9q2bzHilfff0wy1": true,
 		"RZFo8Elp9UT4ZJfAk9rSgfKH0Bn2": true,
 		"o3iQm9pgtHTAICmQ9CnHXJc2gM52": true,

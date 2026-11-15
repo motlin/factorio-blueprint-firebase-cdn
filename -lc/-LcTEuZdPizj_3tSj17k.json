@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DVqmYKcZDKdm56vTwjBQX5YJPAi2"
 	},
 	"authorId": "DVqmYKcZDKdm56vTwjBQX5YJPAi2",
@@ -9,13 +10,15 @@
 		"/production/mall (make everything)/"
 	],
 	"title": "Basic Items Mall",
-	"favorites": {
+	"favorites":
+	{
 		"bU7slhJtBsh8xOBdIN1f3TRixkl2": true,
 		"AWlpVlK4Ivgv059cW9W5vzc8fiu1": true
 	},
 	"createdDate": 1555285649870,
 	"descriptionMarkdown": "Basic Items Mall that I created in order to get the Lazy Bastard achievement (self craft less than 111 items). I have 3 versions of this. First one is the starter and has boxes for placing items into for the Assembly's to pull from. <br>\nThe second (Basic Items Mall with Underground Belt) uses underground belt and has inputs for Iron plates and Copper Plates, but still has some boxes for dropping into. <br>\nThe third one has pretty much everything being fed off of the belt inputs and has additional items being made, with an assembly at the bottom with three chests, so you can change what it makes and it will pull needed items from the 3 chests that you need to drop stuff into.\n\nThis is my first public blueprint, so be nice! Hehe.",
-	"image": {
+	"image":
+	{
 		"height": 700,
 		"id": "MbIQea5",
 		"type": "image/jpeg",

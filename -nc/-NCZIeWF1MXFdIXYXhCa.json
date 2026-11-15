@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "2IGShNDk6qUZpvxzd3eOizUBu3m1"
 	},
 	"authorId": "2IGShNDk6qUZpvxzd3eOizUBu3m1",
@@ -7,7 +8,8 @@
 	"createdDate": 1663835220251,
 	"descriptionMarkdown": "Connect Water Pipes to Outer Tanks before powering up.\nLoad each reactor with 1 fuel when starting up. Then inserters will only insert fuel when steam drops below 20k",
 	"fileName": "8xNuclearsetup.png",
-	"image": {
+	"image":
+	{
 		"height": 1267,
 		"id": "xyIpG0H",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "8x Nuclear Setup with internal Power grid",
-	"favorites": {
+	"favorites":
+	{
 		"4BVLGTCFcsMtdMqfw9CcEuM9Bkx1": true,
 		"rYseOJtdblXP7w2OxLLlAYfBwRg1": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true

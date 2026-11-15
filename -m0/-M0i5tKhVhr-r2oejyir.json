@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "k2SqTMgD2aR00akVJqFZlLDce0g2"
 	},
 	"authorId": "k2SqTMgD2aR00akVJqFZlLDce0g2",
 	"lastUpdatedDate": 1582395267072,
 	"title": "Automatic path creation for AAI",
-	"favorites": {
+	"favorites":
+	{
 		"l54evwpJDXTXCGw3zbdZyuIHSTS2": true
 	},
 	"tags": [
@@ -15,7 +17,8 @@
 	"createdDate": 1582395266546,
 	"descriptionMarkdown": "Using path controller to create a path between miner and depot, corners are handled by beacons.\nHauler 1 will be assigned to the path.\n\nMostly and example of how the path controller works with structures and vehicles. There might be some use for something like this if your haulers keep bumping into things.\n\nDuring movement to a building (depot, beacon) there will be only limited pathfinding (at least the vehicle moves in straight lines). Remove obstruction or use x and y coordinates to enable pathfinding.",
 	"fileName": "autopath.png",
-	"image": {
+	"image":
+	{
 		"height": 894,
 		"id": "QGLo9fp",
 		"type": "image/jpeg",

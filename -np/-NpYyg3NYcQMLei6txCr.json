@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yZw6udPel9c07oSAMXjyAqtlI0x2"
 	},
 	"authorId": "yZw6udPel9c07oSAMXjyAqtlI0x2",
@@ -7,21 +8,23 @@
 	"createdDate": 1706779394464,
 	"descriptionMarkdown": "Blueprint book with rail system that snaps to grid. Mostly wired for circuit network",
 	"fileName": "XR.png",
-	"image": {
+	"image":
+	{
 		"height": 1177,
 		"id": "ibQGK1m",
 		"type": "image/png",
 		"width": 1182
 	},
 	"lastUpdatedDate": 1706779394807,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/train/crossing/",
 		"/train/roundabout/",
 		"/train/right-hand-drive/"
 	],
 	"title": "Rail system",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true,
 		"lN2QXF2OVXctPLpmsK3BMC4uAHP2": true,

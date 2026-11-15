@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lzDHITOePVTuCFATo9eObtz4o223"
 	},
 	"authorId": "lzDHITOePVTuCFATo9eObtz4o223",
@@ -7,7 +8,8 @@
 	"createdDate": 1663424293836,
 	"descriptionMarkdown": "A modular 7 segment display that I made. I have absolutely no experience with Factorio's circuit networks, so I'm sure it could have been designed a *little* better.\n\nTakes the total number of signals from the input (steel chest) and displays it as a number. For more digits, just copy/paste. Make sure that the arithmetic combinators are overlapping when pasting.\n\nEnjoy, and please let me know if there's any way I could improve the design, and might make an updated version. ♥\n\n",
 	"fileName": "Factorohahahahahhehehhehe.png",
-	"image": {
+	"image":
+	{
 		"height": 477,
 		"id": "MVMh6H1",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Modular 7 Segment Display",
-	"favorites": {
+	"favorites":
+	{
 		"2WxECw9sXSXhdtNUVI0sxMaUyoG3": true
 	}
 }

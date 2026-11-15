@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MAv1rAfQcXWT0iwRxl2BbmDaFfe2"
 	},
 	"authorId": "MAv1rAfQcXWT0iwRxl2BbmDaFfe2",
@@ -7,14 +8,15 @@
 	"createdDate": 1623308381112,
 	"descriptionMarkdown": "Produces 1.12 GW with a footprint of 90 x 63 tiles. Includes landfill and waterfill but still works without the waterfill mod if offshore pumps are built over water.",
 	"fileName": "FactorioNuclearX8v3.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "XrSR05d",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1623452952770,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/nuclear/",
 		"/general/tileable/",
@@ -22,7 +24,8 @@
 	],
 	"title": "Nuclear x8 Power",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/FactorioNuclearX8v3.png?alt=media&token=51d426ae-0caf-4987-b441-f446a06e33e1",
-	"favorites": {
+	"favorites":
+	{
 		"ccQqllOeBHcqR6xVw3CDAYmV67D3": true
 	}
 }

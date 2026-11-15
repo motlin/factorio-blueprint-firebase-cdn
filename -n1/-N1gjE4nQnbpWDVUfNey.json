@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ORLPlLObxNh4uCsrolPOUM7Vl5d2"
 	},
 	"authorId": "ORLPlLObxNh4uCsrolPOUM7Vl5d2",
@@ -7,19 +8,21 @@
 	"createdDate": 1652165505655,
 	"descriptionMarkdown": "開発中の設計図です。のちに使えなくなるかも",
 	"fileName": "nice.PNG",
-	"image": {
+	"image":
+	{
 		"height": 297,
 		"id": "wOmj5Ij",
 		"type": "image/png",
 		"width": 308
 	},
 	"lastUpdatedDate": 1652165506511,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/other/"
 	],
 	"title": "248Kmodの設計図",
-	"favorites": {
+	"favorites":
+	{
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true
 	}
 }

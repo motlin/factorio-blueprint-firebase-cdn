@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "22CUR0i7BVdVh75n8q2Tfc7LfgQ2"
 	},
 	"authorId": "22CUR0i7BVdVh75n8q2Tfc7LfgQ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1616855326573,
 	"descriptionMarkdown": "Based on the train yard design from Kitchs's \"On Rails\" series, this station checks the contents on the stopped train and if it finds an item needed on the red network, sends the train away (probably to the correct destination).\nThe blueprint has 3 parts to it:\n1. Bottom row of combinators is the train yard \"CPU\"; this connects to the main red network via the big power pole.\n2. Above the cpu is the mixed item station\n3. The station at the top is an example from Kitchs's design (use this for dedicated ore/plate trains, but make sure to change the output of the decided combinator to that of the correct item transported)\n\nI recommend using this unloading station with filtered inserters https://factorioprints.com/view/-MWo8KVtWx6JHsSQRU9C",
 	"fileName": "aaaaa.JPG",
-	"image": {
+	"image":
+	{
 		"height": 594,
 		"id": "GHGv3yn",
 		"type": "image/jpeg",

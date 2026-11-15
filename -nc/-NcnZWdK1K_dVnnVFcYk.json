@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BHrYAPXWzKS4E8rTWtFxWZy3TH32"
 	},
 	"authorId": "BHrYAPXWzKS4E8rTWtFxWZy3TH32",
@@ -7,14 +8,15 @@
 	"createdDate": 1693082327680,
 	"descriptionMarkdown": "Manages its coal intake. Higher density because of more efficient usage of conveyors. Coal pass-through to tile multiple arrays. Compatible with copper, iron, and steel",
 	"fileName": "managedsmelter2.PNG",
-	"image": {
+	"image":
+	{
 		"height": 915,
 		"id": "tFbjdyK",
 		"type": "image/png",
 		"width": 526
 	},
 	"lastUpdatedDate": 1693084046025,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/production/smelting/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 	],
 	"title": "Smelter Array (w metered coal)",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/managedsmelter2.PNG?alt=media&token=ec2cffc5-6d26-42d7-bb5f-b085a1f25576",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,
 		"X2lqLWq6H0OqCnEQxK5rnomHQmt1": true,
 		"XImAzdjEv8bIddG24sFqc2O5Txc2": true,

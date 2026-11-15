@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sx9WYQENn8NvFh6GUPjGHwf20yy1"
 	},
 	"authorId": "sx9WYQENn8NvFh6GUPjGHwf20yy1",
@@ -7,7 +8,8 @@
 	"createdDate": 1619547388805,
 	"descriptionMarkdown": "Este reloj controla el tiempo en el siguiente formato:\nDD:HH:MM:SS\n\nUtiliza un sistema de diccionario para para las luces.\n\nPor Uriel.",
 	"fileName": "161.png",
-	"image": {
+	"image":
+	{
 		"height": 393,
 		"id": "8Hrcopd",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Uriel - Reloj completo - Diccionario.",
-	"favorites": {
+	"favorites":
+	{
 		"9itvTQ8HJJXy4LgqQ5FIyxPifm02": true,
 		"pITnv63PEDOhcFCFb6A9YSBhLz93": true
 	}

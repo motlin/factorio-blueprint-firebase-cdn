@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "this is for [Modular Mall](https://factorioprints.com/view/-L4p3gB7nQkBZCkW_dCA)\n\nMade an extension so the mall includes Deadlock's Loaders 'n Stackers.",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 730,
 		"height": 439,
@@ -17,11 +18,13 @@
 		"/production/mall (make everything)/",
 		"/version/0,16/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "YgYNzKgKwjgzUroGD7r91srE4U72"
 	},
 	"createdDate": 1531042674525,
-	"favorites": {
+	"favorites":
+	{
 		"wzNhid5ulXa4nYwhOCG3Ani6GC72": true
 	}
 }

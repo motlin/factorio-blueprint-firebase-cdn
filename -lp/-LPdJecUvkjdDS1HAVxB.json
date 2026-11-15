@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Input raw ore on the top left, get sorted on the bottom right.  \n\nRatios are off I'm sure. Just didnt see an example of this so figured I'd upload my try.",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "TL3DAIR",
 		"type": "image/jpeg",
@@ -12,7 +13,8 @@
 		"/version/0,16/",
 		"/version/0,15/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "5nD12KAH3mWwh6Jw9rr7OtATv3C3"
 	},
 	"authorId": "5nD12KAH3mWwh6Jw9rr7OtATv3C3",
@@ -21,7 +23,8 @@
 	"title": "B+A Sapphirite Floatation",
 	"fileName": "20181024234243_1.jpg",
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"wy1phRzu68NuP0ofN7tF8TtCdUJ2": true
 	}
 }

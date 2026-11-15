@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "L6aNesGuSOOvZu4ZNcLfSEuXN492"
 	},
 	"authorId": "L6aNesGuSOOvZu4ZNcLfSEuXN492",
@@ -7,7 +8,8 @@
 	"createdDate": 1681576097693,
 	"descriptionMarkdown": "Display Accumulator power\n\nhttps://youtu.be/Db0jlzbFV8Y",
 	"fileName": "battery_display2.png",
-	"image": {
+	"image":
+	{
 		"height": 1432,
 		"id": "yBlrKqn",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/power/accumulator/"
 	],
 	"title": "Battery Display",
-	"favorites": {
+	"favorites":
+	{
 		"teeMkYcONMNUuWvaIIN4eHt3WNy2": true
 	}
 }

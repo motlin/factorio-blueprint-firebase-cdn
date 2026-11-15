@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eKng6FknyeMMLwitc83aS9si6lY2"
 	},
 	"authorId": "eKng6FknyeMMLwitc83aS9si6lY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1678645715101,
 	"descriptionMarkdown": "For use with Fluid Receiving (https://factorioprints.com/view/-NQM4eUFnQfGnqu7b47p). Sends the common fluids using request signals from the receiving end. Can send 8 different fluids to either one or two planets. Will trigger an alert if there is a requested fluid(s) that has not been satisfied in 5 minutes. \n\nRequire an input source of barrels and cannon capsules to function (Bottom). ",
 	"fileName": "fluidsending123.JPG",
-	"image": {
+	"image":
+	{
 		"height": 1281,
 		"id": "aeeI8nJ",
 		"type": "image/jpeg",

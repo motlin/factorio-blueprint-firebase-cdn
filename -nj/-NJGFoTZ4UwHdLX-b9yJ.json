@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jxdMKOcntBZ7sKUtfhne3Pm5nSD2"
 	},
 	"authorId": "jxdMKOcntBZ7sKUtfhne3Pm5nSD2",
@@ -7,19 +8,21 @@
 	"createdDate": 1671031900225,
 	"descriptionMarkdown": "Train loading station",
 	"fileName": "20221214183112_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "cqU3tys",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1671031900427,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/loading station/"
 	],
 	"title": "Train loading station",
-	"favorites": {
+	"favorites":
+	{
 		"UO7nFbLvu8cuQYmhJ5ZyUe2df5i2": true
 	}
 }

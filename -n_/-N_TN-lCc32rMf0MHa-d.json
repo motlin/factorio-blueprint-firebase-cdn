@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nOlvan7Hg2R12UanNmFz2KGrGam1"
 	},
 	"authorId": "nOlvan7Hg2R12UanNmFz2KGrGam1",
@@ -7,14 +8,15 @@
 	"createdDate": 1689505500382,
 	"descriptionMarkdown": "48x Furnace",
 	"fileName": "ks2smelt.png",
-	"image": {
+	"image":
+	{
 		"height": 541,
 		"id": "milpx4X",
 		"type": "image/jpeg",
 		"width": 2723
 	},
 	"lastUpdatedDate": 1689505509917,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/",
 		"/general/early game/",
@@ -22,7 +24,8 @@
 		"/mods/krastorio/"
 	],
 	"title": "Krastorio2, Full Yellow early smelt",
-	"favorites": {
+	"favorites":
+	{
 		"bZHNM7R6NvOArsmgDV6nHmBw4gt2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BJ05KdB2rwfgpuFkyRvSRLU2Y4r1"
 	},
 	"authorId": "BJ05KdB2rwfgpuFkyRvSRLU2Y4r1",
@@ -7,20 +8,22 @@
 	"createdDate": 1631209897645,
 	"descriptionMarkdown": "Uses all early game materials, red belts, blue inserters, etc.  Built to fit in a factorissimo mk3 building. \nMax Rates:\nIn: \n288 oil/s\n808 water/s\n\nOut:\n11.2 net sulfur/s\n80 Sulfuric acid/s\n96 Lubricant/s\n\nExcess petroleum is processed into solid fuel to be used in basically anything. \n19.2k sulfur buffer can be changed, but the pumps into solid fuel turn on at 19k sulfur.\nSulfur production uses 288/302.4 petroleum.\nSulfuric acid production uses 8/19.2 sulfur, so at least 1 more line of that can be added easily.\n",
 	"fileName": "Screenshot 2021-09-09 134836.png",
-	"image": {
+	"image":
+	{
 		"height": 1076,
 		"id": "uwUX6Jn",
 		"type": "image/png",
 		"width": 1547
 	},
 	"lastUpdatedDate": 1631214399880,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/oil processing/",
 		"/general/early game/"
 	],
 	"title": "Early game lubricant processing",
-	"favorites": {
+	"favorites":
+	{
 		"o87zD9kBpAagaCDS0eHOr6xX8Mb2": true
 	}
 }

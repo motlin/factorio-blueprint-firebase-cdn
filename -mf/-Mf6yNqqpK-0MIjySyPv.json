@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VHZuEESP9bcHSjtSD6LSHXyU0LZ2"
 	},
 	"authorId": "VHZuEESP9bcHSjtSD6LSHXyU0LZ2",
@@ -7,21 +8,23 @@
 	"createdDate": 1626852658699,
 	"descriptionMarkdown": "Using Kovarex enrichment process to produce a large amount of Uranium-235.\nOnly need to add uranium-235 once, then input uranium 238 will continually produce 235.",
 	"fileName": "u238.jpg",
-	"image": {
+	"image":
+	{
 		"height": 450,
 		"id": "MV4N6Us",
 		"type": "image/jpeg",
 		"width": 757
 	},
 	"lastUpdatedDate": 1626853357042,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/production/uranium/",
 		"/power/kovarex enrichment/"
 	],
 	"title": "20-X Kovarex enrichment",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/u238.jpg?alt=media&token=4701b894-6a47-4d38-a6aa-e3ba320d12be",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true,
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,
 		"93dOjzoJRVSEkD8AT4q3yZHHLed2": true,

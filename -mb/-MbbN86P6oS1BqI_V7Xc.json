@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sBLK9t6Am9haogwMGch2a8wpSIF2"
 	},
 	"authorId": "sBLK9t6Am9haogwMGch2a8wpSIF2",
@@ -7,14 +8,15 @@
 	"createdDate": 1623084536417,
 	"descriptionMarkdown": "A quick example of how a sushi system might work. To get the system going just put iron plates in the far right steel chest!\n\n**Computer Logic:**\nThe left arithmetic combinator keeps track of how many items are actually in the system on the green wire.\nThe constant combinator is the desired quantity of each item in the system. This number is made negative and pushed to the red wire. Increase these numbers and watch as the belts become more chaotic!\n\n**Inserter Logic:**\nAll inserters are set to \"read hand contents\" and \"pulse\".\n\nThe inserters that add to the system are connected to both the green and red network. Then the inserter is set to enable when \\<item> is less than 0. This means the inserter will only output when the request (red network) of said item is greater (in an absolute value sense) than the current actual count (green network).\n\nInserters that remove from the system are not circuit controlled for the enable/disable. Their \"read hand contents\" signal is flipped negative before being put onto the green wire. This subtracts the items picked up from the green wire count.\n\n\n",
 	"fileName": "sushi_sample.PNG",
-	"image": {
+	"image":
+	{
 		"height": 797,
 		"id": "DYPTb9f",
 		"type": "image/jpeg",
 		"width": 1564
 	},
 	"lastUpdatedDate": 1623084536676,
-	"numberOfFavorites": -1,
+	"numberOfFavorites": 0,
 	"tags": [
 		"/mods/vanilla/",
 		"/belt/transport belt (yellow)/"

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5oPlaxYavoMSuOPvqBWhrsGAgYV2"
 	},
 	"authorId": "5oPlaxYavoMSuOPvqBWhrsGAgYV2",
@@ -7,7 +8,8 @@
 	"createdDate": 1625068094165,
 	"descriptionMarkdown": "Spaceship plant with 949 integrity with antimatter engines and power system.\n\nSpeed: 265.36\nIntegrity: 949\nEnergy: Antimatter\nFuel: Antimatter\n\n\n\nMods:\n\nhttps://mods.factorio.com/mod/space-exploration  Version: 0.5.67\nhttps://mods.factorio.com/mod/Krastorio2  Version: 1.1.4\nhttps://mods.factorio.com/mod/k2se-compatibility  Version: 0.0.5\n\nThis blueprint is an integral part of the Factorio series with space exploration and krastorio 2. Watch the series at: https://youtu.be/xzmK7ugWocU \n",
 	"fileName": "nave antimateria 949.png",
-	"image": {
+	"image":
+	{
 		"height": 887,
 		"id": "Ifhw1m1",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/version/0,15/"
 	],
 	"title": "Spaceship (949 integrity with antimatter engines and power system)",
-	"favorites": {
+	"favorites":
+	{
 		"TdskFTIO3jZnvVunkJr5g90OCTw1": true
 	}
 }

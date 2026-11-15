@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "j84pj6NJuVTpEZzzwwRXHmlNmRB3"
 	},
 	"authorId": "j84pj6NJuVTpEZzzwwRXHmlNmRB3",
@@ -7,14 +8,15 @@
 	"createdDate": 1695142137544,
 	"descriptionMarkdown": "Produce approximately (should be an underapproximation) 675 rocket fuel per minute. This is equivalent to a quarter blue belt. This means that four of these should overapproximate the content of a full blue belt, resulting in fully compressed rocket fuel.\n\nInputs:\nWater 24751/m (approx.)\nCrude oil 33278/m (approx.)\n\nOutputs:\nRocket fuel 675/m (approx.)",
 	"fileName": "updated.jpeg",
-	"image": {
+	"image":
+	{
 		"height": 942,
 		"id": "1DWG4S9",
 		"type": "image/jpeg",
 		"width": 1924
 	},
 	"lastUpdatedDate": 1695157089612,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/rocket parts/",
 		"/general/beaconized/",
@@ -23,7 +25,8 @@
 	],
 	"title": "rocket fuel production",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/updated.jpeg?alt=media&token=2b1c7558-b2be-40e2-b9f9-606d49e4d22d",
-	"favorites": {
+	"favorites":
+	{
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true,
 		"FZgqwA5nF2bvPzYckPLTLXiatEh1": true,
 		"My95Iuf4ZuRyTT1t7wWLa80T5Ap1": true

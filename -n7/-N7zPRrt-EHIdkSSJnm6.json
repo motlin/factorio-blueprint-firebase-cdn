@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "N32po6pao9Y0wTl5iOaUVNgWmcc2"
 	},
 	"authorId": "N32po6pao9Y0wTl5iOaUVNgWmcc2",
@@ -7,7 +8,8 @@
 	"createdDate": 1658921275077,
 	"descriptionMarkdown": "### Thanks to u/gravityStar for troubleshooting and archive digging !\n---\n### Main props\n- 2x2 nuclear reactors to get that sweet proximity bonus.\n- Large steam storage to squeeze all the power from a cycle.\n- Logic controllers that will :\n     - every 5s., evaluate steam consumption over the last 30s.\n     - refilling and emptying rates\n     - autorise a simultaneous fuel cell refill when conditions are met\n     - count used fuel cells\n- Light indicating refill conditions, steam consumption, steam storage.\n- Nice concrete roads\n\n### Power capability\nAverage power ~480MW, possible ~550MW spikes. \n\nSolar panels & accumulators will power the logic system, pumps, and inserters.\n",
 	"fileName": "General View Title.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1508,
 		"id": "5BhZzHr",
 		"type": "image/jpeg",

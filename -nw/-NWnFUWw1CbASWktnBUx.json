@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ZiVD4hqi8ZOqsaL5grCXlhWyIiQ2"
 	},
 	"authorId": "ZiVD4hqi8ZOqsaL5grCXlhWyIiQ2",
@@ -7,17 +8,19 @@
 	"createdDate": 1685560883509,
 	"descriptionMarkdown": "Simple 480MW reactor complex with 100% fuel efficiency and hardened against brown outs.",
 	"fileName": "Nuclear Reactor 480MW 100% Efficiency.png",
-	"image": {
+	"image":
+	{
 		"height": 2496,
 		"id": "KvpvomB",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1686147891561,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"title": "480MW reactor 100% efficiency ",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Nuclear%20Reactor%20480MW%20100%25%20Efficiency.png?alt=media&token=efda69c2-6572-43fb-af3d-e5a9ff6d1dab",
-	"favorites": {
+	"favorites":
+	{
 		"JvnTtdUt8ycXNLI3zkKu96HMvzK2": true
 	}
 }

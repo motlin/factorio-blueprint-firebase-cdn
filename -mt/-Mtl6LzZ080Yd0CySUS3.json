@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xVRr6BG88BXdsBix3eXQhVBReRu1"
 	},
 	"authorId": "xVRr6BG88BXdsBix3eXQhVBReRu1",
@@ -7,7 +8,8 @@
 	"createdDate": 1642575261801,
 	"descriptionMarkdown": "Starter base designed to rush to robots and logistics networks.  Sized to be able to complete the research in less than 2 hours.  Needs copper plates, Iron plates, coal, water, and crude oil.  Any when the blueprint is placed any unresearched tech will show up as a blank entity.  Simply stamp down the blueprint again and build the missing entity once a new tech is researched.  All inputs are labeled with constant combinators.\n\nAfter unlocking robots it can be re-used as one half of a 20spm base or as a ~12 robot/min assembly line that will keep the local network stocked with at least 50 free construction and logistics robots.  ",
 	"fileName": "render-e9ea41348f151b04 Paperclip Optimizer V1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 604,
 		"id": "JIwo36h",
 		"type": "image/jpeg",
@@ -33,7 +35,8 @@
 	],
 	"title": "Paper-clip Optimizer",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/render-e9ea41348f151b04%20Paperclip%20Optimizer%20V1.jpg?alt=media&token=b818ef81-9e06-4cc7-ac93-92edec3229b7",
-	"favorites": {
+	"favorites":
+	{
 		"BBioY0qOaOUsM4MG7oGohWhrLYZ2": true,
 		"8KFfoWfJJ9a6chYaA5yazMam6G12": true,
 		"iLFFbNbF9DXwtJcBjvC7uRuwJEN2": true,

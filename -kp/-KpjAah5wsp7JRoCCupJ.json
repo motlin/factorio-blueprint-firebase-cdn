@@ -1,6 +1,7 @@
 {
 	"fileName": "BarrelFlowmeter.png",
-	"image": {
+	"image":
+	{
 		"height": 410,
 		"id": "kUANB4H",
 		"type": "image/png",
@@ -15,7 +16,8 @@
 		"/version/0,15/"
 	],
 	"title": "Flowmeter by counting Barrels",
-	"author": {
+	"author":
+	{
 		"userId": "G0hS5cjMsoZCTJEeWXe3Y0XGVXJ3"
 	},
 	"authorId": "G0hS5cjMsoZCTJEeWXe3Y0XGVXJ3",
@@ -23,7 +25,8 @@
 	"createdDate": 1500808899543,
 	"descriptionMarkdown": "The Red Signal at the power pole counts 1 per 250 liquid.\n\nUnidirectional. If you want both directions, you have to build a second in reverse direction.\n\nMax throughput: 312,5 / s (or 5,208333 per Gametick)\n\nYou just have to put in 10 empty barrels in the chest.",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/BarrelFlowmeter.png?alt=media&token=a781554f-b293-43f1-b07a-538fdc751390",
-	"favorites": {
+	"favorites":
+	{
 		"7N2X7HnNLFhOMRi1F7Dyq0hnEDL2": true
 	}
 }

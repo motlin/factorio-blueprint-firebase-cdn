@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xYlfuha6rCQ274GIPMDPwh9hICB3"
 	},
 	"authorId": "xYlfuha6rCQ274GIPMDPwh9hICB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1626497243566,
 	"descriptionMarkdown": "This is a 12-beacon lab setup which isn't technically tileable as you do need to manually connect the next placement with belts but for all intents and purposes it is tileable",
 	"fileName": "lab_12beacon.png",
-	"image": {
+	"image":
+	{
 		"height": 1888,
 		"id": "0xWjAdy",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/production/research (labs)/"
 	],
 	"title": "Science Labs 12-Beacon",
-	"favorites": {
+	"favorites":
+	{
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true
 	}

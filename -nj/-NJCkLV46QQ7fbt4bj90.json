@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OBWuVLr5mKdWUIkge0X9ZiHgxC53"
 	},
 	"authorId": "OBWuVLr5mKdWUIkge0X9ZiHgxC53",
@@ -7,7 +8,8 @@
 	"createdDate": 1670973057108,
 	"descriptionMarkdown": "Arcosphere balancer for the Space Exploration mod. Requires roboport coverage and seed arcospheres for each set of 4 gravimetrics facilities. For details on how it works, see the post at https://www.reddit.com/r/factorio/comments/za3wmc/se_arcosphere_guide/",
 	"fileName": "arcospheres.png",
-	"image": {
+	"image":
+	{
 		"height": 1173,
 		"id": "J9665Am",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/version/1,1/"
 	],
 	"title": "SE Arcosphere Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"5oPlaxYavoMSuOPvqBWhrsGAgYV2": true,
 		"JTLMRNMtziOJRYr3SewFjwx9MU33": true,
 		"29dbBeGThnZZBFKooiswLAiR53f1": true,

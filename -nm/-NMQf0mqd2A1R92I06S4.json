@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "R7NqvTJAsZfYKXyVad5J0IPuT0x2"
 	},
 	"authorId": "R7NqvTJAsZfYKXyVad5J0IPuT0x2",
@@ -7,14 +8,15 @@
 	"createdDate": 1674427768158,
 	"descriptionMarkdown": "Here is a new book for two-by-two train tracks with many variations, like straight, right and left turns, roundabout, X junction, and Y junction for 45 degrees tracks.\n\nAll these blueprints can be interconnected and designed for 5-length wagons (2 engines + 3 wagons).\n\nWhat kind of variation can contain this book:\n- Long and short straight 2x2\n- X junction 2x2\n- Y junction 2x2\n- Right and left turn 2x2 \n- Input and output 2x1\n- Roundabout 2x2\n- Only the electric (+ logic signal) pole for each item above\n- Electric and logistic with roboport for each item above\n- And 2 \"redprints\" as poles and train signals remover\n\nEach of them has a 45 degrees version.",
 	"fileName": "factorio_kyqQnfjsOB.jpg",
-	"image": {
+	"image":
+	{
 		"height": 639,
 		"id": "2ziDp7M",
 		"type": "image/jpeg",
 		"width": 1551
 	},
 	"lastUpdatedDate": 1674427990481,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/train/junction/",
 		"/train/crossing/",
@@ -25,7 +27,8 @@
 		"/version/0,15/"
 	],
 	"title": "2 by 2 train tracks (full version)",
-	"favorites": {
+	"favorites":
+	{
 		"IU70TmR7MzeyPUOBwAqJSQ0hKpN2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"oZmmq5axFHYwjVBRZZVt0KGBvdg2": true,

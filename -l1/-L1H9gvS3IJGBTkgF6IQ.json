@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RvEbG5NvyCTU7i46jXYURkkYjh23"
 	},
 	"authorId": "RvEbG5NvyCTU7i46jXYURkkYjh23",
@@ -16,14 +17,16 @@
 	],
 	"title": "Blue belt steel smelting",
 	"descriptionMarkdown": "This setups fully consumes a compressed belt of iron plates (40 plates per second) and produces 9.6 steel plates per second, that all easily fit onto the right lane of the output belt.",
-	"image": {
+	"image":
+	{
 		"height": 469,
 		"id": "OyRpf86",
 		"type": "image/png",
 		"width": 1671
 	},
 	"numberOfFavorites": 17,
-	"favorites": {
+	"favorites":
+	{
 		"l4d5h0PYdKXwpRvjzWEzkDBBhah2": true,
 		"mxs6NMTFm1b2uDqF1TxRNfiGrNB2": true,
 		"Lyo2SkjhvgNdiv6UxjwcfpSBY9o2": true,

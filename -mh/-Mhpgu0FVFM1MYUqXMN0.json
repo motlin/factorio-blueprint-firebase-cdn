@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6r79naLXwUeFHS20odLZ1D666633"
 	},
 	"authorId": "6r79naLXwUeFHS20odLZ1D666633",
@@ -7,7 +8,8 @@
 	"createdDate": 1629767311603,
 	"descriptionMarkdown": "My first blueprint\n\nThis is a Circuit controlled Sushi belt. \n\nResets the belts after some time of no contents at the sushi.\n\n**Version 0.1:** First version\n\n**Version 0.2:** Improved design and more reliable.",
 	"fileName": "blue circuit.png",
-	"image": {
+	"image":
+	{
 		"height": 497,
 		"id": "rQnldJ6",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Blue Circuits Sushi Belt (45/min)",
-	"favorites": {
+	"favorites":
+	{
 		"63OAeeRxLDd88TSBlG92NT5XX6x1": true,
 		"93dOjzoJRVSEkD8AT4q3yZHHLed2": true,
 		"sJXXbMLBU2NZwoY119QC2xf9IQF3": true,

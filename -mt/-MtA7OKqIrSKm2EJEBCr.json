@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "psacGGSMW5bRZKOWQARQKQigzRd2"
 	},
 	"authorId": "psacGGSMW5bRZKOWQARQKQigzRd2",
@@ -7,7 +8,8 @@
 	"createdDate": 1641937999376,
 	"descriptionMarkdown": "Sets the maximum train stop signal L depending on the buffer fullness\n\nL = min(R/C,M), where M=3 train, C=8000 full train, R - 34000 buffer items\n\nFor example, a full train contains 8000 units of ore. The station contains 34000 ore. Limit to 3 trains. \n\nOutput L = 3\n\nL = min (34000/8000 , 3) = 3\n\nWorks on any game version",
 	"fileName": "Снимок экрана 2022-01-11 в 23.37.39.png",
-	"image": {
+	"image":
+	{
 		"height": 296,
 		"id": "ZfAiKha",
 		"type": "image/png",

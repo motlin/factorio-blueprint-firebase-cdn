@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0szpdJwbXwMFj2kVmapvkBfuTg83"
 	},
 	"authorId": "0szpdJwbXwMFj2kVmapvkBfuTg83",
@@ -7,20 +8,22 @@
 	"createdDate": 1683640085467,
 	"descriptionMarkdown": "Update : 2nd piece was wrong.  Now it should be OK. \n\nPut the initial piece, connect to all the stuff as per the constant combinators. Then you put the tileable piece next to it, as many times as you like (?). \n\nYou need crushed iridium, plastic, enriched vulcanite, vulcanite blocks.  \nMAYBE Sand.  I have no clue if enough is made from dirty water stone or not. \nNitric acid, sulphuric acid, water, hydrogen chloride. \n\nQuestions you might have : \n- Spaghetti ? Yes. \n- Is it optimized ?  No. It's probably not entirely wrong though.\n- How many times can I tile it?  No clue. Probably many. \n- Compact ?  lol no. \n- Any advanced tech needed?   No.\n\nBy tileable, I mean you have to tile it yourself. The input/output pipes match. The blueprint is not \"tileable\" per se. \n\n",
 	"fileName": "tileable iridium.png",
-	"image": {
+	"image":
+	{
 		"height": 1119,
 		"id": "kQgg4TH",
 		"type": "image/jpeg",
 		"width": 3123
 	},
 	"lastUpdatedDate": 1684136272694,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/krastorio/",
 		"/mods/space-exploration/"
 	],
 	"title": "K2SE Tileable iridium processing. ",
-	"favorites": {
+	"favorites":
+	{
 		"ycg5bNpyxXVmq6cywvmHQq0pWH02": true,
 		"AvgfLfpEHASioDLs7N95kY0V12i1": true
 	}

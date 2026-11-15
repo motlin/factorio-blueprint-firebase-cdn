@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2"
 	},
 	"authorId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2",
@@ -7,14 +8,15 @@
 	"createdDate": 1688341826478,
 	"descriptionMarkdown": "12 of these is enough for 2700 spm",
 	"fileName": "rcu179pm.png",
-	"image": {
+	"image":
+	{
 		"height": 526,
 		"id": "ric577g",
 		"type": "image/jpeg",
 		"width": 2919
 	},
 	"lastUpdatedDate": 1688341826709,
-	"numberOfFavorites": -1,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/rocket parts/",
 		"/general/beaconized/",
@@ -25,7 +27,8 @@
 		"/production/belt based/"
 	],
 	"title": "Rocket Control Units - 2700 science per minute",
-	"favorites": {
+	"favorites":
+	{
 		"TCh8CfP1ybhKOjs3C0NNtDEuX8B3": true
 	}
 }

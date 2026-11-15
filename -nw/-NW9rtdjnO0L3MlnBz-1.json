@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pCia8S6zk3YRwfELHKWX0QBZObi1"
 	},
 	"authorId": "pCia8S6zk3YRwfELHKWX0QBZObi1",
@@ -7,7 +8,8 @@
 	"createdDate": 1684883348135,
 	"descriptionMarkdown": "Refined 7-Segment Display\n\nNot tileable due to the starter constant combinators, and the input accumulator.",
 	"fileName": "factorio_1kuSBhlTmg.png",
-	"image": {
+	"image":
+	{
 		"height": 302,
 		"id": "JQTL3Ao",
 		"type": "image/png",

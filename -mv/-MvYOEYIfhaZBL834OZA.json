@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ReguKG3wmWe7vBBtfLfCJS1Jf7z2"
 	},
 	"authorId": "ReguKG3wmWe7vBBtfLfCJS1Jf7z2",
@@ -7,7 +8,8 @@
 	"createdDate": 1644492552562,
 	"descriptionMarkdown": "7 Segment Display\nBinary Data is stored as Int in constant combinator. By bitshifting the wanted bit is stored in the sign bit and can be read by comparing a < 0\n\n[Calculation of Values](https://i.imgur.com/n4sLDfH.png)\n",
 	"fileName": "7 Segment.PNG",
-	"image": {
+	"image":
+	{
 		"height": 371,
 		"id": "nrRWwmd",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/indicator/"
 	],
 	"title": "7 Segment Display",
-	"favorites": {
+	"favorites":
+	{
 		"maUFk3hqXPZlyEluOm8sTH1lyJ32": true,
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true

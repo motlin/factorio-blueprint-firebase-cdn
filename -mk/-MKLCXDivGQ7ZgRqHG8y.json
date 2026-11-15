@@ -3,25 +3,28 @@
 	"createdDate": 1603469190267,
 	"descriptionMarkdown": "Based on Zaflis's concept from here: https://old.reddit.com/r/factorio/comments/bquv47/clean_and_expandable_oil_refinery_design_with/\n\n- Heavy oil pipes make way to beacons, so that each of them can buff 3 oil refineries.\n- [Light oil to Petroleum gas cracking] is above the [Heavy oil to Light oil cracking], because you generally need more L->P then H->L and \nthis way beacons are not wasted.\n- The top pump turns on when Light oil > Petroleum Gas\n- The bottom pump turns on when Heavy oil > Light Gas\n- Lube is not made here, because you can transport Heavy oil and produce lube on-site.",
 	"fileName": "FXGIO Simple Oil2.png",
-	"image": {
+	"image":
+	{
 		"id": "KjKYx7k",
 		"type": "image/jpeg",
 		"width": 1117,
 		"height": 786
 	},
-	"favorites": {
+	"favorites":
+	{
 		"WT4NJkhYCTeCskwh5Q39TvE5sAm2": true,
 		"KwOnm7ZkjvhJ1NwCHMebf5hTXq23": true,
 		"uaZeOEVvryMHvVCi7Lv3miyf3vI2": true,
 		"8kBn8JmktuQ5qoiAyehBOUNPdbY2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "0LKqB89LgMZrsIsm7GCeNHcPrKm1"
 	},
 	"authorId": "0LKqB89LgMZrsIsm7GCeNHcPrKm1",
 	"lastUpdatedDate": 1603469190658,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/production/oil processing/",
 		"/general/compact/",

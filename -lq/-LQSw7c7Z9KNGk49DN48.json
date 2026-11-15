@@ -1,13 +1,15 @@
 {
 	"lastUpdatedDate": 1541321820813,
 	"title": "Simple Speed and Productivity module production",
-	"author": {
+	"author":
+	{
 		"userId": "jKwRYJaVJJRfUkTo6BmEAs2iLVw1"
 	},
 	"authorId": "jKwRYJaVJJRfUkTo6BmEAs2iLVw1",
 	"createdDate": 1541321820813,
 	"descriptionMarkdown": "Simple production for mid to late game as a robotic version for your personal logistik network",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1920,
 		"height": 1080,
@@ -21,7 +23,8 @@
 		"/production/modules/",
 		"/general/beaconized/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Gvw3PBIzRpbB7u2PGWMUATXOSGx2": true
 	}
 }

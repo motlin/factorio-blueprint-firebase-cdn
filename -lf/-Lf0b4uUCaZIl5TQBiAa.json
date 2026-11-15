@@ -1,9 +1,11 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EuA0qrMegObNUi83yFVJllIgCAO2"
 	},
 	"createdDate": 1558026411849,
-	"image": {
+	"image":
+	{
 		"height": 771,
 		"id": "w7ttZNa",
 		"type": "image/jpeg",
@@ -18,7 +20,8 @@
 		"/mods/vanilla/"
 	],
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/2019-05-17_09-55-53.png?alt=media&token=1c24463a-3e6e-49a9-911b-f24cbdb7f162",
-	"favorites": {
+	"favorites":
+	{
 		"e6JTXoFxTKVok5HSLRCPQUlMgLw1": true,
 		"6TRYKzrrEvXuucBrD9zhFadgHwP2": true,
 		"y9jIkLvzd2fjxVnHRw91Drt8n8D2": true,
@@ -97,6 +100,6 @@
 	"descriptionMarkdown": "Improved version of my [Modular Rail Network](https://factorioprints.com/view/-K_VpUtsGAlQeBuZ1oez) using a new grid size for improved symmetry, space efficiency and powerpole-per-track ratio (grid does not match the world chunk grid). All segments now also inlcude circuit wires to support setups like [HTN](https://docs.google.com/document/d/1gjeqygxaak8Tx3XjQSnpNnQwN25etHBwyyL2d-lYi1Q) \\(by [Haphollas](https://www.twitch.tv/haphollas)\\).  \nNot compatible with the old system, mixing them is not recommended.\n\nThese are the 2-lane blueprints.\n\nFor 4-lane blueprints look here: https://factorioprints.com/view/-Lf0ahHeoyGQ2-voUJSG  \nFor blueprints connecting 2- and 4-lanes look here: https://factorioprints.com/view/-Lf0bYTLhXmCtdpZsns4  \nFor some extra blueprints look here: https://factorioprints.com/view/-Lf0c35FRXPtxyau6-Mf  ",
 	"fileName": "2019-05-17_09-55-53.png",
 	"lastUpdatedDate": 1558115975262,
-	"numberOfFavorites": 62,
+	"numberOfFavorites": 72,
 	"title": "Modular Rail Network 2.0 | 2-Lane Segments"
 }

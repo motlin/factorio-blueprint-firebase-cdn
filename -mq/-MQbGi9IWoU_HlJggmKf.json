@@ -3,13 +3,15 @@
 		"/power/nuclear/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "30XGWWigzqQyJvOLOOe3oSNsgGm1"
 	},
 	"authorId": "30XGWWigzqQyJvOLOOe3oSNsgGm1",
 	"descriptionMarkdown": "- Big and tidy 2x4 Nuclear power facility\n- Water loading from 1 side (10 Pumps)\n- 1.12 GW\n- Perfect ratios (according to [Factorio Cheat Sheet](https://factoriocheatsheet.com/#nuclear-power))\n- Includes a circuitry to not insert fuel cells if there's enough stored steam\n  - every 100 seconds check if the steam is below 600k and if it is, will feed 1 fuel cell to every reactor\n- Separated power circuits for fuel feeding to avoid overloading starve\n",
 	"fileName": "Nuclear 2x8.png",
-	"image": {
+	"image":
+	{
 		"width": 1743,
 		"height": 655,
 		"id": "92ksQ9d",
@@ -20,7 +22,8 @@
 	"createdDate": 1610197951324,
 	"numberOfFavorites": 5,
 	"title": "Nuclear power 2x4- With fuel cell save circuitry",
-	"favorites": {
+	"favorites":
+	{
 		"nKnIo8pmZjVuf336C2oaYTD4ofq1": true,
 		"yLUfhiRJzdUStUJwTOEhzxVapKf1": true,
 		"hZATOr6Mc5VKFbWMoDtffz51IVF3": true,

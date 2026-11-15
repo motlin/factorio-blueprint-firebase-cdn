@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pvw16sfEiZcHse7JUZ15arTr4u22"
 	},
 	"authorId": "pvw16sfEiZcHse7JUZ15arTr4u22",
@@ -7,7 +8,8 @@
 	"createdDate": 1651297523236,
 	"descriptionMarkdown": "This _likely shitty_ BP allows you to only load ~40x u235 per centrifuge when your stack inserter bonus is low.\n\nThis allows that extra u235 to go to the next centrifuge that is still waiting for 40x u235 to start the processing and so create u235 faster in the early stage.\n\nIt is a 4 stages BP, but you can easily add more.",
 	"fileName": "2022-04-30 01_27_34-.png",
-	"image": {
+	"image":
+	{
 		"height": 946,
 		"id": "fHIwhaO",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "4 stages Kovarex starter without overfill",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,
 		"lTGBGm4oeqd3DmDDKoN2WTFba0f2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true

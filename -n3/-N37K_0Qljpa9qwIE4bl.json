@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "AUEuYXxVaGWC4TkGKw8EYI3IB7g1"
 	},
 	"authorId": "AUEuYXxVaGWC4TkGKw8EYI3IB7g1",
@@ -7,7 +8,8 @@
 	"createdDate": 1653702283953,
 	"descriptionMarkdown": "this is my first design for a full dedicated belt of red circuit. the inputs are shown by the assembly machines.\nput in mind i increased the range and supply area a little bit for electric poles so you might want adjust that by deleting them and redo them.",
 	"fileName": "RED CIRCUIT.PNG",
-	"image": {
+	"image":
+	{
 		"height": 805,
 		"id": "XRN6k1f",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/advanced circuit (red)/"
 	],
 	"title": "RED CIRCUIT FULL BELT",
-	"favorites": {
+	"favorites":
+	{
 		"TNWxa5F6ahRDNjFZCtPVsnSdu1w1": true
 	}
 }

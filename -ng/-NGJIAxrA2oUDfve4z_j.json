@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zFc8swUIuHdVncd8NFcLagsPviT2"
 	},
 	"authorId": "zFc8swUIuHdVncd8NFcLagsPviT2",
@@ -7,7 +8,8 @@
 	"createdDate": 1667861626798,
 	"descriptionMarkdown": "# Overview\n\nA single location that builds Power Armor Mk2, Spidertrons, and all equipment except Discharge Defense. I was inspired to build this \n after playing a few multiplayer games. It makes more sense to automate armor and modules when you need 3+ copies of each type (or more if someone dies). It's also nice to have a set of the latest armor ready to go when a new player joins the factory. It also works well in single player if you just want armor without having to search for all the ingredients manually.\n\nThe book includes 3 blueprints, which can be upgraded in-place as your tech progresses:\n\n* 1 - Modular Armor\n    * Tech: yellow belts, assembler 2\n    * Equipment: Portable Solar Panel, Belt Immunity Equipment, Personal Battery Mk1, Energy Shield\n* 2 - Power Armor Mk1\n    * Tech: red belts, assembler 2\n    * Equipment: *all of the above, and* Exoskeleton, Personal Battery Mk2, Personal Roboport, Personal Laser Defense, Energy Shield Mk2\n* 3 - Power Armor Mk2 + Spidertron\n    * Tech: red belts, assembler 3\n    * Equipment: *all of the above, and* Portable Fusion Reactor, Spidertron, Spidertron Remote, Radar, Rocket Launcher\n    * This blueprint uses Speed Module 1s for gears, both engine types, and module production. These aren't required but significantly speed things up. Speed Module 3s will work too.\n\nAverages ~7 minutes per Power Armor Mk2 and ~5 minutes for Spidertrons, assuming: the correct assemblers are moduled, nothing else is building, and belts are saturated. Building power armor and spidertrons simultaneously will reduce the throughput of each.\n\nRequires logistic robots to build Spidertrons.\n\n# Instructions\n\nConstant combinators are included in the blueprint to indicate where to route incoming materials. These serve no functional purpose and can be deleted once the belts are connected.\n\nAny of the blueprints can be built directly, or built on top of a lower-tech blueprint to upgrade it. To upgrade an existing build to a higher tech level, first use the appropriate upgrade planner included in the book on the existing structures before placing the new blueprint. If all goes well, the new blueprint should be placeable on top of the old one without any conflicts.",
 	"fileName": "armor, equipment, and spidertron hub.png",
-	"image": {
+	"image":
+	{
 		"height": 622,
 		"id": "kPKjV8i",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Armor, Equipment, and Spidertron Hub",
-	"favorites": {
+	"favorites":
+	{
 		"LcvhMqqqPoWifE4vUd9nQwg10rE2": true,
 		"PlWMNWnq9SW3pLmNVkpJaOxVOmU2": true,
 		"tZK3n9K18Vf7hZCgVnxmR6wtORZ2": true,

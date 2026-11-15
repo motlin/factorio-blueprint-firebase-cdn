@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "SYHIlRt8yHcVPEblodZZIrTS5NG2"
 	},
 	"authorId": "SYHIlRt8yHcVPEblodZZIrTS5NG2",
@@ -7,20 +8,22 @@
 	"createdDate": 1646322721911,
 	"descriptionMarkdown": "It's a scalable accumulator print",
 	"fileName": "asfkaspogjaospgjaospg.png",
-	"image": {
+	"image":
+	{
 		"height": 708,
 		"id": "FaTKK9M",
 		"type": "image/png",
 		"width": 713
 	},
 	"lastUpdatedDate": 1646322723996,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/accumulator/",
 		"/mods/vanilla/"
 	],
 	"title": "My accumulators",
-	"favorites": {
+	"favorites":
+	{
 		"OgjrIK2GyjPMK6x0qRjr4bolPXB2": true
 	}
 }

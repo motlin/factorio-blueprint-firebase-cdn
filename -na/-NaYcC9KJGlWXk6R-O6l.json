@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JNnEpHdUbgNXOP7GKdB3ZuCEJtB2"
 	},
 	"authorId": "JNnEpHdUbgNXOP7GKdB3ZuCEJtB2",
@@ -7,7 +8,8 @@
 	"createdDate": 1690667373349,
 	"descriptionMarkdown": "First constant combinator with red wire is an example input. second cc is the filter, signals here need to be with value 1.\nThe blueprint processes signal values up to 1 million. adjust the arithmetic combinator accordingly if higher values are needed.",
 	"fileName": "Unbenannt.jpg",
-	"image": {
+	"image":
+	{
 		"height": 629,
 		"id": "v47jbgT",
 		"type": "image/jpeg",

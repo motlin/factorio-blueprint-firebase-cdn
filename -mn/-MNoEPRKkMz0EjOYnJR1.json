@@ -1,6 +1,7 @@
 {
 	"lastUpdatedDate": 1607194224936,
-	"author": {
+	"author":
+	{
 		"userId": "ry6KaVwhjsQwuMk5NVbGpsPldhJ3"
 	},
 	"authorId": "ry6KaVwhjsQwuMk5NVbGpsPldhJ3",
@@ -11,14 +12,16 @@
 		"/mods/angels/"
 	],
 	"title": "Geode Washing",
-	"favorites": {
+	"favorites":
+	{
 		"1JnuGI3XcYdMdQcvXLZGXuNqbDm1": true,
 		"we7GMANN5SYFeddgkztRoERAX3n2": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true
 	},
 	"descriptionMarkdown": "Should be tileable, make overflow clarifiers to handle deadlock",
 	"fileName": "2020-12-05 13_49_24-Factorio 1.0.0.png",
-	"image": {
+	"image":
+	{
 		"width": 814,
 		"height": 647,
 		"id": "3QeUH3x",

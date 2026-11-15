@@ -1,18 +1,21 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fQODs3G9KUXWk7HKchJR41RK2i72"
 	},
 	"createdDate": 1555173773780,
 	"descriptionMarkdown": "I did not come up with this design, all credit for figuring it out goes to Cilya on the Factorio Forums. I created this blueprint by carefully copying a picture from this forum post by Cilya: https://forums.factorio.com/viewtopic.php?f=5&t=5594\nThis post also explains how the ratio was figured out.\n\nSome extra info:\n* Size: 48x48 (2304 tiles)\n* Useful area : 2224 (96.5%)\n* Solar panels: 180\n* Accumulators: 151\n* Substations: 16\n* Roboport: 1\n* Logistic network tileable\n* Electric network tileable",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 816,
 		"height": 823,
 		"id": "4rz1ImQ"
 	},
 	"lastUpdatedDate": 1555173872642,
-	"numberOfFavorites": 2,
-	"favorites": {
+	"numberOfFavorites": 4,
+	"favorites":
+	{
 		"K1qi0KKpophdLZNmrAkgwLv9Mut1": true,
 		"X6rrsw6FG5O4AbE4goX8fwWWoJJ3": true,
 		"RGlvaJNbPASv8BqepKUypp9PkzE2": true,

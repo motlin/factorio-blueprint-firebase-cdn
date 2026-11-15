@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "99ovFPN7C7fBp0ABHYYLDuF5mNx2"
 	},
 	"authorId": "99ovFPN7C7fBp0ABHYYLDuF5mNx2",
@@ -7,21 +8,23 @@
 	"createdDate": 1679135263284,
 	"descriptionMarkdown": "This is a Modular 7-Segmen display. Place it, so that the substations overlap from right to left. you can then input your prefered color and the Value you want to display on the two constant combinators on the right.",
 	"fileName": "Factorio Screenshot Modular Display .png",
-	"image": {
+	"image":
+	{
 		"height": 700,
 		"id": "9E1XyJ1",
 		"type": "image/png",
 		"width": 1244
 	},
 	"lastUpdatedDate": 1679135263515,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/",
 		"/mods/vanilla/",
 		"/general/tileable/"
 	],
 	"title": "Modular Number Display",
-	"favorites": {
+	"favorites":
+	{
 		"iK2kVinIQQP3vx2H1Q2yKX62JEB2": true
 	}
 }

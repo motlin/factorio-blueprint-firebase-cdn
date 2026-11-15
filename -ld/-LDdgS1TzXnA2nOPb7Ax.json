@@ -8,12 +8,14 @@
 		"/version/0,16/",
 		"/power/kovarex enrichment/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "nI78W5qPA5YQo4KCjJTu1qfgOM52"
 	},
 	"descriptionMarkdown": "Simple kovarex enrichment setup.  Four centrifuges cycle the uranium through four requester chests.  Once there is more than fifty uranium 235 in any chest it overflows into the center passive provider chest.  This ensures only the extra uranium is pulled from the system.  This design requires the use of logistic bots for continuous uninterrupted operation.",
 	"fileName": "Kovarex Enrichment NC70.PNG",
-	"image": {
+	"image":
+	{
 		"height": 620,
 		"id": "88hag52",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 	},
 	"numberOfFavorites": 5,
 	"title": "Simple kovarex enrichment setup",
-	"favorites": {
+	"favorites":
+	{
 		"ZgARpID1UwO7dwgUFB4dWn74SQO2": true,
 		"7cbaZC0zCFOhWYCpU5ephyALu6E2": true,
 		"pocQb1EV4IQsVPcxZE0apBAO1vj1": true,

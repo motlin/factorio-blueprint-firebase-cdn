@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "W4OQRy6mEANnqmwQs5Op1XsFcU43"
 	},
 	"authorId": "W4OQRy6mEANnqmwQs5Op1XsFcU43",
@@ -7,19 +8,21 @@
 	"createdDate": 1701194721300,
 	"descriptionMarkdown": "- start each reactor with 1 fuel cell\n- bot supplied, only inserted when needed (max 1 fuel cell in each reactor)\n- tileable in 4 directions at roboports\n- space for belts\n- colored lights (green when  more than 20 cells are available, red when under)\n\n\n\n",
 	"fileName": "factoriocircularreactor.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1317,
 		"id": "Gw2Xh5J",
 		"type": "image/jpeg",
 		"width": 1402
 	},
 	"lastUpdatedDate": 1701198288298,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/power/nuclear/"
 	],
 	"title": "Circular 2x2 Reactor (480MW)",
-	"favorites": {
+	"favorites":
+	{
 		"FRCaETjyxeTtATHVVGP9r1KleMy2": true,
 		"01AL6Iara4Q3ceevpcfvPiAaJ0p2": true,
 		"3VlP4qdt0uUJza6Eab2cj93VmN93": true,

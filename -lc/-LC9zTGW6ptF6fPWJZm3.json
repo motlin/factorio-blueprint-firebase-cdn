@@ -11,19 +11,22 @@
 	],
 	"title": "Late beacon belt smelting",
 	"numberOfFavorites": 1,
-	"author": {
+	"author":
+	{
 		"userId": "kVQTSNSajtRFQLrEZr4kMxTim8X2"
 	},
 	"descriptionMarkdown": "Tried to kept it as compact as possible with belts.\n\n* Iron/copper output full blue belt of plates.\n* steel output 1/5 full belt. (limited because the input max with 5plate->1steel conversion) identical to iron/copper setup.\n* stone brick output 1/2 full belt. (limited because the input max with 2stone->1brick conversion)\n\nyou don't need the underground belts i just prefered using it.\n\nUPDATA\n23/5/2018 : changed belt configuration for better sideloading + redid stone only need 6 furnace now http://bundly.io/mBFCY https://pastebin.com/nsDdKsbZ\n\n",
 	"fileName": "screenshot-tick-19198951.png",
-	"image": {
+	"image":
+	{
 		"height": 725,
 		"id": "g3HsAZV",
 		"type": "image/jpeg",
 		"width": 1098
 	},
 	"lastUpdatedDate": 1527049587147,
-	"favorites": {
+	"favorites":
+	{
 		"MnYjSIdWWIXTOqGehfOrEUUZRXt2": true
 	}
 }

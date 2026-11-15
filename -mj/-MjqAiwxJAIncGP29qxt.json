@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EGqpwi6qbDTwvSHdlG66kHQkycU2"
 	},
 	"authorId": "EGqpwi6qbDTwvSHdlG66kHQkycU2",
@@ -7,7 +8,8 @@
 	"createdDate": 1631922876272,
 	"descriptionMarkdown": "Input Copper ore at top smelter line, Iron at bottom smelter line. It's marked which one with the combinator.\n\nOutputs well over 1k science per minute. ",
 	"fileName": "RedScienceRaw.jpg",
-	"image": {
+	"image":
+	{
 		"height": 693,
 		"id": "t7Km2Jd",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Red Science from Raw 1k+/m",
-	"favorites": {
+	"favorites":
+	{
 		"1rZVGkHs2VPTNLcwCz6r8BlyyMN2": true
 	}
 }

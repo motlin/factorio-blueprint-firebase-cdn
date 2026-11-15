@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Sdt0W6wSe7aOxRKnsAyfUct6Uco2"
 	},
 	"authorId": "Sdt0W6wSe7aOxRKnsAyfUct6Uco2",
@@ -7,7 +8,8 @@
 	"createdDate": 1636974064517,
 	"descriptionMarkdown": "to setup:\n- configure train contents at L station combinators\n- configure outpost requests at U station combinators\n\n\nfeatures:\n- 1.4 car, last car is junk return\n- roboport setup to add/remove bots as needed\n- shows request on power pole (load and unload)\n- only opens unload station if local stock is below half, or has junk in storage\n- requestor chests will operate even when train is not at station\n- train won't leave loading until its full\n- excess cargo removed at loading station\n- returns unneeded items from outpost",
 	"fileName": "screenshot_17494905_1408x768.jpg",
-	"image": {
+	"image":
+	{
 		"height": 768,
 		"id": "PInRsRN",
 		"type": "image/jpeg",

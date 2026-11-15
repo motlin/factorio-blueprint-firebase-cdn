@@ -1,7 +1,8 @@
 {
 	"lastUpdatedDate": 1599826975854,
 	"title": "Smart Kovarex Process",
-	"author": {
+	"author":
+	{
 		"userId": "JG52qJbZfNgMqbIjXtBSGL7sC2B3"
 	},
 	"authorId": "JG52qJbZfNgMqbIjXtBSGL7sC2B3",
@@ -12,7 +13,8 @@
 		"/mods/vanilla/",
 		"/version/1,0/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"w7xcx8QWxjYgvqHWjPsRBn3n8Qp2": true,
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true,
 		"kMetDicffaSzQICpZh8MEYMUlCF3": true,
@@ -22,7 +24,8 @@
 	},
 	"descriptionMarkdown": "-Tileable, Automatic Kovarex Centrifuge that inputs 3 U-238 and outputs 1 U-235 every 46 seconds\n\n-10x4 tiles\n\n-Must be handfed exactly 40 U-235 to begin, however after that it can be forgotten about.\n",
 	"fileName": "20200911132056_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "0VQIazS",
 		"type": "image/jpeg",

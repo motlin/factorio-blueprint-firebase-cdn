@@ -8,19 +8,22 @@
 		"/mods/vanilla/"
 	],
 	"title": "Blue Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"YWn148mKHMcc0lTjEYdsBs2FLF73": true,
 		"67Gi2OjTY8RABYYUJd0Ln50u2vd2": true,
 		"UQJD7Zd3nChS589kuPwvOhFocQn2": true
 	},
 	"numberOfFavorites": 3,
-	"author": {
+	"author":
+	{
 		"userId": "qXY6YKRI3BSsLISzpz1byvCTwCB2"
 	},
 	"authorId": "qXY6YKRI3BSsLISzpz1byvCTwCB2",
 	"createdDate": 1587934990381,
 	"descriptionMarkdown": "A stackable blue circuit (processing unit) sub factory. It can almost strip 3 blue belts of green chips (that is, one carriage load) - theoretical efficiency is 44/45 (97.7%).\n\nNote: The filter inserters at the edge are just to label the I/O - the only fluid input is Sulfuric Acid.\nNote: The red belt for red circuits can probably just be a yellow belt\nNote: The red circuit input should stack ten fold, but this isn't shown and i haven't tested yet.\nNote: The output is a bit ugly to stack - workable but could be improved.",
-	"image": {
+	"image":
+	{
 		"height": 623,
 		"id": "Y9hTFs7",
 		"type": "image/png",

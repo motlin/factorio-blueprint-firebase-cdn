@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hxjNZuZgJXdsKXXI1VrnXAqE0Ft1"
 	},
 	"authorId": "hxjNZuZgJXdsKXXI1VrnXAqE0Ft1",
@@ -7,7 +8,8 @@
 	"createdDate": 1694995247766,
 	"descriptionMarkdown": "A simple factory for inserters. Not using max tier assemblers, can be fixed with an upgrade planner.",
 	"fileName": "Screenshot 2023-09-17 212726.png",
-	"image": {
+	"image":
+	{
 		"height": 542,
 		"id": "cePc4Cs",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Inserter Factory",
-	"favorites": {
+	"favorites":
+	{
 		"EQWo2AotpXOMAPiR15tIobRv2KZ2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}

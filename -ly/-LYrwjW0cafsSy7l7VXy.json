@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "GwmJv7TDoBMIaLEwnIXVBiydD5x2"
 	},
 	"authorId": "GwmJv7TDoBMIaLEwnIXVBiydD5x2",
 	"fileName": "disp_e1.png",
-	"image": {
+	"image":
+	{
 		"height": 301,
 		"id": "cH76bdU",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 	"createdDate": 1550348122390,
 	"descriptionMarkdown": "TL;DR:\n- Optimized towards readability and aesthetics\n- Displays numbers in range [0, 10^9-1]\n- Lit background significantly increases readability and aesthetics\n- Font used improves readability\n- Power poles \"hidden\" among other entities for better aesthetics\n- Can be updated every tick\n\nLong:\n\n\n\nRecently I wanted to add power usage display to electric network in my factory. I started with this [design](https://factorioprints.com/view/-LLZ93QasoPu_4h7mEWr). But after installing it I noticed I need to spend a fraction of second analyzing the image before actually comprehending what number is displayed. Totally unacceptable. Unable to upgrade neural networks in my brain I concentrated instead on changing the display itself.\n\nFirst change was the font. Things got a bit better, but the result still wasn't satisfactory. Then I did a mock-up display with background lamps lit - and it looked cool and instantly readable! To make it dynamic, I had to add a ton of combinators. Oh well :( I've also changed the driver circuit network. The original one was quite clever and compact. So I removed the cleverness going for a brute force approach. As a result the display can be updated every tick and each number will be displayed correctly, without errors caused by different delays in circuit network. Lastly I've tried to \"hide\" power poles among other stuff, so they don't stick out in annoying way. I think the overall result is acceptable.\n\nFor increased aesthetics I've used [ColorblindCircuitNetwork](https://mods.factorio.com/mod/ColorblindCircuitNetwork) mod - it changes circuit wires color so they match better with display lights.",
 	"title": "Display with lit background for increased readability",
-	"favorites": {
+	"favorites":
+	{
 		"qeW0Xd7nJxblv1K0hLJEu8y6Udq1": true,
 		"cRIBywe3TtgHMg6pVXGPdIbAJ253": true,
 		"kOht14bSMCc1Lz86TALpXSERIdV2": true,

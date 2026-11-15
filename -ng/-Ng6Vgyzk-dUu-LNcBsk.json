@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vbc5mPXbWYeUCoav05Ap74rbdC02"
 	},
 	"authorId": "vbc5mPXbWYeUCoav05Ap74rbdC02",
@@ -7,19 +8,21 @@
 	"createdDate": 1696638095390,
 	"descriptionMarkdown": "Makes Red circuits",
 	"fileName": "RedCircuits.png",
-	"image": {
+	"image":
+	{
 		"height": 61,
 		"id": "SeoCndj",
 		"type": "image/png",
 		"width": 925
 	},
 	"lastUpdatedDate": 1696638095424,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/advanced circuit (red)/"
 	],
 	"title": "Red Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true
 	}

@@ -1,12 +1,14 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "I2e7IrFwiKbhQcmZAi0S0Oehypn2"
 	},
 	"authorId": "I2e7IrFwiKbhQcmZAi0S0Oehypn2",
 	"createdDate": 1594519454986,
 	"descriptionMarkdown": "Toggle the constant combinators to enable/disable loading/unloading at each stage. They are in the middle of the blueprint. The first one controls the output of the items to load onto the train, the second controls whether or not the train loading is enabled, and the last controls the stack inserters that clear the train contents.\n\nThis is for a Reddit discussion.",
 	"fileName": "balancer-test.png",
-	"image": {
+	"image":
+	{
 		"height": 1268,
 		"id": "gQFJ5cm",
 		"type": "image/jpeg",

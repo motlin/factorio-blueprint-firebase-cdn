@@ -1,10 +1,12 @@
 {
-	"numberOfFavorites": 0,
-	"author": {
+	"numberOfFavorites": 1,
+	"author":
+	{
 		"userId": "6Ubq73CI0Lg2eG52MrKsADlsbbo1"
 	},
 	"authorId": "6Ubq73CI0Lg2eG52MrKsADlsbbo1",
-	"image": {
+	"image":
+	{
 		"height": 742,
 		"id": "JOdQ1oN",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 	"createdDate": 1577181329074,
 	"descriptionMarkdown": "a simple but compact kovarex setup for early game. needs logistic and circuit connection. is easy to expand. ",
 	"fileName": "Compact Kovarex setup 1234.PNG",
-	"favorites": {
+	"favorites":
+	{
 		"WRHArC9HWPejoXLRTWuU42CiQgn2": true
 	}
 }

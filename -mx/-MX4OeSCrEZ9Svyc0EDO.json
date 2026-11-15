@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DkKTxliUFmdSe9espg5hFscswgl1"
 	},
 	"authorId": "DkKTxliUFmdSe9espg5hFscswgl1",
@@ -7,7 +8,8 @@
 	"createdDate": 1617145800607,
 	"descriptionMarkdown": "This is a generalized set of circuit logic to handle a nuclear plant.\n\n* Reactors never burn fuel when there isn't a need for more steam\n* Reactors only start up when all reactors have fuel\n* Player is alerted to system failures (not enough fuel, too many depleted cells)\n\nStatus grid has five possible output colors:\n\n* Red: Low fuel - some reactors do not have additional fuel available\n* Purple: Output backlog - too many depleted fuel cells\n* Yellow: Reactors active but still low on steam\n* Green: Reactors active and enough steam has been buffered\n* Blue: Reactors inactive (enough steam, no alerts)\n\nUpper left constant combinator contains the configuration for the setup. Middle constant combinators are for debugging the lights and can be deleted.\n\nIt's very important that the system counts the number of fuel inserters that have fuel available, and not the total fuel available, which is why each reactor has its own combinator. I've included one example setup for logistic chest setups and another for belt-based.",
 	"fileName": "nuclear-circuits.png",
-	"image": {
+	"image":
+	{
 		"height": 803,
 		"id": "EHywYcJ",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Generic Nuclear Circuitry",
-	"favorites": {
+	"favorites":
+	{
 		"3Dnulhg7YzM68eaqqDQicars9DA3": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RNQKhmN5VtPYk5nmq6lhpXah09q2"
 	},
 	"authorId": "RNQKhmN5VtPYk5nmq6lhpXah09q2",
@@ -7,7 +8,8 @@
 	"createdDate": 1620705018303,
 	"descriptionMarkdown": "## 積み下ろし駅\n\n- 片側荷降ろしによる省スペース化(速度を犠牲)\n- 回路によるItem個数の列車への送信\n- 回路によるItem個数での駅の無効化\n- 待機線を考慮した信号\n- 上下に繰り返し可能\n- 駅の名前「ItemName」になっているので変更すべし",
 	"fileName": "factorio_unloading_station.png",
-	"image": {
+	"image":
+	{
 		"height": 971,
 		"id": "1xGHqIU",
 		"type": "image/png",

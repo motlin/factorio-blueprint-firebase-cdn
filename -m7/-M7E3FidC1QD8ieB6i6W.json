@@ -1,16 +1,19 @@
 {
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "bXqYnbl02taGVSyjdp7UXQbDOGl2"
 	},
 	"authorId": "bXqYnbl02taGVSyjdp7UXQbDOGl2",
 	"createdDate": 1589390675129,
 	"descriptionMarkdown": "This processing unit array takes in 16 lanes of green chips (needing 11), one lane of red chips, plus 6400 sulfuric acid/minute, and outputs about 1800 blue chips/second. Each factory is affected by 8 beacons. Red chips are placed on the inner side of the belt in each array.\n\nUses Maltic NG's 16x16 unlimited balancer as the input: https://factorioprints.com/view/-KtY4yWQFzZb06O6oIi6\n\nThe blocker for this design is using only a half belt of red chips, which leaves the last two machines in each array sometimes idle; it might be possible to weave in more red chips and improve production slightly (to ~2000 chips/minute); this also underuses the green chips (only about 12 lanes are needed to power fully).\n\nFactorio Calculator for the inputs: https://kirkmcdonald.github.io/calc.html#data=0-17-60&min=4&belt=express-transport-belt&dm=p3&db=s3&dbc=16&items=processing-unit:r:1800",
 	"fileName": "image (1).png",
-	"image": {
+	"image":
+	{
 		"id": "7DfKO2T",
 		"type": "image/jpeg",
 		"width": 3616,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DSiK8EM9AQULYpCtMCOKITVjfMn2"
 	},
 	"authorId": "DSiK8EM9AQULYpCtMCOKITVjfMn2",
@@ -7,20 +8,22 @@
 	"createdDate": 1686895612739,
 	"descriptionMarkdown": "You can add water via barrels externally",
 	"fileName": "Screenshot 2023-06-16 020638.png",
-	"image": {
+	"image":
+	{
 		"height": 910,
 		"id": "4HCxETG",
 		"type": "image/png",
 		"width": 204
 	},
 	"lastUpdatedDate": 1686895612853,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/",
 		"/power/nuclear/"
 	],
 	"title": "Quick SE Reactor for planets",
-	"favorites": {
+	"favorites":
+	{
 		"AxuNLbDkZwb3JIUKk8pGAiDWva03": true
 	}
 }

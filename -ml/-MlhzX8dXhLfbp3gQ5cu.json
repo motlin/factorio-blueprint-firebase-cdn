@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1"
 	},
 	"authorId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1",
@@ -7,7 +8,8 @@
 	"createdDate": 1633932944470,
 	"descriptionMarkdown": "This is my blueprint for a 16-reactor nuclear power plant.  There are no storage tanks needed nor used.  The layout follows the ideal ratios for reactor-to-heat exchanger-to-steam turbine according to the Wiki.\n\nThis version is not supplied via a logistics network at this time as I am trying to knock off the Logistic Network Embargo achievement.",
 	"fileName": "Nuclear Power Plant Overhead View.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "rtRM9aw",
 		"type": "image/jpeg",

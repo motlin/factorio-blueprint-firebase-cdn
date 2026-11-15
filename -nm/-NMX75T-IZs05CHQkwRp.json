@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uYMF5MloszYsObKLIBExpjXJbnR2"
 	},
 	"authorId": "uYMF5MloszYsObKLIBExpjXJbnR2",
@@ -7,20 +8,22 @@
 	"createdDate": 1674536052662,
 	"descriptionMarkdown": "_Queries logistic network via roboport and compares to the input from a constant combinator._\n\nAny stock levels lower than the input from the combinator will show up as...\n* the missing stock level on the power pole's green network (route to where you wish)\n* an alert horn\n* a red light\n\nMore than 20 items may be alerted on via a single roboport by adding the output of an additional constant combinator to the output of the existing one.",
 	"fileName": "logistic smart stock alerts.png",
-	"image": {
+	"image":
+	{
 		"height": 818,
 		"id": "IXVbfjf",
 		"type": "image/jpeg",
 		"width": 1062
 	},
 	"lastUpdatedDate": 1674536052970,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/circuit/indicator/",
 		"/mods/vanilla/"
 	],
 	"title": "Smart Logistic Stock Alert",
-	"favorites": {
+	"favorites":
+	{
 		"9HxWfHbGExc3KYu99Jk1rTrUWUz1": true,
 		"PimQSYKY0XNh5S1DjZ5qXN6SHB72": true,
 		"aVoEGAAYEQQQMSwNhx0OPEnoXJx1": true

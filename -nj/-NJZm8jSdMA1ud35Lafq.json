@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gcUzVPoDu5gC3tLOO40JHpyxvz13"
 	},
 	"authorId": "gcUzVPoDu5gC3tLOO40JHpyxvz13",
@@ -7,7 +8,8 @@
 	"createdDate": 1671359405145,
 	"descriptionMarkdown": "A solution that automatically fills the train with whatever you need and removes any excess. Works for both double-header and single-header trains.\nBlueprint is for four wagons but can easily be scaled up or down. \n\nEach wagon has a number of constant combinators equal to the number of wagons. The constant combinator equal to the # of the wagon sets the requester chests, the others are there to 'ignore' whats in the other wagons. \n\nThis means that you set the relevant constant combinator with what you want in that wagon and then copy paste that to the other constant combinator in the same location for the other wagons. \nSo constant combinator 1 should be the same for every wagon, same for #2, 3, etc.",
 	"fileName": "Screenshot 2022-12-18 112827.png",
-	"image": {
+	"image":
+	{
 		"height": 465,
 		"id": "sC8UsDf",
 		"type": "image/jpeg",

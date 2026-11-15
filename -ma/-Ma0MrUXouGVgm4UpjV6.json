@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "N8cGC3YQUlPnTDVI0IjWhqLYEms1"
 	},
 	"authorId": "N8cGC3YQUlPnTDVI0IjWhqLYEms1",
@@ -7,19 +8,21 @@
 	"createdDate": 1621373188231,
 	"descriptionMarkdown": "Even loading of fluid wagons using the circuit network to control the process. Minimum limit set by constant combinator. This limit serves as a working residue in the tanks for the circuit network. Without this limit, the train cars are filled unequally. The lamps close to the pumps light green when the pump next to is acitve. If you don't like that just delete the lamps. You have to put in the train station by yourself at the end of the track. But without the train station in the blueprint it's possible to flip the blueprint before stamping it down.",
 	"fileName": "8load.png",
-	"image": {
+	"image":
+	{
 		"height": 945,
 		"id": "1fjqdl4",
 		"type": "image/png",
 		"width": 510
 	},
 	"lastUpdatedDate": 1649324282913,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/loading station/"
 	],
 	"title": "Fluid loading station 8 wagons evenly",
-	"favorites": {
+	"favorites":
+	{
 		"udHlvZwtdRNAieUUoh09UDmXMqv1": true,
 		"twSEqheFcBUCMW0Xvm6DWSZnGnB2": true
 	}

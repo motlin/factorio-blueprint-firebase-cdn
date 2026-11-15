@@ -1,9 +1,11 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"CYCFZUse5fcF3jOyE364GK83GMl2": true,
 		"YbnGonhNS3QRIJKGIStLtPrejae2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "RziGiUJLXyODJaAFrCx3TMAy3J73"
 	},
 	"authorId": "RziGiUJLXyODJaAFrCx3TMAy3J73",
@@ -14,7 +16,8 @@
 	"createdDate": 1576448501935,
 	"descriptionMarkdown": "This is useful for creating very large tiled smelters. It uses 9 smelters per input blue belt (one belt can support a maximum of 11, but 9 was used for simplifying the outputs since it matches the plate output better.) \n\n4 smelters can run non-stop on one half of the lane. There are 4 dedicated to each half of the output belt, and the 9th runs most of the time and fills in the small holes from the other 8. This is not 'perfect' efficiency but it's a nice balance and I haven't seen another blueprint that satisfies these conditions.\n\nEvery 9th smelter there is a swap between lanes to switch ores with plate outputs.\n\n(If anyone knows how to get more output belts into a similar design, I'm super interested.)",
 	"fileName": "basic_no_red_pattern.png",
-	"image": {
+	"image":
+	{
 		"height": 380,
 		"id": "68pN8fc",
 		"type": "image/jpeg",

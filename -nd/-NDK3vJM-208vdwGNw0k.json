@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IwwM2QpdnOeWIEhGChGwaYnHvrn2"
 	},
 	"authorId": "IwwM2QpdnOeWIEhGChGwaYnHvrn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1664653440336,
 	"descriptionMarkdown": "The problems this circuit is meant to solve\n\n- Maintaining levels of items in the destination, determined by the combinator\n- Ensuring only the exact amount requested gets added\n- Ensuring the chests don't get filled up because of logistic bots over-supplying\n\n\nThis circuit requires the following ([] acts as a label):\n\n- A source [SC] (assumes requester chest)\n- A buffer [BU] (assumes a steel chest)\n- A destination [DE] (needs to be able to read contents)\n- A void [VO] (assumes active provider chest)\n- A combinator [CM] with desired items\n- A filter inserter to move from BU to DE [F1] (assumes a stack filter inserter)\n- A filter inserter to move from BU to VO [F2] (assumes a stack filter inserter)\n\nThe right side of the circuit handles moving items from SC to BU. It also handles setting the filters and stack size for F1\nThe left side of the circuit handles moving items from BU to VO. It also handles setting the filters and stack size for F2\n\nBoth F1 and F2 need to be configured to have a Mode of operation be \"Set filters\" with \"Set stack size\" checked. The control signal should be Signal S\n\nIn order to get these to work, you need to do the following red wiring:\n\n- From DE to the input of the right top row * combinator\n- From BU to the input of the right top row * combinator\n- From the output of the left top row far left < combinator to F2\n- From the output of the left top row != combinator to SC\n- From the output of the right bottom row far right > combinator to F1\n\nAnd the following green wiring:\n\n- From DE to the input of right bottom row * combinator\n- From CM to the input of the right top row != combinator\n- From CM to the input of the right bottom row far left > combinator\n- From the output of the left top row far left < combinator to F2\n- From the output of the right bottom row second to far right > combinator to F1",
 	"fileName": "Screenshot 2022-10-01 144338.png",
-	"image": {
+	"image":
+	{
 		"height": 887,
 		"id": "zpqHEpQ",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/version/0,18/"
 	],
 	"title": "Precise Filter Insertion",
-	"favorites": {
+	"favorites":
+	{
 		"ah1bYcVp3GWVjJxSuByw3HluGuE2": true
 	}
 }

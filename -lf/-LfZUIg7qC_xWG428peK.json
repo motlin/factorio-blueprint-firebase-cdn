@@ -3,11 +3,13 @@
 		"/mods/krastorio/",
 		"/mods/other/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "dRIvhsh0l1hLnPyWV84c6CFSAX12"
 	},
 	"descriptionMarkdown": "* Mod: Krastorio + Side Inserters (side inserters are used at loading train station)\n* Defensive wall segments with supply train\n* Its meant to be placed in order: robo - blank - artillery - blank - robo\n* Corner piece has rails in its gates i use this to align the entire wall for later use with trains  or if im building just straith wall i'll use mini gate piece since i care only about horizontal or vertical orientation and not bouth of course my “propper” connection to rail system might not be yours since im using 2x2 rail system so use it as u wish u can easily open the blueprint and right click the rails and by doing so delete them from the blueprint\n",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "6nR9CIa",
 		"type": "image/jpeg",
@@ -17,7 +19,8 @@
 	"lastUpdatedDate": 1584836386110,
 	"numberOfFavorites": 8,
 	"title": "Krastorio - wall segments",
-	"favorites": {
+	"favorites":
+	{
 		"p6R95GBcvPUte4biOoZslT6Fmyt2": true,
 		"k218UOibx2envvHmgegzIJFIAng2": true,
 		"gikbOCGvWwY7hiFgsIoZrxMh4x93": true,

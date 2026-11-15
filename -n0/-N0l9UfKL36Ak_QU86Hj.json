@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "vs2gDa5MtJgSY0YwnqVQotwEc0s1"
 	},
 	"authorId": "vs2gDa5MtJgSY0YwnqVQotwEc0s1",
@@ -7,14 +8,15 @@
 	"createdDate": 1651166018409,
 	"descriptionMarkdown": "Filling blue belt with ratio 44.6 item/second (of 45 for blue belt). Add another one furnance for full 45 item I think it's inappropriate. You can add another one workshop for adding second (third, etc) belt. Also you can superimpose beacons line of one workshop to second workshop (see screenshot).",
 	"fileName": "Factorio Screenshot 2022.04.28 - 20.08.50.79.png",
-	"image": {
+	"image":
+	{
 		"height": 399,
 		"id": "NPHCxTS",
 		"type": "image/png",
 		"width": 1415
 	},
 	"lastUpdatedDate": 1651166019126,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Smelting Workshop",
-	"favorites": {
+	"favorites":
+	{
 		"jr8BlPW3LzZ1e3g1boFEvX7gUED2": true
 	}
 }

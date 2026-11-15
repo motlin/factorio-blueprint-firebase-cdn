@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "NtSHiJO0lrST3l6suiSDsNin4OJ3"
 	},
 	"authorId": "NtSHiJO0lrST3l6suiSDsNin4OJ3",
@@ -7,14 +8,15 @@
 	"createdDate": 1689780357166,
 	"descriptionMarkdown": "For Factorio : iron ores, copper ores -> 48 furnaces. stone -> 24 furnaces\n\nNotes : if you're aiming a red belt of plates you'll need to upgrades belts and furnaces and 60 electrics miners (30 for a yellow belt), Steel take two times as much ores as iron. So a red belts technically need 120 electrics miners but it will work well with 60\n\nMade by mineur (discord mineur_off#0000)",
 	"fileName": "furnacesmineur121.png",
-	"image": {
+	"image":
+	{
 		"height": 392,
 		"id": "Xr5yt2c",
 		"type": "image/png",
 		"width": 625
 	},
 	"lastUpdatedDate": 1689780358580,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/belt/transport belt (yellow)/",
 		"/belt/fast transport belt (red)/",
@@ -26,7 +28,8 @@
 		"/general/ups friendly/"
 	],
 	"title": "Starter Furnaces",
-	"favorites": {
+	"favorites":
+	{
 		"V05PA57xnzPnigC5WFs7NZaC4gM2": true,
 		"Gna2S03VfVYsobmS0Pcnx2Xjlhk2": true,
 		"gqRxnCXXMANqEwcgCfIdenYYsO22": true,

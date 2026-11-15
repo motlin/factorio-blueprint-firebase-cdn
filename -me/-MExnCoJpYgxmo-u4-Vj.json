@@ -1,7 +1,8 @@
 {
 	"numberOfFavorites": 2,
 	"title": "Steel smelting with electric furnace (convertible from stone/steel furnaces)",
-	"favorites": {
+	"favorites":
+	{
 		"EZzuXBc9DqeGYraggmwhloVCSP12": true,
 		"NECUCjOStQdiU4UQrXooDE6HBm62": true
 	},
@@ -12,12 +13,14 @@
 	"tags": [
 		"/production/smelting/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "LR0iHzVIkVb9bIxx9DLDY8LNTt62"
 	},
 	"authorId": "LR0iHzVIkVb9bIxx9DLDY8LNTt62",
 	"fileName": "Steel smelting with electric furnace.png",
-	"image": {
+	"image":
+	{
 		"id": "pFpgRRg",
 		"type": "image/png",
 		"width": 736,

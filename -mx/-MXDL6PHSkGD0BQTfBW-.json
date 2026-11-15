@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9ISU3nZ0nIbg50FDHZfFd7QaIyj1"
 	},
 	"authorId": "9ISU3nZ0nIbg50FDHZfFd7QaIyj1",
@@ -7,14 +8,15 @@
 	"createdDate": 1617295865724,
 	"descriptionMarkdown": "#### Output:\n- 1 Belt: Advanced Circuit (2.7k/min)\n\n#### Input:\n- 2 Belts: Copper Plate (2.8k/min)\n- 2 Belts: Electronic Circuit (3.9k/min)\n- 2 Belts: Plastic (3.9k/min)",
 	"fileName": "FullBlueBeltAdvancedCircuit.png",
-	"image": {
+	"image":
+	{
 		"height": 2227,
 		"id": "0pErn2b",
 		"type": "image/jpeg",
 		"width": 1971
 	},
 	"lastUpdatedDate": 1617350577307,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/advanced circuit (red)/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Full Advanced Circuit Blue Belt",
-	"favorites": {
+	"favorites":
+	{
 		"mgzaB559GKQRL7QtiME6MluIubD2": true,
 		"1rZVGkHs2VPTNLcwCz6r8BlyyMN2": true,
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true

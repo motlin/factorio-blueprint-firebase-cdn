@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1"
 	},
 	"authorId": "4qcL5LQWxYMt9VsMWOR5fI4eHtf1",
@@ -7,7 +8,8 @@
 	"createdDate": 1633812773983,
 	"descriptionMarkdown": "This is my blueprint for a <b>Kovarex Enrichment</b> cell.\n\nU-238 introduction is regulated by a circuit network that monitors the U-238 quantity along the length of express belt.  When the inserter believes the belt to be empty, U-238 will be placed onto the belt.\n\nU-235 is regulated by a decider combinator that monitors the pickup inserter.  At the point where forty U-235 are picked up by the inserter, the excess (usually 1) U-235 is allowed to pass on to the fuel cell creation.",
 	"fileName": "KVE.png",
-	"image": {
+	"image":
+	{
 		"height": 905,
 		"id": "UBKaFg4",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Kovarex Enrichment",
-	"favorites": {
+	"favorites":
+	{
 		"rKEgffQJXcfIzwOG3CsFuRfGVwk1": true
 	}
 }

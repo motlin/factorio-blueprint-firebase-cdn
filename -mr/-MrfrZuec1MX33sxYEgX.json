@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",
@@ -7,14 +8,15 @@
 	"createdDate": 1640339754727,
 	"descriptionMarkdown": "Builds start game stuff near furnaces.",
 	"fileName": "furnacemallv3.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1260,
 		"id": "FgpPsDw",
 		"type": "image/jpeg",
 		"width": 616
 	},
 	"lastUpdatedDate": 1640339755070,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/inserters/",
 		"/production/mall (make everything)/",
@@ -24,7 +26,8 @@
 		"/general/early game/"
 	],
 	"title": "Furnace Mall v3",
-	"favorites": {
+	"favorites":
+	{
 		"ubLlxKjHi2ZondJay9UOCTdYqVT2": true
 	}
 }

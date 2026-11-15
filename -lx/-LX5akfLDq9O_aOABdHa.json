@@ -9,11 +9,13 @@
 		"/production/belt based/",
 		"/production/science/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"nXAtyIhLMZdPt3X8ZzAGdpMbZ2J3": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "KHiVNgd8hhOuc9SwS2OqGYE00JA3"
 	},
 	"authorId": "KHiVNgd8hhOuc9SwS2OqGYE00JA3",
@@ -22,7 +24,8 @@
 	"title": "Compact military (gray) science production 90/min",
 	"descriptionMarkdown": "**Technology requirements:**\n\n* Maximum output with **Inserters capacity bonus 2** & blue iron belt\n\n**Stats:**\n\n**Outputs:**| |Ratio\n---| ------------|---\n|Military science pack| 90/m\n**Inputs:**| |\n|Iron plate | 2205/m (blue belt)\n|Coper plate| 675/m\n|Steel plate| 45/m\n|Coal | 450/m\n\n**Links:**\n\n* [Blueprint ratio calculations using Kirk McDonald's Factorio Calculator ](https://kirkmcdonald.github.io/calc.html#tab=graph&min=2&items=military-science-pack:r:90&ignore=steel-plate,copper-plate,iron-plate)\n* [45/min version of this blueprint](https://factorioprints.com/view/-LX65MJV3ytDhVhYkoAt)\n",
 	"fileName": "2019-01-25_22-55-45.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 698,
 		"height": 901,

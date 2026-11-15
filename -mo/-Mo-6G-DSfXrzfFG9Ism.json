@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "b2DCQgYFTMUjmlzHtmik11jSnQh2"
 	},
 	"authorId": "b2DCQgYFTMUjmlzHtmik11jSnQh2",
@@ -7,7 +8,8 @@
 	"createdDate": 1636384444686,
 	"descriptionMarkdown": "I call this intersection the \"Inverse marble funnel\".\nCan handle more trains than your straight tracks. ~99 trains per minute given even load.\nDesigned by u/Communist_Fella",
 	"fileName": "inverse marble funnel.jpg",
-	"image": {
+	"image":
+	{
 		"height": 886,
 		"id": "0qk1Mzn",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/junction/"
 	],
 	"title": "Inverse marble funnel",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"PzGzosjPBZSr5GBUGvcfYXvDjjx2": true
 	}

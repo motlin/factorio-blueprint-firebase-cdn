@@ -1,6 +1,6 @@
 {
 	"lastUpdatedDate": 1533373210972,
-	"numberOfFavorites": 16,
+	"numberOfFavorites": 19,
 	"tags": [
 		"/power/solar/",
 		"/power/accumulator/",
@@ -8,7 +8,8 @@
 		"/power/steam/"
 	],
 	"title": "Electricity",
-	"favorites": {
+	"favorites":
+	{
 		"jx1WuPgXOHMj4SIFHfdxj1uAoQ32": true,
 		"xbienxQ9ANZkuLl8vDSItH3q1N52": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
@@ -29,12 +30,14 @@
 		"YiHwlHoJl6gMAoN7qjhtwkcLXAH3": true,
 		"kOht14bSMCc1Lz86TALpXSERIdV2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "9GgJ0Zw7C4Rw4OLVszyGkmpQ39b2"
 	},
 	"authorId": "9GgJ0Zw7C4Rw4OLVszyGkmpQ39b2",
 	"descriptionMarkdown": "All I need for electricity <br/> Factorio v0.16.51",
-	"image": {
+	"image":
+	{
 		"id": "HfE3EoP",
 		"type": "image/png",
 		"width": 403,

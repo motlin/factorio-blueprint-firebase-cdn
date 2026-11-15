@@ -1,7 +1,8 @@
 {
 	"authorId": "TueS7zZacGMKUMBTdCAimVSWpCE3",
 	"fileName": "Modular Piercing Ammo Red.png",
-	"image": {
+	"image":
+	{
 		"width": 928,
 		"height": 488,
 		"id": "byh7UER",
@@ -22,13 +23,15 @@
 		"/belt/fast transport belt (red)/"
 	],
 	"title": "Compact Modular Piercing/Uranium Rounds",
-	"author": {
+	"author":
+	{
 		"userId": "TueS7zZacGMKUMBTdCAimVSWpCE3"
 	},
 	"createdDate": 1580513281554,
 	"descriptionMarkdown": "Updated book of tileable ammo production. When transitioning from piercing ammo into the uranium extensions, use the adapter first to align the belts properly for the rest of the extensions. Make sure to replace undergrounds with normal belts if they need it when transitioning between tiles. After that, you can use the normal extensions. For perfect ratios, it should be 1:1 uranium extension to piercing ammo. Please give feedback so I can improve my design!\n\nUpdate 7/31/2020: Used the latest experimental version to add instructions in the description so that you don't need this site to understand how to use it. Added this site to the description so you can find it. Changed all \"ammo\" to \"rounds\" in the names of the blueprints as well as updating the preview picture and the name here to match. Added a letter A signal to the blueprint icons to better indicate which ones are the adapters and which ones are normal. Lastly, organized the order of the blueprints.\n\nPiercing Ammo Yellow Belt: (https://cdn.discordapp.com/attachments/334735604342325249/681024592961077261/blueprint.png)\nPiercing Ammo Red Belt: (https://cdn.discordapp.com/attachments/334735604342325249/681024589035339999/blueprint.png)\nPiercing Ammo Blue Belt: (https://cdn.discordapp.com/attachments/334735604342325249/681024585100951558/blueprint.png)\nUranium Ammo Extension Adapter Red: (https://cdn.discordapp.com/attachments/334735604342325249/681024604432891945/blueprint.png)\nUranium Ammo Extension Adapter Blue: (https://cdn.discordapp.com/attachments/334735604342325249/681024598635970595/blueprint.png)\nUranium Ammo Extension Red: (https://cdn.discordapp.com/attachments/334735604342325249/681024615455522889/blueprint.png)\nUranium Ammo Extension Blue: (https://cdn.discordapp.com/attachments/334735604342325249/681024610174500927/blueprint.png)",
 	"numberOfFavorites": 29,
-	"favorites": {
+	"favorites":
+	{
 		"mgzaB559GKQRL7QtiME6MluIubD2": true,
 		"zVVk7GVeblcAwWqO9OFmYlDiuh32": true,
 		"H3QlaVpvadfVuTpGGxs7016oR2K3": true,

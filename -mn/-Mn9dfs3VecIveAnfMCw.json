@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cFPFtgYvKdQwWWcL40GilKsY4e02"
 	},
 	"authorId": "cFPFtgYvKdQwWWcL40GilKsY4e02",
@@ -7,7 +8,8 @@
 	"createdDate": 1635487498002,
 	"descriptionMarkdown": "My 2x2 reactor blueprint.",
 	"fileName": "lakeReactor.png",
-	"image": {
+	"image":
+	{
 		"height": 799,
 		"id": "4ZWEBc9",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "mrBaller 2x2 Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"tSW38thseyOUr6RfVl9yMfeXcH62": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uVDWyQJXluMUMh1mdhqhheCcKsI3"
 	},
 	"authorId": "uVDWyQJXluMUMh1mdhqhheCcKsI3",
@@ -7,7 +8,8 @@
 	"createdDate": 1672021100316,
 	"descriptionMarkdown": "The way I always start Uranium.  Not suitable for large-scale production, but has a few beacon slots to speed it up if you need fuel in a pinch.  Once you have 40 or more U235 in the system, you can remove the U235 Requester Chest since the Logistic Bots will make a dumb loop between it and the Storage Chest.",
 	"fileName": "Kovarex_Flarebrass20221226.png",
-	"image": {
+	"image":
+	{
 		"height": 653,
 		"id": "lns4n1N",
 		"type": "image/jpeg",

@@ -1,15 +1,18 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CHYY1B0z05hKMTyg6IIO1fjvFm53"
 	},
 	"descriptionMarkdown": "- Two-way, RHD, aligned to 32x32 chunks.\n- Straight and diagonal tracks, intersecting in any combination.\n- Only four prints. Make intersections by rotating and stamping roundabout entrances.\n- Roundabouts are signaled so that trains going in opposite directions don't block each other.\n- Poles and circuit wire included.\n- Landfill included.\n\nNote: While deadlocks in this sort of roundabout aren't possible under \"normal\" traffic, it is possible for two trains passing each other to deadlock if they both simultaneously reroute and decide to turn left. (It's also possible for a train with 11+ cars to reroute and collide with itself.) Rerouting can happen if you disable a destination station with a circuit condition, for example, or if you deconstruct tracks. This is rarely a problem on long-distance tracks, but it's more likely to be a problem inside a high-traffic base. However, you probably don't want roundabouts in the middle of your megabase anyway for throughput reasons.\n\nA detailed view of intersection signaling: https://imgur.com/0biArMx\n\nVersion history: https://gist.github.com/oconnor663/a0bee6f950b0240dbbf8836cd7741e9f\n\nLHD variant: https://gist.github.com/oconnor663/d33abfdd69432bf64b61cbccd5b53820",
-	"image": {
+	"image":
+	{
 		"height": 2921,
 		"id": "S219uqO",
 		"type": "image/jpeg",
 		"width": 2921
 	},
-	"favorites": {
+	"favorites":
+	{
 		"LTOlyVJmBBckQFDVZDbXQdQwmUn1": true,
 		"vei72HwB7eajv8MxWkYdHvu2sc03": true,
 		"mTiuvlps0JPVw3tHfnnB64K9LLf1": true,

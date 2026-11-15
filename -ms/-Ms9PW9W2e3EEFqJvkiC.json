@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "XDEcoz8J6lRNqeLMnn2fdhoOdWl1"
 	},
 	"authorId": "XDEcoz8J6lRNqeLMnn2fdhoOdWl1",
@@ -7,14 +8,15 @@
 	"createdDate": 1640852231024,
 	"descriptionMarkdown": "3 lane roundabout, for 2 lane traffic\nLHD 1-4",
 	"fileName": "Multi-lane Roundabout.png",
-	"image": {
+	"image":
+	{
 		"height": 1269,
 		"id": "QfN9rAr",
 		"type": "image/png",
 		"width": 1430
 	},
 	"lastUpdatedDate": 1640853308814,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/junction/",
 		"/train/roundabout/",
@@ -22,7 +24,8 @@
 		"/train/left-hand-drive/"
 	],
 	"title": "Multi-lane Roundabout",
-	"favorites": {
+	"favorites":
+	{
 		"ubLlxKjHi2ZondJay9UOCTdYqVT2": true
 	}
 }

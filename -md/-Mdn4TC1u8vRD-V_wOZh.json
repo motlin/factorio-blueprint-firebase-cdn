@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2"
 	},
 	"authorId": "Ewdf0nxZq3hmfvmXp9g29z1vokJ2",
@@ -7,21 +8,23 @@
 	"createdDate": 1625428452331,
 	"descriptionMarkdown": "https://youtu.be/zQhl-WrL-b8\n\nThis is a fast way to load and unload cargo from a cargo wagon using... cargo wagons. It transfers a wagon filled with ore within 313 game ticks or about 5,21 seconds. In the blueprint book are included blueprints for an odd or an even number of train wagons. You should use the odd blueprint only at the end of an odd numbered cargo train station(1-3-5-7 cargo wagons, etc..) \n\nUsing the same process you can fully load and unload an artillery train wagon in less than 3 seconds, 131 game ticks to be exact or 2,18 secs. This makes it highly unlikely for the artillery wagon to have time to fire against enemy positions and be able to use it mostly to transfer artillery shells instead. Only if the enemy is too close (less than 100 tiles) and in the direction the barrel of the artillery is pointing at, that it will have time to fire against enemy structures. With smart positioning of the artillery outpost station you can avoid that as well making it almost impossible for the wagon to fire automatically. Still though it will be in an almost constant movement, if you want to stop it to save fuel you should either have a \"safe\" refueling station or use signals and the circuit network to have it stop outside of a station during auto mode. Of course you should never use manual mode as well.",
 	"fileName": "Factorio Screenshot 2021.07.04 - 22.15.24.71.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "DJv1u3O",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1625428647902,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/mods/vanilla/",
 		"/train/loading station/",
 		"/train/unloading station/"
 	],
 	"title": "Fast cargo loading and unloading (plus make artillery wagon rarely fire automatically!).",
-	"favorites": {
+	"favorites":
+	{
 		"ScB8E40grLSqtGfMZe7CYXbyPkv2": true,
 		"HN1HViD1U4Q6R0fbs4C7KPmx97b2": true,
 		"UQJD7Zd3nChS589kuPwvOhFocQn2": true,

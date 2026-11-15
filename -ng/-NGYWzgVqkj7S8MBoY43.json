@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tJ2xURnRt3hhzVaN3MYvPx8lCy63"
 	},
 	"authorId": "tJ2xURnRt3hhzVaN3MYvPx8lCy63",
@@ -7,19 +8,21 @@
 	"createdDate": 1668117166924,
 	"descriptionMarkdown": "Balances lanes within each belt, stackable if not mirrored.",
 	"fileName": "4BeltLaneBalancer.PNG",
-	"image": {
+	"image":
+	{
 		"height": 360,
 		"id": "vkqQGje",
 		"type": "image/png",
 		"width": 731
 	},
 	"lastUpdatedDate": 1668117167099,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/"
 	],
 	"title": "4 Belt Lane Input Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"dMSvS2gH1RYPXMozLeIzUQicEg52": true
 	}
 }

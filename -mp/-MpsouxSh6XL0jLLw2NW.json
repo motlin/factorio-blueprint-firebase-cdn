@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "3sZD0NtH4lW5nPnXvGAeXacVXT32"
 	},
 	"authorId": "3sZD0NtH4lW5nPnXvGAeXacVXT32",
@@ -7,21 +8,23 @@
 	"createdDate": 1638409678736,
 	"descriptionMarkdown": "Malls that work from early to end game. Can be made once assemblers are unlocked and upgraded as better belts/assemblers become available. Production of end products is limited by circuit networks and is made available to the logisitic network. You should be able to upgrade/downgrade chests, assemblers, and inserters to whatever you want. Each mall is horizontally tileable to make it easier to run resources to.",
 	"fileName": "Mall_screenshot.png",
-	"image": {
+	"image":
+	{
 		"height": 1060,
 		"id": "BeZBxbl",
 		"type": "image/jpeg",
 		"width": 1304
 	},
 	"lastUpdatedDate": 1665081248861,
-	"numberOfFavorites": 5,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/production/mall (make everything)/",
 		"/production/inserters/",
 		"/version/1,0/"
 	],
 	"title": "Compact Tileable Malls",
-	"favorites": {
+	"favorites":
+	{
 		"aTYCcuZuShbUjU4IPmNmvChmYqi1": true,
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true,
 		"RJI7XhqwMYPu1b1jZS2mQkeZqFD3": true,

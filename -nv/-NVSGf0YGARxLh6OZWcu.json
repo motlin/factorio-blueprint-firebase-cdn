@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cmYqhN4K7bUoOrcQKxyRIPfsqlJ3"
 	},
 	"authorId": "cmYqhN4K7bUoOrcQKxyRIPfsqlJ3",
@@ -7,7 +8,8 @@
 	"createdDate": 1684118352827,
 	"descriptionMarkdown": "The book contains two farms:\n\n1. Expandable farm. 1 section produce 36 matters / sec.<br/>\nYou can expand sections at any direction (left, right, up, down)<br/>\nInput:<br/>\nWater: 450 / sec. (2 x 225)<br/>\nFertilizer: 2.25 / sec<br/>\n\n2. Big Farm (16 sections). 16 x 36 = 576 matters / sec.<br/>\nInput:<br/>\nWater: 7200 / sec. (4 x 1800). (To ensure a throughput of 1800, there should be no more than 4 pipes between pumps)<br/>\nFertilizer: 36 / sec.",
 	"fileName": "scr1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1238,
 		"id": "euM7CtQ",
 		"type": "image/jpeg",

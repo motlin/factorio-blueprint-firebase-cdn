@@ -5,7 +5,8 @@
 	"descriptionMarkdown": "This is a perfect ratio (probably?), tileable, setup for Bob's Deuterium reactors. \n\nNote on mods:\n\nIt uses Bob and Angel's full modpacks. As far as I know, the only item from Angel's actually used is the Gas Tank, but I'm not sure about how exactly Bob and Angel's interact so I'm listing both full modpacks to be sure. \n\nIn addition, Assembler Pipes Passthrough is used to let the land pumps pass water through both sides in addition to allow more meaningful rotations of the said 2×2 pump. This one is optional, but if you're using the pumps, you'll need to rotate them differently. Otherwise, you can go for the landfill version or the waterfill one. (Requires Dectorio.)\n\nNow for the maths:\n\n1 Deuterium Reactor = 90 MW\n\n1 Heat Exchanger 3 = 18 MW\n\n1 Steam Turbine 3 = 9 MW\n\nThe initial ratio is 1:5:10. But this setup (obviously) makes use of the neighborhood bonus, bringing each reactor (except the two at each end of the row) to 300%, meaning (ignoring these) each Deuterium Reactor brings 270 MW to the table. With that, the ratio becomes: 1:15:30 for a total of…\n\n8 Reactors, 120 Heat Exchangers 3 and 240 Steam Turbines 3 per tile. The reason I chose 8 reactors per tile? I couldn't get the thing to be symmetrical, look good and actually work with less than that. And obviously, more weren't required to make it tileable. \n\nUsage:\n\n- Place “The Whole Thing” and tile it according to your needs if you're using the recommended mods. \n- Place “Reactors”, “Heat Exchangers”, “Tanks” and “Turbines” in a line as you see fit if you're using the waterfill version. Use force build to ignore the pumps and place the waterfill, then place the pumps once the waterfill is done.\n\nIf you're using the landfill version, find a lake (large enough to host the heat exchangers at the left and right of each reactor and long enough to give you room to expand) and landfill some room for the Reactors. Then place the Heat Exchangers (landfill) while using force build to place the landfill, then again when the landfills are done. After that, same thing as the waterfill version. \n\nFinal notes: \n\n- The Robot Chests are here for quick deployment but aren't strictly needed. Likewise, most of the Logistic Zone Expanders aren't actually necessary, but you know. It had to be symmetrical. Really. That's… um… for the sake of making it tileable. Yes. It's not like I have some sort of OCD or something. \n\n- It's intended as an endgame setup that is tiled according to one's needs so I didn't bother with a no waste, but feel free to add one if needed. \n- Though the ratio is supposed to be correct, the setup struggles at more than 55 fluid/s per turbine for some reason. (The Heat Exchangers aren't producing quite enough steam.) So remember to scale up once you are around that point.\n\n- To get around the latter issue, I added a “Tanks (Alert)” blueprint. It's basically 4 tanks wired to a speaker. Once the steam goes below a given amount, you'll be notified. I set it to 400k, which is just a bit below the 500k max capacity. This way, you have way enough time to get there and scale things up. The downside is that it'll notify you until tanks are full enough the first time, but you'll know as soon as it starts to go down which is a good deal. Note that you only need one of these: since everything is connected, it will pretty much empty at the same rhythm everywhere if consumption starts to get higher than production. ",
 	"fileName": "20190723185639_1.jpg",
 	"lastUpdatedDate": 1563905051772,
-	"author": {
+	"author":
+	{
 		"userId": "CJm8tOWDGGfnIJiD8yZu8kTPisr2"
 	},
 	"numberOfFavorites": 6,
@@ -17,7 +18,8 @@
 		"/general/tileable/"
 	],
 	"title": "BobAngel's Deuterium Nuclear Setup (~2,1GW)",
-	"favorites": {
+	"favorites":
+	{
 		"Zhjc4K6idqTvADPFK5jFe0HWT7b2": true,
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
 		"v7YEnQSxeYS0S7azulrYxKWsxZ32": true,
@@ -25,7 +27,8 @@
 		"B4VkEnok1JQDl7GRX91r0kBOcav2": true,
 		"r5dPxcCZl1aHlbVdPeMcQDWSIuw2": true
 	},
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "kbkHHYh",
 		"type": "image/jpeg",

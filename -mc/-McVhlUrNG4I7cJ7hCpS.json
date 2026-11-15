@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1624046508258,
 	"descriptionMarkdown": "Solar powered artillery outpost. Includes version with roboport for automated repairs.\n\nThe station is automatically enabled when low on any ammo type (artillery shell, uranium rounds or light oil) or resources (bots or repair packs).\n\nBlueprint book also contains the bases with configured trains.\n",
 	"fileName": "factorio_art_outpost_2.png",
-	"image": {
+	"image":
+	{
 		"height": 855,
 		"id": "GRIVXxB",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/solar/"
 	],
 	"title": "Artillery Outpost (v2)",
-	"favorites": {
+	"favorites":
+	{
 		"HxZV3SZ1JvXiOZ9PSrUiukh9icz1": true
 	}
 }

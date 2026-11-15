@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "o6UgGcujguUYbgyWMkTMt3uxUi93"
 	},
 	"authorId": "o6UgGcujguUYbgyWMkTMt3uxUi93",
@@ -7,7 +8,8 @@
 	"createdDate": 1656826742141,
 	"descriptionMarkdown": "Attempt at making GhostScanner work with LTN and AAI signal transmission<br>\nExtremely lazy and sloppy, but works nonetheless<br>\nPlace provider and trash requester stations at your base, place requester station at building site, wait for it to work its magic. When you're done, delete everything apart from buffer chests at building site requester station and place trash provider station over the remains. Don't forget to separate trash and requester channels in AAI and change them upon switching stations.",
 	"fileName": "GhostLTN.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1198,
 		"id": "5S8LBTp",
 		"type": "image/jpeg",

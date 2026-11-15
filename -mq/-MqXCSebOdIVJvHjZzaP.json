@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VlXUndQ3Npcdfn4frYCSFvcjKJZ2"
 	},
 	"authorId": "VlXUndQ3Npcdfn4frYCSFvcjKJZ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1639103978165,
 	"descriptionMarkdown": "A train loading station and controller. Connect many train stations to a single controller. Assign the dot symbol to the train ID and anything that needs to be loaded in. When any train with a configured ID stops at any of the train stops it will be filled with the required items. Make sure the requestor chests have the items needed.",
 	"fileName": "screen12-9-2021.png",
-	"image": {
+	"image":
+	{
 		"height": 1162,
 		"id": "oKA98uj",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/loading station/"
 	],
 	"title": "Smart Trains",
-	"favorites": {
+	"favorites":
+	{
 		"3kOljLXzQ4UiOGRyNojqbMn5CVy2": true,
 		"8HfhNghSe2gdhj2iiGJErAXyDZC2": true
 	}

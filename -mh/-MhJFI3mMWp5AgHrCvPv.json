@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "AlKXOeX6r6Zwpbt0LmAXa3kEkEs1"
 	},
 	"authorId": "AlKXOeX6r6Zwpbt0LmAXa3kEkEs1",
@@ -7,7 +8,8 @@
 	"createdDate": 1629206163969,
 	"descriptionMarkdown": "General form of a one-time clock, like the one seen in the combinator tutorial of the Factorio Wiki. Also known as a timer, to set a time delay between two events.\n\nUse the constants S and G to configure the amount of seconds and the trigger value you want to use.",
 	"fileName": "Clock69420.png",
-	"image": {
+	"image":
+	{
 		"height": 373,
 		"id": "HbOIrt1",
 		"type": "image/png",
@@ -24,7 +26,8 @@
 		"/version/1,0/"
 	],
 	"title": "One-Time Clock",
-	"favorites": {
+	"favorites":
+	{
 		"jdG942UYPRTZmxxPyHpUtgjWFnj1": true
 	}
 }

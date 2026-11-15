@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "XDEcoz8J6lRNqeLMnn2fdhoOdWl1"
 	},
 	"authorId": "XDEcoz8J6lRNqeLMnn2fdhoOdWl1",
@@ -7,21 +8,23 @@
 	"createdDate": 1641384857786,
 	"descriptionMarkdown": "Turbine Interchange with a dedicated lane for retuning to start location  1-4 LHD",
 	"fileName": "Turbine Interchange with retun.png",
-	"image": {
+	"image":
+	{
 		"height": 1270,
 		"id": "nzeVd1Q",
 		"type": "image/png",
 		"width": 1430
 	},
 	"lastUpdatedDate": 1641384858769,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/junction/",
 		"/mods/vanilla/",
 		"/train/left-hand-drive/"
 	],
 	"title": "Uturn Tubine",
-	"favorites": {
+	"favorites":
+	{
 		"ubLlxKjHi2ZondJay9UOCTdYqVT2": true
 	}
 }

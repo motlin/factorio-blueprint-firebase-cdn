@@ -4,11 +4,13 @@
 	"descriptionMarkdown": "Besides follow-id, it is also possible to add distance and angle. Perfect for creating automated formations.\n\nSimple example that makes chaingunners follow warden ID 1.\nIt offsets the follow distance by amount of chaingunners. It offsets the angle by 360/unit amount*chaingunner ID.\n\nIt starts working from 4 chaingunners.\nThe commands only need to be given at start and when amount of chain gunners changes. Logic not included.\n\nWith set maximums instead of using unit count you can create tighter or wide circles. By making a similar circuit for another unit type you can add units to the formation.\n",
 	"numberOfFavorites": 5,
 	"title": "AAI Formation",
-	"author": {
+	"author":
+	{
 		"userId": "k2SqTMgD2aR00akVJqFZlLDce0g2"
 	},
 	"fileName": "formation.png",
-	"image": {
+	"image":
+	{
 		"width": 1050,
 		"height": 628,
 		"id": "Yg8MnIO",
@@ -18,7 +20,8 @@
 	"tags": [
 		"/mods/aai/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"rsWbW9i1CsfvS09MmjZm2faUs1a2": true,
 		"Wty3AIQg00Sw5rcZ7V1bm5uGfwS2": true,
 		"l54evwpJDXTXCGw3zbdZyuIHSTS2": true,

@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "Check out the Reddit page: https://redd.it/8l725f\n\nNote I don't have access to the game so the screenshot is a very early prototype.",
-	"image": {
+	"image":
+	{
 		"height": 1050,
 		"id": "ew1r0fa",
 		"type": "image/jpeg",
@@ -18,10 +19,12 @@
 	"lastUpdatedDate": 1526963291883,
 	"numberOfFavorites": 1,
 	"title": "Train based defense",
-	"author": {
+	"author":
+	{
 		"userId": "6wNp0lQKXPOZspRaOYrDMX4uzCg1"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"51IVHPXOTEa3lGpZvrsCglEfJII3": true
 	}
 }

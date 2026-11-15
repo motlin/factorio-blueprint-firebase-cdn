@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "GYysoEpSkyQXMpHkp9a4NdJ4K9r2"
 	},
 	"authorId": "GYysoEpSkyQXMpHkp9a4NdJ4K9r2",
@@ -7,14 +8,15 @@
 	"createdDate": 1685067660163,
 	"descriptionMarkdown": "Produces around 1/3 of a blue belt or ~15/s\nConsumes:\naround 223/s (about 4.94 Blue Belts) Green Circuits\naround 55.6/s Sulfuric Acid\naround 22.3/s (about 0.49 Blue Belts) Blue Circuits",
 	"fileName": "screenshot-tick-21497310.png",
-	"image": {
+	"image":
+	{
 		"height": 1152,
 		"id": "VhLbHhD",
 		"type": "image/jpeg",
 		"width": 3616
 	},
 	"lastUpdatedDate": 1685067660379,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/processing unit (blue)/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "Beaconed Blue Circuits 15.6/s",
-	"favorites": {
+	"favorites":
+	{
 		"9nvdryuEErZqkMrg005E3Nake7Z2": true
 	}
 }

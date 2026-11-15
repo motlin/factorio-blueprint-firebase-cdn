@@ -7,17 +7,20 @@
 		"/mods/vanilla/",
 		"/train/unloading station/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"8HfhNghSe2gdhj2iiGJErAXyDZC2": true,
 		"E2ePdKVP1BcZidZEuV2U02OSjnP2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "05bTA3WX7pM8MR1LCf6h8tS1pgj1"
 	},
 	"authorId": "05bTA3WX7pM8MR1LCf6h8tS1pgj1",
 	"createdDate": 1588173809857,
 	"descriptionMarkdown": "EZ system for smart train stations \n\nOne depo for all trains. Trains get requests to provider and requester stations automatically. Less trafic and no need to add waiting bays at stations.\n\nAll screenshots and save file at imgur.\nhttps://imgur.com/a/7AGA5Zs",
-	"image": {
+	"image":
+	{
 		"height": 638,
 		"id": "Vx4YoQV",
 		"type": "image/jpeg",

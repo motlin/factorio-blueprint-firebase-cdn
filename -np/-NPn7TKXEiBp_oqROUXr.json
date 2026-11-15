@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VChD7Patn3bSBQdheGGGJZgb3Nu2"
 	},
 	"authorId": "VChD7Patn3bSBQdheGGGJZgb3Nu2",
@@ -7,20 +8,22 @@
 	"createdDate": 1678042588573,
 	"descriptionMarkdown": "UPDATE 3: As it turns out, did not fix the Bot Removal system, but it's an easy enough fix. Just change the > in the filter inserters to <.\n\nThe Blueprint does not contain the Nixie Tubes or Text Plates shown in the image. \nManages the number of worker bots in your logistics network. You'll want no more than one of these per logistics network. \nTo change the desired number of bots, change the values in the constant combinators. I also advise using the Nixie Tubes mod to let you display how many bots are in the network.",
 	"fileName": "BotBalancer.png",
-	"image": {
+	"image":
+	{
 		"height": 243,
 		"id": "7JXMd0y",
 		"type": "image/png",
 		"width": 392
 	},
 	"lastUpdatedDate": 1678307876650,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Bot Balancer v3",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true,
 		"maUFk3hqXPZlyEluOm8sTH1lyJ32": true,
 		"gqRxnCXXMANqEwcgCfIdenYYsO22": true,

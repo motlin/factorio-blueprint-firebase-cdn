@@ -2,7 +2,8 @@
 	"createdDate": 1560185135589,
 	"descriptionMarkdown": "Some wagon compact blueprint =)",
 	"fileName": "blueprint_Dae_wagon.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 928,
 		"height": 456,
@@ -21,13 +22,15 @@
 		"/production/smelting/"
 	],
 	"title": "Book Of Dae 1.5",
-	"favorites": {
+	"favorites":
+	{
 		"AHk5NKO5riQVXIUrwOJQ3AoN76s2": true,
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true,
 		"k218UOibx2envvHmgegzIJFIAng2": true,
 		"Qq0c9F2gAtSNE0AmnO96gz8NoTo1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "I9GirenZGPaLXo4tW2vV1YHLRf62"
 	},
 	"authorId": "I9GirenZGPaLXo4tW2vV1YHLRf62",

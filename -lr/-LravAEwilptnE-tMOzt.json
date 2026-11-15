@@ -1,6 +1,7 @@
 {
 	"createdDate": 1571537335207,
-	"image": {
+	"image":
+	{
 		"height": 520,
 		"id": "EHJTDkK",
 		"type": "image/png",
@@ -11,10 +12,12 @@
 	],
 	"title": "Rocket Fuel",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/rocketlol.png?alt=media&token=cf467d21-ad85-45ed-931b-0f47a50ae27a",
-	"favorites": {
+	"favorites":
+	{
 		"f3yBydSEjPSRE2kAW8F34KxEa7Q2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "q4Wic4uh2hSwwX7VD7NB5ezoWMA2"
 	},
 	"authorId": "q4Wic4uh2hSwwX7VD7NB5ezoWMA2",
@@ -22,5 +25,5 @@
 	"descriptionMarkdown": "Output is 6.3 Rocket Fuel/s. Input is a full express belt of solid fuel and the same amount of LO.\n\nhttps://kirkmcdonald.github.io/calc.html#data=0-17-60&rate=s&rp=4&cp=2&min=4&fuel=nuclear-fuel&belt=express-transport-belt&dm=p3&db=s3&dbc=16&items=rocket-fuel:r:63/10",
 	"fileName": "rocketlol.png",
 	"lastUpdatedDate": 1571538130934,
-	"numberOfFavorites": 2
+	"numberOfFavorites": 1
 }

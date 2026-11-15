@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qGi2HSnCaYg053Jr7ZGxhp3zLvw1"
 	},
 	"authorId": "qGi2HSnCaYg053Jr7ZGxhp3zLvw1",
@@ -7,7 +8,8 @@
 	"createdDate": 1639452962218,
 	"descriptionMarkdown": "Produces 12 modules per minute. \n\nCan be upgraded to double length with red belts, but runs a little short on copper wire. Would recommend replicating instead.",
 	"fileName": "Tier1Modules.png",
-	"image": {
+	"image":
+	{
 		"height": 498,
 		"id": "bFxYqHZ",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Tier1 Modules from Iron, Copper, and Plastic",
-	"favorites": {
+	"favorites":
+	{
 		"65G7YglwzVSj5xoD5ENsCQfEmf82": true,
 		"SZGisbKWiaZc1JfeFyCL3oIRHJ53": true
 	}

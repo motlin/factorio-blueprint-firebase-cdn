@@ -4,11 +4,13 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/U235.png?alt=media&token=5a62a66e-de5b-4b83-93f1-8bc4790e8f85",
 	"lastUpdatedDate": 1647704044679,
 	"title": "Uranium-235 Kovarex Enrichment",
-	"author": {
+	"author":
+	{
 		"userId": "aHiYrw4MCfVBwnzK33nYoXdipK63"
 	},
 	"authorId": "aHiYrw4MCfVBwnzK33nYoXdipK63",
-	"image": {
+	"image":
+	{
 		"height": 819,
 		"id": "WAqbYgN",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/mods/vanilla/",
 		"/production/uranium/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"ctldZSfybscJqluGE7XhHOpapXi2": true,
 		"ywlOvhX2mZS8RgA8Ly0UN2c99tu2": true,
 		"qcKLSVencXN8k1YCRLIp1FKVuKx2": true,

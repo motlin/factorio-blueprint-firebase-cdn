@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1623165958661,
 	"descriptionMarkdown": "Train station design with waiting area for both incoming and outgoing trains. Also includes fuel outpost.\n\nCan easily be extended or reduced to fit other train sizes, more or less trains waiting and even add/remove stations.\n\nI use trains with up to 6 cars, organized as L-W-W-W-W-L (L for locomotive, W for wagon). These can be one or two way trains.\n\nThe rightmost station is a nuclear fuel outpost, and is turned on only when low on fuel. The blue chests (aligned with the locomotives) request nuclear fuel. One of the deciders keeps the station enabled while there is a train there, and the other checks how much fuel is left. These components should be changed if you want to use other fuel types. Fuel train should be L-W-W-L or compatible. MUST MANUALLY SUPPLY WORKER BOTS!\n\nTrains move in a clockwise fashion. Notice that you may choose different input and output tracks locations.",
 	"fileName": "factorio_train_station.png",
-	"image": {
+	"image":
+	{
 		"height": 709,
 		"id": "NrV7xmR",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Train Station",
-	"favorites": {
+	"favorites":
+	{
 		"bxyYKAWIpFWnqeTFvz64erHavhE2": true,
 		"yLN0be80eRNlR80XyAdGxuDS7CT2": true,
 		"5wSu2wrBTdanqyClOZmGGNyoEeq1": true,

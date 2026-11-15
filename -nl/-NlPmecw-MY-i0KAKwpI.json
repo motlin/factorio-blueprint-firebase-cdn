@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gGN6UWHQmwOoxsVB8uxvtUtvwf73"
 	},
 	"authorId": "gGN6UWHQmwOoxsVB8uxvtUtvwf73",
@@ -7,7 +8,8 @@
 	"createdDate": 1702330281443,
 	"descriptionMarkdown": "Design by bchlli\n- Auto propagate  kickstart one centrifuge after another\n- Chainable to any desired number of centrifuges. I've chosen 3 arbitrarily.\n- Bottom Left> U235 input\n- Bottom Right > U238 input\n- Top Left : Stone (upper) / Excess U235 (lower)\n- No wasted material inside centrifuge buffer. Quick to start multiple centrifuges. When every one is operating, is better to let 30 U235 inside to max  uptime.\n- 25 min to kickstart each machine",
 	"fileName": "Kratorio_Kovarex.png",
-	"image": {
+	"image":
+	{
 		"height": 542,
 		"id": "kuQu4mb",
 		"type": "image/png",

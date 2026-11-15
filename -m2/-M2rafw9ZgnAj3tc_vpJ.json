@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 490,
 		"id": "HXJcC1I",
 		"type": "image/png",
@@ -18,7 +19,8 @@
 		"/production/mall (make everything)/"
 	],
 	"title": "Early Mall v5",
-	"favorites": {
+	"favorites":
+	{
 		"3LQpMA9g8hXK3r2GuNMhFHa5gQd2": true,
 		"GfwR7VPYfkeuk8vcxSJQsnsmQhj2": true,
 		"iKTuTBTffHb8iyifjl6lmMiqYEE3": true,
@@ -49,7 +51,8 @@
 	"descriptionMarkdown": "I got inspired by the compact sushi mall design I had seen a lot of people using before 1.0. I wanted to include a lot more though.\n\nThis should be everything you should need to automate (minus ammo) before bot production, in a reasonably compact form factor. \n\nEventually I will create more modules to hook off this.",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Screen%20Shot%202020-04-11%20at%2012.41.29%20PM.png?alt=media&token=995fd07a-e7be-4cd0-a95a-ff19f4e8d2f7",
 	"numberOfFavorites": 24,
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",

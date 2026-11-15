@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "A simple green card blueprint for marathon mode which has a different recipe: 10 cables per card.\n\nBeacon put after the initial design and could probably be better optimized.",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1613,
 		"height": 1027,
@@ -8,7 +9,8 @@
 	},
 	"numberOfFavorites": 6,
 	"title": "Tilable Green Card for Marathon mode",
-	"author": {
+	"author":
+	{
 		"userId": "GpyLI1J0mkOi4gTAgJjLbIXdjn12"
 	},
 	"authorId": "GpyLI1J0mkOi4gTAgJjLbIXdjn12",
@@ -21,7 +23,8 @@
 		"/version/0,17/",
 		"/general/marathon/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Kt8Zip6OwhOYkL7EOR1t3GZ80Cv1": true,
 		"nLqjRrfpSkaUNu07P5YgmgJSuK22": true,
 		"fzRzSZ0viTcor7t3n2s8n33HQXR2": true,

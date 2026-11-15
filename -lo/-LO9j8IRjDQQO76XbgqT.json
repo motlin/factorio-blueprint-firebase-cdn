@@ -1,6 +1,7 @@
 {
 	"createdDate": 1538852164882,
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "sOe1dM4",
 		"type": "image/jpeg",
@@ -17,11 +18,13 @@
 		"/production/robots/",
 		"/train/junction/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"1fcrOww1WROrdIEN5QYqZ00saXd2": true,
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "5yOdoeryxAUqr3u4pydvHePoAB82"
 	}
 }

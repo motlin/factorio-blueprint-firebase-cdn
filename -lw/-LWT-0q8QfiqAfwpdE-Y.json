@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"vsJkRsIHqUa7e4nhRcUuTmUWoIC2": true,
 		"D5x66dbYYuhS0treYHyv22twEE72": true,
 		"zGPzvuxUcrStDhFysauedhHEUUb2": true,
@@ -7,7 +8,8 @@
 		"2PQbMMX6VDSEM3OsayoBS67Y5mf2": true,
 		"zoH8eabtWyfhW7zINKxDJSmOFn43": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "w6M9UgSkVGRlv8yWrs1AINq28Xn1"
 	},
 	"tags": [
@@ -18,7 +20,8 @@
 	"title": "Fully Modular Oil Refining System",
 	"descriptionMarkdown": "This Blueprint is for a modular oil refining system. The book contains several blueprints, one for each product. The entire factory is included as well. \n\nThe full-factory blueprint contains all of the circuit logic to control the inputs and outputs to ensure that all of the resources are well-managed. Tweak them to suit your production needs!\n\nFor each resource, you should be able to expand simply by placing the blueprint to the right, with the beacons overlapping.",
 	"fileName": "oil_refinery2.png",
-	"image": {
+	"image":
+	{
 		"height": 1144,
 		"id": "H5XLHb3",
 		"type": "image/jpeg",

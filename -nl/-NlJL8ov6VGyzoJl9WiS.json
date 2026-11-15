@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8CaEolraj2TrIMVWGPra3ALq8FU2"
 	},
 	"authorId": "8CaEolraj2TrIMVWGPra3ALq8FU2",
@@ -7,21 +8,23 @@
 	"createdDate": 1702222142992,
 	"descriptionMarkdown": "4 lane unloader with left and right trains",
 	"fileName": "Screenshot 2023-12-10 172758.png",
-	"image": {
+	"image":
+	{
 		"height": 923,
 		"id": "XDYWxYl",
 		"type": "image/png",
 		"width": 937
 	},
 	"lastUpdatedDate": 1702222142992,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/junction/",
 		"/version/0,15/",
 		"/mods/vanilla/"
 	],
 	"title": "4 lane Unloader",
-	"favorites": {
+	"favorites":
+	{
 		"rFlpo6iL11Navl4sktNLSKR103R2": true
 	}
 }

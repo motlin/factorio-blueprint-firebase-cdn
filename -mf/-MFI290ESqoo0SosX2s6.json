@@ -6,7 +6,8 @@
 	"title": "Close rail X propotype",
 	"authorId": "rlP7LlauhRSCteWIMVCHLSwWzVA2",
 	"fileName": "x.png",
-	"image": {
+	"image":
+	{
 		"width": 766,
 		"height": 766,
 		"id": "dAW1v9M",
@@ -17,10 +18,12 @@
 		"/train/junction/",
 		"/train/right-hand-drive/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"doFKe9zfXYbmzJTM5vjWrdgOzPO2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "rlP7LlauhRSCteWIMVCHLSwWzVA2"
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "qrWAhmoyBKRH5H64Y57HmF09HQH3"
 	},
 	"authorId": "qrWAhmoyBKRH5H64Y57HmF09HQH3",
@@ -7,21 +8,23 @@
 	"createdDate": 1702393684727,
 	"descriptionMarkdown": "Scalable Pattern for 4.2 MW Solar Plant.",
 	"fileName": "Solar Plant 4.2MW.png",
-	"image": {
+	"image":
+	{
 		"height": 936,
 		"id": "MEtyyfz",
 		"type": "image/png",
 		"width": 1020
 	},
 	"lastUpdatedDate": 1702393684967,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/solar/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Solar Plant 4.2MW",
-	"favorites": {
+	"favorites":
+	{
 		"nR9jej5Z1VdCRYXkbrVbTSwtF7A2": true,
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true
 	}

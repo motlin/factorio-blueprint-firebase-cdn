@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ESytpDwU8fcleFjk4IMOrneciA02"
 	},
 	"authorId": "ESytpDwU8fcleFjk4IMOrneciA02",
@@ -7,7 +8,8 @@
 	"createdDate": 1709316166254,
 	"descriptionMarkdown": "A smelter array which handles mixed inputs.",
 	"fileName": "simple-omnismelter.png",
-	"image": {
+	"image":
+	{
 		"height": 419,
 		"id": "aMCBPWf",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "Simple Omnismelter",
-	"favorites": {
+	"favorites":
+	{
 		"MxUBiOdmCrRbkiZUAauMEgdfF6t2": true
 	}
 }

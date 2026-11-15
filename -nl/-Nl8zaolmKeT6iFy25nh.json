@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7gar487CDGPNiqqF9QUZzNGOaNj2"
 	},
 	"authorId": "7gar487CDGPNiqqF9QUZzNGOaNj2",
@@ -7,7 +8,8 @@
 	"createdDate": 1702048460240,
 	"descriptionMarkdown": "Switch to Self-Sustained Mode: Cuts off a part of electric grid in case of power shortage. Intended to use with some local backup power storage/generation.\n\nIf backup generator is presented, use additional switch with S=1 statement, which will turn on backup generator\n\n",
 	"fileName": "image_2023-12-08_171358695.png",
-	"image": {
+	"image":
+	{
 		"height": 480,
 		"id": "6KzqcJ0",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "StSSM1.1(No solar edition)",
-	"favorites": {
+	"favorites":
+	{
 		"U7TjsSzH4Da75YLAsNtRAMsWYho2": true
 	}
 }

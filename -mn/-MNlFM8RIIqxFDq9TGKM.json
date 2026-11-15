@@ -4,7 +4,8 @@
 		"/mods/other/",
 		"/version/1,0/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"zGPzvuxUcrStDhFysauedhHEUUb2": true,
 		"PWNw36Xw0gVEyy3IPRDB2zugjW62": true,
 		"yuOBtFcr0KXhOuQnIjjOzWsL6eP2": true,
@@ -13,7 +14,8 @@
 		"dzp5b3PRSEhkGnLeEf8No6dsY4r2": true,
 		"m7tmdwmM8gPEsRsuNezU1eNKeYv1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "TAkDIWWoyNPFjorsioa7ZJfYpoy1"
 	},
 	"authorId": "TAkDIWWoyNPFjorsioa7ZJfYpoy1",
@@ -21,13 +23,14 @@
 	"createdDate": 1607144141633,
 	"descriptionMarkdown": "These are docks using the Cargo Ships mod and the LTN mod.\n\nEach is a provider and request station.\n\nThese use alot of landfill.\n\nThe combinators will need changed to suit the required product as well as the network changed to suit your current set up.\n\nHope to add liquid docks at some point but have not figured out them just yet.",
 	"fileName": "Unloading Dock.png",
-	"image": {
+	"image":
+	{
 		"height": 970,
 		"id": "OgVFV8O",
 		"type": "image/jpeg",
 		"width": 1505
 	},
 	"lastUpdatedDate": 1607144142083,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 7,
 	"title": "LTN Cargo Ship Docks"
 }

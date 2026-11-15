@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yBYFd8IvmaUfqxFPZUhm0Qx0BXF2"
 	},
 	"authorId": "yBYFd8IvmaUfqxFPZUhm0Qx0BXF2",
@@ -7,7 +8,8 @@
 	"createdDate": 1672496443822,
 	"descriptionMarkdown": "Counts number of items onto the sushi belt, inserters subtract number which tells the warehouse to put out more.  The timer goes on a color cycle that cycles between the I level of 1 and 2, and colors correspond to the science pack that is let through.",
 	"fileName": "Science pad.png",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "gYCc2Lv",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Science pad",
-	"favorites": {
+	"favorites":
+	{
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true
 	}
 }

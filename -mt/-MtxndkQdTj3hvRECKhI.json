@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "U536EkASo4gHoCBcVkm6VX0sIno1"
 	},
 	"authorId": "U536EkASo4gHoCBcVkm6VX0sIno1",
@@ -7,7 +8,8 @@
 	"createdDate": 1642788199508,
 	"descriptionMarkdown": "120 solar panels, 98 accumulators, mounted on substations and big electric poles around a roboport with radar (Tile ready for roboport grid)",
 	"fileName": "solar 4.png",
-	"image": {
+	"image":
+	{
 		"height": 939,
 		"id": "aPQ5CsT",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Solar - Stage 3R",
-	"favorites": {
+	"favorites":
+	{
 		"iFEWQUrR3OQRCyvkoLYLde8hblT2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6QrnfqXIffQcWgHC6Xs4uHv1BGg2"
 	},
 	"authorId": "6QrnfqXIffQcWgHC6Xs4uHv1BGg2",
@@ -7,19 +8,21 @@
 	"createdDate": 1628964820968,
 	"descriptionMarkdown": "This blueprint is part of the \"Dense City Blocks\" blueprint book. ([HQ Album](https://photos.app.goo.gl/kkHRgdKJk7AE9yLy5), [Complete Book String](https://pastebin.com/raw/UDCQ6JEU)).\n\nSmelts 8.5 Express Belts of iron ore into six express belts of iron plate and one express belt of steel.\n\nBelts 1-5 are used exclusively for iron; saturating them suffices for 6 iron outputs.\nBelt 6 used for steel, but runoff is used to saturate the leftmost ore belt (to conserve UPS).\nBelts 7-9 are used excluively for steel.",
 	"fileName": "Steel-and-Iron-City-Block.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1600,
 		"id": "Gvag7GO",
 		"type": "image/jpeg",
 		"width": 1600
 	},
 	"lastUpdatedDate": 1628964821249,
-	"numberOfFavorites": 8,
+	"numberOfFavorites": 10,
 	"tags": [
 		"/production/smelting/"
 	],
 	"title": "Steel and Iron City Block",
-	"favorites": {
+	"favorites":
+	{
 		"ub0iEtNIVqVuJDIIVHdezrooiVY2": true,
 		"dKfLsv9iWzdCAff2FlKJnxkmFPA2": true,
 		"Ddy1j6ralXO8abXBhuU6vOytugi2": true,

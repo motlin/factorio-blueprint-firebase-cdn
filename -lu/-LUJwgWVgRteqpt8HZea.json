@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"authorId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3",
@@ -14,14 +15,16 @@
 	"createdDate": 1545465940135,
 	"descriptionMarkdown": "Takes a full belt of iron ore and 1/2 belt of coal, and converts all the ore into steel, using cheap inserters and poles.\n\nNormally I use a central coal belt, lots of underground belt and long-handed inserters, and discovered this design by accident by using priority splitters.\n\nThe other advantage of not direct inserting iron plate into the steel smelters is that, if the steel plate belt backs up, you can tap off the iron plate.\n\nChange all the yellow belt components to red belt, the stone furnaces to steel furnaces, and it will run at double the output rate, with no other changes.\n\n**NOTE**\n\nAfter placing this build down, make sure you supply the coal first and that all the burner inserters and furnaces have been supplied with coal before supplying the iron ore. Otherwise some of the burner inserters may require you to 'kick start' them with coal.",
 	"fileName": "cheapaschipssteelsmelter.PNG",
-	"image": {
+	"image":
+	{
 		"id": "D1oNt34",
 		"type": "image/jpeg",
 		"width": 1560,
 		"height": 723
 	},
 	"title": "Cheap as chips steel smelter",
-	"favorites": {
+	"favorites":
+	{
 		"4PYwTHqk0zgepx8rb7nuyPvGim62": true,
 		"SWFBEjQvP7aHu91wPxwryXXflTf2": true,
 		"g7WtkdQ7T0MHJUhlGAqM6dJDRfD3": true

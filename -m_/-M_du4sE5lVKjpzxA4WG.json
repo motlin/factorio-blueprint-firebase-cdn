@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0okZQBxR7lfpMvREWuAY1dZCMeQ2"
 	},
 	"authorId": "0okZQBxR7lfpMvREWuAY1dZCMeQ2",
@@ -7,14 +8,15 @@
 	"createdDate": 1620979506854,
 	"descriptionMarkdown": "I redesign project by @astrosmurf published here: https://factorioprints.com/view/-LLJklHnDL2IIs4gjcKp\n\nI wanted to increase speed without increasing area of factory. I also made it more modular.\n\nInput belts are marked by constant combinators. The only required inputs are the the left side (west). The upper ones (north) are for refill if you want to use more than one module.\n\nThe factory consume:\n* Copper - 250k per hour\n* Steel - 69k per hour\n* Plastic - 38 k per hour\n* Iron - 72 k per hour\n* Blue Circuit - 10k per hour\n* Rocket fuel - 5,4k per hour\n* Green circuit - 165k per hour\n\nThat means inputs can be use to fulfill (number of modules)\n* copper - 1,296 module\n* steel - 2,34 module\n* iron - 4,5 module\n* blue circuit - 16,2 module\n* rocket fuels - 30 modules\n* green circuit - 1,96 modules\n\nIt means if you want to use more than one module, you need to refill copper at every refill point, steel and green at third input, then green at fourth and fifth.\n\nIf you want to use more than 5 modules you need to build another refill input for iron (and use tabel above to search where and what to refill)\n\nOne module will produce 1,8 satellite per minute (or 108-109 satellite per hour) if all inputs belt are full.\nIt means 5 module will give you 9 satellite per minute.\n\nChart image: https://imgur.com/a/YXGjwlO",
 	"fileName": "sat.jpg",
-	"image": {
+	"image":
+	{
 		"height": 938,
 		"id": "XPSV35s",
 		"type": "image/jpeg",
 		"width": 938
 	},
 	"lastUpdatedDate": 1620992812372,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/tileable/",
 		"/mods/vanilla/",
@@ -25,7 +27,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Satellite modular factory (1.8 satelite per minute or 109 per hour)",
-	"favorites": {
+	"favorites":
+	{
 		"5vIicesU8vPlTOBqxf6Zf5Z0H6a2": true,
 		"phSUDMDo2XOdHOwH9JLOPfBhKR43": true
 	}

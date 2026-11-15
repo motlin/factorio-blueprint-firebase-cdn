@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "kjFeZufGe5PT2m07tSKNWYsLzEI2"
 	},
 	"authorId": "kjFeZufGe5PT2m07tSKNWYsLzEI2",
@@ -7,19 +8,21 @@
 	"createdDate": 1672758348257,
 	"descriptionMarkdown": "Splitters always split items in half, because of this, distant productions receive the least resources. This blueprint fixes this problem by blocking belts if more than the average items passed through it.",
 	"fileName": "gsaderfasdfdsaf.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1826,
 		"id": "mCX5Nb7",
 		"type": "image/jpeg",
 		"width": 897
 	},
 	"lastUpdatedDate": 1672758348808,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/"
 	],
 	"title": "How to split resources equally using the main bus",
-	"favorites": {
+	"favorites":
+	{
 		"1QnI3FxqTFX33pPsWbghmrQjrCd2": true
 	}
 }

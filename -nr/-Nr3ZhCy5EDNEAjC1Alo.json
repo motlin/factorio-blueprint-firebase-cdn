@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cmYqhN4K7bUoOrcQKxyRIPfsqlJ3"
 	},
 	"authorId": "cmYqhN4K7bUoOrcQKxyRIPfsqlJ3",
@@ -7,19 +8,21 @@
 	"createdDate": 1708399973535,
 	"descriptionMarkdown": "Delivery of multiple items using cargo rockets. The book contains a blueprints of the provider and requester.\n\nThe rocket will be launched when the requester completely runs out of one of the requested items. And when the required amount of the item is loaded into the rocket. Or when the rocket is completely filled.\n\nIf the wireless connection is broken, cargo loading will be stopped.\n\n<span style=\"color: yellow;\">Notice:</span> Don't forget to set the rocket launch trigger to \"Launch on green signal or when rocket is full\"\n\nAlgorithm details: The signal contains the number of items that the provider should load into the rocket. The 32nd bit is used as a flag. The rocket will be launched only when the flag is removed and the required amount of item is loaded into the rocket. The flag will be removed when the requester has 0 items left.\n",
 	"fileName": "screenshot-tick-92957818.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "bJs1gQA",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1708400286820,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Cargo Rocket (Space Exploration)",
-	"favorites": {
+	"favorites":
+	{
 		"8XMZ3od131e6GDoa9Apy1zuNxBZ2": true,
 		"FjbtDA6pQychywlIFtgLkvkttH82": true,
 		"mIpA6HQwHDTK5aM9CKqwz9tpAwI3": true

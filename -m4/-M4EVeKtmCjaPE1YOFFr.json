@@ -1,17 +1,19 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pDED5f33sYbvGUo95pcdFtfaFZB2"
 	},
 	"authorId": "pDED5f33sYbvGUo95pcdFtfaFZB2",
 	"createdDate": 1586176894544,
-	"image": {
+	"image":
+	{
 		"height": 835,
 		"id": "3pa9aUx",
 		"type": "image/jpeg",
 		"width": 1387
 	},
 	"lastUpdatedDate": 1586176894930,
-	"numberOfFavorites": 26,
+	"numberOfFavorites": 32,
 	"tags": [
 		"/version/0,18/",
 		"/production/science/",
@@ -23,7 +25,8 @@
 	"descriptionMarkdown": "Book with Krastorio 2 bp for:\n- Basic Tech Cards\n- Automation Tech Cards\n- Military Tech Cards\n- Chemical Tech Cards\n- Logistic Tech Cards\n\nEvery blueprint creates 2.5 cards per second.",
 	"fileName": "Screenshot_8.jpg",
 	"title": "Krastorio 2 Science (Basic, Logi, Military, Chemical, Automation) 2.5/s Each",
-	"favorites": {
+	"favorites":
+	{
 		"yWlr7e3RMncp3YXjIbtmfSN2ffl2": true,
 		"oeNyBBU5hYRiscgRd3aAYHaZOAw2": true,
 		"N4DYD8higBTOlCgZXMLjaLcrgSw2": true,

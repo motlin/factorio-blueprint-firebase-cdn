@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2"
 	},
 	"authorId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2",
@@ -7,7 +8,8 @@
 	"createdDate": 1641154296835,
 	"descriptionMarkdown": "The Outposts book from the [Made to Measure](https://youtube.com/playlist?list=PLT-wONWTI6U_rLaVxqAShuphqmc0MNKVk \"Videoseries using the blueprints\") Blueprint books.\n\n[Album](https://imgur.com/a/CH93VcX),\n[Reddit Post with explenation](https://www.reddit.com/r/factorio/comments/rujrzs/factorio_made_to_measure_blueprints/)\n\nThe Outposts book contains all blueprints for successfully building outposts that work together with the supply trains and train stations.\n*\tMiners: A row of miners.\n*\tMiner Extension: A repeatable extension to a row of miners.\n*\tStation: Rails for a station and a possible supply station surrounded by walls.\n*\tTurret Station: Rails for a station and a possible supply station surrounded by walls with belt fed gun turrets.\n*\tLaser Station: Rails for a station and a possible supply station surrounded by walls with belt fed gun turrets and laser turrets.\n*\tSupply Station: Rails for a station and a supply station surrounded by walls with gun turrets requesting piercing ammunition and laser turrets. The name of the supply station is set to work with the Supply Train from the Supply Trains book. The supply station is enabled when one of the supplied materials has run out.\n*\tUranium Station: Similar to the Supply Station but the gun turrets are requesting uranium ammunition.\n*\tStation Upgrades: Blueprints to upgrade a station.\n*\tTrains: Contains a station and a train for each resource. The station name, train limit and the trains schedule is set to work with the stations in the Trains book.  ",
 	"fileName": "Outposts_anrond.png",
-	"image": {
+	"image":
+	{
 		"height": 1024,
 		"id": "UPnpNXQ",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "Factorio Made to Measure Outposts",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

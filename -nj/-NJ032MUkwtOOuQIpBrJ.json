@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6Ch9JdtvwWaA0G9jD78u0zk9tnW2"
 	},
 	"authorId": "6Ch9JdtvwWaA0G9jD78u0zk9tnW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1670760117866,
 	"descriptionMarkdown": "# Seven segment display\nBottom right power pole needs to receive the input number As variable <code>i</code>.\n\nMultiple segments may be placed adjacent to each other expanding leftward to increase digits as <code>i</code> gets higher. \n\nTo change color simply attach a red wire to the top right power pole and signal it the color you wish the  lamps to light up in.",
 	"fileName": "sevenSegmentDisplay.png",
-	"image": {
+	"image":
+	{
 		"height": 714,
 		"id": "ckOZjGA",
 		"type": "image/jpeg",
@@ -22,7 +24,8 @@
 		"/version/0,15/"
 	],
 	"title": "Tileable seven segment display counter",
-	"favorites": {
+	"favorites":
+	{
 		"92YzOB4EMzdAFs5qmW83PQBOvHf1": true,
 		"3spxSaJvgjPwje1KljwjOXqA20F3": true
 	}

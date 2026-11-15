@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "CIIydEdcGwNuA5I7YnY4Mv7kvJ43"
 	},
 	"authorId": "CIIydEdcGwNuA5I7YnY4Mv7kvJ43",
@@ -7,19 +8,21 @@
 	"createdDate": 1616430193343,
 	"descriptionMarkdown": "* Allows for two sixteen-belt bus lines to merge into a single sixteen-belt bus.\n* Each group of four output belts is balanced.\n* Snaps to 32x32 grid with Big Electric Poles in the corners for placement.\n* Screenshot shows copper and plastic being merged to demonstrate the even merging in the output.\n",
 	"fileName": "16-Belt Bus Merge.png",
-	"image": {
+	"image":
+	{
 		"height": 798,
 		"id": "cE3jl5f",
 		"type": "image/jpeg",
 		"width": 939
 	},
 	"lastUpdatedDate": 1616430193544,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/belt/balancer/"
 	],
 	"title": "16-Belt Bus Merge",
-	"favorites": {
+	"favorites":
+	{
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true,
 		"1QnI3FxqTFX33pPsWbghmrQjrCd2": true
 	}

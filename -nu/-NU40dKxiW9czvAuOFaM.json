@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ixMEBWgXLGTXCfhlDufJTcZF9Wf2"
 	},
 	"authorId": "ixMEBWgXLGTXCfhlDufJTcZF9Wf2",
@@ -7,14 +8,15 @@
 	"createdDate": 1682637755820,
 	"descriptionMarkdown": "First attempt at a core mining build. 15 machines, but it can be scaled to whatever's needed, will work forever as long as the belts are upgraded.\n\nE: This does not work as built. Needs pipes running from every building for every output. It's an easy fix, gonna keep the blueprint up since it works otherwise, but definitely needs a couple changes ",
 	"fileName": "Factorio 1.1.80 4_27_2023 7_20_29 PM.jpeg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "YvskeAB",
 		"type": "image/jpeg",
 		"width": 796
 	},
 	"lastUpdatedDate": 1682665106701,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/space-exploration/",
 		"/production/mining/",
@@ -23,7 +25,8 @@
 		"/version/0,15/"
 	],
 	"title": "Space Exploration Early Core Mining",
-	"favorites": {
+	"favorites":
+	{
 		"IFpVIpvhMaaLWG6REfVu3t6Atf12": true,
 		"P9nQhUjkcNMVYcR8wSrfTth3JOc2": true,
 		"1kqvW9neMkQH5I0HPtuSSpBHxyh1": true

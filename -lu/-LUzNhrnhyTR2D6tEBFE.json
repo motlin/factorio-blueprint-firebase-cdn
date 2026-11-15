@@ -6,10 +6,12 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/tinyaccusolartilesingle.png?alt=media&token=e2a3e737-2107-42e6-9ccd-5390efe9c906",
 	"lastUpdatedDate": 1546491059873,
 	"numberOfFavorites": 1,
-	"author": {
+	"author":
+	{
 		"userId": "98LiK71ZdAcTWXBuNscSgrKrbtj2"
 	},
-	"image": {
+	"image":
+	{
 		"width": 288,
 		"height": 280,
 		"id": "xlLbMAr",
@@ -23,7 +25,8 @@
 		"/general/tileable/"
 	],
 	"title": "SolarOfficialElectraTinyTile",
-	"favorites": {
+	"favorites":
+	{
 		"al8OlOmMgJddK8YA0p1NyFirYuJ3": true
 	},
 	"createdDate": 1546177928779

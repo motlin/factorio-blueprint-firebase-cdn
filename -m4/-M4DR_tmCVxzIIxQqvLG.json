@@ -1,11 +1,12 @@
 {
-	"image": {
+	"image":
+	{
 		"height": 1726,
 		"id": "pnmdbWZ",
 		"type": "image/jpeg",
 		"width": 2343
 	},
-	"numberOfFavorites": 19,
+	"numberOfFavorites": 18,
 	"tags": [
 		"/power/nuclear/",
 		"/version/0,18/",
@@ -17,7 +18,8 @@
 	"descriptionMarkdown": "I have updated one of my older reactor designs to Krastorio 2 standards.  This two reactor plant will produce 618+MW of power and is  completely lossless no matter what your power draw.  It will daintily sip on fuel cells while storing the excess as steam, only reloading when the steam is low.  It is belt-fed, and does not require bots or other higher tech components.  \n\nThe nuclear ratios in Krastorio 2 are vastly different from vanilla, so old designs won't work correctly.  In particular, the base heat of the reactors is far higher, heat exchangers are far more powerful (and water hungry) and steam turbines are higher power.  \n\nMake sure that each of the four water inputs has its own separate pipe and separate offshore pump.  If you try to combine pumps/pipes you will end up with insufficient water.  \n\nTo start the plant, first hook it to your existing power grid so that the inserters have power.  Then manually load exactly one fuel cell into each reactor. The rest will happen on its own.\n\nThis plant should provide you with ample and efficient power to propel you into the late game, when higher tech options become available.",
 	"fileName": "tworeactor.jpg",
 	"title": "(Krastorio 2) Two Reactor Nuclear Power Plant With Steam Storage",
-	"favorites": {
+	"favorites":
+	{
 		"b6ervwO5BBTZLApwBq6pbwJqDRB3": true,
 		"9n34k0i4lPSz0PSnmVOOHXRXSQq2": true,
 		"nQfAZHqfdedgCdivt9okfzA4XZB2": true,
@@ -37,7 +39,8 @@
 		"e2Yptj7aQmOWhgPibyc9vZP4c972": true,
 		"yfpZ84BvFDbuw61pSWmmSvu7qjt2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "ybMz5KhJmaSk7kaLf3kc21E3B1i2"
 	},
 	"lastUpdatedDate": 1586159093088

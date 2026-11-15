@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4K7pSJgv7TNAhEKLyuDdozFbD2K3"
 	},
 	"authorId": "4K7pSJgv7TNAhEKLyuDdozFbD2K3",
@@ -7,7 +8,8 @@
 	"createdDate": 1690741923583,
 	"descriptionMarkdown": "Half a city-block with train station.",
 	"fileName": "Half city block.png",
-	"image": {
+	"image":
+	{
 		"height": 949,
 		"id": "ONAkBVP",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Half city-block train station.",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true
 	}
 }

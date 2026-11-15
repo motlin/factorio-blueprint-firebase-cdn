@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IvaF3Z7qUWYWhpCc5zoDymvMdBn2"
 	},
 	"authorId": "IvaF3Z7qUWYWhpCc5zoDymvMdBn2",
@@ -7,7 +8,8 @@
 	"createdDate": 1701515888387,
 	"descriptionMarkdown": "demo: https://www.reddit.com/r/factorio/comments/1891l6g/i_made_a_sine_wave_generator/\n\nRequired Mods: \n * Textplate\n * pushbuttons\n * Editor extensions\n\nImplement a simple ODE in the variable X and V which forms a nice sine wave.",
 	"fileName": "sinewave.jpg",
-	"image": {
+	"image":
+	{
 		"height": 580,
 		"id": "yaw0YmD",
 		"type": "image/jpeg",

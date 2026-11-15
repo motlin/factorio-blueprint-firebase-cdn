@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "crBIEKsgnFOA4cO2pJ1Ab5fWrs22"
 	},
 	"authorId": "crBIEKsgnFOA4cO2pJ1Ab5fWrs22",
@@ -7,7 +8,8 @@
 	"createdDate": 1580506273475,
 	"descriptionMarkdown": "I am testing out a train-based LDS factory to produce 2.2 K per minute for a 1350 SPM megabase sub-module.\nMany modules will be combined to create a larger base.  \n\n1350 SPM is half of a blue belt, so 4 of these would be enough for 2 full blue belts, etc...\n\nIn an effort to keep things narrow, there is no traditional stacker, or unloading station with balancers.\n\nInstead, a large 3-17 train brings raw materials in, and a fleet of 1-1-1 trains take the LDS away to the destinations.\n\nA belt throughput indicator can keep track of the exact nature of the balancing act which is occurring here.\n\nCreative Mode mod used, and a power source is needed, along with Matter Source, and Matter Void",
 	"fileName": "LDS_Testbed_1350_SPM_jasonrubik.png",
-	"image": {
+	"image":
+	{
 		"width": 1920,
 		"height": 1080,
 		"id": "OQnGw8g",

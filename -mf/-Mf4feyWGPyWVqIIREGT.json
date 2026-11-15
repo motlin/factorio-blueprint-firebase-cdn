@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cJ5YZXlrDjc5co4qdZHcuoLQrNG3"
 	},
 	"authorId": "cJ5YZXlrDjc5co4qdZHcuoLQrNG3",
@@ -7,7 +8,8 @@
 	"createdDate": 1626814197856,
 	"descriptionMarkdown": "**A 2x5 Nuclear power-plant with steam storage**\n\nThe reactor is capable of producing 1,44 GWs and it's inner mechanism consumes ~4 MWs not including the roboports. The entire build fits in a 100x100 city block. I _think_ it is the biggest steam storaged reactor you can fit in a city block.\n\nThe timer based wiring and steam storage ensures that absolutely no uranium is wasted, whilst also being capable of the full power output if needed.\n\nA timer is used because with the method where you connect the inbound and outbound inserters the maximum output drops little bit (because there is a little bit of time when there is no fuel cell in the reactor even if there is full demand).\n\nThere are 16 indicator lights displaying the status of the reactor: green if the reactor is currently burning fuel, blue if it isn't.\n\nThis build is **NOT** optimised for UPS it's use is not recommended in a megabase scenario!",
 	"fileName": "nuclear.png",
-	"image": {
+	"image":
+	{
 		"height": 1216,
 		"id": "XRkPmiK",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "2x5 Nuclear Powerplant",
-	"favorites": {
+	"favorites":
+	{
 		"jflFQW1sTlWMBSRNT9Ftdh8m2ah1": true,
 		"ldhyMYcAwrR9Pp99EGE5P8NWSSL2": true,
 		"ZCdZvG7ntGbzG03U81dfaiGrInP2": true,

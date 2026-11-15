@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "u8fWVwvKXKXv15yU76ZVWr5jfE13"
 	},
 	"authorId": "u8fWVwvKXKXv15yU76ZVWr5jfE13",
@@ -7,7 +8,8 @@
 	"createdDate": 1618852253254,
 	"descriptionMarkdown": "This blueprint is a beaconed advanced oil processing setup that is designed to not be limited by fluid throughput.\n\nEach stage processes 342 crude oil per second, and produces up to 5111 petroleum per second.\n\nCracking is controlled by pumps that feed the water headers to the cracking plants. Each pump will turn on when the oil in the local tank exceeds 20,000.\n\nEach stage produces lubricant, but cannot process all heavy oil into it. However the lubricant produced is more than enough for science production, leaving plenty excess for mall production. The excess heavy oil can still be processed separately.\n\nThis blueprint is also included in my beaconed production book.",
 	"fileName": "aop324463776848.png",
-	"image": {
+	"image":
+	{
 		"height": 905,
 		"id": "BgOTLJK",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/version/1,0/"
 	],
 	"title": "Truly Tileable Beaconed Advanced Oil Processing",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true
 	}

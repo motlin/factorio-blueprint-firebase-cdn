@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ficJCdqEqEOseK71w20xq3QIUoG2"
 	},
 	"authorId": "ficJCdqEqEOseK71w20xq3QIUoG2",
@@ -7,7 +8,8 @@
 	"createdDate": 1650413382097,
 	"descriptionMarkdown": "Earlygame blueprint designed to help you with removal of large areas of wood. Upgrade chest to requestor of wood later to help with bots, uses steel as a base. Alerts 50 wood before filling up.",
 	"fileName": "image_2022-04-20_100901036.png",
-	"image": {
+	"image":
+	{
 		"height": 290,
 		"id": "LHUBXXm",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Wood Disposal",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}
 }

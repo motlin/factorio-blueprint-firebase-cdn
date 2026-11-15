@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0jc0nXcCgeRWAbEPe6PxiZwvoOt2"
 	},
 	"authorId": "0jc0nXcCgeRWAbEPe6PxiZwvoOt2",
@@ -7,7 +8,8 @@
 	"createdDate": 1625173546113,
 	"descriptionMarkdown": "## Description\n\nA horizontally tileable processing unit factory. One blueprint/lane produces 9.45 processing units per second (**567/min**), so you can use **3** of these factories to produce a **full red belt**.\n\nIt is fully beaconized and includes productivity chips.\n\n## Inputs\n\n| Material | Amount | Provide On |\n| --- | --- | --- |\n| Electronic Circuit (green) | 45/s | Left Blue Belt |\n| Electronic Circuit (green) | 45/s | Middle Blue Belt |\n| Electronic Circuit (green) | 45/s | Right Blue Belt |\n| Sulfur Acid | 33.75/s | Any Pipe |\n| Advanced Circuit (red) | 13.5/s | Left Half of Left Red Belt |\n| Advanced Circuit (red) | 13.5/s | Right Half of Right Red Belt |",
 	"fileName": "factorio_blueprint.png",
-	"image": {
+	"image":
+	{
 		"height": 1881,
 		"id": "TZbc8w0",
 		"type": "image/jpeg",
@@ -29,7 +31,8 @@
 		"/general/late game (megabase)/"
 	],
 	"title": "Processing Units (10/s) - tileable",
-	"favorites": {
+	"favorites":
+	{
 		"adqJGXvSjdVLGIHaYPd2sLIUaHK2": true
 	}
 }

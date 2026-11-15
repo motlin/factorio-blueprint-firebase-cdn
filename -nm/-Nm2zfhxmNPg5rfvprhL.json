@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lyrGzvCsZaWRiC6bwFLplwzdLN92"
 	},
 	"authorId": "lyrGzvCsZaWRiC6bwFLplwzdLN92",
@@ -7,7 +8,8 @@
 	"createdDate": 1703021558828,
 	"descriptionMarkdown": "Configurations for consent combinator\nA - Items per stack (In case for other items)\nB - Stacks per Wagon (In case of limiting/modded wagons)\nD - Total number of chests at stop\nE - Stacks per chest (In case of using different/limiting chests)\nI - Max number of trains at stations (Max train limit)\nL - Number of wagons per train\n\nAll chests get wired into bottom most Arithmetic combinator",
 	"fileName": "render-b618bdb193ede44c.jpg",
-	"image": {
+	"image":
+	{
 		"height": 576,
 		"id": "QMtRp6z",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Auto request train(s) to station set up",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}

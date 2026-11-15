@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7gar487CDGPNiqqF9QUZzNGOaNj2"
 	},
 	"authorId": "7gar487CDGPNiqqF9QUZzNGOaNj2",
@@ -7,7 +8,8 @@
 	"createdDate": 1702047925481,
 	"descriptionMarkdown": "Mutisignal memory cell: \n* set signal S pulses every time there is any input signals\n* S signal is filtered from the output\n* works freely with pulse or constatnt signals\n* updated signals value in real time\n\nBased on AlexAegis' multi-signal memory cell: [*link*](https://www.factorio.school/view/-LXNpyTm9_3pVRdhNcCk)",
 	"fileName": "image_2023-12-08_170447835.png",
-	"image": {
+	"image":
+	{
 		"height": 479,
 		"id": "v6nj6sf",
 		"type": "image/png",

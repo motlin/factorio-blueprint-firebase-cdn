@@ -3,11 +3,12 @@
 	"createdDate": 1560089933152,
 	"descriptionMarkdown": "Simply and easy robots maker.",
 	"lastUpdatedDate": 1560090084153,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 5,
 	"title": "Logistic/Constructor Robots",
 	"authorId": "cPhigEII6iXoe2S5yUOYiTfGDD73",
 	"fileName": "Robots.jpg",
-	"image": {
+	"image":
+	{
 		"width": 1609,
 		"height": 1369,
 		"id": "A0dWnnb",
@@ -17,14 +18,16 @@
 		"/production/robots/",
 		"/version/0,17/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"JCDu19n05zTsCABLNroLXCi7gtv2": true,
 		"GJzGGSvlAmeoVA4RCxZvU5kY1KP2": true,
 		"g7Jotyju4SahiIE0Axoj3Pp2ipD3": true,
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true,
 		"HLEWXn73Q8W4fxsgAkEUhrRI0Vx2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "cPhigEII6iXoe2S5yUOYiTfGDD73"
 	}
 }

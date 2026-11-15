@@ -1,7 +1,8 @@
 {
 	"numberOfFavorites": 3,
 	"title": "Обогащение урана Kovareks.",
-	"author": {
+	"author":
+	{
 		"userId": "puOvSGUIcpV9TG44BoKY5iLkPaE3"
 	},
 	"authorId": "puOvSGUIcpV9TG44BoKY5iLkPaE3",
@@ -10,7 +11,8 @@
 	"fileName": "Безымянный.png",
 	"lastUpdatedDate": 1497974441383,
 	"descriptionMarkdown": "Обогащение урана по методу Коварекс, с циркуляцией У-235, и дополнительной переработкой отработаных стержней.\nРаботает так что 40 кусков У-235 постоянно находяться в процессе обогащения,а 41-ый кусок уходит на производство урановых стержней.",
-	"image": {
+	"image":
+	{
 		"height": 900,
 		"id": "jsJXABJ",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"iaErIu222OSb8FQyCoSvJ8kHp763": true,
 		"pKv0B4B8EMPH0daeFP7Fs5ZwTDv2": true,
 		"IHYir4Kx4ed0dCWSuekjU4jjXxs2": true

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Sdt0W6wSe7aOxRKnsAyfUct6Uco2"
 	},
 	"authorId": "Sdt0W6wSe7aOxRKnsAyfUct6Uco2",
@@ -7,7 +8,8 @@
 	"createdDate": 1636968417492,
 	"descriptionMarkdown": "ups optimised - only puts items in chests if the output can't get out, and only takes items out of chests when the input is low\n\ncontains prints for yellow, red and blue belts... 1, 2 and 4 belt wide...\n",
 	"fileName": "screenshot_17133586_896x1696.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1696,
 		"id": "VtbLaIL",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "CoRNeRNoTe's Belt Buffer",
-	"favorites": {
+	"favorites":
+	{
 		"D6YgzXWZyIXegMx2jmho6Rp5axk1": true
 	}
 }

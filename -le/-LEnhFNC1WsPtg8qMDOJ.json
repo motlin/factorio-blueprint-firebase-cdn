@@ -6,7 +6,8 @@
 	"descriptionMarkdown": "Ratio'd Red Science, Green Science, and Blue Science in one convenient Factorissimo package!\nUpdate:\nFixed the one red science from not producing due to lack of items in it's reach.\nFixed: red/green science from mixing.\nUpdate 2: \nFixed: Iron flow, if you have a full red belt going in you should have no flow issues.\ntinkered with the belting and got it so everything runs smoothly.\nUpdate 3:\nFixed: Hopefully this is the last time, but the one red science at the bottom could never get a gear due to inserter positioning, it is switched to now be able to retrieve a gear.",
 	"createdDate": 1528802117215,
 	"fileName": "Fixed RGB science.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 640,
 		"height": 480,
@@ -15,12 +16,14 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Fixed%20RGB%20science.png?alt=media&token=da77b6d6-92b5-4849-ae7f-0269f20363c5",
 	"lastUpdatedDate": 1528971687608,
 	"numberOfFavorites": 14,
-	"author": {
+	"author":
+	{
 		"userId": "B8HxkNXWP6RtlGTIS8F5JTK4CRJ2"
 	},
 	"authorId": "B8HxkNXWP6RtlGTIS8F5JTK4CRJ2",
 	"title": "Factorissimo R.G.B. Science in a Box",
-	"favorites": {
+	"favorites":
+	{
 		"OsCpOsa8fVOUsAN9d9rQpFqq3m43": true,
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true,
 		"lMREQ0eo2VRGy6CzldBQpsYVoip2": true,

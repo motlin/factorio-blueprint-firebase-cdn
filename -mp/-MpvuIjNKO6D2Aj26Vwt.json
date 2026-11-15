@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YXTfZOfNTFgckOUFC1KzEtgeZ462"
 	},
 	"authorId": "YXTfZOfNTFgckOUFC1KzEtgeZ462",
@@ -7,7 +8,8 @@
 	"createdDate": 1638461422596,
 	"descriptionMarkdown": "Displays the value of a signal. Only works with 0 and positive numbers.\n\nThe thumbnail was taken with [Better Lamp Contrast](https://mods.factorio.com/mod/lamp-contrast) installed, but the blueprint works in vanilla.",
 	"fileName": "Screenshot 2021-12-02 101003.png",
-	"image": {
+	"image":
+	{
 		"height": 782,
 		"id": "oujmLnW",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Number Display",
-	"favorites": {
+	"favorites":
+	{
 		"maUFk3hqXPZlyEluOm8sTH1lyJ32": true,
 		"RftY0icQgLUu6yfkIZ8W4aZeEGf1": true,
 		"0hzyvmjJkGfnm8KRuUi3VjCUS8r1": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yk93eafA9xfKPeRavBo8NQ5gZGJ2"
 	},
 	"authorId": "yk93eafA9xfKPeRavBo8NQ5gZGJ2",
@@ -7,20 +8,22 @@
 	"createdDate": 1697629245598,
 	"descriptionMarkdown": "A landing pad with a shopping list for SEK2",
 	"fileName": "SEK2 Landing Pad with Shopping List.JPG",
-	"image": {
+	"image":
+	{
 		"height": 531,
 		"id": "pgGohvn",
 		"type": "image/jpeg",
 		"width": 723
 	},
 	"lastUpdatedDate": 1697629245754,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/",
 		"/mods/krastorio/"
 	],
 	"title": "SEK2 Landing Pad with Shopping List",
-	"favorites": {
+	"favorites":
+	{
 		"u87RAeLIkFfiWxLfvxnIbcRBCDA3": true
 	}
 }

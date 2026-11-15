@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "GeZa1qPG1nSkISIRHBr81Qp4wGl1"
 	},
 	"authorId": "GeZa1qPG1nSkISIRHBr81Qp4wGl1",
@@ -7,21 +8,23 @@
 	"createdDate": 1638163883523,
 	"descriptionMarkdown": "System that auto-fills roboports with 150 (3 stacks) each of logistic and construction bots for each roboport in the network. For example, if there are 3 roboports in the network, then there will be 450 logistic bots and 450 construction bots. \n\nThe logic is, if (Robot Limit - Total Robot Type In Network) > 0, then enable inserter for that robot type. \n\nNext to each roboport is a constant combiner outputing R=1, so the Robot Limit is R*150, where 150 is the number of robots of a single type (logistic or construction) per roboport. The Total Robot type is found by connecting a single roboport to the circuit network and activating Read Robot Statistics. This gives that Y = Total Logistic Bots, and T = Total Construction Bots. \n\nThe blueprint book contains the setup for a single auto-fill roboport, a city block with auto-fill roboports (using Nilaus's city block design), and combiners for calculation. \n\nIMPORTANT: It is important that only one roboport (the one that is in the blueprint with the combiners) is connected to the circuit network. \n\nThis is my first time using the circuit network so if you have any suggestions for what I could have done differently please let me know.",
 	"fileName": "Auto-Fill_Roboports.PNG",
-	"image": {
+	"image":
+	{
 		"height": 370,
 		"id": "irnicJl",
 		"type": "image/png",
 		"width": 539
 	},
 	"lastUpdatedDate": 1638163883944,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/version/1,0/",
 		"/production/robots/",
 		"/mods/vanilla/"
 	],
 	"title": "Auto-Fill Roboports",
-	"favorites": {
+	"favorites":
+	{
 		"8eoRZwmQe2WimzuzqrFW4ASqD4i1": true
 	}
 }

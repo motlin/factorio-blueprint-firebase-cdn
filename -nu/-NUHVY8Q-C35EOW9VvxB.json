@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IJjb8wNDiVMHmJcNkKEpY1c0cic2"
 	},
 	"authorId": "IJjb8wNDiVMHmJcNkKEpY1c0cic2",
@@ -7,21 +8,23 @@
 	"createdDate": 1682863960909,
 	"descriptionMarkdown": "Simple rail production(tileable). ",
 	"fileName": "rail production_tileable_v1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 887,
 		"id": "nDcR7Yh",
 		"type": "image/jpeg",
 		"width": 379
 	},
 	"lastUpdatedDate": 1682878303532,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/tileable/",
 		"/mods/vanilla/"
 	],
 	"title": "Simple rail production(tileable)",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/rail%20production_tileable_v1.jpg?alt=media&token=9fd9fabb-48f3-4028-988e-cea3be4ee5ef",
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}
 }

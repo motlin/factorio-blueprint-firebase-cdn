@@ -1,6 +1,7 @@
 {
 	"numberOfFavorites": 17,
-	"favorites": {
+	"favorites":
+	{
 		"rPip4LnZsPMhtCZJxCDiOsLd4Hi2": true,
 		"Nr5YvkYoMmeAIZaN44zC6W49hBr1": true,
 		"u74JrGEDDJftZZ59QjuRh1PbNlE2": true,
@@ -19,7 +20,8 @@
 		"w7xcx8QWxjYgvqHWjPsRBn3n8Qp2": true,
 		"s0XdHneqOXUB3RmDmxfBAnC41af2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "rmtaI5JcXqhlpzIa7fHn4ZLwkou1"
 	},
 	"authorId": "rmtaI5JcXqhlpzIa7fHn4ZLwkou1",
@@ -28,7 +30,8 @@
 	"lastUpdatedDate": 1555271451928,
 	"descriptionMarkdown": "This blueprint is a RHD version of https://factorioprints.com/view/-Kudx5-85B_iov8YoAgL\n\nSee the original blueprint for credits.",
 	"fileName": "Grid Rails RHD.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "qHcLlnK",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0UnrLFgDk7MfS2kdAHRNaD1BeJ63"
 	},
 	"authorId": "0UnrLFgDk7MfS2kdAHRNaD1BeJ63",
@@ -7,7 +8,8 @@
 	"createdDate": 1607217103403,
 	"descriptionMarkdown": "This is a fully beaconed factory that takes \"basic\" materials and transforms them in <b>1350 utility science packs /m</b>.\n\n\n<b>There are combinators for each input</b>, most of the belts need to be full or half full.\n\nThe consumption is (per minute):\n- 14130 copper plates\n- 1000 iron plates\n- 1730 steel plates\n- 10201 electronic circuits\n- 920 advanced circuits\n\nIt also needs liquids (all less than a full pipe):\n- Petroleum gas\n- Lubricant\n- Water\n\nIt's my first 'big' blueprint, so any comment is welcome!",
 	"fileName": "Blueprint.PNG",
-	"image": {
+	"image":
+	{
 		"height": 750,
 		"id": "waaG9nZ",
 		"type": "image/jpeg",

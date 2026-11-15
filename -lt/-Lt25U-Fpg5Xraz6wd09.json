@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "A smart LTN depot that only refuels locomotives, enables variable length trains with the same depots.\n\nThe combinator should be connected to green wire, the power pole should be placed over the previous power pole to stack correctly.\n\nThe requester chests will request the fuel in the combinator, currently set for solid fuel.",
-	"image": {
+	"image":
+	{
 		"height": 930,
 		"id": "VSKFrOG",
 		"type": "image/jpeg",
@@ -8,7 +9,8 @@
 	},
 	"lastUpdatedDate": 1573083852360,
 	"numberOfFavorites": 12,
-	"favorites": {
+	"favorites":
+	{
 		"A4vpnhfBYmZr5AcQOzIpkqJIyGA2": true,
 		"84bCNKRjEdh701W6XseBVKdMfps1": true,
 		"aVsMAGn3r6VMuz7Ts3QcfgQkPRm1": true,
@@ -27,7 +29,8 @@
 		"/version/0,17/"
 	],
 	"title": "Smart LTN Depot",
-	"author": {
+	"author":
+	{
 		"userId": "2BHFjzdzK8SULa5rRvF7b3Wm6cy1"
 	},
 	"authorId": "2BHFjzdzK8SULa5rRvF7b3Wm6cy1",

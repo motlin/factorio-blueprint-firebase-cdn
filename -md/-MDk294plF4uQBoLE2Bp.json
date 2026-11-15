@@ -1,13 +1,15 @@
 {
 	"numberOfFavorites": 3,
 	"title": "Rainbow Segmented Science",
-	"author": {
+	"author":
+	{
 		"userId": "PXsPSPz8OiQhTsIDzADOVM3uKab2"
 	},
 	"fileName": "Rainbow_Segmented.png",
 	"lastUpdatedDate": 1596386484914,
 	"descriptionMarkdown": "Allows science in, in segments instead of mixed.",
-	"image": {
+	"image":
+	{
 		"height": 1147,
 		"id": "7xOoXuW",
 		"type": "image/jpeg",
@@ -18,7 +20,8 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"K3nP6pRRpggda3eQgF2dLPjwT4g1": true,
 		"ub0iEtNIVqVuJDIIVHdezrooiVY2": true,
 		"bJyuVONMkORJNOcN9P8uyCuL0Js2": true

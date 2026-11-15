@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sUWQ7vYSDZXIMqDCM8Wt1siy42r1"
 	},
 	"authorId": "sUWQ7vYSDZXIMqDCM8Wt1siy42r1",
@@ -7,19 +8,21 @@
 	"createdDate": 1678252893582,
 	"descriptionMarkdown": "makes fast splitters. compatible with my grid.",
 	"fileName": "image_2023-03-07_232111545.png",
-	"image": {
+	"image":
+	{
 		"height": 1184,
 		"id": "LBBOd44",
 		"type": "image/png",
 		"width": 679
 	},
 	"lastUpdatedDate": 1678252893712,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/belts/"
 	],
 	"title": "Fast Splitter Maker",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true
 	}
 }

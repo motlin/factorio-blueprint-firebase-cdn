@@ -1,13 +1,15 @@
 {
 	"descriptionMarkdown": "A pickup station that measures the stacks per wagon and will set the train limit accordingly. \n\nDesigned for 2-8-2 trains. \n\nSet stack size of loaded item on constant combinator outputting signal S. \n\nThe Max amount of trains is determined by  the amount of decider combinators. Add more or less accordingly (aka size of your stacker). \n\nThe number display will show the amount of trains able to come to the station. ",
 	"fileName": "Knipsel2.PNG",
-	"image": {
+	"image":
+	{
 		"id": "7ZfdCVU",
 		"type": "image/jpeg",
 		"width": 2709,
 		"height": 743
 	},
-	"favorites": {
+	"favorites":
+	{
 		"JAESnwnvqrW3gKFi658xxjhyK8r2": true
 	},
 	"numberOfFavorites": 1,
@@ -16,7 +18,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Smart pickup station",
-	"author": {
+	"author":
+	{
 		"userId": "GuTaS8KOhDgDiWumut6Qn2AkstS2"
 	},
 	"authorId": "GuTaS8KOhDgDiWumut6Qn2AkstS2",

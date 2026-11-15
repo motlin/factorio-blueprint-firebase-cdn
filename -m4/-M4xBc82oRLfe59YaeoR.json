@@ -1,6 +1,7 @@
 {
 	"descriptionMarkdown": "### **Imersite** manufacturing book.\n\n<br/>It contains two blueprints. \n\nOne generates **Imersite powder** from raw Imersite, the other generates **Imersite crystals** from Imersite powder.\n\nDetails (Rounded Up to the nearest full number):\n\nPowder Input | Powder Output | Crystal Input | Crystal  Output\n--------------- |-------------| --- | --- |\nRaw Imersite 24/s  | Imersite Powder 30/s | Imersite Powder 70/s | Imersite Crystal 15/s\n| Sand 60/s | Sulfuric Acid 116/s\n| | Rare Metals 2/s\n|| Mineral Water 45/s\n\n---\nRatios should be as close to perfect as possible.\n\nIf someone's interested in the **helmod production line strings** you can get them down below.\n\n<details>\n  <summary>Imersite Powder Production Line</summary>\n  \n---\n H4sIAAAAAAAA/+1WS4+bMBD+KyvODsIPjFHFsaceKm2Pqwp5wUlRwCBjdhtF/PeOMWRJQ3ZXPdeX4LHn9X0z45TtQ90Wsn7Is3NVZkHTlqrOaRSg9lUrkwXf\npP2lTKXV9/2P4ylAz3D92Gfn6TfHXmveBEjLRmVB1SjTV1btuva1VOauraIdtM0wgmtwjAlOU5oIVOmDUWWltAU/T4GRr7vFYvAzO3sfV1JkT53za1WzWCU0\njBKeEpKmScyTRGDUW2lVRsYRdaYth8Kb/zvYi4ebLG6d0AiC7Ybpw1vHI+qlLhcb7ntLkb/dH5FRRdUpCOZxhvMRkKx0qX5n0T1EvUmvuRhNQsiXQtY8FnGc\nkoQuiVatBpj3srCtOS2xHc2uMEP/680cIF7ZCy80FJhRnjAmYBFOkAIWD6eMxCJKYsigU6rMeBix1C1BMBY84hzVVVNZiB2KaajVhPISyAs42Hn5jgLWFD0F\nk521EEBU+72aCPJO4lsna4tZFNLIL8aSiDJBOWSh+6HpfPJRGE36acQ4JTEXUHR1PUyHG8rj1TGjfjFBKGMpW5DIbWtlnaWC0ZSkbyqzHIc8JiIFb1xwkXA2\nA5J3pmqNC/s8U7GNDnqR9aAyOqKlmq6Bms+hhEb0rCTku1Drd1uFx8I0SrCgCWGwMMUXVplwCMC15rkFvFCnTL5UTBTG633uoLXS1cgW1zd8kvEaMELjGHC8\nC8d2nsTleWXnMjE+RB40q/6rT3Qv615d+mvQdaWPUGLWDOoTFEJJNdI1kcei8imveunn/f66IuJCmhumn2QvBqVPNNX7VXVrFgNBG7TdYWNDnzlqrkaSA/z9\nMe4JoOhfx/k0OPt2MIUDY/SPyPRlwRCMuxdnDVANojANaTw/XTkMWDyPXP/9wWPg48TvD+LrR2F5A7wqQR+9BZDK/7LaLqtlOt22+kaTo4O7LQE/yEMWxdAM\ntdstLleizRoDJlzAbS3NrpNa1atoV8ItzudcrZLNTukD/MdZ6a6lW35d+3wxyg5GP+RflC7/AKVp8GKWCQAA\n\n---\n</details>\n\n<details>\n  <summary>Imersite Crystal Production Line</summary>\n  \n---\n v5JgABozsDj1Bj1mkLLSgBbX+BYJxAcC8ZFAEAW3y2PycNRgDbdgOOYdxd9NHiBKa4STwUsiqNgf8pwhD1cUgNtAgIEDRV8ZaoWUkgXAEtE34Z5zo3EqfxnJ\nMEV+PO6pAWnMFbjHgkQg8F93C6JeDKgXI+p5FK725rAHgiw0nCL2NVbggl8usZ7qZdIU1Xbjj2fpEj2xduX2UNvPCeC9LSzDggW0xe2NqX2xJZBlXAwEYN7D\n17pyDutjFM8wa4aiyUhlBYIO5BSVM4gebdlUYkKBQDa/pRq4FpxIMaWF1FrhScgqRcPg/LVlD+Bc3ATsPEEnQ9Jrv6wTJyEc5QBHOcJRROFDxAfCURFJgWss\ns/CwiVmI8/8XOEptkD9XwfEt2VARkH4zUFhhW4tMhd8AOL914O54DeAMbjwyCLhdlG3/6pf+kORbtz9ttmWelU8YmaZuXaAAt9xiEURxEZxTEAiBtigSj7De\nvKy34mi7v79cBkx9rKk/+J8F6v21UJ51F2AfZN9huza9GJS64vB6udg81QusM/Ek0GcSY8AcQX2anOUDH9FXm3t9kNVxS+EtTb5ga67Xa6KbW3SB1lyv00Y3\ntuiCTbbhfDgeEG/ptnXdmm3V1qkHxa7vsHbfGvQnZtzv3qkIrwUllnA5NHZXmNzZ0Ofx39WrvbP5Wfa6Hhou7g8dfw8d9zvjvtd+2J1Os+YuevTvJxghtCVJ\n07Zoc3+371QehoJlORX9oqs8qZebpHSTfut0MCSLNXIn27ikWLryEVkwEZ6OhlpNVk0o0MF693n4pWOFNPi8Iv0vGWT47YIMzU1yB6QPLjnaub6w+/i8FDsv\ndWEuTobd9m2TwQWxm2aD22aDy7N9nB/FB84lb4uZuC1m8qdbVrumrctPq8+uXP8H8g+Fx/8bAAA=\n\n---\n</details>",
-	"image": {
+	"image":
+	{
 		"height": 511,
 		"id": "2A1ahap",
 		"type": "image/jpeg",
@@ -8,7 +9,8 @@
 	},
 	"lastUpdatedDate": 1586943638544,
 	"title": "Krastorio 2 - Imersite Book",
-	"favorites": {
+	"favorites":
+	{
 		"Uc5je0C7SKhJMdptwBwhkvmJGUK2": true,
 		"VcF7eyz5lugtfIB696NNVjBhKbr2": true,
 		"VFh1c0NEWmdA2t4uUPIXttfL8hF3": true,
@@ -36,7 +38,8 @@
 		"/version/0,18/",
 		"/general/late game (megabase)/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "pDED5f33sYbvGUo95pcdFtfaFZB2"
 	},
 	"authorId": "pDED5f33sYbvGUo95pcdFtfaFZB2"

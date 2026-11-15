@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YXTfZOfNTFgckOUFC1KzEtgeZ462"
 	},
 	"authorId": "YXTfZOfNTFgckOUFC1KzEtgeZ462",
@@ -7,7 +8,8 @@
 	"createdDate": 1666820807217,
 	"descriptionMarkdown": "Removes all nature.",
 	"fileName": "climate-change.png",
-	"image": {
+	"image":
+	{
 		"height": 76,
 		"id": "NOOPSdi",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Climate change",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

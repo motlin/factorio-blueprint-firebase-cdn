@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "k4L9F4l4U8OuHRO2bnG0gP6WzvQ2"
 	},
 	"authorId": "k4L9F4l4U8OuHRO2bnG0gP6WzvQ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1673802464571,
 	"descriptionMarkdown": "This my expandable Kovarex Enrichment which uses circuitry to control the amount of both U235 and U238 on the belt.\n\nThis can be expanded by adding more centrifuges to the left. Make sure additional medium poles above new centrifuges are connected via green wire. \n\nNote the constant combinator at the top with X=3. Change the value of X to match the number of Kovarex centrifuges.",
 	"fileName": "20230115115947_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 716,
 		"id": "vpdXDGp",
 		"type": "image/jpeg",

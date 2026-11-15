@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "This is a simple smart train loader. Just set the items you want in the constant combinators (I recommend only 4 items per combinator so you can see them at a glance). If you need more space, just add more cargo wagon sections and connect the red wires.\n\nNote that this isn't very fast at unloading trash. If you are putting a lot of trash in your train, you should build a separate trash station.",
 	"fileName": "exampleloaderv1.PNG",
-	"image": {
+	"image":
+	{
 		"height": 472,
 		"id": "syfBSk0",
 		"type": "image/png",
@@ -11,11 +12,13 @@
 		"/train/loading station/",
 		"/version/1,0/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"BOIqg2z8ujg63YmEqQnvnQYi6Xv1": true,
 		"67G9TmALSfazXmtaxYMDd9ez8OB3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",

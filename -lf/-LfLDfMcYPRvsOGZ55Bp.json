@@ -1,20 +1,23 @@
 {
 	"numberOfFavorites": 1,
 	"title": "Various Train Stuff",
-	"author": {
+	"author":
+	{
 		"userId": "ZG8g6v5Oe8ckCxD9XcUaZ3FNMIs2"
 	},
 	"createdDate": 1558372333169,
 	"descriptionMarkdown": "This will produce Locomotives, Train Stations, Cargo and Fluid Wagons, Signals and Rails.",
 	"fileName": "loco_prod.png",
-	"image": {
+	"image":
+	{
 		"height": 439,
 		"id": "A86Th76",
 		"type": "image/png",
 		"width": 1306
 	},
 	"lastUpdatedDate": 1558372333601,
-	"favorites": {
+	"favorites":
+	{
 		"IFeEXDG62tW2X55Qo6xVMEFBOtL2": true
 	},
 	"authorId": "ZG8g6v5Oe8ckCxD9XcUaZ3FNMIs2",

@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VqnsuSszdQdZyxEu9bSBUyNTQ1l1"
 	},
 	"authorId": "VqnsuSszdQdZyxEu9bSBUyNTQ1l1",
 	"createdDate": 1585708212300,
 	"descriptionMarkdown": "Generar Uranio 235 a partir de 40 menas de uranio 235 para ir generando una mena mas cada ciclo y selecciona en cada centrífuga de a 40 unidades.",
-	"image": {
+	"image":
+	{
 		"height": 426,
 		"id": "Ojz6ZOo",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/production/uranium/"
 	],
 	"title": "Generar Uranio 235 ",
-	"favorites": {
+	"favorites":
+	{
 		"w0Ce9dFrlnVxDADCb49BTBNSlN43": true
 	}
 }

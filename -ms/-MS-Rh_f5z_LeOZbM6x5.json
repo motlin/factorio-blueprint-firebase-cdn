@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Rx7DRCFqrtbFUOD15AyR75YVJzz1"
 	},
 	"authorId": "Rx7DRCFqrtbFUOD15AyR75YVJzz1",
@@ -7,7 +8,8 @@
 	"createdDate": 1611694004659,
 	"descriptionMarkdown": "spiral station\n\nfor serving large trains, see specs below\n\nstation spec: 2-R-30 (\\<direction of first station\\>-\\<direction of first turn\\>-\\<number of wagons served by station\\>)\n\ntrain spec: 60-20-15 (\\<wagons per section\\>-\\<locos between sections\\>-\\<number of sections\\>)\n\ndirection code: 0-east, 1-north, 2-west, 3-south\n\n[more images](https://imgur.com/a/PLPPCz3)",
 	"fileName": "Screenshot 2021-01-26 124551.png",
-	"image": {
+	"image":
+	{
 		"height": 492,
 		"id": "c6qFg3G",
 		"type": "image/png",

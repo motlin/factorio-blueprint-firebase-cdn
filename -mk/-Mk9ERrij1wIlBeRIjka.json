@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "na8PS6XnTtaa6jH4rjw0by3IlBe2"
 	},
 	"authorId": "na8PS6XnTtaa6jH4rjw0by3IlBe2",
@@ -7,7 +8,8 @@
 	"createdDate": 1632259395226,
 	"descriptionMarkdown": "Made in 1.1.39\n\nRequires 40+MW for a faster jumpstart.\n\nConsumes 20 ish MW to maintain itself. Easily stackable, includes space exploration deep well pumps by default next to the wind turbines, can be replaced with regular water pump.\n\nDrone ports can be removed afterwards to save power, two gas generators can be removed to make the power a little more stable if you're capping on power usage, as this setup will use -all- the fuel available and can chug.\n\nUses electric boilers to reduce footprint and to be compliant with changes made by Space Exploration that made wood burn faster.\n\nBy: ArchieBeep",
 	"fileName": "k2sebiopowerbp.png",
-	"image": {
+	"image":
+	{
 		"height": 655,
 		"id": "Xbz87L2",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/mods/other/"
 	],
 	"title": "Krastorio Space Exploration 135MW Biomethanol Power",
-	"favorites": {
+	"favorites":
+	{
 		"GXGsziPDIFSKVR2cd7YLJFXFiqN2": true,
 		"awtIejV1kpQZI4G2V5T2efVQF4g2": true,
 		"1rZVGkHs2VPTNLcwCz6r8BlyyMN2": true,

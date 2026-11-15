@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RNRy11ePrQRDlqu6AwY4QDQi26l2"
 	},
 	"authorId": "RNRy11ePrQRDlqu6AwY4QDQi26l2",
@@ -7,14 +8,15 @@
 	"createdDate": 1649695630640,
 	"descriptionMarkdown": "This blueprint is for the [Space Exploration mod](https://mods.factorio.com/mod/space-exploration).\n\nThe logic here allows creating a schedule of stops for a spaceship.  The blueprint has space for six in the rotation but it can be easily extended if necessary.  Unused stops can be removed.\n\nCombinators at the sides set destination and docking information for the \"G\" (go) points, numbered starting at zero.  Add one location signal (found in the universe explorer), one ship clamp ID, and one docking clamp ID.  Alternatively, a waypoint can be designated by setting one location signal and \"C\" equal to \"-1\"; this allows, for example, a ship to \"continue\" through point F while going from A to B.\n\nTo make things easy, since the very first launch will advance the schedule to G=1, make G=0 be the \"home\" station (typically where the ship is being built) and G=1 be the first destination upon leaving the home station.  Continue from there.\n\nAlso change the constant in the \"<\" combinator (to the left of the substation) to be the number of stops in the rotation.\n\nAn example schedule of 5 stops, #0 to #4, is included in the blueprint.  Don't use them as the numbers will be different in your game.\n\nLaunch the ship by having outside logic send **and hold** the \"launch\" signal on the red wire to the substation or use top-right combinator for manual launch, leaving it on until the launch actually happens.  Once travelling, the launch signal **must** be turned off or it'll get stuck in a launch/anchor loop at the next destination.\n\nThe logic for determining when to launch can also be on the ship but it's often better to be at the site so as to reduce hull stress by not carrying all those extra combinators around.  Connect red and green wires from the substation to the ship's docking clamps.  The green wire carries the ship's status out while the red wire carries control signals in.  If doing the logic onboard, be sure the launch signal goes off once underway.\n\n#### Notes\n* In order for the ship to \"engage\" after launch, it must also be fed a \"speed\" signal.  You can do this with logic or another constant combinator sending that signal to the red wire.\n* It would seem that the two chained combinators at the far left of the substation (that manage waypoints) could be combined into a single `distance=C` condition.  Unfortunately, a limitation in SE causes all decider combinators to have no input signals for a single tick after the transition between dock and space.  That makes any \"=\" condition between signals evaluate true (`0=0`) and creates a one-tick pulse on the \"launch\" output resulting in an extra advancement of the schedule.\n\n#### Potential Problems\n\n* The \"launch\" signal remains asserted.  This will cause an anchor/launch loop at the next destination until the ship runs out of fuel.\n* The \"launch\" signal doesn't hold until launch.  If the signal gets negated before the actual launch happens, the schedule will still advance.  The next launch attempt will then advance it again.  This can happen, for example, by waiting for water to fill up to a certain level only to have it then drop below that level as it gets converted to steam.  The included \"Ship Launch Control\" has a latch to prevent this.\n* There is a Space Exploration bug that causes the latch holding the G value to increment an extra time if advancing to stop #0 by turning on the \"launch now\" combinator.  It works fine for any other stop and doesn't affect the automated operation.",
 	"fileName": "Factorio 1.1.57 2022.04.11 09_03_20.jpg",
-	"image": {
+	"image":
+	{
 		"height": 562,
 		"id": "L1oXexX",
 		"type": "image/jpeg",
 		"width": 715
 	},
 	"lastUpdatedDate": 1692239576032,
-	"numberOfFavorites": 12,
+	"numberOfFavorites": 19,
 	"tags": [
 		"/version/1,0/",
 		"/mods/other/",
@@ -22,7 +24,8 @@
 	],
 	"title": "Spaceship Scheduler",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Factorio%201.1.57%202022.04.11%2009_03_20.jpg?alt=media&token=b8723e6f-e15a-469c-b699-15e16b764ee5",
-	"favorites": {
+	"favorites":
+	{
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"hxTZuEEgETSkPjmuO9llg2T7bQe2": true,
 		"VEPwkv1b2paI7ZFfydlJkWNqC043": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pFXzQIeXdqTX4rNiaB6NNGzNSnS2"
 	},
 	"authorId": "pFXzQIeXdqTX4rNiaB6NNGzNSnS2",
@@ -7,20 +8,22 @@
 	"createdDate": 1674065515419,
 	"descriptionMarkdown": "Uses the space as efficiently as possible in a Factorissimo2 MK1 factory building.\n\nUses 6.74MW of power.\n\nIt CAN be made with regular furnaces but yellow belts won't be able to handle the throughput that these can produce with plates.\n\nMiddle two lanes are exactly 24 furnaces and could be used for early smelting and later upgraded without moving anything if you can get the long inserters.\n\nEdit: Doing a playthrough I noticed that the inserters in the bottom left were taking resources from the wrong side making plates end up on a resource belt so I fixed it and the power requirement went up a little.. by about 26KW.",
 	"fileName": "ss (2023-01-18 at 07.09.45).jpg",
-	"image": {
+	"image":
+	{
 		"height": 912,
 		"id": "etl29Ps",
 		"type": "image/jpeg",
 		"width": 977
 	},
 	"lastUpdatedDate": 1674089668665,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/production/smelting/",
 		"/mods/factorissimo/"
 	],
 	"title": "MK1 Smelter - Factorissimo2",
-	"favorites": {
+	"favorites":
+	{
 		"5vLzBAXdfJWO68IkX53q3oHvjMn2": true,
 		"S4QZi1blMqei2M7vyStE9F3Im7y1": true,
 		"UO7nFbLvu8cuQYmhJ5ZyUe2df5i2": true,

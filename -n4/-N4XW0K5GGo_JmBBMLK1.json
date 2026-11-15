@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6G0XWbwkI2cGSBOZQqaVoF8Akfo1"
 	},
 	"authorId": "6G0XWbwkI2cGSBOZQqaVoF8Akfo1",
@@ -7,21 +8,23 @@
 	"createdDate": 1655215232361,
 	"descriptionMarkdown": "This is a power setup that I created for new planetary landings.  The only input is water and it fits into a 3x2 chunk. \nFor this first placement, I typically use burner generators or solar panels to start it up (as seen in the picture).\n\nMods needed: K2 (Needed)\n                        SE (Needed) \n                        Bob's Adjustable Inserters (Needed. However, you can get away without it, but you will be missing 1 Greenhouse and all \n                                                                   others will unload on the same side of the belt.)\n                        Advanced Fluid Handling (Needed)\n                        Water Well (Not needed, but will need to bring in water from outside)\n                        Steam Engine Extra ( Can be changed to reg boilers but will require 12 instead of 5)",
 	"fileName": "Mining Outpost Power [K2+SE].PNG",
-	"image": {
+	"image":
+	{
 		"height": 654,
 		"id": "Bo5fBgY",
 		"type": "image/png",
 		"width": 974
 	},
 	"lastUpdatedDate": 1655215232562,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/krastorio/",
 		"/mods/other/",
 		"/version/1,0/"
 	],
 	"title": "[K2+SE] Biomethanol Power net 155MW",
-	"favorites": {
+	"favorites":
+	{
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true,
 		"Ath6ZADDVsdKndju0r9orclHVGm2": true
 	}

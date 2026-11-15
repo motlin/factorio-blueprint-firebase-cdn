@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "R5nhpj1digSBC2PgrN65MGyiFPQ2"
 	},
 	"authorId": "R5nhpj1digSBC2PgrN65MGyiFPQ2",
@@ -7,19 +8,21 @@
 	"createdDate": 1678314113546,
 	"descriptionMarkdown": "Two small tracks showing basic chain signal use",
 	"fileName": "chainsignal123312.jpg",
-	"image": {
+	"image":
+	{
 		"height": 563,
 		"id": "mghAZHh",
 		"type": "image/jpeg",
 		"width": 1464
 	},
 	"lastUpdatedDate": 1678314114171,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/general/compact/"
 	],
 	"title": "Chain Signal Example ",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true
 	}
 }

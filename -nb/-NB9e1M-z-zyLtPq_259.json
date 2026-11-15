@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "unWHWAerMhM8TEzDj0Ns3KuBrBj1"
 	},
 	"authorId": "unWHWAerMhM8TEzDj0Ns3KuBrBj1",
@@ -7,19 +8,21 @@
 	"createdDate": 1662331135587,
 	"descriptionMarkdown": "Teste Nytromance\n",
 	"fileName": "nytromancer teste.jpg",
-	"image": {
+	"image":
+	{
 		"height": 708,
 		"id": "wlkN4v3",
 		"type": "image/jpeg",
 		"width": 397
 	},
 	"lastUpdatedDate": 1662331135587,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/"
 	],
 	"title": "Teste Nytromance",
-	"favorites": {
+	"favorites":
+	{
 		"5h7kuFgvmvdLXeCJk64LGXZZkFx1": true
 	}
 }

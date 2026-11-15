@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8mlI6ADCJtUFrylYh909iE009Ay1"
 	},
 	"authorId": "8mlI6ADCJtUFrylYh909iE009Ay1",
@@ -7,7 +8,8 @@
 	"createdDate": 1684233648712,
 	"descriptionMarkdown": "Solar Blueprint with Krastorio 2; Advaced solar panels, Energy storage, Substation MK2",
 	"fileName": "K2Solar.png",
-	"image": {
+	"image":
+	{
 		"height": 934,
 		"id": "VpSvg8c",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/krastorio/"
 	],
 	"title": "Krastorio 2 Solar",
-	"favorites": {
+	"favorites":
+	{
 		"AvgfLfpEHASioDLs7N95kY0V12i1": true
 	}
 }

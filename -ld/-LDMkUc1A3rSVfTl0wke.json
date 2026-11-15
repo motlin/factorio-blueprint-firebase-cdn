@@ -6,7 +6,8 @@
 	"title": "feed science with trains",
 	"authorId": "JIOOBhaM4qXehWdTjV3sm3Fq7il1",
 	"createdDate": 1527259462291,
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "EFRMJYD",
 		"type": "image/jpeg",
@@ -17,10 +18,12 @@
 		"/production/science/",
 		"/version/0,16/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "JIOOBhaM4qXehWdTjV3sm3Fq7il1"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"g3Q4cbvCmZZZYXZLFjXz5ZedVFo1": true
 	}
 }

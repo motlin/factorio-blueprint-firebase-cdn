@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Cl7iZEP3OoaMKxkAKOZhfLAwHRW2"
 	},
 	"authorId": "Cl7iZEP3OoaMKxkAKOZhfLAwHRW2",
@@ -7,21 +8,23 @@
 	"createdDate": 1641668473965,
 	"descriptionMarkdown": "Compact Smart Sushi \"Autolab\" for Infinite research ONLY. \nIt tests what science packs are required for research - whether to use purple, black, both or none - by sampling what is needed. This is done by monitoring the consumption of a single lab, just at the input line.  If the research changes, it will filter out the unused packs and reuse them when needed. It has protection from interrupted science input and a level of input balancing, but uses a wild array of splitters for mixing and recycling.\nWarning: the input must be ordered and on leftmost lanes, as  indicated by chests",
 	"fileName": "lab.jpg",
-	"image": {
+	"image":
+	{
 		"height": 984,
 		"id": "lxh5p2p",
 		"type": "image/jpeg",
 		"width": 1277
 	},
 	"lastUpdatedDate": 1641668618821,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/research (labs)/",
 		"/general/beaconized/",
 		"/mods/vanilla/"
 	],
 	"title": "Sushi \"Autolab\" 1k SPM 6/7",
-	"favorites": {
+	"favorites":
+	{
 		"0q0ujwCFNpVLhBSOFVdjq4laiyy1": true
 	}
 }

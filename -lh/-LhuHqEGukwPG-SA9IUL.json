@@ -7,7 +7,8 @@
 		"/production/advanced circuit (red)/",
 		"/general/early game/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"gRGKDleGiBPn9QvrOOatCdHAKz83": true,
 		"C39NPZgxP6UfFQborOX1FCjDL2r1": true,
 		"Hkgm5APVI4dSNbIzgEMBNf7oxtR2": true,
@@ -17,13 +18,15 @@
 	},
 	"numberOfFavorites": 6,
 	"title": "Early Red Circuits",
-	"author": {
+	"author":
+	{
 		"userId": "fhLPBRATSaaWEsMLSu2mCkT6ns13"
 	},
 	"authorId": "fhLPBRATSaaWEsMLSu2mCkT6ns13",
 	"createdDate": 1561124889620,
 	"descriptionMarkdown": "Tries to be easy to build. Red Circuit builds are huge, because the recipe is slow, so I like to use cheap materials. The exception is the front of the build. If the full build is so large, I figure the front can take a little space to set things up.\n\nYellow belts are fine (and save a lot of iron), unless you build more than 5 tiles. You'll have to upgrade the yellow inserters to blue if you use faster belts.",
-	"image": {
+	"image":
+	{
 		"height": 708,
 		"id": "2ePcFLi",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "taabZoagJIctaUDsjT2IezXRV4j1"
 	},
 	"authorId": "taabZoagJIctaUDsjT2IezXRV4j1",
@@ -7,7 +8,8 @@
 	"createdDate": 1687162540273,
 	"descriptionMarkdown": "Here's the diagonal mining book courtesy of .Kelvin.\n\nEvery wiggle offsets the next set of miners by a tile so with 2 miners and a belt you need to tile 7 wide to get a perfect repeat. However you can also do a 3.5 wide repeat easily by staggering the power poles a bit. The book contains the 7 wide pattern, the 3.5 wide pattern, and the base module of 4 miners with grid snaps to align it with the 7 wide pattern.",
 	"fileName": "Screenshot 2023-06-19 041519.png",
-	"image": {
+	"image":
+	{
 		"height": 1107,
 		"id": "8C1Dyd5",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/mining/"
 	],
 	"title": "Diagonal Mining by .Kelvin.",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true
 	}
 }

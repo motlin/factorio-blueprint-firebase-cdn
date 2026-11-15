@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IJuF5t5bhCQWxDxUn2XCfHnINnR2"
 	},
 	"authorId": "IJuF5t5bhCQWxDxUn2XCfHnINnR2",
@@ -7,7 +8,8 @@
 	"createdDate": 1619340536780,
 	"descriptionMarkdown": "Train supplied power station. Local power for reactors. Optimised for maximum power output and looks good.\nSupply train is atomically called when reserves are down to 50 fuel cells.\n\nConsumption \n* Fuel Cells - Less than 2  / Min\n* Water - 500k / Min\n\nOne train delivery (500 fuel cells) will last 250 minutes \n\nWater delivered from the bottom. \n\nRecommend building close to local water source.\n\nSee my [Enrichment Lab](https://factorioprints.com/view/-MZ7FAPPMChyXTvK5E_v)  blueprint for supply of Nuclear Fuel.\n\nStation names:\n* Nuclear Fuel Out\n\nPart of my series of small train network factories.",
 	"fileName": "810MW Nuclear Power Station BP.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1075,
 		"id": "PGnRH8f",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "796MW Nuclear Power Station - Mark_uk98",
-	"favorites": {
+	"favorites":
+	{
 		"N59uu6x3QmVbgjZLdhAOMfsVvxv2": true,
 		"edD3c21p5USPtTIgIdqW659UNPs1": true,
 		"OW852IbXtyOaBiO7KHnrzhFsp7p2": true

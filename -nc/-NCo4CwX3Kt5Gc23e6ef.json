@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cmYqhN4K7bUoOrcQKxyRIPfsqlJ3"
 	},
 	"authorId": "cmYqhN4K7bUoOrcQKxyRIPfsqlJ3",
@@ -7,21 +8,23 @@
 	"createdDate": 1664099868769,
 	"descriptionMarkdown": "Each section contains:</br>\n-6 nuclear reactors. 72 heat exchangers MK3. 144 Turbines MK3</br>\n-Generates: 144 x 9MW = 1296 MW\n\nYou may expand the powerplant unlimited.</br>\nNo steam buffer (for cheap fuels).\n\nWater consumption:</br>\n18 Heat Exchangers needs 2160L water/sec. Use PUMP -> max 3 pipes -> PUMP.</br>\nIf you have a mod that allows you to create water anywhere, then remove the input pumps and pipes. Connect shore pumps directly to heat exchangers (1080L water/sec).\n\nUsed mods: Bob's power. Bob's logistic.",
 	"fileName": "nuclear_plant.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "6HXojSL",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1664100746686,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/bobs/",
 		"/general/compact/"
 	],
 	"title": "Expandable Nuclear Power Plant Pro 2.0",
-	"favorites": {
+	"favorites":
+	{
 		"5p0E6xfD8NMBxe6XfURuge4g9oq1": true,
 		"r5dPxcCZl1aHlbVdPeMcQDWSIuw2": true
 	}

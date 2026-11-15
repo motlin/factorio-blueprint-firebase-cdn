@@ -7,19 +7,22 @@
 	"createdDate": 1559777620948,
 	"descriptionMarkdown": "Its a self starter, just connect your Uranium mining belt to the top left.  In about 5 hours all 24 centrifuges will be running and it will produce about 16000 in a 24 hour period.\n\nResource usage:\n        40 Uranium 235 to start, after that it will use up any 235 that comes down the line.\n        3/Centrifuge cycle X 24 Centrifuges X 20 seconds per Centrifuge cycle X 3 cycles per min. =  216 Uranium 238/min. or 12960/hr.\n\nAs you can see the resource usage for Uranium is not that much.\n\nEDIT:\n    After further review, it puts out around 30000/day\n",
 	"fileName": "Koravex 16000.PNG",
-	"image": {
+	"image":
+	{
 		"height": 843,
 		"id": "kVtoHak",
 		"type": "image/png",
 		"width": 413
 	},
 	"lastUpdatedDate": 1560043419864,
-	"author": {
+	"author":
+	{
 		"userId": "IfMLZK1RA0RtMl0y4pFbMyPlWRY2"
 	},
 	"authorId": "IfMLZK1RA0RtMl0y4pFbMyPlWRY2",
 	"title": "Koravex System, 16000 per day.",
-	"favorites": {
+	"favorites":
+	{
 		"V7RJQ1eTa8ep0UwOSEagAiXpcxN2": true,
 		"LIKibBUM2ggS8zqXtt09PJoef592": true,
 		"mY4UhbPxldfjSGTg70yCTiAtu383": true,

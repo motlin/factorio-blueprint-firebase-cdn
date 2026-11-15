@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tJ2xURnRt3hhzVaN3MYvPx8lCy63"
 	},
 	"authorId": "tJ2xURnRt3hhzVaN3MYvPx8lCy63",
@@ -7,7 +8,8 @@
 	"createdDate": 1668110193658,
 	"descriptionMarkdown": "Small book of balancers using what I'm calling Synchronized Release un-powered circuit control which reduces size needed for Universal Lane balancing by removing the need for overflow re-circulation. Currently just have 2 & 4 belt balancers well optimized and tested. 8 & 16 use Rainquist balancers in a modular fashion instead of densely integrating the two, and I haven't tested them with as much rigor.\n\nBalancer Properties:\n- Inline footprint\n- Only accepts homogeneous material\n- Full throughput for any combination of lanes\n- Perfect balancing to open output lanes\n- Can rotate corner belts for earlier branching\n- Input balanced at belt-level if all inputs are full (lanes may be drawn from asymmetrically if output is preferring a side)\n\na gift from Papa Crom",
 	"fileName": "SRULBBookv1.PNG",
-	"image": {
+	"image":
+	{
 		"height": 899,
 		"id": "mlaGnfl",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Crompank's SRUL Balancers v1",
-	"favorites": {
+	"favorites":
+	{
 		"oDs7ZPRTUob2eeaRdBX2qXN9LGI2": true,
 		"OmVR4eEVQrNICPUptQo3rfkjgf53": true
 	}

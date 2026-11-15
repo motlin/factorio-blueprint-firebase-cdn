@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RUmBz0KKSjMHf2WLH26ymtk1KiM2"
 	},
 	"authorId": "RUmBz0KKSjMHf2WLH26ymtk1KiM2",
@@ -7,7 +8,8 @@
 	"createdDate": 1638109211178,
 	"descriptionMarkdown": "Fragt alle Items, die per Signal receiver angefordert werden, beim SMART LTN Provider an.\n\nSignal receiver kann durch einfache Constant combinator ersetzt / ergänzt werden.\n\nPOSITIVE Werte für Anfragen benötigt.\n\nAutomatischer Abgleich mit dem lokalen Storage, sodass nur nicht vorhandene Items angefragt werden.",
 	"fileName": "b88ddd18629546d247a5ffb1a27270fc.png",
-	"image": {
+	"image":
+	{
 		"height": 900,
 		"id": "FTKwjam",
 		"type": "image/png",
@@ -24,7 +26,8 @@
 		"/version/1,0/"
 	],
 	"title": "SMART LTN Requester Station",
-	"favorites": {
+	"favorites":
+	{
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true
 	}
 }

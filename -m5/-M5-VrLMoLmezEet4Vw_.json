@@ -1,14 +1,16 @@
 {
 	"descriptionMarkdown": "**Simple outpost Provider and Request station set with 1-1-1 train**\n\n1. Setup the Provider station in your base/mall (adjust what you want it to provide)\n2. Setup the Request stations at your wall's/outposts (adjust what you want it to request)\n3. Setup trains to run between the two according the following: (Example in BP's now!)<br>\n   `Station1 = WO-Provider // \"10s of inactivity\" AND \"Circuit (green) = 1\" AND \"2s passed\"`<br>\n   `Station2 = WO-Requester // 5s of inactivity`\n\nIf you have comments or questions, please contact me on Discord Windsinger#0001\n\n**Changelog:**<br>\n```\nV1.03: Added few example layouts for provider stations with stackers (RHD)\n       Updated BP's for Prov/Req, removed concrete and extra combinators.\n       Added Long Inserter to WO-Requester to kickstart itself.\nV1.02: Added red wire on WO-Requester/request boxes for bots, to include \n       them in inventory check.\nV1.01: Fixed requester logistic bots arm on WO-Request, it did not had a\n       filter set.\nV1.00: First release\n```",
-	"image": {
+	"image":
+	{
 		"height": 343,
 		"id": "TVQmCrj",
 		"type": "image/jpeg",
 		"width": 656
 	},
-	"numberOfFavorites": 9,
+	"numberOfFavorites": 11,
 	"title": "Outpost Provider Requester",
-	"author": {
+	"author":
+	{
 		"userId": "oZG7gudb0Tf9va3BbZb6Nv8nciV2"
 	},
 	"createdDate": 1586999031362,
@@ -20,7 +22,8 @@
 		"/mods/vanilla/",
 		"/version/1,0/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"8HfhNghSe2gdhj2iiGJErAXyDZC2": true,
 		"lNnOGyboF2fNJmtrQHoNXKNPRRk1": true,
 		"YdTlnCVfX2Qrj37yavtbSYm32Wy2": true,

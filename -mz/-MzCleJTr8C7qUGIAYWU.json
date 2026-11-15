@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cPhigEII6iXoe2S5yUOYiTfGDD73"
 	},
 	"authorId": "cPhigEII6iXoe2S5yUOYiTfGDD73",
@@ -7,21 +8,23 @@
 	"createdDate": 1648424822182,
 	"descriptionMarkdown": "Nice visual and efficient. Ready for yellow science.\n\n-By Kanseht",
 	"fileName": "Riel Turbine.jpg",
-	"image": {
+	"image":
+	{
 		"height": 928,
 		"id": "9KSY6Ve",
 		"type": "image/jpeg",
 		"width": 887
 	},
 	"lastUpdatedDate": 1648430539064,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/science/",
 		"/train/roundabout/",
 		"/train/track/"
 	],
 	"title": "Rail Turbine",
-	"favorites": {
+	"favorites":
+	{
 		"HLEWXn73Q8W4fxsgAkEUhrRI0Vx2": true
 	}
 }

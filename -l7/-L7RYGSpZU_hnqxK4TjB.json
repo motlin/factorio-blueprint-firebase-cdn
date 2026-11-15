@@ -3,7 +3,8 @@
 	"createdDate": 1520897431596,
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Large%20Concrete%20Factory%20.png?alt=media&token=253db374-5c9c-4a28-bbf1-37c8aa4bf4ea",
 	"lastUpdatedDate": 1521478071747,
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 2304,
 		"height": 1352,
@@ -16,13 +17,15 @@
 		"/mods/vanilla/"
 	],
 	"title": "Large Concrete Factory",
-	"author": {
+	"author":
+	{
 		"userId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2"
 	},
 	"authorId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2",
 	"descriptionMarkdown": "Makes all concrete types which includes Concrete, Hazard Concrete, refined concrete and refined Hazard Concrete in Large quantities.",
 	"fileName": "Large Concrete Factory .png",
-	"favorites": {
+	"favorites":
+	{
 		"045KdRXaUxRheTe5vlrxfvnZlC22": true,
 		"AWXVB0E6gfQeIrVuS5OWi4XSVXn1": true,
 		"bmWAGbUxJiNpTEFGzrDrtSsGVQ93": true,

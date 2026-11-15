@@ -2,7 +2,8 @@
 	"authorId": "UNT0tW1fr3P7e6oqjVsOc3nmoH42",
 	"lastUpdatedDate": 1673052125714,
 	"title": "Krastorio2 / Space Exploration 30GW capacity Fusion DT-fuel cell (stacked recipes)",
-	"favorites": {
+	"favorites":
+	{
 		"AIrz4D1Yhbedxpqzezve1Gz95v13": true,
 		"aWQWVK7KrAchcALS718lRE1ummr2": true,
 		"JCDu19n05zTsCABLNroLXCi7gtv2": true,
@@ -11,13 +12,15 @@
 		"VFh1c0NEWmdA2t4uUPIXttfL8hF3": true,
 		"zQBCHVj8mEQOgFHbnwUjkN05ybX2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "UNT0tW1fr3P7e6oqjVsOc3nmoH42"
 	},
 	"createdDate": 1586170083397,
 	"descriptionMarkdown": "Uses Space Exploration level 3 modules.\n\nMust be seeded with chlorine (once seeded, it produces its own chlorine which can be redirected elsewhere or burned off as in the BP).\n\nBot input: Rare metal and Low density structure for fuel cells (these can be reused once spent). Uranium-235 0.35/s.\n\nFluid input: Mineral water 71.92/s, Water 500/s",
 	"fileName": "M3GcVj0.png",
-	"image": {
+	"image":
+	{
 		"width": 483,
 		"height": 748,
 		"id": "ZuYqi4q",

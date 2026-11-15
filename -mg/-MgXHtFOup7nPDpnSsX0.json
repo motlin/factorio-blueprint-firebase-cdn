@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "979wC3uG3TVA7BHGHvZDR6SBv7t1"
 	},
 	"authorId": "979wC3uG3TVA7BHGHvZDR6SBv7t1",
@@ -7,7 +8,8 @@
 	"createdDate": 1628367983790,
 	"descriptionMarkdown": "Really basic with ONE track going in each direction, simple circular intersections, and additional rail signals on long sections to let trains pile up more effective, and get started moving quicker.\n\nNOTES:\n\nThis is based on the LONGEST stretch of the big electric poles, which is 30 meters (so a 60 meter distance) but I couldn't get that to work, so each tile is 58 meters instead.\n\nMAX TRAIN LENGTH IS 8!!!! If you have longer trains, they WILL get stuck and block intersections! To fix that, remove some of the rail signals along longer sections.\n\nIF TWO INTERSECTIONS ARE PLACED RIGHT NEXT TO EACHOTHER!! You MUST remove the rail signals (leaving only the chain signals) between the two to prevent blocked intersections.",
 	"fileName": "Screenshot from 2021-08-07 14-21-30.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "mGVU0b3",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/train/roundabout/"
 	],
 	"title": "REALLY basic gridded Rail system.",
-	"favorites": {
+	"favorites":
+	{
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "aPUkwtXm2pOeJK7wG8PZUtQzAuO2"
 	},
 	"authorId": "aPUkwtXm2pOeJK7wG8PZUtQzAuO2",
@@ -7,21 +8,23 @@
 	"createdDate": 1690522170854,
 	"descriptionMarkdown": "Requires:\n\n* **Iron Plates** (top) - ~1.5 Blue Belts\n* **Copper Plates** (right top) - ~0.8 Blue Belts\n* **Steel Plates** (right bottom) - ~0.2 Blue Belts\n* **Coal** (bottom right) - ~1.6 Blue Belts\n* **Stone Bricks** (bottom left) - ~1.6 Blue Belts\n\nDoes it work? NFI. Looks like it should be close though.",
 	"fileName": "Blueprint20230728MilitaryScience1200.png",
-	"image": {
+	"image":
+	{
 		"height": 1216,
 		"id": "srcNRr1",
 		"type": "image/png",
 		"width": 2240
 	},
 	"lastUpdatedDate": 1690522171604,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/beaconized/",
 		"/mods/vanilla/",
 		"/version/1,1/"
 	],
 	"title": "1200 SPM Black (military) science",
-	"favorites": {
+	"favorites":
+	{
 		"TA1TuRCRI1PozZCSc38yJMVQWch2": true,
 		"z4dUsFIBmnW3Cbu7QHuRqcbpnwt1": true
 	}

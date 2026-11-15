@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2"
 	},
 	"authorId": "VaCbYHMOf8YOXrYnyUGXyIAahHW2",
@@ -7,19 +8,21 @@
 	"createdDate": 1650759494675,
 	"descriptionMarkdown": "Includes items from Construction Drones, Dectorio, Waterfill, and Lighted Electric Poles in addition. Input signal on the bottom electric pole, the output is at the top.",
 	"fileName": "stack_size_encoder_2.png",
-	"image": {
+	"image":
+	{
 		"height": 1758,
 		"id": "nLxKJnp",
 		"type": "image/png",
 		"width": 1596
 	},
 	"lastUpdatedDate": 1650759494956,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/version/0,15/"
 	],
 	"title": "SE | K2 - Full Item Stack Size Encoder",
-	"favorites": {
+	"favorites":
+	{
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true
 	}
 }

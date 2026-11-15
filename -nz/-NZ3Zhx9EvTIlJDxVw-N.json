@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2"
 	},
 	"authorId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2",
@@ -7,14 +8,15 @@
 	"createdDate": 1687998881649,
 	"descriptionMarkdown": "Each provides about 600 engines per minute and 150 electric engines per minute (though the electric engines consume some of those engines). Four of these provide more than enough engines + electric engines for 2700 science per minute.",
 	"fileName": "engines2700spm.png",
-	"image": {
+	"image":
+	{
 		"height": 559,
 		"id": "UsMBWVu",
 		"type": "image/jpeg",
 		"width": 3592
 	},
 	"lastUpdatedDate": 1687999060470,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/beaconized/",
 		"/mods/vanilla/",
@@ -24,7 +26,8 @@
 		"/production/belt based/"
 	],
 	"title": "Engines + Electric, 2700 spm",
-	"favorites": {
+	"favorites":
+	{
 		"ywlOvhX2mZS8RgA8Ly0UN2c99tu2": true,
 		"EbxTgRLm06TujPHnXQqFk9cwsxI3": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YJStRrFfskM4j4bFRvhE8w6UeNp2"
 	},
 	"authorId": "YJStRrFfskM4j4bFRvhE8w6UeNp2",
@@ -7,7 +8,8 @@
 	"createdDate": 1659363273130,
 	"descriptionMarkdown": "Made by reddit user u/Ihmes.    \n\nhttps://www.reddit.com/r/factorio/comments/rydv8m/woodburner_2700_mk4_getting_rid_of_wood_has_never/\n\n\nGetting rid of wood has never been this easy!\n\nRequires 2x1500 water per second. For initial startup, some steel and logistic bots are also needed.\n\n*Connecting the actual module to factory main grid may have unintended effects for the power consumption of your factory",
 	"fileName": "render-2238b300720343c2.jpg",
-	"image": {
+	"image":
+	{
 		"height": 435,
 		"id": "0D0BAr9",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/power/steam/"
 	],
 	"title": "Woodburner 2700 mk4",
-	"favorites": {
+	"favorites":
+	{
 		"maU7je24W6cqfu9R5pdiHbhkmHA3": true
 	}
 }

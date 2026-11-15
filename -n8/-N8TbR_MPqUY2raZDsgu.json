@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "lspvYOAUhDS94cG46hJIjorazjD2"
 	},
 	"authorId": "lspvYOAUhDS94cG46hJIjorazjD2",
@@ -7,20 +8,22 @@
 	"createdDate": 1659444775423,
 	"descriptionMarkdown": "## Inputs: \n- Full red belt copper (30/s)\n- Iron (18/s)\n- Plastic (4/s)\n- Sulfuric acid (negligible)\n\n## Outputs\n0.75/s of blue chips, considering the 0.75 production rate of tier 2 assemblies\n\nCan be stacked horizontally, provided you merge the output belt and pipe in the acid from whereever you need. The obvious downside is long plastic belts for red chips, but you can easily supply plastic from the bottom or even from the sides.\n\nWarning! This is theoretical but it wasn't tested in game. Please comment if there are any bugs in the blueprint.",
 	"fileName": "blue-chip-1ps.png",
-	"image": {
+	"image":
+	{
 		"height": 747,
 		"id": "S67jU03",
 		"type": "image/png",
 		"width": 306
 	},
 	"lastUpdatedDate": 1659445673689,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/processing unit (blue)/",
 		"/mods/vanilla/"
 	],
 	"title": "Autonomous blue chip production",
-	"favorites": {
+	"favorites":
+	{
 		"diNkDyTpC7WWnFL72MPBySYg3kk1": true,
 		"cduzKLApmNRPda4A3eTbx6b7XRj1": true,
 		"4JT8EdS8RSa2yAX7xar0sJq533v1": true

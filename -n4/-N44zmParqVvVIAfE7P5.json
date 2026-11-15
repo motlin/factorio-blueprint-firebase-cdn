@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tFE5oFgjSDaRMfhg5p5gY4ekKJ13"
 	},
 	"authorId": "tFE5oFgjSDaRMfhg5p5gY4ekKJ13",
@@ -7,7 +8,8 @@
 	"createdDate": 1654736758538,
 	"descriptionMarkdown": "First draft of a set of train tiles based on Avona's compact 4-way Christmas interesction",
 	"fileName": "20220608180358_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 2160,
 		"id": "TEYQiGJ",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/left-hand-drive/"
 	],
 	"title": "Prototype train tiles",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "SN9zPLHBanhv29QGVOXBmK7NlSC3"
 	},
 	"authorId": "SN9zPLHBanhv29QGVOXBmK7NlSC3",
@@ -7,14 +8,15 @@
 	"createdDate": 1686331098880,
 	"descriptionMarkdown": "This mods uses the mod Crafting Combinator specifically the Xeraph's Fork.\nhttps://mods.factorio.com/mod/crafting_combinator_xeraph\n\nAlso the AAI Containers & Warehouses Mod by Earendel\nhttps://mods.factorio.com/mod/aai-containers\n\nI've seen different takes on this kind of Mall and i thought to myself I like the idea behind it, but i wanted to go one step further.\nThis Mall pulls only needed ingredients from prior Segments.\nSome will say that's nothing new, but this mall determines independent what Ingredients it needs and requests them from the segments that come before.\n\nYour job is only to get ressources to the Input and set the Recipe in the Assembling Machines.",
 	"fileName": "Centipede Mall 2.png",
-	"image": {
+	"image":
+	{
 		"height": 846,
 		"id": "9iUs04r",
 		"type": "image/png",
 		"width": 587
 	},
 	"lastUpdatedDate": 1686331185506,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/mall (make everything)/",
 		"/mods/aai/",
@@ -23,7 +25,8 @@
 	],
 	"title": "Automatic Centipede Mall (With Crafting Combinator)",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Centipede%20Mall%202.png?alt=media&token=1a540555-9686-4d6b-9e56-bd50fdc92caf",
-	"favorites": {
+	"favorites":
+	{
 		"5gq9LhnYZdZUNJFs0UqRgwMOHAV2": true,
 		"M0KdcgGSzmOVA23Bcmp8exNwO8F2": true,
 		"osbIEOzxwGasS1H5NdxL97zRGe83": true

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MeDFUbYYg7Q7rbT0GPKSv812tvk2"
 	},
 	"authorId": "MeDFUbYYg7Q7rbT0GPKSv812tvk2",
@@ -7,20 +8,22 @@
 	"createdDate": 1704565734231,
 	"descriptionMarkdown": "A continuation, will change",
 	"fileName": "Picture3.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "eJmPHgE",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1704565734435,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/processing unit (blue)/",
 		"/mods/space-exploration/"
 	],
 	"title": "Blue Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"n0bvWepKqcOnnzBhWwlOHpvq7y73": true,
 		"vLYGBqU7QagaUHgR955wB97yJYT2": true
 	}

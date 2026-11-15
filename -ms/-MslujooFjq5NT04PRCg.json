@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WRlP0KUWLYTQ4A9O9PHHP8sNFB12"
 	},
 	"authorId": "WRlP0KUWLYTQ4A9O9PHHP8sNFB12",
@@ -7,19 +8,21 @@
 	"createdDate": 1641514990926,
 	"descriptionMarkdown": "Tiles up to 4 times for a blue belt of iron, 2 times for a red belt. Each unit uses a full heavy cracking rig\nInput order: water - petroleum - iron - copper - steel\n\nProduces 15/m of each solar panels and accumulators.",
 	"fileName": "tileable solar and accumulator.png",
-	"image": {
+	"image":
+	{
 		"height": 891,
 		"id": "xN4hAGH",
 		"type": "image/png",
 		"width": 520
 	},
 	"lastUpdatedDate": 1641515421379,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/general/tileable/"
 	],
 	"title": "Tileable 15/m solar panel and accumulator",
-	"favorites": {
+	"favorites":
+	{
 		"hxT0z5l5qxTtC9LJiUj834Pogsy1": true,
 		"K8CrK0BsiOPJTwJTKjPJ6emX1ag2": true
 	}

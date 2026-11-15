@@ -3,7 +3,8 @@
 	"createdDate": 1517693204038,
 	"descriptionMarkdown": "A symmetric and chainable reactor design for Factorissimo. Uses 28 reactors (after neighbor bonuses) to produce about 720MW.\n\nSome stats:\n<br />\n312 Pipes\n<br />\n244 Heat Pipes\n<br />\n132 Turbines\n<br />\n112 Heat Exchangers\n<br />\n32 Blue Belts (These don't actually need to be blue)\n<br />\n28 Underground pipes\n<br />\n16 Fast Inserters\n<br />\n8 Blue Undergroundies\n<br />\n8 Reactors (28 Effective)\n<br />\n6 Output Pipes\n<br />\n2 Liquid Tanks\n\nThings to remember:\n<br />\nRotate the blue arrows under the output pipes to face upwards\n<br />\nRotate the yellow arrow so that power can exit your reactor\n<br />\nUse SHIFT+R on the yellow arrow to increase power transfer rate\n<br />\nInput water with a \"Factory bulk transfer pipe (input)\"\n\nUpdate: Added some minimal storage of steam.\n\nUpdate: Managed to squeeze another 60MW out of it!\n\nCreated by micromario",
 	"fileName": "MK3 Nuclear Reactor Room.png",
-	"image": {
+	"image":
+	{
 		"height": 892,
 		"id": "l2fPCzf",
 		"type": "image/jpeg",
@@ -12,7 +13,8 @@
 	"lastUpdatedDate": 1517722409518,
 	"title": "Mk3 Nuclear Power Plant",
 	"authorId": "rEuvuuVHTxbuiTMrKXMaONw8c5N2",
-	"favorites": {
+	"favorites":
+	{
 		"UOyvM8g0TIWOwVF9J1rRFVDgwO33": true,
 		"189yZkTrakUxkuUIs1bFXgyrba62": true,
 		"cmVK0qxzUle25kRKDaLf9uOQt8w2": true,
@@ -69,7 +71,8 @@
 		"/mods/factorissimo/",
 		"/power/nuclear/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "rEuvuuVHTxbuiTMrKXMaONw8c5N2"
 	}
 }

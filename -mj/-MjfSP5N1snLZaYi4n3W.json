@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xPxrx3lXOHdrD8X9SSXFhGWIzKi2"
 	},
 	"authorId": "xPxrx3lXOHdrD8X9SSXFhGWIzKi2",
@@ -7,7 +8,8 @@
 	"createdDate": 1631742960232,
 	"descriptionMarkdown": "Contains \n- 1x3 chunk straight\n- 3x3 chunk intersection\n- 3x3 chunk train station + stacker\n- 1x1 chunk straight\n- 1x1 chunk loop back",
 	"fileName": "Overview.jpg",
-	"image": {
+	"image":
+	{
 		"height": 736,
 		"id": "bvhVw3t",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "2 lane, left hand drive, chunk sized, snap to grid rail book",
-	"favorites": {
+	"favorites":
+	{
 		"UMErRJOjy4eJ8FXdTp5rCncFrLQ2": true
 	}
 }

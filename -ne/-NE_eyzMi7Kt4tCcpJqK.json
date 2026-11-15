@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Q4sHyE8a3aWPC3VDX4tbanNgmvu2"
 	},
 	"authorId": "Q4sHyE8a3aWPC3VDX4tbanNgmvu2",
@@ -7,7 +8,8 @@
 	"createdDate": 1666005594350,
 	"descriptionMarkdown": "blue circuit\ninput: four blue belts of green circuit\noutput: 1/4 blue circuit",
 	"fileName": "蓝芯四带绿芯产线.jpg",
-	"image": {
+	"image":
+	{
 		"height": 266,
 		"id": "PJk7ZSu",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Blue circuit with input consume 4 belts of green circuits",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}
 }

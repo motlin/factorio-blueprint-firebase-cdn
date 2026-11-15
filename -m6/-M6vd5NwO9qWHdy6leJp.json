@@ -3,12 +3,14 @@
 	"fileName": "20200509235203_1.jpg",
 	"lastUpdatedDate": 1589064788242,
 	"title": "Factorio scheduler experiemnt",
-	"author": {
+	"author":
+	{
 		"userId": "SKIwViqVTvb88DCebeIGTeH4Rkc2"
 	},
 	"createdDate": 1589064787740,
 	"descriptionMarkdown": "Train will go in circles until it runs out of resources, and then go to the resupply station in the top right.\n\nA bid fiddly to get started (memory cell needs to be set to a valid value before you have to manually start the train with the constant combinator near station 1)",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "KjfdCoU",
 		"type": "image/jpeg",

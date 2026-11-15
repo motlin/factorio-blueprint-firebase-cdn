@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RUmBz0KKSjMHf2WLH26ymtk1KiM2"
 	},
 	"authorId": "RUmBz0KKSjMHf2WLH26ymtk1KiM2",
@@ -7,7 +8,8 @@
 	"createdDate": 1638108560956,
 	"descriptionMarkdown": "Durch Storage-Anbindung kennt LTN die verfügbaren Items.\nDie Station selbst weiß, bis ein Zug eintrifft, nicht was angefordert wurde.\nEs werden nur die angefragten Items beim Logistik Storage abgeholt und durch Filter-Inserter verladen.\n\nDie Reste werden danach durch Active Provider wieder an den Storage geschickt.\n\nItems, die nicht per Belt geliefert werden, werden automatisch beim externen Logistik Storage angefragt (separates Netz).",
 	"fileName": "58fe611f8e3759dfcb7152890704b73c.png",
-	"image": {
+	"image":
+	{
 		"height": 923,
 		"id": "o2zimZp",
 		"type": "image/png",
@@ -25,7 +27,8 @@
 	],
 	"title": "SMART LTN Provider Station",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/58fe611f8e3759dfcb7152890704b73c.png?alt=media&token=a173f5ce-f330-4920-a8de-0db9a3dd126f",
-	"favorites": {
+	"favorites":
+	{
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true,
 		"HpxwuRE9p0UvNEK2XcMFIXbvT8L2": true
 	}

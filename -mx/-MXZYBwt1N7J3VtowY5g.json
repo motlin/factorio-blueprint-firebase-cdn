@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Zx6Tw1K455WHdI3xKktj27B9Lrk1"
 	},
 	"authorId": "Zx6Tw1K455WHdI3xKktj27B9Lrk1",
@@ -7,7 +8,8 @@
 	"createdDate": 1617668394883,
 	"descriptionMarkdown": "Toolkit for building compact rail grids for trains of length up to 3. Comes with two station designs: one for 1-1 trains with no stacker, and one for 1-2 trains with a stacker large enough for two extra trains.\n\n### Features\n\n- Basic blocks, boundary segments, stations\n- Stations have correct train limits configured\n- Chunk-aligned\n- All blueprints come with correct landfill\n\n### Terms of use\n\nIf you use this in your own playthrough, make sure to send a screenshot to the author - that would make me very happy!",
 	"fileName": "Screenshot 2021-04-05 201943.png",
-	"image": {
+	"image":
+	{
 		"height": 897,
 		"id": "Fw0DQ7i",
 		"type": "image/png",

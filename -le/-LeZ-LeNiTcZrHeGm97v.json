@@ -4,12 +4,14 @@
 		"/production/oil processing/",
 		"/mods/ltn/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Nr5YvkYoMmeAIZaN44zC6W49hBr1": true,
 		"XoCxLqSLEkOOcsnzT6izq3XWptr2": true
 	},
 	"fileName": "Advanced Oil Refining.PNG",
-	"image": {
+	"image":
+	{
 		"height": 725,
 		"id": "gNyFUm0",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 	"createdDate": 1557529717474,
 	"descriptionMarkdown": "54 refineries with none idle (so long as Water and Crude are available)\nExpandable, but may need  pumps added. \nShould all be tileable (vertically and horizontally) with a little work.\nTwo input stations each for water and crude.\nSix output stations, 2 each for Heavy, Light and Petrol Gas. One station is primary, the other is overflow.\nOutput stations can be extended for more holding tanks.\nUses LTN, but would be easy to convert to dedicated trains.\nWorks best with my blueprint book.",
 	"title": "Advanced Oil Refining",
-	"author": {
+	"author":
+	{
 		"userId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2"
 	},
 	"authorId": "ghbIYl3kqOSF9uk5Bj9cnwik2YU2",

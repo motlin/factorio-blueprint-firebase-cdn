@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OHObBvcPCrNHwhFrCe7BQrx4gGi2"
 	},
 	"authorId": "OHObBvcPCrNHwhFrCe7BQrx4gGi2",
@@ -7,7 +8,8 @@
 	"createdDate": 1668113835389,
 	"descriptionMarkdown": "Книга чертежей запуска ракет с 1 ресурсом, с несколькими ресурсами.",
 	"fileName": "Ракетная шахта.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1237,
 		"id": "x5VVnYv",
 		"type": "image/jpeg",
@@ -16,7 +18,8 @@
 	"lastUpdatedDate": 1668113835764,
 	"numberOfFavorites": 1,
 	"title": "Книга чертежей запуска ракет",
-	"favorites": {
+	"favorites":
+	{
 		"H0OVd48PdpR5tnvLJ9W33wNaN612": true
 	}
 }

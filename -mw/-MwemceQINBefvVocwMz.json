@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Wub95TTnPPXsAN3P5aQvk5iiUJ12"
 	},
 	"authorId": "Wub95TTnPPXsAN3P5aQvk5iiUJ12",
@@ -7,7 +8,8 @@
 	"createdDate": 1645690391473,
 	"descriptionMarkdown": "This blueprint book will allow you to easily create a two way rail with automatic electricity and logistical connections completely protected by laser turrets. This also features 45° rails to reach your destination faster.\nJust place each piece on the grid with the roboports and everything will line up even looping back after many tiles.\nIf you have all the components in the logistic network the tracks will automatically build themself overtime.",
 	"fileName": "Screenshot 2022-02-24 191203.png",
-	"image": {
+	"image":
+	{
 		"height": 229,
 		"id": "O11Dqlb",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 		"/train/crossing/"
 	],
 	"title": "Fully modular rails",
-	"favorites": {
+	"favorites":
+	{
 		"dKfLsv9iWzdCAff2FlKJnxkmFPA2": true,
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"sJXXbMLBU2NZwoY119QC2xf9IQF3": true,

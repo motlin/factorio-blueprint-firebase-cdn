@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "iWzWOnDjkHY4rr5xgQO6t4c5Sur2"
 	},
 	"authorId": "iWzWOnDjkHY4rr5xgQO6t4c5Sur2",
@@ -7,14 +8,15 @@
 	"createdDate": 1704198810964,
 	"descriptionMarkdown": "Hi. Let's take a look at a vanilla starter base for making construction robots in the game.\n\nThis project is exclusively for building construction drones in Factorio.\nThe total energy consumption is 15-17 MW. Make sure you have enough energy to run the base efficiently.\nThe average production rate of research packs ranges from 20 to 40 SPM .\n\nCurrently version 1.2 - remade minimall, added furnaces for iron plates, optimised some belt path\n\n1.1 - Added 2 labs.\n\n\nVersion 1.0 -  Introduced. \nProvides an optimized starter project to successfully deploy a robotic base in the game to purple sci. \nI will take into account your wishes. Just write :)\n\n\nHere is introduced a bit bigger base - https://factorioprints.com/view/-Nn_9rhyHK0h2AkIGG0W",
 	"fileName": "diq2robo.png",
-	"image": {
+	"image":
+	{
 		"height": 869,
 		"id": "qhkss6r",
 		"type": "image/jpeg",
 		"width": 1178
 	},
 	"lastUpdatedDate": 1704651985310,
-	"numberOfFavorites": 8,
+	"numberOfFavorites": 13,
 	"tags": [
 		"/production/robots/",
 		"/production/mall (make everything)/",
@@ -23,7 +25,8 @@
 		"/version/1,1/"
 	],
 	"title": "Starter base to robots",
-	"favorites": {
+	"favorites":
+	{
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,
 		"xTeP68UiMkaxW66c5Vy6HucpYku2": true,
 		"0agmQLAE9QPMlM615O54FfMDwMw2": true,

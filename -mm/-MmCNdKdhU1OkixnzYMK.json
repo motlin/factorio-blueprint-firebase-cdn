@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "p5ylkA4IdSgUwGmWpID63pEDgSV2"
 	},
 	"authorId": "p5ylkA4IdSgUwGmWpID63pEDgSV2",
@@ -7,7 +8,8 @@
 	"createdDate": 1634459620953,
 	"descriptionMarkdown": "Unloads perfect amount of given set of items, does not get stuck when no resource in train.",
 	"fileName": "Perfect Train Station.png",
-	"image": {
+	"image":
+	{
 		"height": 614,
 		"id": "iTWH7GD",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Perfect Train Station",
-	"favorites": {
+	"favorites":
+	{
 		"SS0ivWSelScggoritSCjMW2VOo32": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Sdt0W6wSe7aOxRKnsAyfUct6Uco2"
 	},
 	"authorId": "Sdt0W6wSe7aOxRKnsAyfUct6Uco2",
@@ -7,7 +8,8 @@
 	"createdDate": 1637058874073,
 	"descriptionMarkdown": "Will only consume fuel cells when steam is too low.  This can be configured on the inserter that removes used fuel.\n\n** NOTES **\n- Place one fuel cell into each reactor to start.",
 	"fileName": "71be62df884440babf007c1480289028.png",
-	"image": {
+	"image":
+	{
 		"height": 604,
 		"id": "3d0CEL5",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6S4OWMWoosYT7UMLM4HJO1m3cB92"
 	},
 	"authorId": "6S4OWMWoosYT7UMLM4HJO1m3cB92",
@@ -7,7 +8,8 @@
 	"createdDate": 1625357581980,
 	"descriptionMarkdown": "A compact minifactory for making standardized tile-able solar blocks.\n\nThe minifactory creates exactly 1 solar block per 5 minutes. This solar block contains 180 solar panels, 150 accumulators, 16 substations and 1 roboport and it has the almost exact ratio. Link to its blueprint: https://factorioprints.com/view/-KYeNAYQVgk2DcbuORde\n\nThe solar block maker uses modules and beacons in order to reduce the input demands. It also uses the coal liquefaction to completely remove the need of oil supply.\n\nInput:\n- Iron plates 29.3/s (almost full red belt)\n- Copper plates 13.4/s\n- Coal 4.6/s\n- Water\n\nand at the first start a few barrels of heavy oil for launching the refinery (for the coal liquefaction process).",
 	"fileName": "solar-block-maker.png",
-	"image": {
+	"image":
+	{
 		"height": 956,
 		"id": "lCO1TiI",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/production/other/"
 	],
 	"title": "Solar block maker",
-	"favorites": {
+	"favorites":
+	{
 		"ScB8E40grLSqtGfMZe7CYXbyPkv2": true,
 		"FlHKntZkKDaWKa9poJPEhUmcnIj1": true,
 		"V7CD5u5SRyd54czIx20eiB5QZh42": true

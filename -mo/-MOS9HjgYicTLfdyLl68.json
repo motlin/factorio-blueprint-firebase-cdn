@@ -2,23 +2,26 @@
 	"authorId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2",
 	"descriptionMarkdown": "Simple circuit for loading a train based on constant combinator inputs. Fully customizable, inserters will load and unload as you change the inputs on the constant combinator, great for a multi-use building train as the loadout can easily be swapped for different projects by copy/pasting from different pre-set constant combinators.\n\nNote: There is no functionality for removing unwanted items from the requester chest (You can read contents OR set requests but not both). You can set inserters up on a separate combinator to purge unwanted items, or you can just periodically clear them out by hand if they become full.\n\nCombinators on the north side control requester chests and loading inserters. Combinators on the south side control the inserters that unload trash/overloaded items.",
 	"fileName": "20201213103019_1.jpg",
-	"image": {
+	"image":
+	{
 		"width": 1920,
 		"height": 1080,
 		"id": "y8q9qDg",
 		"type": "image/jpeg"
 	},
 	"lastUpdatedDate": 1607881240972,
-	"author": {
+	"author":
+	{
 		"userId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2"
 	},
 	"createdDate": 1607880748080,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/loading station/"
 	],
 	"title": "Multi Purpose Supply train",
-	"favorites": {
+	"favorites":
+	{
 		"aYFFekScElREysyoT6jicNh97Sr2": true,
 		"xM9GKOCCUZOBk0QaaZ0bhUGlq3p1": true
 	},

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fQBOwliskpeztRQhK1v7kk4Mc4E3"
 	},
 	"authorId": "fQBOwliskpeztRQhK1v7kk4Mc4E3",
@@ -7,14 +8,15 @@
 	"createdDate": 1672016615900,
 	"descriptionMarkdown": "### Fuel cells for 33 nuclear reactors continuously\n\n**WARNING:** manual priming U235 required for enrichment machine!\n\nThis blueprint continuously produces uranium fuel cells to maintain just over 33 reactors (not included in BP.)  The blueprint requires no circuits, no wiring, no modules, and no beacons.  It does use an Assembler3 plus both stack and filter inserters.\n\n I usually build my reactors in 2x2 units which yield a maximum of 480MW.  This blueprint can thus provide fuels cells supporting over 3.84GW continuously.\n\nA lane of mixed U238 and U235 enters at north.  A lane of iron plates enters at west.  Completed nuclear fuel cells exit to the east.  Spent fuel cells arrive from the east for reprocessing.\n\n**NOTE:** 4x deprocessing plants are usually idle.\n",
 	"fileName": "Enrightment3.84GW.JPG",
-	"image": {
+	"image":
+	{
 		"height": 1817,
 		"id": "hDz7lpB",
 		"type": "image/jpeg",
 		"width": 1883
 	},
 	"lastUpdatedDate": 1672017124344,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/vanilla/",
 		"/power/kovarex enrichment/",
@@ -23,7 +25,8 @@
 		"/version/1,1/"
 	],
 	"title": "Uranium enrichment and fuel for > 33 reactors, vanilla",
-	"favorites": {
+	"favorites":
+	{
 		"aGRZVaEL5kX199TBKlLfFOYVy0n2": true
 	}
 }

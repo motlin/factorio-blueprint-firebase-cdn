@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "flNdZonRHIZhXyoCFe0XwpclLbD3"
 	},
 	"authorId": "flNdZonRHIZhXyoCFe0XwpclLbD3",
@@ -7,21 +8,23 @@
 	"createdDate": 1708029164270,
 	"descriptionMarkdown": "32x32 Rails\n\nInlcudes:\n- Rails\n- Junction\n- Roundabout\n- Turnaround\n- Diagonal Rails",
 	"fileName": "rails.PNG",
-	"image": {
+	"image":
+	{
 		"height": 512,
 		"id": "tww2xnQ",
 		"type": "image/png",
 		"width": 932
 	},
 	"lastUpdatedDate": 1708029164488,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/track/",
 		"/train/junction/",
 		"/train/roundabout/"
 	],
 	"title": "Chunk-Aligned Rails",
-	"favorites": {
+	"favorites":
+	{
 		"5FnVejNfOdOGa26QZw7MGC2pu5d2": true,
 		"4qCpggCt7OhoLVrsStG3lukWuxE2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "kh8rwIVvtLTyI0tcwoy701wVoeT2"
 	},
 	"authorId": "kh8rwIVvtLTyI0tcwoy701wVoeT2",
@@ -7,14 +8,15 @@
 	"createdDate": 1667875152025,
 	"descriptionMarkdown": "Needed some factory to produce more explosive rockets for my Spidertrons.\n\nInputs:\n- Crude Oil\n- Coal\n- Water\n- Green-Circuits + Iron Plates\n\nComes with an optional power-addon which needs extra water for every 4 copies after the first 4 / needs additional fuel/coal input after 8 copies.",
 	"fileName": "spider-ammo.jpg",
-	"image": {
+	"image":
+	{
 		"height": 720,
 		"id": "VYb9DU7",
 		"type": "image/jpeg",
 		"width": 1016
 	},
 	"lastUpdatedDate": 1667875179558,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/guns and ammo/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/general/tileable/"
 	],
 	"title": "Spidertron Rocket Factory (tileable)",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"cduzKLApmNRPda4A3eTbx6b7XRj1": true
 	}

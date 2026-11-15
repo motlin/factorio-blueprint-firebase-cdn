@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "tJ2xURnRt3hhzVaN3MYvPx8lCy63"
 	},
 	"authorId": "tJ2xURnRt3hhzVaN3MYvPx8lCy63",
@@ -7,20 +8,22 @@
 	"createdDate": 1667886587689,
 	"descriptionMarkdown": "Inline 16 Belt Universal Lane Balancer using (unpowered) circuit control to synchronize release across all lanes by holding back non-balanced inputs. All input lanes and output lanes balanced up to full capacity!\n\nThe system is doubled up to ensure the circuit holdup doesn't cause a throughput limit under more extreme loading. Having a full second 16:16 balancer and lane distributor may not be necessary so the design can likely be made smaller with enough testing.",
 	"fileName": "ULBSR16.PNG",
-	"image": {
+	"image":
+	{
 		"height": 410,
 		"id": "YmRQNXh",
 		"type": "image/jpeg",
 		"width": 1429
 	},
 	"lastUpdatedDate": 1667886588000,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/balancer/",
 		"/mods/vanilla/"
 	],
 	"title": "Inline 16 Belt Universal Lane Balancer w/ Synchronized Release",
-	"favorites": {
+	"favorites":
+	{
 		"dMSvS2gH1RYPXMozLeIzUQicEg52": true
 	}
 }

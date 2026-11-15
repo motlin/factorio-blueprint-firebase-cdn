@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uVDWyQJXluMUMh1mdhqhheCcKsI3"
 	},
 	"authorId": "uVDWyQJXluMUMh1mdhqhheCcKsI3",
@@ -7,7 +8,8 @@
 	"createdDate": 1673664717456,
 	"descriptionMarkdown": "Place this on the last segment of any belt at the end of production blocks.\n\nSet the Constant Combinator to -4, -4 for a straight belt or -5, -2 for a curved belt (-5 is the longer side).  Make sure they're the items you WANT on your belt.  When unwanted items exist within the belt segment, the inserter removes them.  Also works when a desired item exists on both lanes of a half-split belt.",
 	"fileName": "DirtyBeltCleaner.png",
-	"image": {
+	"image":
+	{
 		"height": 560,
 		"id": "FXXcT6Z",
 		"type": "image/png",

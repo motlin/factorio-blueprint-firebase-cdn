@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2"
 	},
 	"authorId": "wSIGW4ZvmVdIqrkwiIzDEpHJWZa2",
@@ -7,21 +8,23 @@
 	"createdDate": 1641152964724,
 	"descriptionMarkdown": "The Uranium book from the [Made to Measure](https://youtube.com/playlist?list=PLT-wONWTI6U_rLaVxqAShuphqmc0MNKVk \"Videoseries using the blueprints\") Blueprint books.\n\n[Album](https://imgur.com/a/CH93VcX),\n[Reddit Post with explenation](https://www.reddit.com/r/factorio/comments/rujrzs/factorio_made_to_measure_blueprints/)\n\nThe Uranium book contains blueprints for a uranium module in two tiers, basic and full. The basic tier processes uranium ore and produces uranium fuel cells. The full tier additionally produces nuclear fuel, produces uranium ammunition, processes spent fuel cells and does the Kovarex enrichment process.\n\nIn the full tier, the uranium ore is processed when there are less than 10k uranium-238 in the factories logistics network. The Kovarex enrichment process is turned on, when there is less than 500 uranium-235 in the factories logistics network.\nAttention: This module is built in the same place as the Ammo module from the Mall book.\n",
 	"fileName": "Full_anrond.png",
-	"image": {
+	"image":
+	{
 		"height": 1344,
 		"id": "w0gMyNs",
 		"type": "image/jpeg",
 		"width": 1632
 	},
 	"lastUpdatedDate": 1641160221618,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/production/uranium/",
 		"/mods/vanilla/",
 		"/version/1,0/"
 	],
 	"title": "Factorio Made to Measure Uranium",
-	"favorites": {
+	"favorites":
+	{
 		"hxT0z5l5qxTtC9LJiUj834Pogsy1": true,
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,

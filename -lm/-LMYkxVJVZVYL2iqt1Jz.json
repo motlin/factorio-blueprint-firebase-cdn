@@ -1,7 +1,8 @@
 {
 	"createdDate": 1537124587622,
 	"descriptionMarkdown": "Smart Kovarex process tilable build. Remove the beacons for middlegame.\n\nSimple logics won't let the raw materials flow untill the first centrifuge gets 80 of 235-U.\n\nCentrifuge 235-U input manipulator won't take more then 80 units from the belt.",
-	"image": {
+	"image":
+	{
 		"id": "Vu1wsTl",
 		"type": "image/png",
 		"width": 666,
@@ -12,7 +13,8 @@
 		"/general/beaconized/",
 		"/mods/vanilla/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "Ojh0Lmt8dPMoyeQpyF1qE5VblFI3"
 	},
 	"authorId": "Ojh0Lmt8dPMoyeQpyF1qE5VblFI3",
@@ -21,7 +23,8 @@
 	"fileName": "Kowarex tileble.png",
 	"lastUpdatedDate": 1537124623338,
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"vu9x82xA5HaId4IpOEpJvnbOHDz2": true,
 		"x737lAhQ3Fcc8KAF6f2NLu8kWlm2": true,
 		"bq9INYDpKGUB7pG6HqjMiKZHoz42": true

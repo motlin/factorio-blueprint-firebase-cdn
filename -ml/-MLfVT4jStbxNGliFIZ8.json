@@ -1,12 +1,14 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2"
 	},
 	"authorId": "4ODcrBsRrbO6Cc2kylc3COcnHvP2",
 	"createdDate": 1604900217279,
 	"descriptionMarkdown": "A metro system I designed to be able to choose your destination without having to open up the train menu. Absolutely no clicking necessary! Simply rotate the inserter to switch between 6 different destination stations, and board the train once the desired station is selected.\n\n The train will then only travel between the chosen destination and home station (on the \"passenger present\" condition) unless a player calls the train to a different location. Standing on any gate will call the train to that station, and the train will simply take the player back to the home station once they are on board, and then resume travelling between home and the chosen destination.\n\nThe number of stations is highly expandable, limited only by practicality (rotating the inserter too many times may be less convenient).",
 	"fileName": "20201108222234_1.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1920,
 		"height": 1080,
@@ -16,7 +18,8 @@
 		"/train/pax/"
 	],
 	"title": "Expandable Switchable Metro System",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"SS0ivWSelScggoritSCjMW2VOo32": true,
 		"UQJD7Zd3nChS589kuPwvOhFocQn2": true,

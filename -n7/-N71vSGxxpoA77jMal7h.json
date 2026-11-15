@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ukHARETDCsOC4LhnRDHw1GixHZ23"
 	},
 	"authorId": "ukHARETDCsOC4LhnRDHw1GixHZ23",
@@ -7,7 +8,8 @@
 	"createdDate": 1657906517331,
 	"descriptionMarkdown": "Shows how much battery your system has left",
 	"fileName": "amongusbattery.png",
-	"image": {
+	"image":
+	{
 		"height": 755,
 		"id": "fjwIb6c",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/power/accumulator/"
 	],
 	"title": "Among Us battery indicator",
-	"favorites": {
+	"favorites":
+	{
 		"n49OsUi6BZVUbLaiQubPLHcKhx42": true
 	}
 }

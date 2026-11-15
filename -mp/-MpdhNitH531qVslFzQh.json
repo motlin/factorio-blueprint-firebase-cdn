@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MAv1rAfQcXWT0iwRxl2BbmDaFfe2"
 	},
 	"authorId": "MAv1rAfQcXWT0iwRxl2BbmDaFfe2",
@@ -7,21 +8,23 @@
 	"createdDate": 1638156045288,
 	"descriptionMarkdown": "This blueprint book contains three number display designs that can display negative numbers and have larger gaps to separate each 3-digit group.\n\nUPDATE: An unnecessary combinator was removed and the rightmost digit now displays 0 if no input is given.",
 	"fileName": "NumberDisplayUpdateMini.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "iChuMo3",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1638235828363,
-	"numberOfFavorites": 5,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/circuit/indicator/",
 		"/mods/vanilla/"
 	],
 	"title": "Number Displays",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/NumberDisplayUpdateMini.png?alt=media&token=da1f1b32-e502-424f-958a-ec2053b2c181",
-	"favorites": {
+	"favorites":
+	{
 		"qJP1Pt2LIgOfWGVKnTNSRmOeeX42": true,
 		"Ewdf0nxZq3hmfvmXp9g29z1vokJ2": true,
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true,

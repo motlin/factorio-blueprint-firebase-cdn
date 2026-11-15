@@ -3,7 +3,8 @@
 	"createdDate": 1549611406554,
 	"numberOfFavorites": 8,
 	"title": "Yo's Power Book",
-	"favorites": {
+	"favorites":
+	{
 		"IIm81OUOkfMlXA59xQxDzkt3AbP2": true,
 		"gmLxIzKdA8QTjtGvFX0VUOsauBg1": true,
 		"9pz4TMzGKNXdaIVUCbMQFf7Tob03": true,
@@ -13,13 +14,15 @@
 		"TNEnCSM3JMgbyoqoQmdyvj3F35c2": true,
 		"OzMyiw8qHid2HvSfNiKrYWckxBI3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "rw7I5VoYtghhmQJZ0l3NrZHIAUj2"
 	},
 	"authorId": "rw7I5VoYtghhmQJZ0l3NrZHIAUj2",
 	"descriptionMarkdown": "**Such Compact**\n\n*Very Tileable*\n\n_**WOW**_\n\n\n\nUse *Attach Notes* mod to read blueprint notes: https://mods.factorio.com/mods/321freddy/attach-notes\n",
 	"fileName": "2_yo_powerplant_very_compact.jpg",
-	"image": {
+	"image":
+	{
 		"id": "NSZQJlV",
 		"type": "image/jpeg",
 		"width": 1286,

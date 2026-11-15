@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "994QzHLc71ZVlprkLmo3zWb5xgK2"
 	},
 	"authorId": "994QzHLc71ZVlprkLmo3zWb5xgK2",
@@ -7,7 +8,8 @@
 	"createdDate": 1677644854207,
 	"descriptionMarkdown": "My 8x Koravex Enrichment input/output machine.  Uranium-238 goes in, Uranium-235 comes out.  To get it started you need to prime it with 400 Uranium-235, added a stack of 100 at a time into the steel chest (if you add it all at once the output gate will open and some will leak to the output).  After it is primed bring a belt of Uranium-238 to it and it will automatically take it in as required, it is self-sustaining at this point and will release Uranium-235 periodically without draining the system.",
 	"fileName": "KovarexEnrichment.png",
-	"image": {
+	"image":
+	{
 		"height": 489,
 		"id": "CIcbWAV",
 		"type": "image/png",

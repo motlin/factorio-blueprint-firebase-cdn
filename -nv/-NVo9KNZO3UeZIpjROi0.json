@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RifjMionMhMA83KhcFWu6Xbjykp1"
 	},
 	"authorId": "RifjMionMhMA83KhcFWu6Xbjykp1",
@@ -7,19 +8,21 @@
 	"createdDate": 1684502304480,
 	"descriptionMarkdown": "Blue circuit",
 	"fileName": "Blue circuit.bmp",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "PyLsH1Y",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1684502305133,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/processing unit (blue)/"
 	],
 	"title": "Blue circuit",
-	"favorites": {
+	"favorites":
+	{
 		"sWLyNeioICbBy0PWImGhY3RUUoP2": true,
 		"bDJMmaOFWifCciP1nFzKHWhjDIb2": true
 	}

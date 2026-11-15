@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "This is a bluprint book containing 3 blueprints for numeric displays. For every display note that no other signal other than N should be fed into the input. All displays support color on red circuit network except least science display.\n\n1. Seven segment display which will display any number for N from 0 to 9. Any number outside that range will turn off all lamps.\n\n2. General Display for N from 0 to 9999. Without leading zeros.\n\n3. Numeric display to show the least amount of science packs in a network in its respective color. For example if you have all science colors above 1000 only yellow science is 867 you will see a yellow 867 displayed.\nThere is a known issue, where incorrect numbers are shown if two or more science packs have the exact same amount. There is no fix for that yet.",
 	"fileName": "factorioNumDisp.PNG",
-	"image": {
+	"image":
+	{
 		"height": 604,
 		"id": "Z7NB8AC",
 		"type": "image/jpeg",
@@ -20,10 +21,12 @@
 	"numberOfFavorites": 1,
 	"title": "Display Amount of Least Science",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/factorioNumDisp.PNG?alt=media&token=dec26dee-176f-489f-8613-d593fb652efe",
-	"author": {
+	"author":
+	{
 		"userId": "m5WaHz7xqLg0BNsukJVtc2VED0N2"
 	},
-	"favorites": {
+	"favorites":
+	{
 		"9n3V2tSzmedTbViY99rgyBIreBD2": true
 	}
 }

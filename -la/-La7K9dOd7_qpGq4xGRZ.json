@@ -3,7 +3,8 @@
 	"createdDate": 1552770443943,
 	"descriptionMarkdown": "A simple, tileable solar field. With 196 solar panels and 170 accumulators, this blueprint has a ratio of about 0.87, which is slightly higher than the \"ideal\" ratio of 0.84. I see this a good thing: It is usually preferable to have too many accumulators, rather than too few.\n\nThis blueprint will provide approximately 8.2 MW of continuous power.",
 	"fileName": "solar-50x50.png",
-	"image": {
+	"image":
+	{
 		"id": "yh2G0X5",
 		"type": "image/jpeg",
 		"width": 2304,
@@ -17,11 +18,13 @@
 		"/version/0,16/",
 		"/version/0,17/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"lzrV0g9tutPbsc99g7t2PmWc1v43": true,
 		"If7P9u6Tf6exvndWcCBASfehWHA2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "gQ0FAhEdGIeW1p0p55DTFhX792c2"
 	},
 	"authorId": "gQ0FAhEdGIeW1p0p55DTFhX792c2",

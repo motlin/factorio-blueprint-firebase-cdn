@@ -1,14 +1,16 @@
 {
 	"descriptionMarkdown": "A RAM where each cell is separately addressable and can store every signal at once (except ✓). There may be as many cells as you want, each consisting of 5 combinators.\n\nThe line labeled address is there to select a single cell, output always shows all signals stored in the selected cell and the input signals are stored when the ✓-signal of the input line turns from 0 to 1. Because the combinator that stores the signals (each+0 with its output connected to the input) adds incoming signals to itself each tick, during storing a set of combinators first subtracts the current values from the input and then generates a one tick pulse.\n\nThis memory might be useful if you want to store snapshots of e.g. your logistics network content.",
 	"fileName": "ram.png",
-	"image": {
+	"image":
+	{
 		"id": "ck5KIBR",
 		"type": "image/png",
 		"width": 1404,
 		"height": 801
 	},
 	"numberOfFavorites": 8,
-	"author": {
+	"author":
+	{
 		"userId": "hK2YuFTLgfSfXrDJCMRnW8GybKw1"
 	},
 	"authorId": "hK2YuFTLgfSfXrDJCMRnW8GybKw1",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Addressable Each-Signal Memory",
-	"favorites": {
+	"favorites":
+	{
 		"K4MHQNJBKoQVsYsZ269z90NGQD72": true,
 		"nszw3Ylw5ChXAr074ok7ie1KLgr1": true,
 		"fOAsuJ9iFeVlEvb1TFUS8P8LOl93": true,

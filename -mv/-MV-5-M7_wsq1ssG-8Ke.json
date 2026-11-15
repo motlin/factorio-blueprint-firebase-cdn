@@ -1,15 +1,18 @@
 {
 	"lastUpdatedDate": 1615572598752,
-	"favorites": {
+	"favorites":
+	{
 		"kpWw9bmXQ6dm2q0CMjz8PSfXiWq2": true,
 		"YHIxhQTIuzLCR5autFjx2hNbBfS2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "u8fWVwvKXKXv15yU76ZVWr5jfE13"
 	},
 	"descriptionMarkdown": "This is a large blueprint book that produces an ordered amount of tier 3 modules at a custom production rate without over producing or buffering too many blue circuits.\n\nI tried to provide as much information as I could in the descriptions of the blueprints, and provided an example build that I think will suit the needs of most playthroughs.\n\nTier 2 Speed modules are used to make the build more compact but no tier 3 modules are used used in the design because I feel that defeats the purpose.\n\nThis system also allows you to remove all blue circuits in the buffer chests and return them to your main logistics network. Doing this will of course pause any ongoing orders, but will not break the system or disrupt the order itself.\n\nBe careful not to order too many modules as there is no easy way to reset an ongoing order. If you find yourself in this situation I recommended cutting and pasting your design.",
 	"fileName": "24316782367421.png",
-	"image": {
+	"image":
+	{
 		"height": 920,
 		"id": "MzQrud9",
 		"type": "image/jpeg",

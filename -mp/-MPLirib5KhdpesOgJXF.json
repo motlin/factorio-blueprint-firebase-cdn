@@ -1,6 +1,7 @@
 {
 	"createdDate": 1608846638404,
-	"image": {
+	"image":
+	{
 		"height": 665,
 		"id": "k0dqxyk",
 		"type": "image/png",
@@ -18,10 +19,12 @@
 	"fileName": "GreenCircuitSimple.png",
 	"numberOfFavorites": 1,
 	"title": "Green circuit",
-	"favorites": {
+	"favorites":
+	{
 		"A7G80XYFJpecN5MEwqkbevVYTuG3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "qCSh9z0o3YUSMpmrtqj8g3QRzQB2"
 	}
 }

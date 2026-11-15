@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "iAiPhMeRV0YzQEou54A3NBVDZKk1"
 	},
 	"authorId": "iAiPhMeRV0YzQEou54A3NBVDZKk1",
@@ -7,7 +8,8 @@
 	"createdDate": 1702246745712,
 	"descriptionMarkdown": "A combinator logic circuit to count if a condition has been reached 5 times. Minimum timing between sequential timing between true outputs from condition should be kept sufficiently large. From the input goes through a positive edge detector and then a set of SR latches which require an SR latch preceding in the chain be latched in the S state. Finally checks to see if all SR latches are latched to S and ouputs true on signal 1. This signal 1 is also used as the reset for the SR latches. Currently the blueprint condition that is being counted is the I signal > 0 but this can be changed to whatever you want. Lights are included to visualize the SR latch state. I did make this while the space exploration mod pack was enabled on my game so I don't know if that changes anything about the blueprint string even though all entities are from the vanilla game and uses no modded signals.",
 	"fileName": "Screenshot 2023-12-10 171803.png",
-	"image": {
+	"image":
+	{
 		"height": 810,
 		"id": "TNpViYv",
 		"type": "image/jpeg",

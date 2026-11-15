@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "l6rGL2EHvwW6r9a5LqGw1Z7xP4x2"
 	},
 	"authorId": "l6rGL2EHvwW6r9a5LqGw1Z7xP4x2",
@@ -7,7 +8,8 @@
 	"createdDate": 1639181880721,
 	"descriptionMarkdown": "## 4x2 reactor / self-regulation\n#### How to start:\n* Build via bots or manually\n* Connect all 16 pipes to water pumps\n* Connect external power source or place at least one solar panel for power manipulators\n* Make sure the conveyor belt is full of fuel or replace belt with logistics chests\n* The first time you need to put one unit of fuel into the reactor yourself\n* Now your reactor is fully operational\n\n###### Due to the large volume of the tanks, the automation of this reactor works perfectly with any surges in energy consumption.\n###### The reactor was tested with constant low and high energy consumption, as well as sudden changes in energy consumption.",
 	"fileName": "factorio_xXEa9oJGOd.jpg",
-	"image": {
+	"image":
+	{
 		"height": 983,
 		"id": "MdDsrQY",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,0/"
 	],
 	"title": "Automatic nuclear reactor 1.2GW",
-	"favorites": {
+	"favorites":
+	{
 		"fh6T1QgCybMfBibVtAUsj7A6KUA3": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

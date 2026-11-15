@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1632171553560,
 	"descriptionMarkdown": "A rocket launching system designed to take a lot of different item types (100+). Low throughput, but should be enough to supply outposts.\n\nThe two bottom requester chests and inserters load the required capsule and cargo rocket sections.\n\nSet negative values to the constant combinators and request the items in the unused requester chests to start loading. The requester chests can be replaced by other chests or logistic system. Items are only loaded once the rocket is built.",
 	"fileName": "rocket_launching_system_2.png",
-	"image": {
+	"image":
+	{
 		"height": 580,
 		"id": "2y07kdE",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/mods/other/"
 	],
 	"title": "Multi-item rocket launching system",
-	"favorites": {
+	"favorites":
+	{
 		"nQfAZHqfdedgCdivt9okfzA4XZB2": true,
 		"tPYZPM0RBUc6vznEv2GuhCEDfys2": true
 	}

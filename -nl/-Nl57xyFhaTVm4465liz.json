@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gCCjE9VL4fbbNBMgHZ8sbGkmkzo2"
 	},
 	"authorId": "gCCjE9VL4fbbNBMgHZ8sbGkmkzo2",
@@ -7,14 +8,15 @@
 	"createdDate": 1701983805449,
 	"descriptionMarkdown": "A basic vertically tileable assembler layout for Advanced Circuits.\n\nEach segment requires 3 plastic per second, 3 copper wire assemblers and one Electronic circuit assembler(assuming all assemblers have the same level and upgrades)\n\nThis BP features mid-game fast belts and tier 2 assemblers but can be upgraded",
 	"fileName": "factorio_VGaDhFC4cO.png",
-	"image": {
+	"image":
+	{
 		"height": 420,
 		"id": "ES45g5D",
 		"type": "image/png",
 		"width": 539
 	},
 	"lastUpdatedDate": 1701983805715,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/production/advanced circuit (red)/",
 		"/general/tileable/",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "Advanced Circuits - Hexagon",
-	"favorites": {
+	"favorites":
+	{
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true,
 		"A63wwu5ioUSBV6PqOP8lfbLJyIc2": true,
 		"fwXxoN91hpZRVGqFNhqMsGUaZKq1": true

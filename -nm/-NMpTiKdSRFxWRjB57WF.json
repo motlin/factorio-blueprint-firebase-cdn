@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "auD9YeHoaRM94qGv2PzCHB31g3O2"
 	},
 	"authorId": "auD9YeHoaRM94qGv2PzCHB31g3O2",
@@ -7,7 +8,8 @@
 	"createdDate": 1674860750306,
 	"descriptionMarkdown": "This setup produces enough fuel for a total of 128 reactors (64 per side). It also recycles all the used fuel.\n\nI recommend having a separate faster setup to work up to the initial 40 U235 necessary to start Kovarex",
 	"fileName": "Factorio_2023_01_27_23_00_03_548.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "VZrIAZ0",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/production/uranium/"
 	],
 	"title": "Kovarex (128 Reactors) by chknsausage",
-	"favorites": {
+	"favorites":
+	{
 		"gDgX4de49wbL7ASlahMaidkarNG3": true
 	}
 }

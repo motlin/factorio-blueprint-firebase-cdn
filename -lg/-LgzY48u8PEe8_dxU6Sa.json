@@ -8,7 +8,8 @@
 	],
 	"numberOfFavorites": 12,
 	"title": "Fancy Flask Science Meter",
-	"favorites": {
+	"favorites":
+	{
 		"lEPYdC58rvhWCgVGvgeoUBREKXf2": true,
 		"MEfdCvaPLcYMLkIEHjFvojXGDpq1": true,
 		"qalzXkCASjZfm9nkkm8otRjrkT73": true,
@@ -22,12 +23,14 @@
 		"tOcmU8sv3XQiYh7FcXqT8ruM0Il2": true,
 		"Ap0rr7Cc9VQmOPkQDrL22h8OOxt2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "RRGjexHTMrX8M3MfFixGDYSQAf83"
 	},
 	"createdDate": 1560139289799,
 	"descriptionMarkdown": "Fancy lamp array to keep track of how much science is in the logistics network. This blueprint uses 50,000 science packs as its maximum saturation (the flask appears completely full if at least 50,000 packs of that particular types are present in the network). \n\n**IMPORTANT: The two roboports in this blueprint _MUST_ be connected to the logistics network that your science is stored in. If you don't store your science in the logistics network before loading into labs, this blueprint may not be useful to you.**\n\nOriginally I made it so each line of lamps was equally weighted, but I found that boring and decided that I'd make the area lit proportional to the remaining science in the network, so the weight for each lamp is as follows: \n[ (50,000 packs) / (85 lamps) ] ≈ 588.24 packs/lamp\n\nIn other words, the top part of the flask will empty/fill faster, while the lower parts will empty/fill more slowly, similar to how a real container of fluid would behave, thus achieving MAXIMUM AESTHETICS.\n\nIn the screenshot, the current science levels are:\n\n27k Automation (red)\n\n31k  Logistics (green)\n\n50k Military (gray)\n\n50k Chemical (blue)\n\n44k Production (purple)\n\n34k Utility (yellow)\n\n5.7k Space (white)",
-	"image": {
+	"image":
+	{
 		"height": 1013,
 		"id": "DDdCrRG",
 		"type": "image/png",

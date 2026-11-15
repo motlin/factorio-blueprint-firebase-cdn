@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cv2Vy1funWgvGtqA6v7xm1aq1Oj1"
 	},
 	"authorId": "cv2Vy1funWgvGtqA6v7xm1aq1Oj1",
@@ -7,20 +8,22 @@
 	"createdDate": 1689446307147,
 	"descriptionMarkdown": "Only input is water. You can tile it vertically (from the blueprint perspective) or put a 180 degree rotated copy on the right side for more power.",
 	"fileName": "Screenshot from 2023-07-15 14-20-30.png",
-	"image": {
+	"image":
+	{
 		"height": 1512,
 		"id": "mL22tF6",
 		"type": "image/jpeg",
 		"width": 2688
 	},
 	"lastUpdatedDate": 1689455388419,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/space-exploration/",
 		"/mods/krastorio/"
 	],
 	"title": "[SE+K2] 350 MW net production earlyish biomethanol power generation",
-	"favorites": {
+	"favorites":
+	{
 		"0ZhydnmD2bgIgXLcBYYEatFeq3p1": true
 	}
 }

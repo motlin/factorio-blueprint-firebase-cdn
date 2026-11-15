@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "awQvA8R7n0g6UssMsBCwhVy2HZq2"
 	},
 	"authorId": "awQvA8R7n0g6UssMsBCwhVy2HZq2",
@@ -7,7 +8,8 @@
 	"createdDate": 1631296384646,
 	"descriptionMarkdown": "When either liquid tank has a 10% difference between the other, a pump turns on to equalize it. It also bidirectionally increases pressure if needed.",
 	"fileName": "Fluid Balancer.png",
-	"image": {
+	"image":
+	{
 		"height": 748,
 		"id": "K0Qwwfb",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/oil processing/"
 	],
 	"title": "Oil Balancer",
-	"favorites": {
+	"favorites":
+	{
 		"UV2TL9zbiqVXbwF5hk1xPD4e5uj1": true
 	}
 }

@@ -1,6 +1,7 @@
 {
 	"title": "Sulphuric Acid U",
-	"author": {
+	"author":
+	{
 		"userId": "EFakilNB9dhwQ14hORqtSk2iUX82"
 	},
 	"authorId": "EFakilNB9dhwQ14hORqtSk2iUX82",
@@ -12,7 +13,8 @@
 	],
 	"descriptionMarkdown": "A compact chemical plant capable of using 2 blue belts of sulphur to make sulphuric acid. Tileable on one axis. Output on the same side as the inputs.",
 	"fileName": "CDzctNA.png",
-	"image": {
+	"image":
+	{
 		"height": 461,
 		"id": "fApSXCp",
 		"type": "image/png",

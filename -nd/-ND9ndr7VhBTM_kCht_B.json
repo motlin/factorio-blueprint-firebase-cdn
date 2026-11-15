@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "AcKfWsMd0mgRVh66JYG3kqS1cDu1"
 	},
 	"authorId": "AcKfWsMd0mgRVh66JYG3kqS1cDu1",
@@ -7,7 +8,8 @@
 	"createdDate": 1664481139366,
 	"descriptionMarkdown": "Attempt at UPS optimized Nuclear. Base is 2x8 reactors feeding into a tower of reactors-as-heat-pipe. Pump designs at base is designed to feed 12000 water/sec up each side of the tower. Each side of the tower is 118 heat exchangers connected with pumps feeding 2 turbines each.",
 	"fileName": "Screen Shot 2022-09-29 at 12.49.10 PM.png",
-	"image": {
+	"image":
+	{
 		"height": 1800,
 		"id": "wodzDzg",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "Nuke 24000water/s",
-	"favorites": {
+	"favorites":
+	{
 		"Y53fa5W3PDM0vI55fbJhbX9wcTy1": true
 	}
 }

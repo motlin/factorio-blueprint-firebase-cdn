@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "AT7RjoAEifTHhhwmjvAQSAVGCsu1"
 	},
 	"authorId": "AT7RjoAEifTHhhwmjvAQSAVGCsu1",
@@ -7,14 +8,15 @@
 	"createdDate": 1616407230337,
 	"descriptionMarkdown": "Vinnie Falco's blueprint rearranged:\nhttps://factorioprints.com/view/-L5H__PHK0Z5rJPYQnu9\n\n- Removal of elements not related to module manufacturing\n- Correction of the automatic module manufacturing element\n- Adding a splitter to avoid filtering inserters errors\n\nTo control the maximum number of modules to make, you just have to change the number in the constant combinator at the bottom of the blueprint",
 	"fileName": "factorio_jUoztXxsAh.jpg",
-	"image": {
+	"image":
+	{
 		"height": 935,
 		"id": "B23kOFQ",
 		"type": "image/jpeg",
 		"width": 609
 	},
 	"lastUpdatedDate": 1629036586137,
-	"numberOfFavorites": 12,
+	"numberOfFavorites": 10,
 	"tags": [
 		"/version/1,0/",
 		"/production/modules/",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Fully Automated Module T3",
-	"favorites": {
+	"favorites":
+	{
 		"m83kx0kZ4Qhf0VtRj6iHhJTCkFw1": true,
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true,
 		"B07QPYS9lVTbNhPVAoSlp8AUZjj2": true,

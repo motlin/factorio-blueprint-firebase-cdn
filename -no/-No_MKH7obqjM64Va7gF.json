@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YBLeegX852bB4RjPo4nRFa1iWPx2"
 	},
 	"authorId": "YBLeegX852bB4RjPo4nRFa1iWPx2",
@@ -7,7 +8,8 @@
 	"createdDate": 1705728890790,
 	"descriptionMarkdown": "To use this design for other items, simply change the requests in the requester chests and bring in the appropriate resources.  The combinators have been set to react to any material that shows up.\n\nThe furnaces are switched in pairs and relatively low numbers so you don't wind up with large amounts of items sitting in these chests doing nothing, but it would be easy enough to reprogram the numbers to create such a reservoir, if you'd like.\n\nThis rail system is right-side drive only and includes a circuit to force traffic exiting this block to yield to traffic on the main line.  ",
 	"fileName": "Train-Bot Iron Smelting.png",
-	"image": {
+	"image":
+	{
 		"height": 972,
 		"id": "mMG6fXY",
 		"type": "image/jpeg",

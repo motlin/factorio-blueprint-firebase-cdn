@@ -1,7 +1,8 @@
 {
 	"lastUpdatedDate": 1593197393075,
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Blue%20Circuits.jpg?alt=media&token=7d04ddb7-8625-4a69-a315-e218bde9401e",
-	"author": {
+	"author":
+	{
 		"userId": "IbpV4kn3HjMWyjZU8KMvIGLIPRH2"
 	},
 	"authorId": "IbpV4kn3HjMWyjZU8KMvIGLIPRH2",
@@ -16,7 +17,8 @@
 		"/version/0,17/"
 	],
 	"title": "Processing Unit Production (Blue Circuits)_Tileable v2",
-	"favorites": {
+	"favorites":
+	{
 		"DlDQaPx8ujeJ8YikPRR2vtLoGWu2": true,
 		"3pjXbdwrNaMRgmJnkWD6gjh7TSE3": true,
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true,
@@ -33,11 +35,12 @@
 	},
 	"createdDate": 1592938672284,
 	"descriptionMarkdown": "This is a compact, tileable blueprint to manufacture producing Processing Units (blue circuits) using perfect ratios. I like to keep my production units as vertically compact as possible. I prefer building directly from base materials rather than intermediate products whenever feasible. This keeps the overall base less complicated, and the ratios correct no matter what else your factory produces.\n\nAdvantages:\n1. Self contained: Only base materials are input. Does not place a load on existing green or red circuit supply, or require bus lanes for them.\n2. Compact: Contained to 15 tiles tall, by 43 tiles long.\n3. Tiles easily: Pre-configured to connect to the blueprint next to it.\n4. Perfect ratios: According to Factorio Calculator: https://kirkmcdonald.github.io/calc.html#data=0-17-60&min=2&belt=fast-transport-belt&items=processing-unit:f:20&ignore=plastic-bar,copper-plate,iron-plate,sulfuric-acid\n5. Capable infrastructure: All throughput taken into account. As built, inputs can sustain 4 tiles, yielding 90 items per minute.\n6. Upgradeable: Use upgrade planner to upgrade infrastructure and assemblers, yielding 112.5 items per minute from 3 tiles.\n7. Moduleable: Up to two speed modules per tier 2 assembler (135/min@3 tiles), or 1 speed module in tier 3 assemblers (112.5/min@2 tiles)\n\nDisadvantages:\n1. Electric poles are a bit of a rats nest\n2. Tier 3 assemblers with more than 1 speed module will overwhelm the infrastructure inside each tile, limiting their output.\n\nINPUTS: (from top to bottom)\n1. Red belt of Copper plate (25% use per tile)\n2. Red belt of Iron plate (15% u.p.t.)\n3. Yellow belt of Plastic bars (20% u.p.t.)\n4. Underground pipe of Sulfuric Acid (112.5/minute/tile)\n5. Red belt of Iron plate (15% u.p.t.)\n6. Red Belt of Copper plate (25% u.p.t.)\n\nOUTPUT:\n1. Top belt, 22.5 Processing Units per minute for each tile.\n\nThis is my first in a line of optimized blueprint releases. I welcome any and all feedback. Thank you, and enjoy!",
-	"image": {
+	"image":
+	{
 		"width": 1520,
 		"height": 604,
 		"id": "FhZlYRz",
 		"type": "image/jpeg"
 	},
-	"numberOfFavorites": 11
+	"numberOfFavorites": 13
 }

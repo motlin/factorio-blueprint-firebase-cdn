@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "MxXNf7MiXfevFddFv7zN3n4ILty2"
 	},
 	"authorId": "MxXNf7MiXfevFddFv7zN3n4ILty2",
@@ -7,7 +8,8 @@
 	"createdDate": 1696763112048,
 	"descriptionMarkdown": "This smelting array converts two blue belts of iron ore to about 0.8 red belts of steel.\n\n### Key features\n- Uses direct insertion for the intermediate step\n- 9 beacon coverage for the plate furnace\n- 10 beacon coverage for the steel bar furnace\n- Tiles at a 12° angle\n- Electric grid forms a skewed honeycomb pattern",
 	"fileName": "tilable_steel_smelter_v1_luziferius.png",
-	"image": {
+	"image":
+	{
 		"height": 1354,
 		"id": "aPQXJ11",
 		"type": "image/jpeg",

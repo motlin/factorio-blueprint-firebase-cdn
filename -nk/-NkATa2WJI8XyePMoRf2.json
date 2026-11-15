@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xgxS8bd6LUYcXqUSscda1ZP1mAJ2"
 	},
 	"authorId": "xgxS8bd6LUYcXqUSscda1ZP1mAJ2",
@@ -7,20 +8,22 @@
 	"createdDate": 1700999618977,
 	"descriptionMarkdown": "Early-game red+green science production. \nOutput 1/s each. \\\nInput: \\\nIron Ore 7.5/s (15 electric mining drills),  \nCopper Ore 2.5/s (6 drills), \\\nCoal 0.8/s (2 el. drills). \n",
 	"fileName": "изображение_2023-11-26_165217725.png",
-	"image": {
+	"image":
+	{
 		"height": 949,
 		"id": "bUgAgJn",
 		"type": "image/png",
 		"width": 780
 	},
 	"lastUpdatedDate": 1700999619358,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/science/",
 		"/general/early game/"
 	],
 	"title": "Red+Green science 1/s",
-	"favorites": {
+	"favorites":
+	{
 		"FRCaETjyxeTtATHVVGP9r1KleMy2": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}

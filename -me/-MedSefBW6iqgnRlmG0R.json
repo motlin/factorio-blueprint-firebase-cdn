@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "OaIGaVFxV6YZYlf146eDYPs9yPn2"
 	},
 	"authorId": "OaIGaVFxV6YZYlf146eDYPs9yPn2",
@@ -7,19 +8,21 @@
 	"createdDate": 1626340764556,
 	"descriptionMarkdown": "Combinator-less dual smelting",
 	"fileName": "image_2021-07-15_191844.png",
-	"image": {
+	"image":
+	{
 		"height": 933,
 		"id": "WN5UATF",
 		"type": "image/png",
 		"width": 159
 	},
 	"lastUpdatedDate": 1629189477179,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/counter/"
 	],
 	"title": "Basic Smart Smelting",
-	"favorites": {
+	"favorites":
+	{
 		"h9q5y1Fgz6Npoh4SCPxvMJrLPwu1": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6AZATWfbHKV9b7XL4hLWMi7JLn53"
 	},
 	"authorId": "6AZATWfbHKV9b7XL4hLWMi7JLn53",
@@ -7,7 +8,8 @@
 	"createdDate": 1675940598372,
 	"descriptionMarkdown": "Brick-like CityBlock design with 3-way junctions",
 	"fileName": "BrickBlock1232.png",
-	"image": {
+	"image":
+	{
 		"height": 838,
 		"id": "rz2T817",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/train/roundabout/"
 	],
 	"title": "Brick CityBlock v1",
-	"favorites": {
+	"favorites":
+	{
 		"dKfLsv9iWzdCAff2FlKJnxkmFPA2": true
 	}
 }

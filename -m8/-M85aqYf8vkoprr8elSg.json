@@ -1,13 +1,15 @@
 {
 	"descriptionMarkdown": "Kupferplatten Produktion für Krastorio 2 5400/min",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "ej6LD87",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"numberOfFavorites": 3,
-	"favorites": {
+	"favorites":
+	{
 		"N7vK5HH19aXdL17sCp3M9y4rWWc2": true,
 		"Ky36EGh64FWQR669RTe28GzW5ug2": true,
 		"N4DYD8higBTOlCgZXMLjaLcrgSw2": true
@@ -23,7 +25,8 @@
 		"/mods/other/"
 	],
 	"title": "Krastorio 2 - Kupferplatten 5400/min",
-	"author": {
+	"author":
+	{
 		"userId": "aUuzs7hH4oQIXU70yCEGkPrGH262"
 	}
 }

@@ -5,18 +5,21 @@
 		"/circuit/counter/"
 	],
 	"title": "Logic delay",
-	"author": {
+	"author":
+	{
 		"userId": "ZYy9Z0bqRTek5QV2hES3pd6KFDU2"
 	},
 	"descriptionMarkdown": "This is a logic delay.\n\nWhen input B is 0, output B stays at 0.\nWhen input B is 1, output B increments until it reach the trigger in the comparator ( A > ### ), then output B switch to 1.",
-	"image": {
+	"image":
+	{
 		"width": 784,
 		"height": 419,
 		"id": "R34QNWt",
 		"type": "image/png"
 	},
 	"fileName": "logic_delay.PNG",
-	"favorites": {
+	"favorites":
+	{
 		"kOht14bSMCc1Lz86TALpXSERIdV2": true,
 		"qJP1Pt2LIgOfWGVKnTNSRmOeeX42": true,
 		"YoKyEyYV12VwWZZB4UQx6csnKIR2": true,

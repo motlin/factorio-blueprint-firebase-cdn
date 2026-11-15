@@ -1,16 +1,18 @@
 {
 	"createdDate": 1584788201075,
 	"descriptionMarkdown": "480MW Nuclear Reactor",
-	"image": {
+	"image":
+	{
 		"id": "vOPEivi",
 		"type": "image/jpeg",
 		"width": 1084,
 		"height": 814
 	},
 	"lastUpdatedDate": 1624134225453,
-	"numberOfFavorites": 16,
+	"numberOfFavorites": 17,
 	"title": "480MW Nuclear Power Plant (2x2)",
-	"author": {
+	"author":
+	{
 		"userId": "Fu2XktNYXTbARRod2pl5pQkRjmb2"
 	},
 	"authorId": "Fu2XktNYXTbARRod2pl5pQkRjmb2",
@@ -21,7 +23,8 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"yJOCC51rvlQL14z34Yyg5yhLPwk2": true,
 		"7dk6MFzhm1RJLkBI04z5W7rYrMn2": true,
 		"5Ub17Yi9LuddPPMyRRczhMyaIx12": true,

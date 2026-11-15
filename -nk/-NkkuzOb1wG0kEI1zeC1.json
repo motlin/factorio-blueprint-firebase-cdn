@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "FqXFbNOxwrNpHTMf9tnsqeA0raT2"
 	},
 	"authorId": "FqXFbNOxwrNpHTMf9tnsqeA0raT2",
@@ -7,14 +8,15 @@
 	"createdDate": 1701627819682,
 	"descriptionMarkdown": "20.5 coal/s + 290 water/s = 18.2 plastic/s\n\n**Link:** https://redd.it/189zg5j",
 	"fileName": "20x_coal_to_plastic.png",
-	"image": {
+	"image":
+	{
 		"height": 1181,
 		"id": "tT400UC",
 		"type": "image/jpeg",
 		"width": 3072
 	},
 	"lastUpdatedDate": 1701666616798,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 5,
 	"tags": [
 		"/production/plastic/",
 		"/general/beaconized/",
@@ -22,7 +24,8 @@
 		"/general/tileable/"
 	],
 	"title": "Compact, tileable, beaconed coal liquefaction to plastic (20 coal to 18 plastic)",
-	"favorites": {
+	"favorites":
+	{
 		"Gfz4FiDxPEN6FJ93njTAAwy8Q7Y2": true,
 		"khLPe6WmLRMQMcimI8nXXVibBe63": true,
 		"YrO08DEKLHhSIOUc7akSQYD79uH2": true,

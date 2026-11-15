@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "dloazI6lTPcvIfa2RH96Z61tHU52"
 	},
 	"authorId": "dloazI6lTPcvIfa2RH96Z61tHU52",
@@ -7,12 +8,13 @@
 	"createdDate": 1518540385243,
 	"descriptionMarkdown": "Version 2 (4/21/2025) Updated for Space Age (but does not require it)\n\nThis facility consumes these resources:\n\n* Uranium ore (express belt)\n* Iron plates (requester chest)\n* Used up uranium fuel cell (requester chest)\n\nTo create these products\n\n* Uranium fuel cell (passive provider chest)\n* Split belt of U-235 and U-238\n* Surplus U-235 (passive provider chest)\n* Surplus U-238 (passive provider chest)\n\nFeatures:\n\n* Optimally beaconed\n* Can be tiled horizontally\n* Additional belts of uranium can be input from the side (shown)\n* Used up uranium fuel cell output is given priority (no backups)\n* Surplus U-238 is buffered automatically during the initial Kovarex bootstrapping phase\n* A spare requester chest is there to accept surplus U-235 and U-238 to speed up the bootstrapping process (player deposits these items manually)\n* No circuit logic\n\nThis work builds on ideas from vasek7 (forum user) and Garret Cyber (who posted this https://factorioprints.com/view/-KjmRXj1uY-0VKIPzJuB)",
 	"fileName": "uranium2.png",
-	"image": {
+	"image":
+	{
 		"id": "l7Ip1cL",
 		"type": "image/png"
 	},
 	"lastUpdatedDate": 1745237079801,
-	"numberOfFavorites": 426,
+	"numberOfFavorites": 427,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/production/uranium/",
@@ -23,7 +25,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "Complete Uranium Processing",
-	"favorites": {
+	"favorites":
+	{
 		"045KdRXaUxRheTe5vlrxfvnZlC22": true,
 		"IBRinJfWUuY2HOddGJjHvIyGIio2": true,
 		"ZpWafCHEFNbw3xulMwYkG4TcBgK2": true,
@@ -449,6 +452,7 @@
 		"3ZwgdwpcLsWb0KsRmrtSFUqHbhd2": true,
 		"ScxLLg6hVPQnH7WwI6Ujmw95COJ3": true,
 		"7He9MpeurRfUHcIJtG5Q8fgWrRo2": true,
-		"UmhxssEgVNgwctg7khYCXoP2QJ32": true
+		"UmhxssEgVNgwctg7khYCXoP2QJ32": true,
+		"yz2iN355AmcT1uuZRei0tuEclkE2": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "l4d5h0PYdKXwpRvjzWEzkDBBhah2"
 	},
 	"authorId": "l4d5h0PYdKXwpRvjzWEzkDBBhah2",
@@ -7,7 +8,8 @@
 	"createdDate": 1621287588161,
 	"descriptionMarkdown": "Monitors LTN status (demand to production) and outputs appropriate color on lamp.\n\nDefault setup: \n--------------\n- Red <= 0 trains\n- Yellow < 5 trains\n- Green >= 5 trains\n\nTrain size and item stack size can be setup a constant combinator near lamp.\n\nSignals:\n-------\nInput:\n- S - Item stack size. Not needed for liquids.\n- [item=cargo-wagon]/[item=fluid-wagon] - Number of wagons in common train\n- R - required number of trains to be available\n- Item to request (has to be put into *-T-C combinator). Can be put into constant combinator near lamp for quick indication.\n\nArithmetic combinators:\n- Item to request in the middle one\n- T - Total train volume\n- V - Wagon volume\n- C - Count of available trains\n\nHow to add new items:\n-------------------------\n1. Copy combinators column\n2. Connect *-T-C combinator input to substation with red wire (or input of same combinator)\n3. Set item in *-T-C combinator (in the middle)\n4. (Optional) Set item in the top constant combinator\n",
 	"fileName": "ltn-monitoring-dashboard.png",
-	"image": {
+	"image":
+	{
 		"height": 614,
 		"id": "xvg0GV7",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/ltn/"
 	],
 	"title": "LTN monitoring dashboard",
-	"favorites": {
+	"favorites":
+	{
 		"snMnQQzhg4doZihPXwfTbiOn5Kj2": true,
 		"qTPHEehZxVd75yPR3mz7UOmRUGc2": true,
 		"KfbDRv67nlVIqDg7mkq8W1wjpd03": true,

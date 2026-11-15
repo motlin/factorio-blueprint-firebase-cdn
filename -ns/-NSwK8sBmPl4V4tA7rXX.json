@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xOE6MW7wv0SEnGeaWANBKcNxtlt1"
 	},
 	"authorId": "xOE6MW7wv0SEnGeaWANBKcNxtlt1",
@@ -7,14 +8,15 @@
 	"createdDate": 1681418133065,
 	"descriptionMarkdown": "Fully automated, Just need robo network place and go!",
 	"fileName": "Uranium-LG-Fuel Cells.PNG",
-	"image": {
+	"image":
+	{
 		"height": 948,
 		"id": "ccyvvwc",
 		"type": "image/png",
 		"width": 403
 	},
 	"lastUpdatedDate": 1681419838051,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/uranium/",
 		"/power/kovarex enrichment/",
@@ -22,7 +24,8 @@
 		"/general/beaconized/"
 	],
 	"title": "235/238 Late Game Uranium enrichment into Fuel Cells",
-	"favorites": {
+	"favorites":
+	{
 		"hJDvVm5mPobg3rDiTy8KoX13TP03": true,
 		"PlWMNWnq9SW3pLmNVkpJaOxVOmU2": true
 	}

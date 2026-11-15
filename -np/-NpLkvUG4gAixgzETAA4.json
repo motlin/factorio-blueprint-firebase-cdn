@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uLAEAJEiE1gnwJshW9cfk9TOjUm1"
 	},
 	"authorId": "uLAEAJEiE1gnwJshW9cfk9TOjUm1",
@@ -7,19 +8,21 @@
 	"createdDate": 1706557683838,
 	"descriptionMarkdown": "CityBlock NEW GEN",
 	"fileName": "023.jpg",
-	"image": {
+	"image":
+	{
 		"height": 358,
 		"id": "ODilKxz",
 		"type": "image/jpeg",
 		"width": 504
 	},
 	"lastUpdatedDate": 1706557684061,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/belt/balancer/"
 	],
 	"title": "CityBlock NEW GEN",
-	"favorites": {
+	"favorites":
+	{
 		"GNbsWDnsFZXKep3FNDDr43QdULx2": true,
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true
 	}

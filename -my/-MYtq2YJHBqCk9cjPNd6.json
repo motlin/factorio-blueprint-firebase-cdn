@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QYtE3SyGX7UKDVqWC9LtLKfXb8I3"
 	},
 	"authorId": "QYtE3SyGX7UKDVqWC9LtLKfXb8I3",
@@ -7,7 +8,8 @@
 	"createdDate": 1619099400521,
 	"descriptionMarkdown": "This blueprint makes 3 washer MK01 to make Borax. As input  you use Raw Borax and water. The water is comming from the mod \"Deepwaterwell\" and the raw Borax has to be mined, but you can also use a waterpump and a lake.\nThe output from every Washer goes to a Electrolyzer MK01 wich is 1 washer on 1 electrolyzer and is thus balanced. The rest product (Taillings) is set in a PyTank 10Kl. \nThere are 3 electrolyzers needed to make Diborane for 1 Electrolyzer to make Borid Acid. The Hydrogen is made somewhere else or you need to make a factory for it yet.\nTo extend the factory you can use \"Balanced Production or Borid Acid part 2\" wich is without the tanks. Don't forget to connect the belt with Raw Borax, the pipes for taillings, Hydrogen and water. ",
 	"fileName": "Blueprint for Balanced Borid Acid production.png",
-	"image": {
+	"image":
+	{
 		"height": 945,
 		"id": "PfeTuRJ",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KwYhwNDXC1WNnlc9Bw5tF2eSSJl2"
 	},
 	"authorId": "KwYhwNDXC1WNnlc9Bw5tF2eSSJl2",
@@ -7,21 +8,23 @@
 	"createdDate": 1663522709484,
 	"descriptionMarkdown": "A 4-lane railway section that was created for the junction(see my prints).\nSupports two-way, two-lane traffic.\nThe plot is connected to the power grid and illuminated.\nThe train can change the \"lane\".\nThe recommended length of the train is no more than 10,\nwith a longer length, the train can occupy 3 sections at once,\nbut in 99% of cases this will not affect the capacity in any way.\n\nSpecifications: \n\n       Size: 148 x 28 (considering traffic lights);\n       Traffic: two-way, two-lane;\n       Recommended number of train elements: < 11;\n       Power grid: Yes;\n       Lighting: yes;\n       ",
 	"fileName": "прямой участок.png",
-	"image": {
+	"image":
+	{
 		"height": 284,
 		"id": "5K9ycsg",
 		"type": "image/png",
 		"width": 963
 	},
 	"lastUpdatedDate": 1663525549975,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/junction/",
 		"/train/roundabout/",
 		"/mods/vanilla/"
 	],
 	"title": "4-lane railway section.",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}

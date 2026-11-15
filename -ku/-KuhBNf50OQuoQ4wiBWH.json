@@ -2,14 +2,16 @@
 	"createdDate": 1506144258857,
 	"descriptionMarkdown": "This is an improved version of the rail crossing in \"Modular Train System - 2 Lane System - 1-4 Trains\".  This allows for two trains that are heading North+South or East+West to not interfere with each other.",
 	"fileName": "2 Lane Crossing.PNG",
-	"image": {
+	"image":
+	{
 		"height": 877,
 		"id": "PxofwAP",
 		"type": "image/jpeg",
 		"width": 968
 	},
 	"lastUpdatedDate": 1506173890022,
-	"author": {
+	"author":
+	{
 		"userId": "25pmNTXQolUqWzqgbSaGmuxcM5j1"
 	},
 	"authorId": "25pmNTXQolUqWzqgbSaGmuxcM5j1",
@@ -22,7 +24,8 @@
 		"/train/junction/"
 	],
 	"title": "Rail Junction for 2 Lane System - 1-4 Trains",
-	"favorites": {
+	"favorites":
+	{
 		"Snj46Jv7lRet3b9PCzUZtbKBc8R2": true,
 		"W5sMU6ALsLPdAj180IGEoCRpQLF3": true,
 		"5uzPrYgmOoYAJl9JxUDY9G36als2": true,

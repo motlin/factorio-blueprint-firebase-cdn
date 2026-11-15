@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "p6eZE7IAiGP0ELLSa2OauKA2QEo2"
 	},
 	"authorId": "p6eZE7IAiGP0ELLSa2OauKA2QEo2",
@@ -7,7 +8,8 @@
 	"createdDate": 1680725825840,
 	"descriptionMarkdown": "A nice, compact 2x2 reactor setup. \n\nFeatures:\n\n1. Anti-waste logic - Will only use reactor fuel when it actually needs to. Utilizes steam storage to create the necessary buffer. Already set up and ready to go, no configuration required.\n2. Max output of 489 MW for short bursts, 479 MW sustained (due to weirdness in steam production/usage numbers)\n3. Built-In roboports\n4. Inputs/outputs for water, fuel, and spent fuel are marked with constant combinators. Just delete these after hooking it up.",
 	"fileName": "2x2compactnuclearreactor.png",
-	"image": {
+	"image":
+	{
 		"height": 868,
 		"id": "rDkNwPm",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "2x2 Nuclear Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"sWLyNeioICbBy0PWImGhY3RUUoP2": true,
 		"qHAeORkpvSM6QeOKCxv6fruGEGR2": true,
 		"alBepV3YMSOZF6NGCKPgRQM3Txc2": true,

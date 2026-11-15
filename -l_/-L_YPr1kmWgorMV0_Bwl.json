@@ -5,7 +5,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Starter Military Mall",
-	"favorites": {
+	"favorites":
+	{
 		"Lfpy05C7AaccITL3Rkd8NClrGW82": true,
 		"JyPCmcQ1tAXcCMRWm5xPVmnXk0I2": true,
 		"5WBwlfihhCOj517eiGyCycwP1Wx1": true,
@@ -18,13 +19,15 @@
 		"IIIDV3MSzsZK8xWqNuNmcMq646N2": true,
 		"9opX576i6wUGdnOHah0TCWnVcEf1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "Zhp2ClaNipW2ocvvwkKVlLp6vwL2"
 	},
 	"authorId": "Zhp2ClaNipW2ocvvwkKVlLp6vwL2",
 	"descriptionMarkdown": "Simple early-game military-only mall.  Makes armour-piercing bullets, turrets and grenades.",
 	"fileName": "20190309170305_1.png",
-	"image": {
+	"image":
+	{
 		"id": "adJEJjF",
 		"type": "image/png",
 		"width": 625,

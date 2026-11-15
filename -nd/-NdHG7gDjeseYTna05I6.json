@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Dv8dCfkRdoN0u6ulB8ux8orG5sx2"
 	},
 	"authorId": "Dv8dCfkRdoN0u6ulB8ux8orG5sx2",
@@ -7,14 +8,15 @@
 	"createdDate": 1693597338587,
 	"descriptionMarkdown": "Tileable blueprint for Holmium Ingots productions. Uses Wide Beacons and T4 Speed and Productivity Modules.",
 	"fileName": "Screenshot_1.png",
-	"image": {
+	"image":
+	{
 		"height": 895,
 		"id": "wrKwPAR",
 		"type": "image/png",
 		"width": 434
 	},
 	"lastUpdatedDate": 1694683240895,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/mods/space-exploration/",
 		"/production/other/",
@@ -22,7 +24,8 @@
 		"/version/1,1/"
 	],
 	"title": "[SE] Holmium Ingot Production (0.9/s, tileable)",
-	"favorites": {
+	"favorites":
+	{
 		"89VDiczuK0N3yQ3NTV1Sl0SjNtF3": true,
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true,
 		"96scKksgGvSLlD12ApyoyA6CEFC3": true,

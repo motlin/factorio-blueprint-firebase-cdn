@@ -1,7 +1,7 @@
 {
 	"descriptionMarkdown": "My try on a 12 Reactor Setup.\n\nRatio is nearly perfect, only missing 1 Turbine for symmetrical Reasons :)\n\nIt´s designed to not waste Fuel, though you have to prime it manually for the first time. Simply wait until there are Fuel Cells in every Requester Chest, then quickly switch the Constant Combinator On and Off. (Must be Off by default)\n\nWater connects up and down on the Edges. You will need 16 Pumps to run this.\n\nFor those wondering, I´m using the Pumps from the Mod \"Inland Pumps\" by minno, because I don´t like to fiddle around with long Waterpipes or building Reactors on Seas. :)\n",
 	"lastUpdatedDate": 1551634672818,
-	"numberOfFavorites": 15,
+	"numberOfFavorites": 16,
 	"tags": [
 		"/mods/vanilla/",
 		"/power/nuclear/",
@@ -9,18 +9,21 @@
 		"/general/late game (megabase)/"
 	],
 	"title": "1.74 GW Nuclear Reactor by Bobanz",
-	"author": {
+	"author":
+	{
 		"userId": "GU3hGGMknLSgp69xjNqLP0lSvqC2"
 	},
 	"createdDate": 1551634571438,
 	"fileName": "screenshot-tick-20302695.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "e0vbrBd",
 		"type": "image/jpeg",
 		"width": 1920
 	},
-	"favorites": {
+	"favorites":
+	{
 		"vvV5qBDSXZel4Vj9VvWLwFdJAfd2": true,
 		"eeK13ksO87hJ3NagYGjQSCk0owB2": true,
 		"YgYNzKgKwjgzUroGD7r91srE4U72": true,

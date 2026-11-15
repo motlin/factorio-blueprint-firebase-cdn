@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2"
 	},
 	"authorId": "HbQl7zEmPyRh8mfr7DhJe31yP6R2",
@@ -7,14 +8,15 @@
 	"createdDate": 1687381878532,
 	"descriptionMarkdown": "Consumes 120 MW",
 	"fileName": "exprocket650pm.png",
-	"image": {
+	"image":
+	{
 		"height": 1298,
 		"id": "VwWgilt",
 		"type": "image/jpeg",
 		"width": 1765
 	},
 	"lastUpdatedDate": 1687382965609,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/belt based/",
 		"/general/tileable/",
@@ -25,7 +27,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Explosive Rocket - 650 / min",
-	"favorites": {
+	"favorites":
+	{
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	}
 }

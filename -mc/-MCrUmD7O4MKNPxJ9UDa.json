@@ -7,7 +7,8 @@
 	],
 	"title": "Slightly Off Solar field",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/UncomfortableSolarBlueprintPreview.PNG?alt=media&token=c54c4a9a-7b79-4d04-833f-f522f54015f6",
-	"image": {
+	"image":
+	{
 		"height": 1649,
 		"id": "pZSniLt",
 		"type": "image/jpeg",
@@ -18,10 +19,12 @@
 	"createdDate": 1595437687733,
 	"descriptionMarkdown": "Ratio: Terrible ( 0.89 ) \nCreated it because I was going for something aesthetically pleasing, but when the electrical overlay is selected.....",
 	"fileName": "UncomfortableSolarBlueprintPreview.PNG",
-	"favorites": {
+	"favorites":
+	{
 		"peoQfg1KaLRZWciQfsvVOz3ARRm1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "TfpBi7gHtShtZB0NHQaUcZiWA2T2"
 	}
 }

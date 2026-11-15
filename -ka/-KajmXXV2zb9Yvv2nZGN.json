@@ -1,6 +1,7 @@
 {
 	"fileName": "6digitdisplay.png",
-	"image": {
+	"image":
+	{
 		"height": 444,
 		"id": "YSe5eV7",
 		"type": "image/png",
@@ -14,7 +15,8 @@
 	],
 	"title": "6 Digit Display",
 	"numberOfFavorites": 9,
-	"author": {
+	"author":
+	{
 		"userId": "m7synM5a1IXRsoz2jXO6kDubEZL2"
 	},
 	"authorId": "m7synM5a1IXRsoz2jXO6kDubEZL2",
@@ -22,7 +24,8 @@
 	"createdDate": 1484712978873,
 	"descriptionMarkdown": "Displays an input up to 6 digits. Set the wire at the most top left arithmetic combinator and change the \"A\" input to the material of interest.",
 	"lastUpdatedDate": 1497704368722,
-	"favorites": {
+	"favorites":
+	{
 		"7N2X7HnNLFhOMRi1F7Dyq0hnEDL2": true,
 		"OQr4ANNgTchKJ1nHtc99xYa6spU2": true,
 		"BDBKS7yWSOPLvLcITYLYEXADZ9L2": true,

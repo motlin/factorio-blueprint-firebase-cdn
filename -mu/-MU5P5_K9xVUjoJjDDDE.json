@@ -1,6 +1,7 @@
 {
 	"fileName": "factorio_2021-02-21_22-03-33.png",
-	"image": {
+	"image":
+	{
 		"id": "fHD8fyx",
 		"type": "image/png",
 		"width": 1157,
@@ -11,7 +12,8 @@
 	"tags": [
 		"/train/loading station/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2"
 	},
 	"authorId": "gV45wzv9r7Rlc6uUCElRvxOjzZu2",
@@ -19,7 +21,8 @@
 	"createdDate": 1613941467598,
 	"descriptionMarkdown": "This is my solution to an age old artillery train problem: How do you get a single train to regularly patrol all available stations? The answer is using the new wireless signal transfer, which was recently introduced together with train limits, to remotely reset all stations after every roundtrip.\n\nTo accomplish this, the artillery loading station has an extra \"transmitter\" train, which [constantly paths to the station right in front of it](https://i.imgur.com/vroU2LS.jpeg). When the artillery train enters the loader, the station in front of the transmitter train is disabled and it repaths to any new station on the train network with the same name. Every [shooting place](https://i.imgur.com/RmY0oU3.jpeg) conveniently has one of these similary named stations and will register the train pathing to it through the new [\"Read train count\"](https://i.imgur.com/n9C62OZ.png) option on  the train station. This will generate a circuit signal, which triggers an R/S latch that deactivates the receiver station and activates the artillery station. Because the receiver station is now disabled, the transmitter train is forced to repath to the next receiver, which will repeat the process until all receivers are disabled and all artillery stations are enabled. Then, after stocking up on fuel and ammunition, the artillery train will drive to each artillery station in turn, resetting their R/S latches and exterminating adjacent biters in process. It will return to the loader station last, even though it's named the same as the shooting stations, because of the huge penalty applied by all the [dummy stations in front of it](https://i.imgur.com/bToiHyV.jpeg).",
 	"lastUpdatedDate": 1657294279534,
-	"favorites": {
+	"favorites":
+	{
 		"zeGfomS8BnYMK3pxPMypj49hA9Q2": true,
 		"G7AVZTGORqhmzYxCvvkPZNWxZ303": true,
 		"3Dnulhg7YzM68eaqqDQicars9DA3": true,

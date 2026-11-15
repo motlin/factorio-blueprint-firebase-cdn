@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "S6tvkuhDgbeW7MpFoAafMwhIhng1"
 	},
 	"authorId": "S6tvkuhDgbeW7MpFoAafMwhIhng1",
@@ -7,20 +8,22 @@
 	"createdDate": 1697389548767,
 	"descriptionMarkdown": "# Controlled 480MW Nuclear Reactor\nThis reactor features a steam cache to capture unused heat energy, allowing the reactor to only run to reheat and refill the cache, resulting in optimized use of fuel, which makes it very effective if power usage is way below the target capacity.\n\n## How to setup\n* Plop it down\n* Supply fuel cells via logistic networks.\n* Supply water via side connections (each input must be on a separate pump)\n\n## How it works\nThe logic consists of three parts:\n1) A timer clock counting down from 12k ticks (200s) which is the duration of the reactor burning one fuel cell, and heating up connected heat pipes. The clock is by default on value `-1` which represents an inactive reactor, causing a connected decider combinator to output an `A=1` signal, which is the first activation condition of \"not running\". The clock is reset to 12k and starting to countdown by the \"fuel cell\" signal, caused by the inserter sending the \"hand content\" in \"pulse mode\" when inserting a cell.\n2) A simple decider combinator, which compares the signal `S` to the value of Steam coming from the wired storage tanks caching the steam. If the Steam is below `S` it also sends a signal `A=1`, signaling the activation condition of \"steam low\".\n3) The fuel cells are supplied via logistic (or other means), from which 1 cell is buffered before insertion in the iron chest to ensure all reactors have a fuel cell. The amount of fuel cells in the iron chests are counted, which also produced an `A=1` signal if each reactor has one cell.\n\nA dedicated combinator checks for `A=3` and output an `I=1` for an impulse signal, which is used to trigger the fuel inserters. This could be rationalized out, but I did not bother :-)\n\nThis `I=1` condition means both 1) reactor not running and 2) steam is low and 3) fuel cells are ready.\nThis means other than supplying fuel cells before the reactor is first started, no special actions is required to set it up.",
 	"fileName": "2023-10-15 19_00_24-Factorio Blueprint Editor.png",
-	"image": {
+	"image":
+	{
 		"height": 1267,
 		"id": "IUIn1jP",
 		"type": "image/jpeg",
 		"width": 889
 	},
 	"lastUpdatedDate": 1697389549263,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/vanilla/"
 	],
 	"title": "Controlled 480MW Nuclear Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,
 		"wrZtA87VzbX4d9Xb0q7SmFbaUyl1": true
 	}

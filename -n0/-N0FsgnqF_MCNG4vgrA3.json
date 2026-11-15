@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8MormUvFJtMUgzLovhiODmdrnjU2"
 	},
 	"authorId": "8MormUvFJtMUgzLovhiODmdrnjU2",
@@ -7,21 +8,23 @@
 	"createdDate": 1650624482696,
 	"descriptionMarkdown": "After placing bp connect pipes with water to feed boilers, after few seconds running disconnect water pipes to restore original bp. Water from pressurizer will feed boilers in closed loop.",
 	"fileName": "128MWpowerplant.png",
-	"image": {
+	"image":
+	{
 		"height": 813,
 		"id": "zGopBuc",
 		"type": "image/png",
 		"width": 1283
 	},
 	"lastUpdatedDate": 1650624483417,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/other/",
 		"/version/1,0/",
 		"/power/steam/"
 	],
 	"title": "128MW Water PowerPlant (248k mod)",
-	"favorites": {
+	"favorites":
+	{
 		"W3SObEod8PVZM2Df2YH8ySJKtF02": true,
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true
 	}

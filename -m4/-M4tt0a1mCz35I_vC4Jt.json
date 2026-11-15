@@ -1,6 +1,7 @@
 {
 	"fileName": "11111111.png",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1592,
 		"height": 720,
@@ -8,7 +9,8 @@
 	},
 	"numberOfFavorites": 6,
 	"title": "Small Green Circuit factory (24 beacons)",
-	"favorites": {
+	"favorites":
+	{
 		"XRA7ZAydkXgzghVpJvpwogwP7Ok1": true,
 		"67Gi2OjTY8RABYYUJd0Ln50u2vd2": true,
 		"SOvRIpJ9wRTBCNhLCYb6krqgn4U2": true,
@@ -17,7 +19,8 @@
 		"NzinW3ImrSOidr50COVDjViOqUk2": true
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/11111111.png?alt=media&token=83aa7095-649d-47b3-87c9-b80616397638",
-	"author": {
+	"author":
+	{
 		"userId": "qL1BdS5UyvT3Fe8UjlxCpQpgQXW2"
 	},
 	"authorId": "qL1BdS5UyvT3Fe8UjlxCpQpgQXW2",

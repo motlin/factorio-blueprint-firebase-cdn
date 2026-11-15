@@ -7,7 +7,8 @@
 		"/production/advanced circuit (red)/"
 	],
 	"title": "Chip Plant",
-	"image": {
+	"image":
+	{
 		"height": 1146,
 		"id": "8f2eZtu",
 		"type": "image/jpeg",
@@ -15,14 +16,16 @@
 	},
 	"lastUpdatedDate": 1593386281404,
 	"numberOfFavorites": 2,
-	"author": {
+	"author":
+	{
 		"userId": "uMw2umSK3oRGbq68p8fE8xJLsmO2"
 	},
 	"authorId": "uMw2umSK3oRGbq68p8fE8xJLsmO2",
 	"createdDate": 1593386281136,
 	"descriptionMarkdown": "This is my plant to make CPUs. It's intended to be built early-mid game and then grow with you.\nIt stores Green, Red, and Purple chips. ",
 	"fileName": "Chip Plant.jpg",
-	"favorites": {
+	"favorites":
+	{
 		"mgzaB559GKQRL7QtiME6MluIubD2": true,
 		"8Vj5UFUjY4Pg5EbhgtrsDA4zMVX2": true
 	}

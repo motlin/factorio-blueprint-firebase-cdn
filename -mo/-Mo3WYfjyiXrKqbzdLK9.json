@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "75tyHRAZpZfxF9PpEttYW8xuo4v2"
 	},
 	"authorId": "75tyHRAZpZfxF9PpEttYW8xuo4v2",
@@ -7,7 +8,8 @@
 	"createdDate": 1636458445766,
 	"descriptionMarkdown": "**[EN]** A simple automatic switch of power grids, if anyone is interested, the principle of it's work described below.\n\nConstant combinator sends a signal to the decider combinator (DC) every tick in which the length of the playing day is indicated, which  is a condition for resetting it self. The lower DC reads the signal and switches on the connection when dawn is reached. Therefore, put it at start of night. \n\n**[RU]** Простой автоматический переключатель энергосетей если кому интересно ниже описан принцип роботы.\n\nПостоянный комбинатор выдает сигнал на сравнивающий комбинатор (СК) каждый тик в котором указана тротяжённость игрового дня, который в свою очередь является условием сбороса. Нижний СК считывет сигнал и по достижению рассвета включает соединение. Потому ставить лучше в начале ночи.\n",
 	"fileName": "APWS.png",
-	"image": {
+	"image":
+	{
 		"height": 222,
 		"id": "ueNFlX0",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/general/mid game/"
 	],
 	"title": "Automatic power switch / Автоматический переключатель энергосетей",
-	"favorites": {
+	"favorites":
+	{
 		"qJP1Pt2LIgOfWGVKnTNSRmOeeX42": true
 	}
 }

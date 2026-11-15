@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,21 +8,23 @@
 	"createdDate": 1679111705354,
 	"descriptionMarkdown": "This junction is 4-lane right-hand traffic.\n\n100x100 ctiyblock size\n\nRoundabouts are simple and convenient, but left-turning vehicles cannot pass oncoming left-turning vehicles, and U-turning trains stop trains coming from all directions. \n\nSo use it when you want to increase throughput.",
 	"fileName": "スクリーンショット 2023-03-18 125128.png",
-	"image": {
+	"image":
+	{
 		"height": 850,
 		"id": "WHHHj2C",
 		"type": "image/jpeg",
 		"width": 1537
 	},
 	"lastUpdatedDate": 1679139909413,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/train/junction/",
 		"/train/roundabout/",
 		"/train/right-hand-drive/"
 	],
 	"title": "X-junction 4-lane RHD",
-	"favorites": {
+	"favorites":
+	{
 		"mgraluTq2MX15wqUKCpG1qJLq6v1": true
 	}
 }

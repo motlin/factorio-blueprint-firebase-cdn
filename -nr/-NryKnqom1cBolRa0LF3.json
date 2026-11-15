@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "orIvJo1lmsdG8aiGDWyE04XtNf62"
 	},
 	"authorId": "orIvJo1lmsdG8aiGDWyE04XtNf62",
@@ -7,7 +8,8 @@
 	"createdDate": 1709369147184,
 	"descriptionMarkdown": "Simple 5 Cell (1 Combinator, 2 Decider, 2 Arithmetic) Clock\nAnd a version with a traffic light system\n\nPassing any signal in on the red line resets the clock (clock wont count up til all values = 0)\n\nThe line counts up, when c=s the clock is stopped.",
 	"fileName": "asdasdwvbtyrrnr.png",
-	"image": {
+	"image":
+	{
 		"height": 523,
 		"id": "PsRV1Dp",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Resetable Countdown Clock",
-	"favorites": {
+	"favorites":
+	{
 		"XM7y0B8i81dIrOKaj80YN5xMuYp2": true
 	}
 }

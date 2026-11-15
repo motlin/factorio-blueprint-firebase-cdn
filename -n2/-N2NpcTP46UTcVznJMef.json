@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "LTYzK8Bt7hQAWTQb5aZEy3OWy752"
 	},
 	"authorId": "LTYzK8Bt7hQAWTQb5aZEy3OWy752",
@@ -7,7 +8,8 @@
 	"createdDate": 1652905379857,
 	"descriptionMarkdown": "I created this after some messing around and with some other people's suggestions on Reddit, I finally came to this design.\nI am sure I am not the first one to create something like this.\n\nThis will take under 1 compressed blue belt ore as input and produce more than 1 compressed blue belt out. The end splitter is to resolve an issue with gaps on the lanes when testing.",
 	"fileName": "Final result.png",
-	"image": {
+	"image":
+	{
 		"height": 360,
 		"id": "tArJaqj",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/smelting/"
 	],
 	"title": "45/s Ore Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"lMPRklTqYjWsHuLAiXuT390ESuP2": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"Bn2zm0kWCjMgBmCfGedoE0JKncC3": true,

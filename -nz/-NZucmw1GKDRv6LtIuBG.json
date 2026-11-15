@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "cCRAZPO1MIdNKVRbD4wAdRkjvpz1"
 	},
 	"authorId": "cCRAZPO1MIdNKVRbD4wAdRkjvpz1",
@@ -7,7 +8,8 @@
 	"createdDate": 1688905920615,
 	"descriptionMarkdown": "For operating needs connecting to logistics network.\nDont forget about fluids. Just connect tanks to drone station to prevent attempts of assemblers to craft these fluids.\nAlso choose overflow chest position(behind right) in every crafting combinator.\nCan craft any item if you provide ingridients.\nAlso can craft ingridients, and ingridients for ingridients with more lanes of assemblers. Most of them, problems just with ingridients that requires fluid. There is one pipe with tank.\nTo start input items and number of needed item to constant combinators on top.\nThere is also blueprints to increase number of assemblers. First horizontal lane crafts items from constant combinators, second lane crafts ingridients for items, third lane crafts ingridients for previous ingridients. Just add lanes and assemblers how much you need.\nPoles on the left side shows ingridients that assemblers need.\nSome examples in the book.\nMade in modded game k2se. But must work with just Crafting combinator Xeraph's Fork.\nEdit 10.07.2023. fixed wires",
 	"fileName": "Autocrafter.png",
-	"image": {
+	"image":
+	{
 		"height": 833,
 		"id": "0qScZWS",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/other/"
 	],
 	"title": "Modular Autocrafter/Mall (Crafting combinator)",
-	"favorites": {
+	"favorites":
+	{
 		"zVVk7GVeblcAwWqO9OFmYlDiuh32": true
 	}
 }

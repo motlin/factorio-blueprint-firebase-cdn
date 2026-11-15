@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "BWjSRdrrNvRlR9dUmhoBD1uyqyq2"
 	},
 	"authorId": "BWjSRdrrNvRlR9dUmhoBD1uyqyq2",
@@ -7,7 +8,8 @@
 	"createdDate": 1671962788126,
 	"descriptionMarkdown": "Outputs the number of items that have been read on the belt as an I Signal on the top-left decider combinator.  Probably best to take the output from the green output.\n\nAny positive signal sent into the arithmetic combinator on the bottom will reset the counter.",
 	"fileName": "factorio_1KLxcSovIY.png",
-	"image": {
+	"image":
+	{
 		"height": 189,
 		"id": "YxI4eNy",
 		"type": "image/png",

@@ -1,7 +1,8 @@
 {
 	"descriptionMarkdown": "# Modular Rail Infrastructure Notebook\n\n*These are a set of Chunk-Alligned blueprints I put together in order to speed up the process of laying down railroad over long distance or in a specific way, while still making it look organized. All of these designs are based on a two-rail, right-hand-drive setup. They are not perfect, may have inefficient pathing, and will probably be a bit confusing at first, so I've organized them by number of rail connections and their function. Please note that these are only infrastructure tracks, and do not include stops and stations, only the space for you to add them yourselves.*\n\nRails included as follows: **1 Nub, 7 I-Tracks, 10 L-Tracks, 28 T-Tracks, 12 X-Tracks.**\nThey will be named **Nubs, Railways, Corners, Junctions,** and **Rail Hubs,** respectively.\nAll tracks will have big electric poles in their center and on every chunk-alligned corner, to assist with their placement and help carry power over the tracks.\n\n### Rail Types\nTracks that are labeled **Omega** will have full roundabouts, and only straight interior rails. This is one of the more stable designs for allowing multiple trains through an area, as the paths in the space are minimal.\n\nTracks that are labeled **Radial** will have full roundabouts, but no interior rails. These provide a good space for putting small contraptions, such as a turret along the tracks to protect trains or seal off areas.\n\nTracks that are labeled **Structural** will have no roundabout, and instead connect directly to their destination in a short route. These type of tracks are harder to make compact path systems for, so unless you manually edit the pathing, trains will prefer to only cross more intricate tracks when no others are passing through.\n\nTracks that are labeled **Hybrid** will share features from both radial and structural design, meaning that there will be direct paths as well as a roundabout for turning around.\n\nTracks that are labeled **Wide** will have partial roundabouts, opening up a small area akin to radial tracks, without allowing trains to turn around in them.\n\n### Special Tracks\n**Funnel** tracks will allow entrance from any side of the track, but will only allow exiting in specific directions. The input and output sides are easily distinguishable because the input sides don't have double tracks. These kind of tracks are useful for converging trains together and sending them in a specific direction.\n\n**Loop** tracks have unique roles. Sides of the track will either be active or inactive, so to speak. Active sides will connect to all other sides of the track. Inactive tracks will not connect to each other. These are relatively advanced tracks with extra control in mind for more intricate networks. Proper use of these tracks may increase the time it takes to reach a destination, but will drastically reduce the frequency of traffic jamming in cluttered networks.\n\n*Please note that when entering the string to receive the book, all of the blueprints will be oriented in the directions they were designed from. Funnel and loop tracks that are labeled with As, Bs, and Cs will be labeled in such a way that the 'functional' side of the track is on either the left, top, or right side, in that order. What I mean by this is that all T-tracks will be closed on their bottom side by default, therefore A-loops will connect both the top and right side to the left, but not to each other. Similarly, BC-funnels will allow exiting from both the top and right. L-tracks are oriented top-to-right, which means the top side will be A, and the right will be B.*\n*Hope that's not too confusing.*",
 	"fileName": "Notebook 2.png",
-	"favorites": {
+	"favorites":
+	{
 		"PNahE7MYINbZcsH7CSjNF510Rm23": true,
 		"KUafRsGImnQqqGD9L0EM5Lcn5CC2": true,
 		"j099BfaxjlgSY5LxT4SGByYDH7J2": true,
@@ -43,14 +44,15 @@
 		"7ARTnerT29Z6Gttdt7wxIPBiEPd2": true
 	},
 	"createdDate": 1551267560528,
-	"image": {
+	"image":
+	{
 		"height": 800,
 		"id": "vpiMfkP",
 		"type": "image/png",
 		"width": 600
 	},
 	"lastUpdatedDate": 1551267561274,
-	"numberOfFavorites": 36,
+	"numberOfFavorites": 39,
 	"tags": [
 		"/general/mid game/",
 		"/general/tileable/",
@@ -61,7 +63,8 @@
 		"/mods/vanilla/",
 		"/train/track/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "yllaLFiFTEQviErvAYBWARD6TCH2"
 	},
 	"authorId": "yllaLFiFTEQviErvAYBWARD6TCH2",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "TwJJiD8kS8dQLNBj1l6ekOmBhsA3"
 	},
 	"authorId": "TwJJiD8kS8dQLNBj1l6ekOmBhsA3",
@@ -7,7 +8,8 @@
 	"createdDate": 1625695970253,
 	"descriptionMarkdown": "Produce glass from stone",
 	"fileName": "glass.png",
-	"image": {
+	"image":
+	{
 		"height": 1247,
 		"id": "e7sMRK5",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/mods/other/"
 	],
 	"title": "15 Glass/sec Space Exploration",
-	"favorites": {
+	"favorites":
+	{
 		"LDmC29ig7xa2XCTSeXV7OMUpBk32": true,
 		"umyRg5N97jM8Ja5FdwrVvcG6Phn2": true
 	}

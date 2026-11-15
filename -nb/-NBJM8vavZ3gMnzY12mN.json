@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "p4da3ucwkUeGic92Jo6dhqV36xq2"
 	},
 	"authorId": "p4da3ucwkUeGic92Jo6dhqV36xq2",
@@ -7,20 +8,22 @@
 	"createdDate": 1662493958102,
 	"descriptionMarkdown": "A set of books containing left-hand-drive chunk-aligned modular rail prints. The top level book is divided into multiple sub-books for different rail sets. There are both cardinal and diagonal segments and the common junctions between these. 4-way intersections are modelled on roundabouts (sorry!) and some of the 3-way intersections and corners are stripped down from these.",
 	"fileName": "modular-rail.png",
-	"image": {
+	"image":
+	{
 		"height": 1328,
 		"id": "HceQq4A",
 		"type": "image/jpeg",
 		"width": 1620
 	},
 	"lastUpdatedDate": 1662493958882,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/train/left-hand-drive/",
 		"/general/chunk aligned/"
 	],
 	"title": "LHD chunk-alighed modular rail",
-	"favorites": {
+	"favorites":
+	{
 		"iK2kVinIQQP3vx2H1Q2yKX62JEB2": true,
 		"lKhIUjkcuTOnnhpASMqaZUYLl7K2": true,
 		"kD0H6rQl9HMXxYT6EYwZOMB8N1l1": true,

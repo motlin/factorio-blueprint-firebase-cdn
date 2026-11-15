@@ -7,7 +7,8 @@
 		"/general/chunk aligned/"
 	],
 	"title": "3 by 3 chunk city block with roboponts and global wiring",
-	"favorites": {
+	"favorites":
+	{
 		"hilMNUIQFcNMKAWivKHZLkym79x1": true,
 		"KUafRsGImnQqqGD9L0EM5Lcn5CC2": true,
 		"fXo0DalBXEZa0RYnTmPx7jY39cy2": true,
@@ -19,14 +20,16 @@
 	"authorId": "bO74i4JFcQX2koTQendb54KNuUg2",
 	"descriptionMarkdown": "3 by 3 chunks, 96x96 tiles block surrounded by large power poles (including both red and green wires) and covered with roboports. It has an absolute reference point, so it's really easy to plop down!",
 	"fileName": "cityblock.png",
-	"image": {
+	"image":
+	{
 		"type": "image/png",
 		"width": 1893,
 		"height": 1905,
 		"id": "8lMHbBL"
 	},
-	"numberOfFavorites": 6,
-	"author": {
+	"numberOfFavorites": 7,
+	"author":
+	{
 		"userId": "bO74i4JFcQX2koTQendb54KNuUg2"
 	}
 }

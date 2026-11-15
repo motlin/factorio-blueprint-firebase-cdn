@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "22CUR0i7BVdVh75n8q2Tfc7LfgQ2"
 	},
 	"authorId": "22CUR0i7BVdVh75n8q2Tfc7LfgQ2",
@@ -7,7 +8,8 @@
 	"createdDate": 1616856307884,
 	"descriptionMarkdown": "Based on Kitchs's \"On rails\" series design, this unloading station grabs only the items needed by the station and up to an inputed amount.\nUse the constant combinator to request items per minute.\n\nThis is intended to work with https://factorioprints.com/view/-MWo4_vi7zuzR4Hn5e9K\n\nOriginal design here https://pastebin.com/kt0nudS8",
 	"fileName": "filtered unloading.JPG",
-	"image": {
+	"image":
+	{
 		"height": 619,
 		"id": "Q4GXx0l",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/train/right-hand-drive/"
 	],
 	"title": "Unloading station with filtered inserters",
-	"favorites": {
+	"favorites":
+	{
 		"pmUKxGbhJQZckhG2WfhhKsj2CEj2": true
 	}
 }

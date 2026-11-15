@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "dWDS6NEwpAdLurpeBt6knu7SZmh2"
 	},
 	"authorId": "dWDS6NEwpAdLurpeBt6knu7SZmh2",
@@ -7,21 +8,23 @@
 	"createdDate": 1625541510275,
 	"descriptionMarkdown": "Balances two sets of two belts in opposite directions. Used for bidirectional buses.",
 	"fileName": "lingow2x2lanerevolver.png",
-	"image": {
+	"image":
+	{
 		"height": 256,
 		"id": "IhCz7Yy",
 		"type": "image/png",
 		"width": 640
 	},
 	"lastUpdatedDate": 1625542067835,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/vanilla/",
 		"/belt/balancer/",
 		"/belt/transport belt (yellow)/"
 	],
 	"title": "Bidirectional lane balancer",
-	"favorites": {
+	"favorites":
+	{
 		"cHpWXYhuuVaIUSn4mfxCnHpxnm82": true
 	}
 }

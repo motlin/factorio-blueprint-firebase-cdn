@@ -10,14 +10,16 @@
 	"descriptionMarkdown": "Adapted and collated from Fsctorio wiki and Reddit in  to a single Blueprint book.\nContains Yellow, Red and Blue versions of:\n\nSmart Lane Balancer (uses green wires and logic to balance a belt with two different materials on it, ensures that the two materials remain separate, only works with a 100% full input belt), Input Balanced, Output Unbalanced.\n\nTwo-lane balancer (one resource, angled), Input Unbalanced, Output Balanced.\n\nTwo-lane balancer (one resource, straight), Input Unbalanced, Output Balanced.\n\nOne-lane balancer (one resource, angled), Input Unbalanced, Output Balanced.\n\nOne-lane balancer (one resource, straight), Input Unbalanced, Output Balanced.\n\n\n\n",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Schema.png?alt=media&token=d2553a46-21c7-4c0a-8b56-cf25c9bf6cf4",
 	"fileName": "Schema.png",
-	"image": {
+	"image":
+	{
 		"id": "gO8XPdK",
 		"type": "image/jpeg",
 		"width": 2560,
 		"height": 1440
 	},
 	"numberOfFavorites": 118,
-	"favorites": {
+	"favorites":
+	{
 		"vXU1VRT2yRSugEJ6JopRfl6rsOI3": true,
 		"jOvpvuo4rDf5zBCGDu2eMJDBSY22": true,
 		"PczJIn3p4qbuG9bCkOvfYmI1qfg1": true,
@@ -137,7 +139,8 @@
 		"LrlVv6VD8SfGhfjjvoiSJSrPsax2": true,
 		"N7r6nPeEV4MBhOl85TYqluK6WUO2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "w3n6GKMYYETPaPpZ2PlScjOb7q43"
 	},
 	"authorId": "w3n6GKMYYETPaPpZ2PlScjOb7q43",

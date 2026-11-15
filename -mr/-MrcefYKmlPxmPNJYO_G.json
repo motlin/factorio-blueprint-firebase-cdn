@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "NSO9RG9gkPQKHW23HElMQ5byg5i2"
 	},
 	"authorId": "NSO9RG9gkPQKHW23HElMQ5byg5i2",
@@ -7,14 +8,15 @@
 	"createdDate": 1640286042377,
 	"descriptionMarkdown": "Small beacon producer. You can expand it to the right if you want. Also you can swap the requester chests for belts unless you want it like that.",
 	"fileName": "2021-12-23.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "RNN7a6y",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1640286042705,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 0,
 	"tags": [
 		"/general/compact/",
 		"/general/tileable/",

@@ -1,13 +1,15 @@
 {
 	"lastUpdatedDate": 1589627101640,
-	"author": {
+	"author":
+	{
 		"userId": "FA4Pif3rREQ4ZKjOYjexXVcqp6G3"
 	},
 	"authorId": "FA4Pif3rREQ4ZKjOYjexXVcqp6G3",
 	"createdDate": 1589627101314,
 	"descriptionMarkdown": "Tileable red circuit build blueprint.\n\nInput:\n- full blue belt green circuits\n- full blue belt plastic\n- 70% blue belt copper plates\n\nOutput:\n- 30 red science/sec\n\n8 speed module beaconed build that can share beacons between rows of the blueprint.\nAll assemblers are using 4 production modules.",
 	"fileName": "Screenshot from 2020-05-16 13-01-17.png",
-	"image": {
+	"image":
+	{
 		"width": 1549,
 		"height": 785,
 		"id": "hTk9omP",
@@ -22,7 +24,8 @@
 		"/general/beaconized/"
 	],
 	"title": "Beaconed 30/s red circuit build",
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"nXWEE1cr1paatsuIc6xPDCZg89s1": true
 	}

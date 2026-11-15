@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4nSbC5nyGKb0RH5WHXdGuCQBFiE3"
 	},
 	"authorId": "4nSbC5nyGKb0RH5WHXdGuCQBFiE3",
@@ -7,7 +8,8 @@
 	"createdDate": 1651031440459,
 	"descriptionMarkdown": "Modular 7-segment LED/LAMP display with no leading zeros and in color.\n\nCan display in decimal or hexadecimal - change % and / to 16  (from 10) to display in hex.\n\nSet color output in right-top constant combinator.\n\n(Photo shown in hex, 0x1AF i.e. 431)\n",
 	"fileName": "factorio-7-led-2.png",
-	"image": {
+	"image":
+	{
 		"height": 939,
 		"id": "dClpYXu",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 	],
 	"title": "Modular 7-segment numerical LED/LAMP display with no leading zeros and in color",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/factorio-7-led-2.png?alt=media&token=e0a94e44-2735-4008-b75e-40924dd5de5f",
-	"favorites": {
+	"favorites":
+	{
 		"b2DCQgYFTMUjmlzHtmik11jSnQh2": true,
 		"qTPHEehZxVd75yPR3mz7UOmRUGc2": true
 	}

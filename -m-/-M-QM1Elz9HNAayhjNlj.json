@@ -1,5 +1,5 @@
 {
-	"numberOfFavorites": 21,
+	"numberOfFavorites": 20,
 	"tags": [
 		"/production/mall (make everything)/",
 		"/production/robots/",
@@ -12,7 +12,8 @@
 	"createdDate": 1581006988441,
 	"fileName": "mall018long.png",
 	"lastUpdatedDate": 1590136872078,
-	"favorites": {
+	"favorites":
+	{
 		"pCPhKyzy7sVlkrK2TGN2jkNQHq12": true,
 		"N382F0QaJFU620TkYGXjAHPQqeM2": true,
 		"9Tlm1iyFxuQis3YPeZ7B07tYIHY2": true,
@@ -35,11 +36,13 @@
 		"nDgyJXwwaLN4N4fsEf4Do2BpJ2j2": true
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/mall018long.png?alt=media&token=2960b398-e96b-4291-9a77-f391a16bb641",
-	"author": {
+	"author":
+	{
 		"userId": "Y9pLrcdrVOV2v7nOPNsvZkfuC4k1"
 	},
 	"descriptionMarkdown": "This is my personalized mall. All the things you can place on the ground can be taken from this mall, from early game to late game. Usable for robots, every item they need can be taken from provider chests.\n\nInput is shown in the blueprint with filter inserters, just remove these.\n\nYou have to attach water and lubricant yourself. There is a request chest for iron ore, wood and batteries.\n\nFeel free to request or give feedback.",
-	"image": {
+	"image":
+	{
 		"id": "wY1TQI7",
 		"type": "image/jpeg",
 		"width": 1911,

@@ -5,7 +5,8 @@
 	"createdDate": 1505459249120,
 	"descriptionMarkdown": "Book of Scientific Packages that are supplied through the logistics network.\n\nPicture is a Purple Science Package.\n\nThe Black (Military) Package will be delivered later.",
 	"fileName": "Scientific packages.png",
-	"image": {
+	"image":
+	{
 		"height": 1064,
 		"id": "dQo1Y97",
 		"type": "image/png",
@@ -18,11 +19,13 @@
 		"/version/0,15/"
 	],
 	"title": " Scientific packages",
-	"author": {
+	"author":
+	{
 		"userId": "pz94QEKaLzcQvzRzajsLudZaDY02"
 	},
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"ZSnsZCTyfhNEYQDD7RFeWKP11Bs2": true
 	}
 }

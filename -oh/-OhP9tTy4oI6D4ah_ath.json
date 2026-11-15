@@ -1,12 +1,14 @@
 {
-	"author": {
+	"author":
+	{
 		"displayName": "Dominik Brzęcki",
 		"userId": "zrtuAEgfBUS5ZhXHrzRi7ZEJZh43"
 	},
 	"blueprintString": "braksznurka",
 	"createdDate": 1766744365393,
 	"descriptionMarkdown": "zautomatyzowana produkcja każdego składnika",
-	"image": {
+	"image":
+	{
 		"id": "lQ6Fshs",
 		"type": "image/png"
 	},
@@ -16,7 +18,8 @@
 		"/belt/prioritizer/"
 	],
 	"title": "zautomatyzowana produkcja ",
-	"favorites": {
+	"favorites":
+	{
 		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true
 	}
 }

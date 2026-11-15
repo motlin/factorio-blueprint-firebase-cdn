@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sUWQ7vYSDZXIMqDCM8Wt1siy42r1"
 	},
 	"authorId": "sUWQ7vYSDZXIMqDCM8Wt1siy42r1",
@@ -7,20 +8,22 @@
 	"createdDate": 1678253182878,
 	"descriptionMarkdown": "tileable smelter with 6 inputs and outputs.",
 	"fileName": "image_2023-03-07_232551220.png",
-	"image": {
+	"image":
+	{
 		"height": 1008,
 		"id": "qPoWpO3",
 		"type": "image/jpeg",
 		"width": 1897
 	},
 	"lastUpdatedDate": 1678253182997,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/smelting/",
 		"/general/tileable/"
 	],
 	"title": "Tileable Super Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"TTNQCmIpbxejtnvZoqkNrvcnznU2": true,
 		"SgrhmMrDamhOR5rANrbYyqcQOUG3": true
 	}

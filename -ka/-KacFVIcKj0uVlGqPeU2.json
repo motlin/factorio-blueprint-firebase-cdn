@@ -8,7 +8,8 @@
 		"/version/0,14/"
 	],
 	"title": "Vanilla Train Counter",
-	"author": {
+	"author":
+	{
 		"userId": "aS5uA2ajpWe8IWrncWItABSy3fC3"
 	},
 	"authorId": "aS5uA2ajpWe8IWrncWItABSy3fC3",
@@ -16,13 +17,15 @@
 	"numberOfFavorites": 5,
 	"createdDate": 1484586616097,
 	"descriptionMarkdown": "Counts number of trains and trains per minute with built-in reset.\n\nThree signals show when you hover over electric pole:\n\nLocos : total number of trains since last reset\n    M    : number of minutes since last reset\n    R     : Trains per minute since last reset\n\nReset the counter by rotating the inserter once.",
-	"image": {
+	"image":
+	{
 		"height": 598,
 		"id": "MwKmgIv",
 		"type": "image/png",
 		"width": 1029
 	},
-	"favorites": {
+	"favorites":
+	{
 		"AWlpVlK4Ivgv059cW9W5vzc8fiu1": true,
 		"WB6K0ZU5rFWLmcnfwmnLjKVPLWF2": true,
 		"uZTsZ2txX2WV85XB6I3183ocAsw2": true,

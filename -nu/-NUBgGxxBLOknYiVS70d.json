@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zWVZJsC2YKbBoAjcLECcbGnjzRs2"
 	},
 	"authorId": "zWVZJsC2YKbBoAjcLECcbGnjzRs2",
@@ -7,7 +8,8 @@
 	"createdDate": 1682766372859,
 	"descriptionMarkdown": "With this simple circuit you can any number of deciders so that the inserter will only unload items which amounts are inferior to what you want. This way, you can go beyond the limit of inserters per wagon.",
 	"fileName": "Capture d’écran 2023-04-29 124103.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "HrYeYa0",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Unload any number of items from a wagon with just one inserter",
-	"favorites": {
+	"favorites":
+	{
 		"424jNGDhcmMUZYc5dYXtvzkJRw62": true
 	}
 }

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "bNcfns6SmpgNHLkD3DIPabpuekG2"
 	},
 	"authorId": "bNcfns6SmpgNHLkD3DIPabpuekG2",
@@ -7,20 +8,22 @@
 	"createdDate": 1685765096899,
 	"descriptionMarkdown": "Simple Kovarex Setup for Krastorio2 - Requires bots to deliver basic ingredients, but can be easily modified to use belts instead.  Easy to upgrade or expand processing by adding additional centrifuges. Will delay making fuel cells until enough U-235 is in the system to be self-sustaining.",
 	"fileName": "KOV.jpg",
-	"image": {
+	"image":
+	{
 		"height": 626,
 		"id": "QreSPB7",
 		"type": "image/jpeg",
 		"width": 1737
 	},
 	"lastUpdatedDate": 1685765097035,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/kovarex enrichment/",
 		"/mods/krastorio/"
 	],
 	"title": "Krastorio2 Kovarex",
-	"favorites": {
+	"favorites":
+	{
 		"gmuaq3OLoXbf6rrOP02WlK93wLx1": true
 	}
 }

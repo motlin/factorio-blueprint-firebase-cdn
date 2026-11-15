@@ -1,12 +1,14 @@
 {
 	"numberOfFavorites": 4,
-	"author": {
+	"author":
+	{
 		"userId": "2cUC2fW2vVP7NwkgeQXRNVJfA9U2"
 	},
 	"createdDate": 1524619364458,
 	"descriptionMarkdown": "Small Starter Mall specially designed for a Sea-block modpack including Angel's and Bob mods.... It uses Fast Trasport & Underground Belts and Electric Poles mk2",
 	"fileName": "20180425031830_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "jbgLVDZ",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/mods/angels/"
 	],
 	"title": "Starter Mall for SeaBlock ",
-	"favorites": {
+	"favorites":
+	{
 		"wy1phRzu68NuP0ofN7tF8TtCdUJ2": true,
 		"0xkjCPRtKAMFNPnQYxtJlTsnUkg1": true,
 		"xGnRG1D4JGP6Q2cVES72OyQOQE73": true,

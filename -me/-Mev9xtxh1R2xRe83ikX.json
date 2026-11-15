@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1626637852475,
 	"descriptionMarkdown": "Signal receiver that remembers the last (non empty) signal received. Uses signals S and K (avoid sending them).",
 	"fileName": "image_2021-07-18_164912.png",
-	"image": {
+	"image":
+	{
 		"height": 545,
 		"id": "0O77n03",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/mods/aai/"
 	],
 	"title": "Signal receiver with memory",
-	"favorites": {
+	"favorites":
+	{
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
 		"SuM4t2pLv2RHPSQs87MKMbEfRAx1": true,
 		"qJP1Pt2LIgOfWGVKnTNSRmOeeX42": true,

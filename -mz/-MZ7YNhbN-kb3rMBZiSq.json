@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "IJuF5t5bhCQWxDxUn2XCfHnINnR2"
 	},
 	"authorId": "IJuF5t5bhCQWxDxUn2XCfHnINnR2",
@@ -7,7 +8,8 @@
 	"createdDate": 1619346164727,
 	"descriptionMarkdown": "Train refueling Depot - Trains are sent out to other sections with a Train Fuel station where they unload the best fuel available before returning to restock themselves. Trains included.\n\nStation name's are :\nTrain Fuel In\nTrain Fuel Wait - This is where loaded trains wait and stack behind each other.\nCoal Out\nSolid Fuel Out\nRocket fuel Out\nNuclear Fuel Out\n\nThere is also a small staging are to add additional trains to the system.\n\nI have setup the trains to refuel three stations before returning but this can be changed. To avoid them waiting in a Train Fuel station and holding things up they go to a Layby station where they can wait out of the way.\n\nRecommended additional blueprints. \n* [796MW Nuclear Power Station](https://factorioprints.com/view/-MZ7Cuh3w8TVXIMGDF4k).\n* [Kovarex Enrichment Lab](https://factorioprints.com/view/-MZ7FAPPMChyXTvK5E_v)\n* [Iron Plate Production*]() \n\n*Coming soon...\n\nPart of my series of small train network factories.",
 	"fileName": "Train Refuel.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "aEK4a6d",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "Train Re-Fuelling Depot - Mark_uk98",
-	"favorites": {
+	"favorites":
+	{
 		"wUM2PE41XwMSrt0fW9WdKuYBJxX2": true,
 		"VM0vXNCq5RXsU14YfU1TXZCQGPK2": true,
 		"pmUKxGbhJQZckhG2WfhhKsj2CEj2": true

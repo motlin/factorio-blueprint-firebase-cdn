@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "mga9bBPE1xT1Tv4SgwK5HgA4ZkF3"
 	},
 	"authorId": "mga9bBPE1xT1Tv4SgwK5HgA4ZkF3",
@@ -7,19 +8,21 @@
 	"createdDate": 1645581003614,
 	"descriptionMarkdown": "Balancing of Acrospheres with belts to minimize bot losses, but excess still kept in logistic storage chests.\n\n- Minimum Number of required balls kept on belt to satisfy all processes - 5 Balls on belt\n- Excess Balls placed into logistic storage boxes - Over 10 Balls on belt removed\n\nSpace Exploration",
 	"fileName": "AcroSphere-Balancer.png",
-	"image": {
+	"image":
+	{
 		"height": 891,
 		"id": "VxIoNN3",
 		"type": "image/png",
 		"width": 987
 	},
 	"lastUpdatedDate": 1645581099696,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 4,
 	"tags": [
 		"/mods/other/"
 	],
 	"title": "Acrosphere Ball Balancer - Space Exploration",
-	"favorites": {
+	"favorites":
+	{
 		"awtIejV1kpQZI4G2V5T2efVQF4g2": true,
 		"5oPlaxYavoMSuOPvqBWhrsGAgYV2": true,
 		"gZvyF5YBjehb4dj7cjJKr29cIHw2": true,

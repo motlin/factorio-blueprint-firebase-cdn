@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "jpeo7QCpPMP5xy3g6LWPDSfn9wx2"
 	},
 	"authorId": "jpeo7QCpPMP5xy3g6LWPDSfn9wx2",
@@ -7,7 +8,8 @@
 	"createdDate": 1657492275950,
 	"descriptionMarkdown": "No smelters included. Peak power usage is 450MW. Supply with ingredients and wait for internal buffers to fill, (Lubricant tank needs 5k before things get going). You may need 1000 Logistics bots to get started but drops to around 400 when unit reaches balance, (tested on bot speed 11 so can run on far fewer bots). Some extra rocket fuel is created to fuel trains. For benchmark purposes, can research Follower Robot Count if combinator below labs is turned off. Or leave as it is to research end game techs as normal.",
 	"fileName": "100 SPM Modular 01.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1830,
 		"id": "IQ4Lf7R",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "100 SPM Modular Megabase Unit",
-	"favorites": {
+	"favorites":
+	{
 		"qKxKftT6OnfWLJrZb2JMvnt5VZs1": true,
 		"7c9lmaVw2Cg29BifMzN4VgvuJan1": true
 	}

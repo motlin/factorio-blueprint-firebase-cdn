@@ -5,7 +5,8 @@
 		"/general/compact/",
 		"/version/1,0/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"JEDQZnOPG3eGq1lZN8xXMHD1kA03": true,
 		"lNnOGyboF2fNJmtrQHoNXKNPRRk1": true,
 		"Uz4kTxkXmvf5oHNtGtCZWVTTJPB3": true,
@@ -17,13 +18,15 @@
 		"hvN3auhFCEQt89Wd46r8isqQ4mv1": true,
 		"qMpmibT7eBZIR6SVAPRUkVW0JQm1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "i3tuKk4UukVWjIFlGXzeO8RTwmf1"
 	},
 	"descriptionMarkdown": "### Compact, Smart 1.1 GW 2x4 nuclear plant \"little witch\"\n\n1.1 GW of awesomeness \n\n#### Features:\n* **Compact**: probably the most compact design that maintains the correct ratio. Only 1 roboport is needed for entire construction.\n* **Perfect ratio**. 1.1 GW sustained power with minimal materials\n* **One side water**: very easy to connect to water, no need of landfill or waterfill mods\n* **Minimalistic** build material requirement, only 214 heat pipes, 12 substations and 1 roboport.\n* **Smart** fuel insertion: insert 1 fuel only when steam storage is low. If you worry about UPS or are on steam tank embargo, you can simply delete all circuit combinators and steam tanks\n* Has the potential to be quite UPS friendly if you remove steam tanks and circuits\n* Despite being one of the most compact design, there are plenty of space around the core area to allow easy conversion to belt-feed or additional circuitries. \n\n#### Setup:\n* Just connect water, provide fuel, then turn the constant combinator on the top which marks \"power switch\" to \"on\".\n\n#### My other designs:\n* If you are building a megabase, want an END-GAME infinitely tileable, maximally compact nuclear plant, checkout \"paladin\":  https://factorioprints.com/view/-MQiNvjU_ZqkI7OgUO-z\n",
 	"lastUpdatedDate": 1610823894765,
 	"fileName": "Screenshot 2021-01-03 122715.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1196,
 		"id": "mhgn41s",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "AZwXs7WMSZTwpVYF4lY1V7hRR6f2"
 	},
 	"authorId": "AZwXs7WMSZTwpVYF4lY1V7hRR6f2",
@@ -7,7 +8,8 @@
 	"createdDate": 1682227001437,
 	"descriptionMarkdown": "477 MW Nuclear setup, with built in Kovarex Enrichment Plant. Self Managing once started.\n\nTo start, allow Kovarex Enrichment process reach self sustaining, then place 10 iron plates in each uranium fuel production assembler, and a Uranium fuel cell in either reactor that has the fuel production assembler next to it. Reactor will cycle twice, bringing all the other reactors online in those two cycles.",
 	"fileName": "screenshot_24571340_2304x1984.png",
-	"image": {
+	"image":
+	{
 		"height": 1587,
 		"id": "Va3yB9f",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/power/nuclear/"
 	],
 	"title": "477 MW Kovarex Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"ZCdZvG7ntGbzG03U81dfaiGrInP2": true,
 		"xiGgxzOU9OZFe4OSH8AdV8XQXcr2": true
 	}

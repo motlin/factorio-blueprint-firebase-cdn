@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "En3Yqr894WOE5iu2B5xSYlxriuG3"
 	},
 	"authorId": "En3Yqr894WOE5iu2B5xSYlxriuG3",
@@ -7,20 +8,22 @@
 	"createdDate": 1683483578598,
 	"descriptionMarkdown": "# Hourglass Animation\nAnimated hourglass with use of factorio logic. Can help you to relax while waiting for your production to finish. <br> To change animation time enter upper left combinator. <br> To change color enter lower left combinator.<br><br>\nThanks to **Nikrik#9595** for initial build and inspiration.",
 	"fileName": "Bez tytułuxddddd.png",
-	"image": {
+	"image":
+	{
 		"height": 521,
 		"id": "yOV1vI8",
 		"type": "image/png",
 		"width": 431
 	},
 	"lastUpdatedDate": 1683484456249,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/",
 		"/mods/vanilla/"
 	],
 	"title": "Hourglass Animation",
-	"favorites": {
+	"favorites":
+	{
 		"EjSHhVgEQqXSW0Gzsop0tOowR153": true
 	}
 }

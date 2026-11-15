@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "6osX1HvO3BYI5KK5fvQA4e0ejVT2"
 	},
 	"authorId": "6osX1HvO3BYI5KK5fvQA4e0ejVT2",
@@ -7,7 +8,8 @@
 	"createdDate": 1609947966584,
 	"descriptionMarkdown": "This will automatically deploy solarfields for your base so you dont have to worry about building more power.\n\nThe builder will check that you have the required amount of building materials and that your robots are idle before placing the next blueprint. You could set it up to expand when needed by connecting it to an accumulator.\n\nThe standard settings is that it deploys 5 fields in a row before jumping up 1 step.\n\nFor this to work you need to have this as a seperat robot network and the only print that should be in the logistic network is the Solar field blueprint that is with this deployer. You also need the mod Recursive blueprints.\n\nThis concept came from Nilaus but his print are not updated since 0.14.",
 	"fileName": "Namnlös.png",
-	"image": {
+	"image":
+	{
 		"height": 1265,
 		"id": "dHUKOfG",
 		"type": "image/jpeg",

@@ -1,6 +1,7 @@
 {
 	"createdDate": 1529165275759,
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "zLlvYO7",
 		"type": "image/jpeg",
@@ -8,7 +9,8 @@
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/20180629093845_1.jpg?alt=media&token=d5a8429c-ca74-4673-a339-186d73916452",
 	"lastUpdatedDate": 1530286045885,
-	"author": {
+	"author":
+	{
 		"userId": "25ke2CVgwyN7E237SUiSGpuntg02"
 	},
 	"authorId": "25ke2CVgwyN7E237SUiSGpuntg02",
@@ -20,7 +22,8 @@
 		"/production/belt based/"
 	],
 	"title": "Green Circuit Build",
-	"favorites": {
+	"favorites":
+	{
 		"NolvtvW8RJhUz6OLlHQylN75reA2": true
 	}
 }

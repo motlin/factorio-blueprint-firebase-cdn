@@ -1,11 +1,12 @@
 {
-	"numberOfFavorites": 26,
+	"numberOfFavorites": 28,
 	"tags": [
 		"/power/solar/",
 		"/general/tileable/",
 		"/version/0,17/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"ptgjDR57hNcKEjZuyROyfcVj5EP2": true,
 		"TkGb01GEBLQChOI8qEUGLLPjlng1": true,
 		"FiR32Jc59LVcRAmnXv7Ymd834u83": true,
@@ -35,11 +36,13 @@
 		"61c4iW1tz1ZTv7VumqllnHHhJR73": true,
 		"XovAECZBrKNzTGIK5XuvNx3erSF2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "8uNTm2OapHatD8M9Kz3P02D4R383"
 	},
 	"fileName": "6.0MW Solar Tile.png",
-	"image": {
+	"image":
+	{
 		"height": 1858,
 		"id": "run4fkV",
 		"type": "image/jpeg",

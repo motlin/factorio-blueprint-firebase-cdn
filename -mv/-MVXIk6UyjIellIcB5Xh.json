@@ -1,7 +1,8 @@
 {
 	"createdDate": 1615483306593,
 	"fileName": "logic-kovarex.png",
-	"image": {
+	"image":
+	{
 		"height": 268,
 		"id": "MIPgeUp",
 		"type": "image/png",
@@ -10,7 +11,8 @@
 	"tags": [
 		"/power/kovarex enrichment/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "TGJj6qqVtQO9A9cZiRUykRLzLVA3"
 	},
 	"authorId": "TGJj6qqVtQO9A9cZiRUykRLzLVA3",
@@ -19,7 +21,8 @@
 	"descriptionMarkdown": "Simple kovarex, a single uranium 235 is extracted each time a job is completed.",
 	"lastUpdatedDate": 1615483307005,
 	"numberOfFavorites": 1,
-	"favorites": {
+	"favorites":
+	{
 		"ZgARpID1UwO7dwgUFB4dWn74SQO2": true
 	}
 }

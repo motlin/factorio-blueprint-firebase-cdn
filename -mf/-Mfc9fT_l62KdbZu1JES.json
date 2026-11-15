@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Z83PDybP3wVr3MFqBJODCLivgHb2"
 	},
 	"authorId": "Z83PDybP3wVr3MFqBJODCLivgHb2",
@@ -7,7 +8,8 @@
 	"createdDate": 1627392751682,
 	"descriptionMarkdown": "There are 3 kind of crosswalk. \n- MKI (White logo) These are individual, you can't connect it to other crosswalks\n- MKII (Red \" * \" logo) You can connect them together with the red wire\n- MKIII (Yellow \" * \" logo) You can connect them together with the green wire\nMKI, MKII and MKIII crosswalks are incompatible. Don't try to connect a MKII to a MKIII and don't try to connect a MKI to any other crosswalk.\n\nThose blueprints are separated in half. The \"Tight\" and \"2 ways\" ones are reversible. The others need an entrance and an exit each.\nConnect the green wire in one half to the other green wire on the other half, same with the red wire. (MKI don't have a green wire)\nThe On the MKII 2 ways/tight crosswalk, connect the green wire to the one on the same side of the rail. You need 2 separated green network on the MKII 2 ways/tight crosswalk.\n\nNo combinator needed, all you need for a crosswalk is 2 halves, wire the 2 halves together, and place the missing gates between the 2 halves.\n\nAbout the No RailGate crosswalk, the exit is always the same (Green \" * \") for each type of crosswalk. for a MKI or MKIII crosswalk, the rules are the same. If you want to use a MKII one way with no rail gate, disconnect the red wire from the exit rail signal, and connect the green network to both rail signals.\n\nOn the MKII Crosswalk, you can connect the green wire to any gate signal\nOn the MKIII Crosswalk, be careful, you can only connect the green wire to a disabled gate signal or a read only gate signal.\nIf you want, you can connect a lamp with \"use color\" enable, using the red wire on MKI and MKII crosswalk.\nFor the MKIII crosswalk lamps, connect to the green wire if you want a lamp for all crosswalk, or the red wire for individual crosswalk.\n\nDon't try to replace a rail signal to a chain signal unless you know what you are doing.",
 	"fileName": "2021-07-27_15h31_43.png",
-	"image": {
+	"image":
+	{
 		"height": 440,
 		"id": "uueg0f6",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/train/crossing/"
 	],
 	"title": "TheBlueChocolate's No Combinator Safe Crosswalk Book",
-	"favorites": {
+	"favorites":
+	{
 		"aSy5BUuG4vUeyv7CefOWhXv6Zdx2": true
 	}
 }

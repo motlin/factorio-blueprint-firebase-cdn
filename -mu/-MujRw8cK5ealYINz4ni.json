@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "RJKwaaGyEhONoW71jAz17XKUyUm2"
 	},
 	"authorId": "RJKwaaGyEhONoW71jAz17XKUyUm2",
@@ -7,7 +8,8 @@
 	"createdDate": 1643621106340,
 	"descriptionMarkdown": "A device that counts every train that goes past it. Hover over substation to view the count.",
 	"fileName": "Screenshot (495).png",
-	"image": {
+	"image":
+	{
 		"height": 912,
 		"id": "U47fSWp",
 		"type": "image/png",
@@ -19,7 +21,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Train Counter (T-Intersection)",
-	"favorites": {
+	"favorites":
+	{
 		"MQXR5LDUsMXt6rDXuyMB24yFH4m1": true,
 		"OFAojdH7uGYCPQhGSuxPHBFRp042": true,
 		"V2n4BUVwhQeM1DUKW0QDKjGrDJ53": true,

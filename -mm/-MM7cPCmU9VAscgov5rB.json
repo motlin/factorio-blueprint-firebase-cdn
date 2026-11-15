@@ -1,10 +1,12 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "DENzISkPotSNEItNG2Zd1GFvixF2"
 	},
 	"authorId": "DENzISkPotSNEItNG2Zd1GFvixF2",
 	"descriptionMarkdown": "A modular train system with 2 and 4 lane support and diagonals based on a 50x50 unit grid for alignment with roboports.\n\nDesigned for 6-car trains. (2-4, 1-4-1, etc.)\n\nIntersections should be placed at least one straight section apart to avoid blocking intersections.",
-	"image": {
+	"image":
+	{
 		"width": 1596,
 		"height": 1150,
 		"id": "HXfrMdh",
@@ -22,7 +24,8 @@
 		"/mods/vanilla/",
 		"/train/track/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true
 	}
 }

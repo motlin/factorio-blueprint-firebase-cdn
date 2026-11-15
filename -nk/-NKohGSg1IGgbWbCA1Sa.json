@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "kjFeZufGe5PT2m07tSKNWYsLzEI2"
 	},
 	"authorId": "kjFeZufGe5PT2m07tSKNWYsLzEI2",
@@ -7,7 +8,8 @@
 	"createdDate": 1672700303380,
 	"descriptionMarkdown": "Slow if there are many signals at the input, but it works! :D\nIt's thread safe and supports negative values. Some signals are reserved.\nAlso I think about much faster solutions..\nWhile I was doing this, I forgot what for.. :D",
 	"fileName": "asdgbh.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1737,
 		"id": "zYdg2KT",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Signal Sorter",
-	"favorites": {
+	"favorites":
+	{
 		"0rdpwQPdhgc0RFaRpodeMug1JmO2": true
 	}
 }

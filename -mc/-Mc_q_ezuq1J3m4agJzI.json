@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "9moU6qnSeaaIoTeIeHaagHQIhcm1"
 	},
 	"authorId": "9moU6qnSeaaIoTeIeHaagHQIhcm1",
@@ -7,7 +8,8 @@
 	"createdDate": 1624132705142,
 	"descriptionMarkdown": "This is a blueprint demonstrating how to set up a system that allows sending up to 40 item types per wagon.",
 	"fileName": "image_2021-06-19_165256.png",
-	"image": {
+	"image":
+	{
 		"height": 805,
 		"id": "HjoP9Od",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/train/unloading station/"
 	],
 	"title": "Multi-item wagon (Proof of concept)",
-	"favorites": {
+	"favorites":
+	{
 		"GiM5aPBL3uhoIVmerWukQvEQIvF2": true,
 		"YI4Qs2SJ7XfyN9BNIFPSvWehYDz1": true,
 		"DI31ySp8ZJWbT1bU1hTjuzM9EYi2": true

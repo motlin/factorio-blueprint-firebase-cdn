@@ -1,6 +1,7 @@
 {
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Bob%20Hydrazine%20powerplant%201%2C5GW.jpg?alt=media&token=16d69583-1530-4406-8506-863991c6ef3d",
-	"favorites": {
+	"favorites":
+	{
 		"TiUEADrXEBYhDC6qnjoJUO59FB43": true,
 		"mNHFAiP6izStsOhbaEKjOewCujs2": true,
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
@@ -8,7 +9,8 @@
 		"rsD3RssFJhVX3AQ14FJKgvidUeT2": true,
 		"RSUniHYhthYrz4WmwrPF5cqg97C3": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "nCEGs9uGGHNTX7hFn9EipVygS113"
 	},
 	"authorId": "nCEGs9uGGHNTX7hFn9EipVygS113",
@@ -26,7 +28,8 @@
 	],
 	"descriptionMarkdown": "1500MW Powerplant / max upgrade / water and air = endless energy \n",
 	"fileName": "Bob Hydrazine powerplant 1,5GW.jpg",
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 730,
 		"height": 733,

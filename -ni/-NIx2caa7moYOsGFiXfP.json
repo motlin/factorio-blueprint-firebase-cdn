@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Q7OgXQUbEnSnNTV9smx3KQqSU982"
 	},
 	"authorId": "Q7OgXQUbEnSnNTV9smx3KQqSU982",
@@ -7,14 +8,15 @@
 	"createdDate": 1670692899391,
 	"descriptionMarkdown": "This is early game production of green circuits. It produces 30/s green circuits, which gives us 30/s:2 - 15/s, full 2 yellow belts.",
 	"fileName": "obraz_2022-12-10_182123816.png",
-	"image": {
+	"image":
+	{
 		"height": 591,
 		"id": "5XnFVhC",
 		"type": "image/jpeg",
 		"width": 1847
 	},
 	"lastUpdatedDate": 1670693175332,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/production/electronic circuit (green)/",
 		"/mods/vanilla/",
@@ -29,7 +31,8 @@
 		"/version/unknown/"
 	],
 	"title": "Early Game Green Circuits 2x 15/s",
-	"favorites": {
+	"favorites":
+	{
 		"XPrHyuSD83dkg96B62pObqJmlnk1": true,
 		"vJqtVKPzIUSwA95jvaBkFFDhZ9c2": true
 	}

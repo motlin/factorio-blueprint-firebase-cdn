@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ovgCRWWrUSfNnyIIdoGSAeUui472"
 	},
 	"authorId": "ovgCRWWrUSfNnyIIdoGSAeUui472",
@@ -7,7 +8,8 @@
 	"createdDate": 1620509292397,
 	"descriptionMarkdown": "Note: I'm experimenting with an even more flexible version [here](https://factorioprints.com/view/-M_Zsj6tItpcdGGMGqrR)\n\nA collection of RHD railprints that I use in games. Trains assumed to be 1-4\n\nBlueprints are designed to be place-able upon each other as much as possible, and fully tileable. This allows easy modification of existing lines.\n\nRed+Green circuit networks are connected. Green circuit network is connected to all lights. This means you can send a signal on the green circuit network, and all lights will display that. Can be useful for alerts/status\n\nContains 4 books.\n\n* Standard Rails - These are the ones used in most situations\n* Halves - Some of the above pieces split in half\n* Diagonals - Diagonal versions of some of the pieces\n* Alt Pieces - A couple alternative pieces, such as a more compact 3 way, an S bend, as well as any pieces from the original I didn't find useful\n\nOnly the standard rails are well supported, since that's mostly what is used. Contains:\n* Straight\n + Regular\n + Safe crossing\n* Turn\n* Intersection\n + 3 way\n + 4 way\n + Modular roundabout (can also be an end turn about)\n* Stations\n + End\n + Inline\n + Inline Stacker\n\nBased on https://www.factorio.school/view/-LWx6-9IjBQghLeLI07g and https://factorioprints.com/view/-MNKF5295IHPnr2NlCoy ",
 	"fileName": "factorioRails.PNG",
-	"image": {
+	"image":
+	{
 		"height": 959,
 		"id": "pG0LABH",
 		"type": "image/jpeg",
@@ -26,7 +28,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "N8's Flexible Rails ",
-	"favorites": {
+	"favorites":
+	{
 		"bvae8ftzhMZdyv93QJjJihlOVI83": true,
 		"ygy5eZhPs0ZSDVSPsscMyG4NipB2": true,
 		"2962e98RqLhBoxcU6NYNZLxNhWk2": true,

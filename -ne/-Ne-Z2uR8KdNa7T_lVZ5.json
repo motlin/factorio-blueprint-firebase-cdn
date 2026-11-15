@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "pk2kLfsGumPnobFb8J36ZPFPM7u1"
 	},
 	"authorId": "pk2kLfsGumPnobFb8J36ZPFPM7u1",
@@ -7,20 +8,22 @@
 	"createdDate": 1694374051767,
 	"descriptionMarkdown": "A solar system with the ideal ratio that can be constructed with Roboport.\n\nThe pure output of the panel is 50MW, but the actual output is up to 33MW.\n\nIf it exceeds that, the power will be cut off.\n\nLoad tested in create mode.\n\n・100x100 grid size\n\n・average output 33.6MW\n\n・solar panel only output 49.8MW",
 	"fileName": "スクリーンショット 2023-09-11 042000.png",
-	"image": {
+	"image":
+	{
 		"height": 833,
 		"id": "VLUhxPq",
 		"type": "image/png",
 		"width": 853
 	},
 	"lastUpdatedDate": 1694374052357,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/power/solar/",
 		"/power/accumulator/"
 	],
 	"title": "33MW AveragePower Tilable Solar",
-	"favorites": {
+	"favorites":
+	{
 		"FkvQEOh8x2Mq3WnkgeV2RPP3lzs2": true,
 		"jtSu6Om1Q3O6AAZyQYAmb4uQpyk2": true,
 		"9hJLNNHcGbbHFt3TIp4ZZvXxqQ52": true

@@ -1,5 +1,6 @@
 {
-	"image": {
+	"image":
+	{
 		"width": 864,
 		"height": 764,
 		"id": "zmIWRNp",
@@ -8,13 +9,15 @@
 	"lastUpdatedDate": 1548038460395,
 	"numberOfFavorites": 3,
 	"title": "Megabase Sketch",
-	"author": {
+	"author":
+	{
 		"userId": "7fZJw6U2IuNkODcVttXvTOopf5G3"
 	},
 	"createdDate": 1548038460395,
 	"descriptionMarkdown": "I tried to make a ingame sketch / concept for my next megabase. \n - syntax: \n- heatpipes are rails\n- constant combinators are production cells\n- green wires are belts\n- further explanations are saved in the speakers \n - concept:\n- one almost linear \"inner\" rail-network\n- with one connection to a big circular ore-transporting-rail-network\n- only 3-way-crossings\n- almost centralistic smelting (3 large smelters for iron, 2 large smelters for copper)\n- reduced traffic by local intermediate-production & direct insertion\n\nThe detailed blueprints are ready but too large for upload. ",
 	"fileName": "Megabase Sketch.PNG",
-	"favorites": {
+	"favorites":
+	{
 		"xY9rEKNEQMbXOOplxstm479GMBc2": true,
 		"2PQbMMX6VDSEM3OsayoBS67Y5mf2": true,
 		"cwQFmnmxveT0I0pDFRxeoipRfbE3": true

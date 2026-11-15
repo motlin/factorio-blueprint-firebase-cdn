@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "Cl7iZEP3OoaMKxkAKOZhfLAwHRW2"
 	},
 	"authorId": "Cl7iZEP3OoaMKxkAKOZhfLAwHRW2",
@@ -7,7 +8,8 @@
 	"createdDate": 1690571110955,
 	"descriptionMarkdown": "Generally intended for people with multiple bases, to show at a glance the health of both the base and supplies. \n\nAs is, it comes pre-set to ~1000 spm/rpm; just connect the power station to science belts with a green wire.\n\nRefreshes every 10 secs, but this can be changed by changing both the tick timer and the multiplier just before the lamps (t=600=10 sec by default, multiplier x6 to compensate for a full minute). \n\nIt's as compact as I could get it; first version had a memory cell for each display line, this one stores the data in two cells, but needed additional components to sanitise the signal.",
 	"fileName": "obraz_2023-07-28_200506473.png",
-	"image": {
+	"image":
+	{
 		"height": 2000,
 		"id": "HnrTaKe",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/general/compact/"
 	],
 	"title": "Compact Science Usage Indicator",
-	"favorites": {
+	"favorites":
+	{
 		"gqRxnCXXMANqEwcgCfIdenYYsO22": true
 	}
 }

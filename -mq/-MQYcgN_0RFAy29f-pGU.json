@@ -1,13 +1,15 @@
 {
 	"numberOfFavorites": 2,
 	"title": "Red Tileable Circuits",
-	"favorites": {
+	"favorites":
+	{
 		"3RhbSObXUeNJp1kpo5Jf0lFUy7I2": true,
 		"0toDbbJcWXSAxOc7ldflT9zCCA13": true
 	},
 	"createdDate": 1610136864428,
 	"descriptionMarkdown": "Tileable up to 5 wide (shift drag to the right).  at 5 wide it will consume exactly a full red belt of plastic, and iron. and 2.5 red belts of copper.  making the green circuits locally. output is exactly half a red belt of red circuits.  ",
-	"image": {
+	"image":
+	{
 		"id": "NSW8Ntv",
 		"type": "image/jpeg",
 		"width": 1188,
@@ -18,7 +20,8 @@
 		"/general/tileable/",
 		"/production/advanced circuit (red)/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "eo4OsecjjEdKjzppaP4O6IGcMMZ2"
 	},
 	"authorId": "eo4OsecjjEdKjzppaP4O6IGcMMZ2",

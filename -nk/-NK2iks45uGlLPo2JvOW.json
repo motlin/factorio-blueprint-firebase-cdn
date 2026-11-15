@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7y0JrbyuIGNwurgGl8igIy5UPFA3"
 	},
 	"authorId": "7y0JrbyuIGNwurgGl8igIy5UPFA3",
@@ -7,7 +8,8 @@
 	"createdDate": 1671878610931,
 	"descriptionMarkdown": "Works with SE 0.6 and Krastorio 2 1.3.8\nMade specifically for my stupid challenge (Ex Nihilo Absolutio - only allowed enough resources to make core miners, and then only core mining onwards. Also only solars and wind turbines allowed for power)\nMaybe someone will find it useful\nCannot be flipped due to way pulverizers handle fluids, attempt roration at your own risk\nDesigned for red belts, can be upgraded higher but will require modules in pulverizers (since there is no higher tier of them in SE)\nFluid handling on left side, ores are automatically sorted onto separate belts (from left to right: raw rare metals, coal, iron, copper, stone, uranium)\nConsumes 960 Core fragments/ min without beacons or modules, every 4 pulverizers should be supplied with separate full belt of core fragments. Has space for beacons between underground belts (1beacon per 2 pulverizers)\nConsumes about 5.5 MW without modules\nOutputs items: 384 stone, copper, iron and raw raw metals, 192 coal and about 15 uranium ore per minute (uranium is chance based)\nOutputs fluids: 768 crude oil and water, 384 mineral water, 192 pyroflux",
 	"fileName": "Pulverizer final 1.png",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "odD1iq6",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/version/1,1/"
 	],
 	"title": "K2SE Core mining processing",
-	"favorites": {
+	"favorites":
+	{
 		"l54evwpJDXTXCGw3zbdZyuIHSTS2": true,
 		"Pw7XXRu6AZfCwtNPUIE4KinjTax1": true,
 		"wc2im6vcElVVfYGMgN1AFpygFi22": true,

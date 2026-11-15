@@ -5,7 +5,8 @@
 		"/train/right-hand-drive/"
 	],
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/FmdzkMA.jpg?alt=media&token=de7bd7ab-2983-408a-b546-83e291ad311e",
-	"image": {
+	"image":
+	{
 		"height": 762,
 		"id": "vDRPrZj",
 		"type": "image/jpeg",
@@ -13,7 +14,8 @@
 	},
 	"lastUpdatedDate": 1579619763973,
 	"numberOfFavorites": 3,
-	"author": {
+	"author":
+	{
 		"userId": "mvU9yZwsAwcf8WeUFJT2K02FnCo2"
 	},
 	"authorId": "mvU9yZwsAwcf8WeUFJT2K02FnCo2",
@@ -21,7 +23,8 @@
 	"createdDate": 1579617446657,
 	"descriptionMarkdown": "*requires AdvancedSubstation mod* (chunk sized substation)\n\nI wanted a tileable grid with power and roboports already built in, i know there are others out there but none really suited me. I am still relatively new, and I'm still learning rail signals, so if they need fixing, please let me know. They seem to be correct, but maybe they can be optimized better.\n\nRequired Materials:\n49 - Advanced Substation\n2400 (ish) - Rail\n180 - Rail Chain Signal\n63 - Rail Signal\n49 - Roboport\n4 - Radar",
 	"title": "49x49 Roboport Substation Rail Grid",
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"rdIWUhfTxGQ3h8NUGlLButkJfjB2": true,
 		"0lqDvOWstyfCzc5SpBYkhwyqDs02": true

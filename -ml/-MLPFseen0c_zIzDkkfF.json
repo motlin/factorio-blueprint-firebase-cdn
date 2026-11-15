@@ -2,7 +2,7 @@
 	"createdDate": 1604610919121,
 	"fileName": "CompactMiningDraggable.PNG",
 	"lastUpdatedDate": 1645203954762,
-	"numberOfFavorites": 25,
+	"numberOfFavorites": 27,
 	"tags": [
 		"/production/mining/",
 		"/general/compact/",
@@ -10,13 +10,15 @@
 		"/mods/vanilla/",
 		"/belt/express transport belt (blue)/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "YXTfZOfNTFgckOUFC1KzEtgeZ462"
 	},
 	"authorId": "YXTfZOfNTFgckOUFC1KzEtgeZ462",
 	"blueprintString": "0eNqllclugzAQhl+lmrOJwJgQuPbcJ6iiimVELRnbMqZKFPHuNWRpJEApcEKDx98/zMYFctGiNlxaSC/QyEx7VnmV4WVvnyANfAJnSPcdAV4o2UD66fx4JTPRe9izRkiBW6yBgMzq3kKBhTW88Gouuay80nAhoCfIEntmdySA0nLL8QocjPOXbOscjXN4gSKgVeNuK3mLku6iIcxgFzmZkht3azhlHRnR6VJ6NEenE/RwKT2Zo+8n6OxBr7Hkbe09RLQSOIbHN7g/wCXy6jtXremzHtDjhED0F/5JG2war3VFM5VR7unlKOy8yDj75N4gqrW6tTAhuN8gSOcFuZzRi5fWx7+Jsf9U/7Dia+7NG65JX7JBkK1IX78PluWPzalN9XewePTjJ/wUkC6cmHtyovHEsKmBCcINDRyvKXnANtQ8ea3olvOwz9OnnwMBkTmwe/euap0V9u1jqIo7+EHTXOfhELA4oTGlPqXM77pfsNsdow==",
 	"title": "Draggable Compact Mining",
-	"favorites": {
+	"favorites":
+	{
 		"VY9fRvfbO8OfIFnVk6p8BUUSDuG3": true,
 		"qsruVCsFsRRvO7Ztm77TbZPCiRz2": true,
 		"YKpMY6LjVfgE4Pa9j1EBrWQve433": true,
@@ -46,7 +48,8 @@
 		"RVoUCDc3fUZJsG8IwBzQfvKnDqu2": true
 	},
 	"descriptionMarkdown": "Grid size is set so you can simply drag it over ore patches. Not balanced.",
-	"image": {
+	"image":
+	{
 		"height": 644,
 		"id": "gvZoDAZ",
 		"type": "image/png",

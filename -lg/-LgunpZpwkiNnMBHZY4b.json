@@ -1,20 +1,23 @@
 {
 	"authorId": "10hurLWfVeg0bXDczVdPg0DIDtg1",
 	"createdDate": 1560059795822,
-	"image": {
+	"image":
+	{
 		"type": "image/jpeg",
 		"width": 1138,
 		"height": 429,
 		"id": "9Mbq40G"
 	},
 	"numberOfFavorites": 4,
-	"favorites": {
+	"favorites":
+	{
 		"6PonYNhVO4SkExbWRA4SLnNmEpX2": true,
 		"jpsdgPRUJAcXGHSAHDGIm9qy1WL2": true,
 		"wJTgxTSUSTW8pxP8gHJORPznqE52": true,
 		"KZmyCWkLxJVH6Tbp3PEWev1dVzg1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "10hurLWfVeg0bXDczVdPg0DIDtg1"
 	},
 	"descriptionMarkdown": "From https://www.reddit.com/r/factorio/comments/5xeqkc/percentage_calculator_simple_compact_allround/",

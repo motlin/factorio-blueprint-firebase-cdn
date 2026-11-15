@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1"
 	},
 	"authorId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1",
@@ -7,7 +8,8 @@
 	"createdDate": 1633957991681,
 	"descriptionMarkdown": "Automates the destruction of unwanted items by transferring them to storage chests within attacking range of a worm. The worm will attack the logistic robots delivering the unwanted items to the chests, and the chests themselves will take collateral damage and eventually be destroyed along with the unwanted items. Construction robots will then replace the destroyed chests.\n\nIncludes four variants, one for every size of worm: small, medium, big and behemoth.\n\nYou may want to mute the alerts spammed by this contraption by executing\nthe following console command:<br/>`/alerts mute entity_destroyed`",
 	"fileName": "worm_item_disposal2.png",
-	"image": {
+	"image":
+	{
 		"height": 1795,
 		"id": "gCKOrK6",
 		"type": "image/jpeg",
@@ -20,7 +22,8 @@
 	],
 	"title": "Automated disposal of items",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/worm_item_disposal2.png?alt=media&token=4903d4bf-f40b-420a-b54e-78575935da1b",
-	"favorites": {
+	"favorites":
+	{
 		"b2DCQgYFTMUjmlzHtmik11jSnQh2": true,
 		"j84pj6NJuVTpEZzzwwRXHmlNmRB3": true,
 		"8TUyd4Dm1TOQ6QkmHvXyhqhudc43": true

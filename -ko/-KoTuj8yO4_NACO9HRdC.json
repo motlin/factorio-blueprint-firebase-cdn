@@ -9,11 +9,13 @@
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
-	"author": {
+	"author":
+	{
 		"userId": "kHrGgSDUAeZmtssi6nBi1mTGXkA2"
 	},
 	"descriptionMarkdown": "Taken from the end of the All the belts, very messy but forces recyle and consolidation of all red/blue belts to one area. \n\nI really wanted to figure out a way to have all belts grouped in one area. To recycle and prioritize using old belts over current ones. And I needed to have both red and blue belts in provider chests without infinite looping bots. I also want any belts dumped in any storage to be brought here, and only new red belts will be made when we have no more anywhere to create blue belts out of. Hence this monstrocity. \n\n\nThe requestor chest is set to request all belts/undergroundbelts/splitters that exist in the logistics network besides the ones in its own provider chest get requested and put into the steel chest. This keeps your storage in 1 location and forces you to reuse any belts before making new ones. All arms are set to only run when they absolutely have to, which is generally when the total between the steel chest and the provider chest is lower than your desired amount. \nThe middle inserter will try to place your desired total into the provider chest, set by the + arith combinaters at the bottom. The combinators that are messily placed are the ones setting the requester chests. I assume you can provide the yellow belts above. my setup is messy and copied from the \"ALL the belts\" blueprint that is highest favorited. qes",
-	"image": {
+	"image":
+	{
 		"height": 480,
 		"id": "ogYBWxO",
 		"type": "image/png",
@@ -22,7 +24,8 @@
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/All%20the%20belts%20Logistics.png?alt=media&token=4b33c4db-8d6b-4a31-8bb0-31e8d03f1984",
 	"lastUpdatedDate": 1499468374279,
 	"title": "Advanced Logistics All the belts blue/red. ",
-	"favorites": {
+	"favorites":
+	{
 		"jgO0ylTsOGhveOge5Icj8Rpnst53": true,
 		"b1E2T6w2XSWHqUC3CrrEN8RT9I53": true
 	}

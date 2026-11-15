@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "KCBa2tOyyVMamEPoXtnA2SDXTr03"
 	},
 	"authorId": "KCBa2tOyyVMamEPoXtnA2SDXTr03",
@@ -7,20 +8,22 @@
 	"createdDate": 1667986268155,
 	"descriptionMarkdown": "**Input:**\n- Uranium fuel cell: 4/cycle\n- Water 6000/s\n**Output:**\n- Electricity: 1.2 GW/s\n- Spent uranium fuel cell: 4/cycle",
 	"fileName": "fScAYuakqD186hWk.png",
-	"image": {
+	"image":
+	{
 		"height": 879,
 		"id": "b9GmaH0",
 		"type": "image/png",
 		"width": 954
 	},
 	"lastUpdatedDate": 1667986441798,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/krastorio/",
 		"/power/nuclear/"
 	],
 	"title": "Nuclear 1.2 gigawatt",
-	"favorites": {
+	"favorites":
+	{
 		"iqyrdsnEZkgoiLeNbLkmFDPC9LJ3": true,
 		"01AL6Iara4Q3ceevpcfvPiAaJ0p2": true
 	}

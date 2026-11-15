@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "D9nhLjcvoTaNtr2HZxJhZodskWy1"
 	},
 	"authorId": "D9nhLjcvoTaNtr2HZxJhZodskWy1",
@@ -7,7 +8,8 @@
 	"createdDate": 1678642690894,
 	"descriptionMarkdown": "Work in progress.\n\nHalf-chunk aligned LHD rail blueprint book, 4-tile gap between rails, with wired power poles. Contains cardinal rails, diagonal rails, most junctions, supports onedirectional-to-bidirectional connections.",
 	"fileName": "lhd_trains.png",
-	"image": {
+	"image":
+	{
 		"height": 999,
 		"id": "zUCf36m",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/train/junction/"
 	],
 	"title": "LHD tileable rails",
-	"favorites": {
+	"favorites":
+	{
 		"te3OrZw61WVrDgLQgyxVRmUnyKv1": true,
 		"vlJErdsCggW6NSkfFrMkDR3dNM73": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "89skCUygm1gv2yYdrXhkoQuFxzh2"
 	},
 	"authorId": "89skCUygm1gv2yYdrXhkoQuFxzh2",
@@ -7,7 +8,8 @@
 	"createdDate": 1704289380489,
 	"descriptionMarkdown": "Send trains to drop-off station to empty them. Send them to the pick-up station and each wagon will be filled with the contents specified by the combinators. In each combinator you can specify how much should be buffered in each chest by changing X and D (X = multiply, D=divide, all numbers positive). Avoid having same item loaded into different wagons. \nRequires:\n- Compakt Circuit Mod: https://mods.factorio.com/mod/compaktcircuit\n- Pushbutton Mod: https://mods.factorio.com/mod/pushbutton",
 	"fileName": "20240104003954_1.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1080,
 		"id": "JdpttVo",
 		"type": "image/jpeg",

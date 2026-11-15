@@ -2,7 +2,8 @@
 	"tags": [
 		"/version/0,14/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"dVZRbO5knYfEwuYUATTQj8NqQjP2": true,
 		"5bXrHpG7GBTvxFV8pPNsFrrrVID3": true,
 		"jJtF1BO66wYXPvljopKnvum5Ujp1": true,
@@ -13,13 +14,15 @@
 		"H3QlaVpvadfVuTpGGxs7016oR2K3": true,
 		"bwmoe5SOVrc24FJbUgjPhByrixU2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "JS3xB4ApyfeKYh0kVKvk0Wj9EXC3"
 	},
 	"descriptionMarkdown": "Note: 13-Jun-2017 This is in factorio v0.14 format so you'll need to convert it. As a v0.14 build it also does not iclude any of the v0.15 items for nuclear buildings and/or ammo.\n\nA single, centralised place where you can set the maximum limit for every vanilla item that you would like in your logistics network, and output a signal that tells your factory how much it needs to build.\n\nOn the red wire to the power pole in the screenshot, the output is the difference between what you have set in the combinators, and the amount in your logistics network, which is being read from the wire connected to the roboport. You can then connect all output inserters in your factory to the red wire, and use the circuit condition:\n\n[item_being_made] < 0\n\nNotes:\n\nThe combinators are laid out in the same order as the game crafting menu.\nThere is an empty constant combinator in this build where you can set limits for any non-vanilla items that any mods might produce.\n\nThis is based on build submitted by TheAnderblast and showcased at: https://www.youtube.com/watch?v=VwwUvsHpepg\n\n\n\n",
 	"numberOfFavorites": 9,
 	"fileName": "llcc.PNG",
-	"image": {
+	"image":
+	{
 		"height": 873,
 		"id": "tSvzeEP",
 		"type": "image/jpeg",

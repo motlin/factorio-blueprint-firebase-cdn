@@ -1,10 +1,11 @@
 {
-	"numberOfFavorites": 14,
+	"numberOfFavorites": 15,
 	"tags": [
 		"/belt/transport belt (yellow)/"
 	],
 	"title": "4 Ore Sorter v2",
-	"favorites": {
+	"favorites":
+	{
 		"Pow2Zpqe0zgYevOQnenOx0CjkuO2": true,
 		"Y8EET1a1r8bMZUCAm0FWcIgquvs2": true,
 		"XapKJxfpaCOr004b6kXVsc5wZzd2": true,
@@ -21,12 +22,14 @@
 		"hASbrGvEuEca8w7pRNvhrilhldo2": true,
 		"jU4LREy6RqeaK0Koqgq4G37vwsp1": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "jn2IMQnMlwXtbTtAX4aPghs12MC3"
 	},
 	"authorId": "jn2IMQnMlwXtbTtAX4aPghs12MC3",
 	"descriptionMarkdown": "Sorts iron, copper, coal and stone into 4 separate lanes. Will jam and cease to work if the outputs are not consumes. If the factory isn't consuming the output put some buffers down !!",
-	"image": {
+	"image":
+	{
 		"height": 553,
 		"id": "Iz6TTYP",
 		"type": "image/jpeg",

@@ -1,11 +1,13 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0iMzAYKfFSdUlKzRE1M3nd8MOkd2"
 	},
 	"lastUpdatedDate": 1500071313281,
 	"descriptionMarkdown": "# Logistics/Accumulators LED monitoring\n\nHere is an endgame ressources monitoring from logistics containers with accumulators status\n\n### Monitoring gaps\n\n* `Top lane` contains end products *(from 0 to 2.5k in stock)*\n* `Bottom lane` contains mains products *(from 0 to 100k in stock)*\n\n### Requirements\n* Requester Chests (Logistic system research)\n* Substations (Electric energy distribution 2 research)\n* Green wires and Constant combinators (both from Circuit network research)\n* Accumulator (Electric energy accumulators research)\n\n",
 	"fileName": "monitoring.png",
-	"image": {
+	"image":
+	{
 		"height": 730,
 		"id": "dxG1stC",
 		"type": "image/jpeg",
@@ -24,7 +26,8 @@
 		"/version/0,15/"
 	],
 	"title": "Logistic LED monitoring Logistics and Accumulators status",
-	"favorites": {
+	"favorites":
+	{
 		"zRZ569azMxcT2b0Fbw8qkJaBQyl1": true,
 		"Vvqoe2bsVnbqccT9GVUUSmbmHw22": true,
 		"MONvRzJHqWhqGHD4mhBmmXansR73": true,

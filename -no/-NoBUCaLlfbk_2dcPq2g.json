@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "zGZoELyCPLT2NkLsbDvV2MvnVZD3"
 	},
 	"authorId": "zGZoELyCPLT2NkLsbDvV2MvnVZD3",
@@ -7,20 +8,22 @@
 	"createdDate": 1705311525472,
 	"descriptionMarkdown": "## Concept for one wire many to many communication.\n\nEvery station has:\n- unique id [A]\n- TX (transmit) part\n- RX (receive) part\n- logic to not transmit if wire is busy\n- address to send to [A]\n- message to send\n\n### Mods used (QOL only):\n- [pushbutton](https://mods.factorio.com/mod/pushbutton)\n- [nixie-tubes](https://mods.factorio.com/mod/nixie-tubes)\n- [textplates](https://mods.factorio.com/mod/textplates)",
 	"fileName": "one_wire_radio.png",
-	"image": {
+	"image":
+	{
 		"height": 873,
 		"id": "XK13Fuk",
 		"type": "image/jpeg",
 		"width": 2035
 	},
 	"lastUpdatedDate": 1705311526127,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/circuit/indicator/",
 		"/circuit/counter/"
 	],
 	"title": "One wire communication",
-	"favorites": {
+	"favorites":
+	{
 		"PimQSYKY0XNh5S1DjZ5qXN6SHB72": true
 	}
 }

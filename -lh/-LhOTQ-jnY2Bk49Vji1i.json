@@ -1,7 +1,8 @@
 {
 	"createdDate": 1560574275779,
 	"descriptionMarkdown": "This is a [Gigabase-compatible][gigabase] blueprint book containing the building blocks of a rail system. Each rail blueprint contains a single track of rail and is half the width and height of a chunk. By mixing and matching blueprints, you can produce Gigabase-compatible designs for many different kinds of a rail systems including junctions, stations, and complex crossings with either left-hand or right-hand drive. This book does not include such a system, it is only meant to provide a small set of simple components.\n\n[gigabase]: https://factorioprints.com/view/-LY5Lm5wbvM1gwtE1cSc",
-	"image": {
+	"image":
+	{
 		"id": "X5q0u5W",
 		"type": "image/png",
 		"width": 2014,
@@ -17,7 +18,8 @@
 	],
 	"numberOfFavorites": 6,
 	"title": "Gigarail Basics v1.0",
-	"favorites": {
+	"favorites":
+	{
 		"tQSpUW2HI7ac9uWHnn56coKvK4F3": true,
 		"a84jkpdudMTUnKUjgl07kL4Nd5H3": true,
 		"1sPvUkBfeLRMHhLyEjzZHtILxGt2": true,
@@ -25,7 +27,8 @@
 		"9JLFC4LbNSdSjz3VD1hQWXtYgBT2": true,
 		"WIBaJ3dgD5SYUN6SssLi7gJ02C23": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "0MJlxoHxOfWdp1YWTRqoiQC34Wt1"
 	},
 	"authorId": "0MJlxoHxOfWdp1YWTRqoiQC34Wt1",

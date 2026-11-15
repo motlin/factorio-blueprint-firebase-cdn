@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "WhTjjHUGzZM99NORfhzcAj6HFZD3"
 	},
 	"authorId": "WhTjjHUGzZM99NORfhzcAj6HFZD3",
@@ -7,21 +8,23 @@
 	"createdDate": 1621065688739,
 	"descriptionMarkdown": "Just change Recepie. I gues it should work without enriched Ore as well, but i did not try. You might have to change the input then on two belts, but thats perfectly possible.",
 	"fileName": "Krastorio Smelting.png",
-	"image": {
+	"image":
+	{
 		"height": 921,
 		"id": "4Sfl7af",
 		"type": "image/png",
 		"width": 473
 	},
 	"lastUpdatedDate": 1621065690070,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/krastorio/",
 		"/general/beaconized/",
 		"/production/smelting/"
 	],
 	"title": "Beaconed Smelter",
-	"favorites": {
+	"favorites":
+	{
 		"LYZgPPFZrlPTz9JLBlsDXdKjTBr1": true,
 		"XsDmsMdDHcYkzjk3rrEbmTpPAN52": true,
 		"oze12jqqGNPBaRHVyEruuC94eyw2": true

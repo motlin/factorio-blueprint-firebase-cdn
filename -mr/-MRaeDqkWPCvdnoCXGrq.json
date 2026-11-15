@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "1J7jpVgMbzeIy0TsyN9erPBLBCB2"
 	},
 	"authorId": "1J7jpVgMbzeIy0TsyN9erPBLBCB2",
@@ -7,7 +8,8 @@
 	"createdDate": 1611261341486,
 	"descriptionMarkdown": "This is a 4x2 nuclear reactor setup meant to look a little different than the usual \"dash\" or \"plus\" designs. The original is by tinyogre. The change between the original and this one, as far as blueprint goes:\n\n-Aligned heat exchanger rows (previous design featured rows shifting outward from reactors)\n\n-Weaved water and steam UG pipes onto the same end, at the \"elbow\" between the exchangers and turbines\n\n-Added more lights for effect\n\n-Removed uranium ore processing and train station from the inner region to permit personal station management preference\n\n-Added hazard refined concrete for flavor",
 	"fileName": "tinyogre 4x2.png",
-	"image": {
+	"image":
+	{
 		"id": "PlrT60D",
 		"type": "image/jpeg",
 		"width": 1065,

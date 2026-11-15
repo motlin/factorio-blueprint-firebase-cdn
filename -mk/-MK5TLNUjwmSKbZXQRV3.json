@@ -1,18 +1,21 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QSyW5boTijOeoXkRGdDbGEMN59u1"
 	},
 	"authorId": "QSyW5boTijOeoXkRGdDbGEMN59u1",
 	"createdDate": 1603205162703,
 	"descriptionMarkdown": "This display shows the amount of every fluid in your factory along with its icon. Make sure to connect every input to the highlighted substation.",
-	"image": {
+	"image":
+	{
 		"width": 1298,
 		"height": 719,
 		"id": "DD0GDvN",
 		"type": "image/jpeg"
 	},
 	"title": "Fluid display w/ Icon",
-	"favorites": {
+	"favorites":
+	{
 		"lEPYdC58rvhWCgVGvgeoUBREKXf2": true,
 		"sPujMHuBvoXmtwP7cgvhAhBFdUi2": true,
 		"WK7gsdvK8qbgWsoZu8V8ar8Osy82": true,

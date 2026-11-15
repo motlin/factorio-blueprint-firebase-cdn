@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2"
 	},
 	"authorId": "fjiDOvTIwuZynsDOq75Kf3qcG2n2",
@@ -7,21 +8,23 @@
 	"createdDate": 1653026388115,
 	"descriptionMarkdown": "Производства всех трех видов микросхем",
 	"fileName": "синиесхемы.png",
-	"image": {
+	"image":
+	{
 		"height": 947,
 		"id": "u7tjWvw",
 		"type": "image/png",
 		"width": 860
 	},
 	"lastUpdatedDate": 1653026388889,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/vanilla/",
 		"/production/processing unit (blue)/",
 		"/version/0,15/"
 	],
 	"title": "Синие схемы",
-	"favorites": {
+	"favorites":
+	{
 		"8TUyd4Dm1TOQ6QkmHvXyhqhudc43": true,
 		"zmewZonnG4hn5NyHhdPVN8qLqBH2": true
 	}

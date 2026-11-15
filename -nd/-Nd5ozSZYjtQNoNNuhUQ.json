@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "YA2NNM25I3WbUbNHitjFcjCVOVn2"
 	},
 	"authorId": "YA2NNM25I3WbUbNHitjFcjCVOVn2",
@@ -7,19 +8,21 @@
 	"createdDate": 1693405411519,
 	"descriptionMarkdown": "Red,Green,Blue,Grey Science and Additional production",
 	"fileName": "x.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1435,
 		"id": "OgkE9iS",
 		"type": "image/jpeg",
 		"width": 1846
 	},
 	"lastUpdatedDate": 1693405411647,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "SE 4x Basic Science",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,
 		"WRHArC9HWPejoXLRTWuU42CiQgn2": true
 	}

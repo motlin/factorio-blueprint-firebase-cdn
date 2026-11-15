@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eKng6FknyeMMLwitc83aS9si6lY2"
 	},
 	"authorId": "eKng6FknyeMMLwitc83aS9si6lY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1678644324724,
 	"descriptionMarkdown": "For use with the receiving end (https://factorioprints.com/view/-NQM1gl2waQG2A4pcN9v)This is part of a system designed to fully automate multi-item cargo rocket logistics between planets in Space Exploration. Non of the solutions I had found satisfied all necessary conditions or had other flaws or limitation. This system was designed to be as flexible as possible while remaining simple to set up and configure.\n\nNotes for the launcher:\n1.  By default the rocket will launch when either 5 or more items are low (yellow signal), or if a single item has completely run out (red signal). These values can be adjusted for you use in the two decider combinators directly to the right of the  substation below the dish. There are a yellow and red light directly below each to indicate when a low/out signal has been reached. \n2. You can add the rocket part return module onto a launch station that returns rocket parts and capsules to the planet(s) that manage them. \n\n\nFull details and logic:\n\n\tInputs:\n\t\t- Yellow signal from recieving end\n\t\t- Red signal from recieving end\n\t\t- Request count per item from receiving end\n\t\t- Contents of rocket on launch pad\n\t\t- Rocket ready state (rocket symbol = 1 when rocket is ready to launch)\n\t\t- Contents of local planetary logistic network\n\n\tLaunch Conditions:\n\t\n\t\tSend launch ready signal if:\n\t\t\t- Any resource has completly ran out (Red > 0, can be controlled)\n\t\t\t- Any 5 resources are low and being consumed from the buffer on recieving planet.\n\t\t\t\t- Number of low resources can be controlled\n\t\tBlock launch signal if:\n\t\t\t- Amount in the rocket is less than requested amount and amount on the logistics network is greater than 0 (rocket is still being filled)\n\t\tForce launch (launch immediatly) if:\n\t\t\t- Rocket is full (Launch on Green Signal of when Cargo Full setting in launch silo)\n\t\t\n\tLaunch Countdown:\n\t\t- Countdown active as long as launch ready signal is active.\n\t\t- If launch ready signal switches off, countdown resets.\n\t\t- Countdown timer can be adjusted. \n\t\t- Used to give bots and factories time to produce/move items if low quantities since items in bot travel or currently being produced dont count towards inventory. \n\t\t\tExample 1: \n\t\t\t\t- Destination is low on 5 resources and launch ready signal is sent. \n\t\t\t\t- some of the resource requests have not been filled yet (items in rocket < request) and are low/have ran out on the supply planet, but are being produced.\n\t\t\t\t- The countdown starts because there are no more available resources on the network.\n\t\t\t\t- A requested item gets produced somewhere and placed into a provider chest, increasing the logistics count to greater than 0 (not 1 depending on # of items produced at once)\n\t\t\t\t\t- Bots take time to deliver items to rocket. This ensures as long as we are activly producting items the countdown resets giving us time to deliver them to the rocket.\n\t\t\t\t\t\t- May not work with items stored very far away that take a long time to deliver. They will get added to the next rocket though.\n\t\t\t\t\t\t- May not work if countdown is shorter than the time it takes to produce 1 of the requested item. \n\t\t\t\t- Launch signal is blocked since there is now items to provide the rocket\n\t\t\t\t- Rocket launches when full regardless of contents. \n\t\t\tExample 2:\n\t\t\t\t- Destination has ran out of a resource completly (RED signal)\n\t\t\t\t- Bots have grabbed a bunch of the resource required and are on their way to fill the rocket. They depleted the supply on the sending planet.\n\t\t\t\t- The countdown starts because there are no more available resources since bot cargo isnt counted in flight.\n\t\t\t\t- A requested item gets produced somewhere and placed into a provider chest, increasing the logistics count to greater than 0 (not 1 depending on # of items produced at once)\n\t\t\t\t\t- Bots take time to deliver items to rocket. This ensures as long as we are activly producting items the countdown resets giving us time to deliver them to the rocket.\n\t\t\t\t- Launch signal is blocked since there is now items to provide the rocket\n\t\t\t\t- Rocket launches when full regardless of contents. \n",
 	"fileName": "rocketlaunching.JPG",
-	"image": {
+	"image":
+	{
 		"height": 1139,
 		"id": "q59nnTj",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/space-exploration/"
 	],
 	"title": "Space Exploration Cargo Rocket Launching",
-	"favorites": {
+	"favorites":
+	{
 		"Xl5pFVYDKGRdmevlZa58LoHKpYd2": true,
 		"B9numvnKszUL4MUNcCXwHpQn5xG3": true,
 		"8Vj5UFUjY4Pg5EbhgtrsDA4zMVX2": true,

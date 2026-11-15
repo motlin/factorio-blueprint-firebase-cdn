@@ -8,7 +8,8 @@
 		"/train/junction/"
 	],
 	"title": "Nek Train Network",
-	"author": {
+	"author":
+	{
 		"userId": "O6kBBZimaPVF1hOMH70tqueFvQw2"
 	},
 	"authorId": "O6kBBZimaPVF1hOMH70tqueFvQw2",
@@ -16,7 +17,8 @@
 	"createdDate": 1586888741115,
 	"descriptionMarkdown": "A simple Train network, featuring \n- \"XIULT\" blueprints ( intersections and lines) + chunk aligned + power\n- A station\n",
 	"fileName": "screenshot-tick-718798.png",
-	"image": {
+	"image":
+	{
 		"height": 768,
 		"id": "CL1t0op",
 		"type": "image/jpeg",

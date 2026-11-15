@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "0DdZh4L5s8aTsbROOYbF0zb92oN2"
 	},
 	"authorId": "0DdZh4L5s8aTsbROOYbF0zb92oN2",
@@ -7,7 +8,8 @@
 	"createdDate": 1649189345383,
 	"descriptionMarkdown": "Blueprint of my (in theory) infinitely tileable nuclear reactor. 4xN-Core#1 is the first segment and must always be present. For all proceeding elements use 4xN-Core#x and connect the 2 belts at the top for the last segment",
 	"fileName": "Screenshot 2022-04-05 220813.jpg",
-	"image": {
+	"image":
+	{
 		"height": 619,
 		"id": "9d2Uxo9",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/power/nuclear/"
 	],
 	"title": "4xN-Core Reactor",
-	"favorites": {
+	"favorites":
+	{
 		"ctldZSfybscJqluGE7XhHOpapXi2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true

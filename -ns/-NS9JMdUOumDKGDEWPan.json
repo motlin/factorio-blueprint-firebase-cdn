@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ukyMkw2IrGSMFZBUu39vpAR79uO2"
 	},
 	"authorId": "ukyMkw2IrGSMFZBUu39vpAR79uO2",
@@ -7,14 +8,15 @@
 	"createdDate": 1680579066540,
 	"descriptionMarkdown": "1 pump powers 20 boilers. 1 boiler powers 2 steam engines (1 pump = 20 boilers = 40 steam engines)\n\nOne pump:  36 MW MAX\n\nTwo pumps: 72 MW MAX",
 	"fileName": "72 MW Compact Steam Power.png",
-	"image": {
+	"image":
+	{
 		"height": 1249,
 		"id": "M1opPfo",
 		"type": "image/jpeg",
 		"width": 634
 	},
 	"lastUpdatedDate": 1680579588237,
-	"numberOfFavorites": 2,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/power/steam/",
 		"/version/0,15/",
@@ -25,7 +27,8 @@
 	],
 	"title": "72 MW Compact Steam Power",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/72%20MW%20Compact%20Steam%20Power.png?alt=media&token=3d81e1ff-7e1b-4df8-9b22-85a50a337d16",
-	"favorites": {
+	"favorites":
+	{
 		"Y08LnsQ1SocNNoZM2vvwIUEUaMo1": true,
 		"YrO08DEKLHhSIOUc7akSQYD79uH2": true,
 		"rp5z1y6fEzMADmFGyay8V9aUJwJ2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "T2naBmzq7tRSg0BokfyZUJzYnrn1"
 	},
 	"authorId": "T2naBmzq7tRSg0BokfyZUJzYnrn1",
@@ -7,7 +8,8 @@
 	"createdDate": 1687821760921,
 	"descriptionMarkdown": "40 boilers & 80 Steam engines. Consumes 2400 water/s",
 	"fileName": "Steam Power.png",
-	"image": {
+	"image":
+	{
 		"height": 722,
 		"id": "5ClZNoV",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/power/steam/"
 	],
 	"title": "72 MW Steam Power",
-	"favorites": {
+	"favorites":
+	{
 		"DW19cEypOWf8MmrfKtdbqgw2Bux1": true
 	}
 }

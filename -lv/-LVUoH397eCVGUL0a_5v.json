@@ -1,6 +1,7 @@
 {
 	"title": "Sushi Megafactory Control & I/O",
-	"author": {
+	"author":
+	{
 		"userId": "vb8MG6JLsjM1o4HlkEIk5XWzZBt2"
 	},
 	"authorId": "vb8MG6JLsjM1o4HlkEIk5XWzZBt2",
@@ -15,7 +16,8 @@
 	"createdDate": 1546722025782,
 	"descriptionMarkdown": "Handles input and control for a Sushi Megafactory. The end tiles should overlap with the end tiles of either megafactory endcap or megafactory slice blueprints.",
 	"fileName": "factorio-sushi-megafactory-io.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1018,
 		"id": "Pg99tVQ",
 		"type": "image/jpeg",

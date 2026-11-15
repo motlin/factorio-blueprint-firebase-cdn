@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "K5CX8ETqGSSSbzCtlIhRUTIVsC73"
 	},
 	"authorId": "K5CX8ETqGSSSbzCtlIhRUTIVsC73",
@@ -7,20 +8,22 @@
 	"createdDate": 1670987711312,
 	"descriptionMarkdown": "Will activate the station if the supply of any items in the connected logistic network is less than half of the quantity set in the constant combinator.\nWhen the resupply train arrives it will refill the logistics network up to the quantity set in the respective constant combinator.",
 	"fileName": "ResuplyStation.PNG",
-	"image": {
+	"image":
+	{
 		"height": 430,
 		"id": "OTJQgQG",
 		"type": "image/png",
 		"width": 1234
 	},
 	"lastUpdatedDate": 1670987711658,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/vanilla/",
 		"/train/unloading station/"
 	],
 	"title": "Resupply Station",
-	"favorites": {
+	"favorites":
+	{
 		"1QnI3FxqTFX33pPsWbghmrQjrCd2": true
 	}
 }

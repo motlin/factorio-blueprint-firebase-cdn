@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "i2aZFcHW0Uc6cjI91RVU2BE0by73"
 	},
 	"authorId": "i2aZFcHW0Uc6cjI91RVU2BE0by73",
@@ -7,19 +8,21 @@
 	"createdDate": 1704777537421,
 	"descriptionMarkdown": "This is a blueprint for space exploration waterless planet, need 1 chest of water barrel to prime and more to fill the steam reservoir, 1 chest of water produce around 320MW but if the steam reservoir is filled it will be around 360MW until the reservoir is \"depleted\"",
 	"fileName": "spaceexp condenser.png",
-	"image": {
+	"image":
+	{
 		"height": 298,
 		"id": "3ztcUMt",
 		"type": "image/png",
 		"width": 1017
 	},
 	"lastUpdatedDate": 1704777537898,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 3,
 	"tags": [
 		"/mods/space-exploration/"
 	],
 	"title": "Space Exploration Condenser Turbine 4 Reactor setup (320MW-360MW)",
-	"favorites": {
+	"favorites":
+	{
 		"R2qpfQE9BTVXzhaw0OpBfpPxXyv2": true,
 		"bXqb3CgM9YYlPE9Og60HrFmhtI23": true,
 		"SndCni3KlhR0qCwLtCIsceXFFiZ2": true

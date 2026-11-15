@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "oWc4OSmMHzRmNYvBlBNExZFPo9i2"
 	},
 	"authorId": "oWc4OSmMHzRmNYvBlBNExZFPo9i2",
@@ -7,7 +8,8 @@
 	"createdDate": 1651351046428,
 	"descriptionMarkdown": "can count items per second on a belt. Just connect top left pole to a conveyor belt with green wire.\nIt will count for 10 seconds and will create the average. after 10 second it will recalculate every second.",
 	"fileName": "item counter.jpg",
-	"image": {
+	"image":
+	{
 		"height": 399,
 		"id": "avne1VQ",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/mods/vanilla/"
 	],
 	"title": "item counter",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}
 }

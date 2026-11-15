@@ -5,7 +5,8 @@
 	"createdDate": 1542489855004,
 	"descriptionMarkdown": "This thing goes like the Clappers.\n\nNuclear Fuel in No time!\n\nHow it works:-\n\n2 Belts of Uranium required.\nUranium input in middle, U-238 goes out on right side, U-235 goes out on left, these belts then feed a looped Kovarex array, this array has a small circuit balancer to prevent clogging.\n\n\nExcess U-238 gets dumped into 8 containers, this allows for enough U-235 to build and kick start Kovarex process, when the total capacity of the containers goes over 30,000 units, it cuts the input to the array and feeds back whats in the containers back onto the belt.\nExcess U238 then gets dumped into a set of containers.\n\nOn the right hand side of the array are 2 x used uranium re-processors which feed onto the U-238 Belt.",
 	"fileName": "blueprint.png",
-	"image": {
+	"image":
+	{
 		"height": 1032,
 		"id": "SdApjRO",
 		"type": "image/png",
@@ -13,7 +14,8 @@
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Revised%20kovarex.png?alt=media&token=907c06da-8cef-4a66-9571-a5d3d6999937",
 	"title": "Advanced Kovarex Uranium Refinary",
-	"favorites": {
+	"favorites":
+	{
 		"rsWbW9i1CsfvS09MmjZm2faUs1a2": true,
 		"rzQJFqmsMzSg8PPL8pAewgZiLRG2": true,
 		"SAdyANb3RLeFsiThWPK611ZH1Ke2": true,
@@ -28,7 +30,8 @@
 		"U7dN4H7W9Ofeg3GY1Yk39iOxu9m1": true,
 		"x737lAhQ3Fcc8KAF6f2NLu8kWlm2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2"
 	},
 	"authorId": "vZuqItzdzkX1lDgkiL0m7hCvaXz2",

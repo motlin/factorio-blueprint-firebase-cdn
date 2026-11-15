@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "4K7pSJgv7TNAhEKLyuDdozFbD2K3"
 	},
 	"authorId": "4K7pSJgv7TNAhEKLyuDdozFbD2K3",
@@ -7,20 +8,22 @@
 	"createdDate": 1690741542750,
 	"descriptionMarkdown": "Concept for a city-block train station inside the block.",
 	"fileName": "city block train station.png",
-	"image": {
+	"image":
+	{
 		"height": 550,
 		"id": "QEWATAH",
 		"type": "image/png",
 		"width": 1439
 	},
 	"lastUpdatedDate": 1690741542953,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/loading station/",
 		"/train/unloading station/"
 	],
 	"title": "City-block train station",
-	"favorites": {
+	"favorites":
+	{
 		"tMFGswKVyOVgYWLtdN6Se0e98Xr2": true,
 		"OBjLIdIN39f1RC59dTfWZGsfQu43": true
 	}

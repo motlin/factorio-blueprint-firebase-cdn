@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "H3QlaVpvadfVuTpGGxs7016oR2K3"
 	},
 	"authorId": "H3QlaVpvadfVuTpGGxs7016oR2K3",
@@ -7,7 +8,8 @@
 	"createdDate": 1687020508541,
 	"descriptionMarkdown": "Building blocks to put together a bot-based logistic mall. All of the blueprints are tileable along a relative grid.",
 	"fileName": "Logistic Mall Unit.png",
-	"image": {
+	"image":
+	{
 		"height": 224,
 		"id": "5w2Hxj4",
 		"type": "image/png",
@@ -20,7 +22,8 @@
 		"/production/logistic (bot) based/"
 	],
 	"title": "Bot logistics",
-	"favorites": {
+	"favorites":
+	{
 		"QdRYQzOrABV0fRWezdMxH9Ebdti2": true,
 		"87KEaTX9ekXXZsCMlehckRpVZ4L2": true
 	}

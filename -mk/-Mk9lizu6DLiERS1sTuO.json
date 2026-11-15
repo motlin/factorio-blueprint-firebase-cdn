@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1"
 	},
 	"authorId": "v9hb4mggl6a2VX0dkvOj4rrUu8i1",
@@ -7,7 +8,8 @@
 	"createdDate": 1632268382396,
 	"descriptionMarkdown": "This blueprint book contains tileable solar power cells generating and sustaining roughly 1 MW of power each. There are four variants with different pylon configurations:\n\n* Cell with only medium electric poles, for when substations are unavailable or undesired.\n* Cell with only a substation. Suitable mainly for compact packing in square grids. If you need gaps between cells of this kind, you must construct additional pylons.\n* Cell with a substation and medium electric poles. Can be packed in brick-shaped grids and supports gaps up to 2 tiles wide.\n* Cell with a substation and big electric poles. Because they need some love too.\n\n###### FAQ\n* Why no variant with small electric poles?\\\nBy the point you have solar panels and accumulators, it's way past bedtime for those twigs anyway.",
 	"fileName": "compactsolarcells.png",
-	"image": {
+	"image":
+	{
 		"height": 1476,
 		"id": "lZ6ozA5",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/power/accumulator/"
 	],
 	"title": "1 MW Compact Solar Cells (Tileable)",
-	"favorites": {
+	"favorites":
+	{
 		"jL2yjtbKjpTGTWpC7Ce7RwGwPUB2": true,
 		"iy3MqjRAq3MQEFvtCyY0XBZxgii2": true,
 		"1KkfFubseSbqDTAUiPpOfmgp9TD3": true,

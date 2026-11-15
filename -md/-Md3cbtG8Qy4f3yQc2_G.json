@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "ub0iEtNIVqVuJDIIVHdezrooiVY2"
 	},
 	"authorId": "ub0iEtNIVqVuJDIIVHdezrooiVY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1624649137974,
 	"descriptionMarkdown": "These are bridges between separate robo networks (you would want these at rail junctions, wall corners, or if you break up a concave base into convex pieces) for automatic transfer of items.\n\nRobots will not cross the boundary, but they will transfer surplus items between the networks and propagate them down the chain. Basically you want this to stop your bots from adventuring across the map where you have no roboports. Or because it's cool.\n\nThere's a lot of logic (IMO) going on here between the bridges, so I will try to break it down a little bit.\n\nThe global red wire (paired with the green wire, the ones that people always run down their rail lines), is used as the \"requests\" line (you must not use the item signals on this global red line for anything else, sorry. You could try to split it up with complicated clock logic or something if you are so inclined, but that will obviously add complexity to each bridge). I chose this so you can easily modify the requests from anywhere by throwing down a combinator and hooking it up to the global red line, or using more complicated logic, but you could also just decouple the global signal and use a separate request combinator at each bridge. Up to you.\n\nEach network will hold onto at a bare minimum the item signals sent on the request line, and will not give up items to adjacent networks if they are at or under that amount.\n\nThe dot signal is also read from the global red wire. All networks will ask for up to dot*requests from a well stocked adjacent network, or just the meager surplus above the request amount that they are holding onto, whatever is smaller (the dot signal MUST be enabled and greater than 1 for this to work). Again you could hard code some multiple into each bridge, but then you can't easily control it remotely. Let's say you build a bigger mall base and you have new loads of items kicking around, you can increase the dot value to spread everything out.\n\nHow this works (see the picture and the expanded example in the book) is the combinator logic calculates what a network \"want\"s (storage*-1 + req \\*dot-4) and what the other has in \"surp\"lus (storage+req*-1-4). Then the \"min\"imum of these two values goes to the chest. The -4 is for bot overhead (the delay causes a double trip with low item amounts, up to 8 items at a time are generally transferred if you have max bot carrying); without it, stuff will go back and forth forever. (If you are in early game you could adjust this if you really want, but I'd recommend against that because you will have to go back and fix it later.)\n\nThis works in both directions. So if you have a really long multi-segmented network, you could create several supply stations, and have a supply train unload at those stations, and let the bots do the rest of the lifting propagating things down the chains and to outposts. They will stop when any side satisfies the requests.\n\nIf you want to set up your own split without the pre-baked rail junctions, take the \"compact\" blueprint, and hook one roboport up to the red pole, and the opposing roboport to the green pole, with the respective color wires. And set up the red signal with the requests you want, AND the dot signal with something greater than 1. MAKE SURE THERE IS A SINGLE TILE OF SPACE BETWEEN THE NETWORKS AND THEY ARE FULLY DISCONNECTED OR THIS WILL NOT WORK (just in case that wasn't obvious; you never know).\n\nI threw in some rail junctions so you can test this out if you want. Let me know how it goes, or if there is an easier way to do this, I'm curious to know.",
 	"fileName": "bridgesv1.PNG",
-	"image": {
+	"image":
+	{
 		"height": 1152,
 		"id": "acXqiWu",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/train/junction/"
 	],
 	"title": "Robo Network Bridges v1",
-	"favorites": {
+	"favorites":
+	{
 		"myKkEdt0hhOHWsNcLz8YB00q37B2": true,
 		"TZLiDwJAi9ZAHyAyKN5AN8qblsz2": true,
 		"3vH7xJmofNZXtt0Et2Z4sN5kcNB2": true

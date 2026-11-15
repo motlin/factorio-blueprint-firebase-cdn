@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "8nhc508Xonbdrq8M52tWp1Ndz593"
 	},
 	"authorId": "8nhc508Xonbdrq8M52tWp1Ndz593",
@@ -7,7 +8,8 @@
 	"createdDate": 1645473649873,
 	"descriptionMarkdown": "creates ammo, fuel and fuel cells\n\nrecycles depleted cells and has kovarex",
 	"fileName": "uranium processing abc.png",
-	"image": {
+	"image":
+	{
 		"height": 420,
 		"id": "LFiBZEE",
 		"type": "image/jpeg",
@@ -19,7 +21,8 @@
 		"/production/uranium/"
 	],
 	"title": "uranium processing 12 beacons",
-	"favorites": {
+	"favorites":
+	{
 		"H49b6tIAFNaOs8KAofDHcwWMRZ02": true,
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true
 	}

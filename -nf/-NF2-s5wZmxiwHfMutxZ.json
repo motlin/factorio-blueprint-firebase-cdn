@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "hTFIjaTe4IWuXxzNb8v4KybCt492"
 	},
 	"authorId": "hTFIjaTe4IWuXxzNb8v4KybCt492",
@@ -7,20 +8,22 @@
 	"createdDate": 1666497872397,
 	"descriptionMarkdown": "#K2SE 1.1GW 4 Reactor\n\nLink to commentable print: https://factorioprints.com/view/-NF2-s5wZmxiwHfMutxZ\n\nZero Waste with water shortage shut off.  It uses ~1k water per 10 seconds at max load.   I couldn't find any Reactor setups leveraging condenser Turbines for no water planets with a large power need.  It's currently set to need ~100k fluid in the system to start/prime and will auto fill up to 50k currently.  See signals explanation below to see how to change quantities\n\nAll internal logic/pumps/inserters, etc are self-powered via solar but will auto-connect to external grid if power supply is more than internal (in case of low solar output).  It will disconnect if main grid is running low power to prevent logic issues.\n\nSome logic: \n* Water Barrel signal= how much fluid it wants in the system (both steam and water).  It will turn on pumps to fill from external if it's below this.  do not set above 375000 or some tanks could fill preventing the condenser turbines from emptying.  \n* D:  Set to 50k - Minimum fluid in system needed to continue to run.  If it's below this, it will not add more fuel.  Set via constant combinator\n*S - D / 2.  Low level steam trigger before adding more fuel.  if you want a bigger buffer, up the value of D via the constant combinator on the bottom left near the reactors.  Up the Fluid condition accordingly.  I'd double this for the \"Water Barrel\" signal.\n*F: count of all fluids in tanks.  This will be a bit lower than actual counts once operation starts as steam/water will be in pipes/turbines\n*A:  count of all signals measuring the health of the system before triggering inserters to add fuel.  Also uses a timer for 12000 ticks which is the burn-time of 1 fuel cell.  Currently 10 items are being monitored.  The 10th is the timer\n*C:  power % of internal grid \n*B:  Power % of external grid\n\n\n\n",
 	"fileName": "1.1gwcondenser.png",
-	"image": {
+	"image":
+	{
 		"height": 1006,
 		"id": "Kvwp8eC",
 		"type": "image/jpeg",
 		"width": 1623
 	},
 	"lastUpdatedDate": 1668278223024,
-	"numberOfFavorites": 3,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/other/"
 	],
 	"title": "K2SE 1.1GW Reactor w Condenser Turbines by Suprnova74",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"NccTZW4SjvhKiXQlfmazRXNa84h2": true,
 		"RMpS8VqCO3QCPWkDFzQSFflLOy63": true,

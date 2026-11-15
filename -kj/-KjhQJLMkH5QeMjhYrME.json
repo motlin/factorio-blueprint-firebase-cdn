@@ -1,5 +1,6 @@
 {
-	"favorites": {
+	"favorites":
+	{
 		"Lfpy05C7AaccITL3Rkd8NClrGW82": true,
 		"0A6azthGP5MR7FjbLCnKNM18ZOO2": true,
 		"tkfq5YFgTAWJfjptIq5A4OdPH6u1": true,
@@ -68,12 +69,14 @@
 		"k23EXV6CQNP76hEWfyLAcWwqOsl2": true,
 		"DSfesHRklLgDXyoRuKA27fvkeHT2": true
 	},
-	"author": {
+	"author":
+	{
 		"userId": "w3n6GKMYYETPaPpZ2PlScjOb7q43"
 	},
 	"authorId": "w3n6GKMYYETPaPpZ2PlScjOb7q43",
 	"descriptionMarkdown": "Adapted a version of hamhamdude's Steam Factorio Guide \"How To: Single-Line, Two-Way Rail Network\". All credit goes to him. This is an Mid-game version, using Red Belts, Medium Steel Electric poles and Iron Chests in its design. It is based around a train using: Wagon + Wagon + Locomotive.\n\nDefenses have been changed from just Walls and Gun Turrets to Walls, Laser Turrets and Gates to reflect the more advanced science and technology of the mid-game player.\n\nIntended to make it very easy to start cranking out a train network as fast as possible or when the player feels like it. Every piece in the Compendium has been tested by at least two trains being on the same network. I recommend to read the Steam Guide by hamhamdude to understand the inner workings of such train network: https://steamcommunity.com/sharedfiles/filedetails/?id=668428689\n\nLiquid and Solid Unloading station include radars, defenses and walls to enable off-site mining in not too friendly worlds.\n\n\nThe book includes:\n\nRails straight and diagonal.\n\nCircular return rails, diagonal and straight.\n\nPass-Around sections, straight and diagonal.\n\nCurves.\n\nSolid ore loading and unloading train stations.\n\nLiquid loading and unloading train stations (not using the 0.15 fancy tanker wagon but the old fashioned barrel loading and unloading)\n\nNetwork loader balancer conditions for every loading point in any of the stations.\n\nCrossing, straight and diagonal.\n\nWaiting area for trains near a train station.\n\nRailtrack switch, single and double.\n",
-	"image": {
+	"image":
+	{
 		"height": 1440,
 		"id": "lUxHsgd",
 		"type": "image/jpeg",
@@ -91,5 +94,5 @@
 	"createdDate": 1494337013435,
 	"fileName": "Mid-Game.png",
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/Mid-Game.png?alt=media&token=d9d20ab9-2a0e-4a45-8484-70a3fc505720",
-	"numberOfFavorites": 61
+	"numberOfFavorites": 67
 }

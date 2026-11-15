@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "rEuvuuVHTxbuiTMrKXMaONw8c5N2"
 	},
 	"authorId": "rEuvuuVHTxbuiTMrKXMaONw8c5N2",
@@ -9,7 +10,8 @@
 	"title": "PPP (Pistol Production Plant)",
 	"descriptionMarkdown": "Consumes a blue belt of iron and a blue belt of copper to produce ~= 500 pistols per minute.\n<br />\nSemi-modular with beacons\n<br />\n(I'm sorry)\n<br />\nUpdate: Balanced the output belt and removed orphan undergroundie",
 	"fileName": "Beaconed Pistols.PNG",
-	"image": {
+	"image":
+	{
 		"height": 985,
 		"id": "nZw9LO5",
 		"type": "image/jpeg",
@@ -21,7 +23,8 @@
 		"/production/belt based/",
 		"/mods/vanilla/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"Xz2hVO3xEXXcOchfvdKpzu6s3xD2": true
 	}
 }

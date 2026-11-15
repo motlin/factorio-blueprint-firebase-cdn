@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "N8cGC3YQUlPnTDVI0IjWhqLYEms1"
 	},
 	"authorId": "N8cGC3YQUlPnTDVI0IjWhqLYEms1",
@@ -7,7 +8,8 @@
 	"createdDate": 1621372579093,
 	"descriptionMarkdown": "Even unloading of fluid wagons using the circuit network to control the process.\nMaximum limit set by constant combinator. This limit serves as an empty working buffer in the tanks for the circuit network. Without this limit, the train cars are emptied unequally. The lamps close to the pumps light green when the pump next to is acitve. If you don't like that just delete the lamps. You have to put in the train station by yourself at the end of the track. But without the train station in the blueprint it's possible to flip the blueprint before stamping it down.",
 	"fileName": "unload 8.png",
-	"image": {
+	"image":
+	{
 		"height": 750,
 		"id": "0DyoSSa",
 		"type": "image/png",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yLN0be80eRNlR80XyAdGxuDS7CT2"
 	},
 	"authorId": "yLN0be80eRNlR80XyAdGxuDS7CT2",
@@ -7,21 +8,23 @@
 	"createdDate": 1628376339654,
 	"descriptionMarkdown": "480 МВт -  4 reactors",
 	"fileName": "2021-08-08_01-43-07.png",
-	"image": {
+	"image":
+	{
 		"height": 555,
 		"id": "cc2wRGj",
 		"type": "image/png",
 		"width": 1947
 	},
 	"lastUpdatedDate": 1628376340470,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/power/nuclear/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Nuclear reactor 2х2",
-	"favorites": {
+	"favorites":
+	{
 		"nFltFYTexeVzL1sVtRML0hrzrii1": true
 	}
 }

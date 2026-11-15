@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "5e26ZR7CHOPArU1qh3YCqqt1nJ23"
 	},
 	"authorId": "5e26ZR7CHOPArU1qh3YCqqt1nJ23",
@@ -7,16 +8,18 @@
 	"createdDate": 1636437401542,
 	"descriptionMarkdown": "Inputs are on the left, from top to bottom: \n- Accumulator used: signal value of one.\n- Solar Panel used: signal strength of one.\n- Day length in minutes multiplied by 1000 rounded up (6945 for Nauvis).\n- Efficiency percentage (Nauvis is 100).",
 	"fileName": "Picture1.png",
-	"image": {
+	"image":
+	{
 		"height": 338,
 		"id": "IU13bmE",
 		"type": "image/png",
 		"width": 624
 	},
 	"lastUpdatedDate": 1636437401826,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"title": "Space Exploration Solar Calculator",
-	"favorites": {
+	"favorites":
+	{
 		"00c8BwcMlla5WdiSbWmn98SAYDl2": true,
 		"IXmgptQWkyN64E1z5S9Aw5qTQeS2": true
 	}

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "eOn17mHmUmcjAuMEBs4WjH6XnUz2"
 	},
 	"authorId": "eOn17mHmUmcjAuMEBs4WjH6XnUz2",
@@ -7,21 +8,23 @@
 	"createdDate": 1686584335124,
 	"descriptionMarkdown": "A simple 2 line smelting system to smelt 2 ores at once",
 	"fileName": "dfadfadfadf.PNG",
-	"image": {
+	"image":
+	{
 		"height": 930,
 		"id": "u5ZtHhp",
 		"type": "image/png",
 		"width": 297
 	},
 	"lastUpdatedDate": 1686584335553,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/smelting/",
 		"/mods/vanilla/",
 		"/version/0,15/"
 	],
 	"title": "Basic Dual Smelting System",
-	"favorites": {
+	"favorites":
+	{
 		"4KJPr9vF6ydm5e9tzralXAJB0CI2": true
 	}
 }

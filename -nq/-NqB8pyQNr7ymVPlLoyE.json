@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "gGNW6Ij4vhggXgmH6hzFdnTf7R82"
 	},
 	"authorId": "gGNW6Ij4vhggXgmH6hzFdnTf7R82",
@@ -7,14 +8,15 @@
 	"createdDate": 1707453407158,
 	"descriptionMarkdown": "Have you played for dozens, hundreds, or thousands of hours? Do you think you have Factorio mastered? Then close this link as soon as you open it. We all see bad designs, but here is a terrible one. Just a few stats; It takes 5 minutes for iron to fill to the very end. Undergrounds are prioritized, with two unlimited steel chests to fill. If I ever log in an see this in a game, I will immediately uninstall. ",
 	"fileName": "WorstBeltsEverNotThisOnePlease.png",
-	"image": {
+	"image":
+	{
 		"height": 479,
 		"id": "cwpdWmG",
 		"type": "image/jpeg",
 		"width": 2788
 	},
 	"lastUpdatedDate": 1707453407268,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/belt/transport belt (yellow)/",
 		"/belt/fast transport belt (red)/",
@@ -23,7 +25,8 @@
 		"/general/art/"
 	],
 	"title": "Worst Belt Production Ever",
-	"favorites": {
+	"favorites":
+	{
 		"1zj0bEw9OoY5U6SY90Dbl6XKVKi1": true
 	}
 }

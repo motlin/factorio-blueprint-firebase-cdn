@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2"
 	},
 	"authorId": "yaT1NaqrrahrlGN6ZzDO08XDnlc2",
@@ -7,19 +8,21 @@
 	"createdDate": 1697817172968,
 	"descriptionMarkdown": "Simple and effective outpost station with both artillery and re-supply station.\n\nThe station has an automatic enable / disable function based on the amount of supply items ( such as walls, repair packs, ammo, etc)\n\nThe artillery trains does not get unloaded before there are sufficient ammo ( magazines rounds and light oil ) in the outpost.\n\nComes with two different blueprints, first the outpost and the second the supply station for the items/light oil. ",
 	"fileName": "Skärmavbild 2023-10-20 kl. 17.38.49.png",
-	"image": {
+	"image":
+	{
 		"height": 1067,
 		"id": "aiWA0qk",
 		"type": "image/jpeg",
 		"width": 1158
 	},
 	"lastUpdatedDate": 1697883963540,
-	"numberOfFavorites": 4,
+	"numberOfFavorites": 6,
 	"tags": [
 		"/version/0,15/"
 	],
 	"title": "Artillery outpost station",
-	"favorites": {
+	"favorites":
+	{
 		"rREc7Udv6DUsHBMap2Xwd8JWkTi1": true,
 		"XBYfT4aHG3SI5BdFwc502l0dRy13": true,
 		"6vcOE83nwZfUONZYZnuptrW5kbo2": true,

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "sKWZrd52Kfa8vCz5sBK7XU4I4c53"
 	},
 	"authorId": "sKWZrd52Kfa8vCz5sBK7XU4I4c53",
@@ -7,21 +8,23 @@
 	"createdDate": 1677125293665,
 	"descriptionMarkdown": "Upgraded solar field using ensoniq2k City block for Space Exploration\n\n\nRequires 281 Flat solar panel and 540 accumulator",
 	"fileName": "flat.png",
-	"image": {
+	"image":
+	{
 		"height": 1225,
 		"id": "sBL3sJH",
 		"type": "image/jpeg",
 		"width": 1920
 	},
 	"lastUpdatedDate": 1677125293873,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/mods/other/",
 		"/power/accumulator/",
 		"/version/1,1/"
 	],
 	"title": "City Block Flat Solar for Space Exploration",
-	"favorites": {
+	"favorites":
+	{
 		"qv6u1GS87EcKInajObi2GsJag0L2": true
 	}
 }

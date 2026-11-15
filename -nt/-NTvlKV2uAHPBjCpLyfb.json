@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "7bPNGYQLUTbtHQ1PZpgcOVlBOH83"
 	},
 	"authorId": "7bPNGYQLUTbtHQ1PZpgcOVlBOH83",
@@ -7,19 +8,21 @@
 	"createdDate": 1682482485339,
 	"descriptionMarkdown": "Smart Loading supply train.  Set item order by combinators.  Order is split between two chests, and subtracts 4 to account for bot overdelivery.  Leave 5-10 open slots as there will be some excess item delivery (which will be cleaned up afterward. automatically.)  Avoid less than 20 items or single-stack items.  Can order more than 24 items, and is easy to change  Counts being slightly under is expected to reduce over-delivery and due to how factorio always rounds down..\n\nLights:  Green = Train order is fulfilled and train is ready to go.  Yellow - Train is loading and won't leave (prevents leaving without items it needs to deliver.)  Red = Train not considered \"parked\" at the station.  Usually this means no train there, but also happens when a train has a station that is full, it is not technically \"parked\" and so won't activate if you change the order.  Any order is zeroed out when red so the chests aren't full of random items.",
 	"fileName": "SmartTrainMKII.png",
-	"image": {
+	"image":
+	{
 		"height": 733,
 		"id": "ObbuCjO",
 		"type": "image/jpeg",
 		"width": 1361
 	},
 	"lastUpdatedDate": 1682493379915,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/train/loading station/"
 	],
 	"title": "Smart Loading Supply Train",
-	"favorites": {
+	"favorites":
+	{
 		"bm3nlNGhB8YV6e2WtBk4ydVp1hG2": true,
 		"xM9GKOCCUZOBk0QaaZ0bhUGlq3p1": true
 	}

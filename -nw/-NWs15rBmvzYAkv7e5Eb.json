@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "xB3csq8rHdgV39t0Z77S9wbuG5c2"
 	},
 	"authorId": "xB3csq8rHdgV39t0Z77S9wbuG5c2",
@@ -7,19 +8,21 @@
 	"createdDate": 1685640998488,
 	"descriptionMarkdown": "A science inserter that allways holds 60 science (configurable) of each kind in a sushi belt. If you plan to extend the layout, you can configure the amount of science bottles in the constant combinator. In that case it's important to make sure the newly added stack inserter (only the one facing the sushi belt) is connected with the others inserters via a red cable, in order to keep track of the amount of science removed from the belt.",
 	"fileName": "Science Mixer Sushi Belt.png",
-	"image": {
+	"image":
+	{
 		"height": 1632,
 		"id": "yOwTSwo",
 		"type": "image/png",
 		"width": 928
 	},
 	"lastUpdatedDate": 1685640999049,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/production/science/"
 	],
 	"title": "Science Mixer Sushi Belt",
-	"favorites": {
+	"favorites":
+	{
 		"bDJMmaOFWifCciP1nFzKHWhjDIb2": true
 	}
 }

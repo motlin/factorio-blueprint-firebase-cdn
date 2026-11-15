@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "EK63d22a7nhDL6g4REI1LrOvQ4D3"
 	},
 	"authorId": "EK63d22a7nhDL6g4REI1LrOvQ4D3",
@@ -7,14 +8,15 @@
 	"createdDate": 1632173823116,
 	"descriptionMarkdown": "Counts the number of items passing through belt(s) (using 'pulse') every 64 ticks to determine throughput rate. Read multiple belts by changing the 'N' constant; belts are connected to the bottom-most arithmetic combinator as shown in the screenshot. More detailed instructions are also in the imported blueprint description. Can easily be expanded to modded belts by following the pattern of the left-most two columns.",
 	"fileName": "throughput-counter.png",
-	"image": {
+	"image":
+	{
 		"height": 634,
 		"id": "7o5pfNI",
 		"type": "image/png",
 		"width": 590
 	},
 	"lastUpdatedDate": 1632173823443,
-	"numberOfFavorites": 6,
+	"numberOfFavorites": 7,
 	"tags": [
 		"/circuit/indicator/",
 		"/mods/vanilla/",
@@ -22,7 +24,8 @@
 		"/circuit/counter/"
 	],
 	"title": "Belt Throughput Counter",
-	"favorites": {
+	"favorites":
+	{
 		"Y6PiIIHKMKhcVb1dI9gwdhVZfkl2": true,
 		"WjCeL1XO1NgFIGVl0mRd8yqcaX22": true,
 		"YTygdbyZ0HQrEtUS1RtXKswz6MP2": true,

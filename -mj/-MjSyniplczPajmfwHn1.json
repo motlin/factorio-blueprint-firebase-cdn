@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "QQ372InWZlUWXFHNZRud6pedEtB3"
 	},
 	"authorId": "QQ372InWZlUWXFHNZRud6pedEtB3",
@@ -7,7 +8,8 @@
 	"createdDate": 1631516834778,
 	"descriptionMarkdown": "This is an implementation of a reddit post in r/factorio regarding a mostly direct-insert blue circuit sub factory.  You can find the post on reddit [here.](https://www.reddit.com/r/factorio/comments/pmp8rp/i_like_direct_insertion_wherever_possible_so_i/)\n\nI have included loaders as well as infinity pipes and chests to implement this quickly in a sandbox, as well as an electric interface.  Obviously, these elements would not be accessible in an actual game.  There are constant combinators indicating what resources are in the pipes and on the input/output belts.\n",
 	"fileName": "Direct Insert Blue Circuit .jpg",
-	"image": {
+	"image":
+	{
 		"height": 1762,
 		"id": "VUQXqTw",
 		"type": "image/jpeg",

@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "C3lhhDcRtOQJB7MuEa79UW0EEeY2"
 	},
 	"authorId": "C3lhhDcRtOQJB7MuEa79UW0EEeY2",
@@ -7,7 +8,8 @@
 	"createdDate": 1674870407031,
 	"descriptionMarkdown": "### 7-Segment Display W/Drive Logic\n+ A 7 segment display including drive logic ordered from top->bottom, left->right. Segments are indexed [1:7]. Segments return true when their respective index signal equals 1.\n+ Supports colored signals by setting [color >> 0] on color constant combinator . Defaults to white. \n+Logic system expects single integer input on [LeftTopVerticalGreenLine]  \n+This display is tileable to make multi digit displays.      \n+The logic needed to decode integers >= 10 will be left as an exercise for the user (hint: use modular (operator == [%]) arithmetic). \nPlease share responsibly.\nProduced 01.27.23\nBy: LAK",
 	"fileName": "DisplaySampleImage.png",
-	"image": {
+	"image":
+	{
 		"height": 1067,
 		"id": "GizO1Rw",
 		"type": "image/jpeg",

@@ -2,7 +2,8 @@
 	"authorId": "lP2DMMRDX3OYXzkzLM0zcpEOt2c2",
 	"createdDate": 1482073754752,
 	"descriptionMarkdown": "Part of a set of blueprint for a 4-lane railnetwork that includes solar power. Based closely on designs by Zisteau: https://www.youtube.com/playlist?list=PLVPJ1jbg0CaFzYF6jJyUIJYXYpCE4UIr3",
-	"image": {
+	"image":
+	{
 		"height": 538,
 		"id": "5MLwGCS",
 		"type": "image/jpeg",
@@ -10,7 +11,8 @@
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/4-Lane-Straight-Exit.png?alt=media&token=b0817f56-6fe8-4a10-a2f8-5b987ee6e82a",
 	"title": "4-Lane-Straight-Exit",
-	"author": {
+	"author":
+	{
 		"userId": "lP2DMMRDX3OYXzkzLM0zcpEOt2c2"
 	},
 	"lastUpdatedDate": 1499900212675,
@@ -21,7 +23,8 @@
 		"/train/track/",
 		"/power/solar/"
 	],
-	"favorites": {
+	"favorites":
+	{
 		"d5E6YHHvycaJQKdJfXVjcs2OnlG2": true,
 		"IJeRHjOutkUArJr9FgbCnBuBNY42": true,
 		"dBRdxNCmAzX2jofqNmZ1Y37wXqZ2": true,

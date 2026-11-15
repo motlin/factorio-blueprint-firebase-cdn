@@ -6,7 +6,8 @@
 		"/train/junction/"
 	],
 	"title": "Controlled Intersection",
-	"favorites": {
+	"favorites":
+	{
 		"oBlRLEtuzJS0B1VjsIZbVdtyaEW2": true,
 		"uKt0HxNSF5gxJkUGWyJITZLTCLJ2": true,
 		"wYexbdihmdg9U8DOP5G0yV7HpHj2": true,
@@ -17,14 +18,16 @@
 	"authorId": "mxNIM9HQwGXheGcEBADXm8AzJsH2",
 	"createdDate": 1570345517786,
 	"fileName": "New Bitmap Image (3).bmp",
-	"image": {
+	"image":
+	{
 		"width": 1920,
 		"height": 1080,
 		"id": "xXpFtoi",
 		"type": "image/jpeg"
 	},
 	"imageUrl": "https://firebasestorage.googleapis.com/v0/b/facorio-blueprints.appspot.com/o/New%20Bitmap%20Image%20(3).bmp?alt=media&token=29941c1f-8563-4c9d-ac30-715a606c176d",
-	"author": {
+	"author":
+	{
 		"userId": "mxNIM9HQwGXheGcEBADXm8AzJsH2"
 	}
 }

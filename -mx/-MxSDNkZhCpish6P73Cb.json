@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "nOtB522MKDVT10igkxl9kwB9y8b2"
 	},
 	"authorId": "nOtB522MKDVT10igkxl9kwB9y8b2",
@@ -7,7 +8,8 @@
 	"createdDate": 1646536527025,
 	"descriptionMarkdown": "Self balanced, tilable coal liquefaction\n\nCompact blueprint that is tilable 7 times before starving out.\n\nSelf balances products with circuit logic. No manual flushing required.\n\nAll liquids can be read out easy by adjacent tanks.\n\nIf building by hand, set lubricant recipes last to avoid false mixed fluid error.\n\nStill works with prod. modules but ratio will be off and some machines idle.",
 	"fileName": "coal liquefaction.jpg",
-	"image": {
+	"image":
+	{
 		"height": 1302,
 		"id": "yPD1slt",
 		"type": "image/jpeg",
@@ -23,7 +25,8 @@
 		"/general/compact/"
 	],
 	"title": "Self balanced, tilable coal liquefaction",
-	"favorites": {
+	"favorites":
+	{
 		"9nvdryuEErZqkMrg005E3Nake7Z2": true,
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true
 	}

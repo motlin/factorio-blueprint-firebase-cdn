@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "uPu9S5ZpqdNVKa5NfyCZTCY2aDf2"
 	},
 	"authorId": "uPu9S5ZpqdNVKa5NfyCZTCY2aDf2",
@@ -7,20 +8,22 @@
 	"createdDate": 1667927867781,
 	"descriptionMarkdown": "My (current) favorite outpost. Alignment & track spacing is intended to match Bocian's [10 books full of rails](https://factorioprints.com/view/-MFIYLSH60wmZ-pNvcL_). Low-power logic for lasers based on a couple Reddit threads & articles on how to build counters & monitoring flow (sorry, didn't record the links) \n\nv1.1: Oops, missed 2 loaders in phase 2",
 	"fileName": "outpost_v1.png",
-	"image": {
+	"image":
+	{
 		"height": 937,
 		"id": "ZiDbLJ7",
 		"type": "image/jpeg",
 		"width": 956
 	},
 	"lastUpdatedDate": 1667956345947,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/mods/vanilla/",
 		"/version/1,0/"
 	],
 	"title": "Outpost v1.1",
-	"favorites": {
+	"favorites":
+	{
 		"8BIgihRfQuSPH60G4RohF4NQ6a52": true,
 		"ISoPedemzbb4blqipRj8El9xLJv1": true
 	}

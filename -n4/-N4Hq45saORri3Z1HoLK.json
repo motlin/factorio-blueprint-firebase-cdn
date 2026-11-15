@@ -1,5 +1,6 @@
 {
-	"author": {
+	"author":
+	{
 		"userId": "iWCzOiNWlZOqO6Ou6e2qMkPcGs22"
 	},
 	"authorId": "iWCzOiNWlZOqO6Ou6e2qMkPcGs22",
@@ -7,7 +8,8 @@
 	"createdDate": 1654952317404,
 	"descriptionMarkdown": "Tileable horizontally, receives rocketfuel from the side. Requiring fluid input or another silo. <br>\nSet signal receiver to signal transmitter connected to receiving inventory.<br>\nCounts number of items in receiving inventory and adds items to the silo as destination count drops. <br>\nSet desired amount of items with negative number of said item on constant combinator.<br>\nReplace numbers with desired item. <br>\nReplace filters with desired item. <br>\nIf using less than 4 items, connect multiple sets of inserters together for higher throughput.<br>\nLaunches on any 1 item being removed completely from destination. Since cargo is constantly topped up, will refill all items to previous maximums. <br>\nPrevents item insertion unless all 100 cargo rocket sections are present and inserting more than 100 rocket sections and 1 shuttle. <br>\nSpace Capsule set to receive from buffer chests. <br>\nLaunches on Green signal (Any item being gone from destination) or cargo full (Error condition, count item stack size and divide by requested number to never insert more than a cargo rocket's worth, otherwise destination will slowly overflow with items and choke out others.)<br>",
 	"fileName": "sadasdeferfesshn23g3bhas.png",
-	"image": {
+	"image":
+	{
 		"height": 1259,
 		"id": "YTBtnAI",
 		"type": "image/png",
@@ -21,7 +23,8 @@
 		"/version/0,15/"
 	],
 	"title": "KR/SE Multi-item Rocket Launch",
-	"favorites": {
+	"favorites":
+	{
 		"LDSPhy30E8W4NKaT7U1SAQNQVMJ2": true
 	}
 }
