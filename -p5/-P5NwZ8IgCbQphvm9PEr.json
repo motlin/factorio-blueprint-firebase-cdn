@@ -13,7 +13,7 @@
 		"type": "image/jpeg"
 	},
 	"lastUpdatedDate": 1793567450782,
-	"numberOfFavorites": 0,
+	"numberOfFavorites": 1,
 	"tags": [
 		"/version/2,1/",
 		"/mods/space-age/",
@@ -23,5 +23,9 @@
 		"/general/compact/",
 		"/general/chunk aligned/"
 	],
-	"title": "[fluid=fusion-plasma][item=fusion-power-cell]Fusion Power Plant 809MW - suitable for spaceship"
+	"title": "[fluid=fusion-plasma][item=fusion-power-cell]Fusion Power Plant 809MW - suitable for spaceship",
+	"favorites":
+	{
+		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true
+	}
 }

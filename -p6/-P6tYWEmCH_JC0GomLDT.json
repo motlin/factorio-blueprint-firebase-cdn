@@ -1,0 +1,25 @@
+{
+	"author":
+	{
+		"userId": "3KH9t9KJJKNJxTz1VivoNgcbRnw2"
+	},
+	"blueprintString": "0eNqNUtFOwzAM/JUoEhKgDLbRAesf8MIPIFSlqccs2qRK0okx9d+5tIMiQBN5SWL77uxLDrKsO2o92yjzg2TjbJD500EGfrG6TjGrG5K51J7jtqHIZmZcU7LV0XnZK8m2ojeZL3r1HRX3bULt2McOEfVJM1bMWvKGoDnhl/2zkghxZBpbGC77wnZNSR4C6nQrSrYuAO1s0gfjbJkpuce+WF2tIFSxJzPmkcCk0bu6KGmrdww8QBNxgXQ1kIWU2LAPsfjlSas9DpH8bJ4mCZRQCRqiTobe3EPIYVY9ysprdOm62Hbfyf5rFRYs+tIcTTqCuZpwD5EawVaYLYUozrtAldg4L9CUeRWB3+kCxUD8HOCL7Wi5+jzkMruf+B+HoHCbkTEIdDiKoWYHD3VZpzoTTnP+STnwhB9E5jQRbMYVIzZdrdNU8yJcGnNpwvViPkeqopbwy9KTRN9RspFhEkqn369krUuqj/4FEZ04S23A6OHtVrfL9SpbZuv17SK7u+n7D11IFLs=",
+	"createdDate": 1795188200487,
+	"descriptionMarkdown": "This gives you the percentage of one particular item in connected chests. You'll need to connect a red/green wire on the entry side, and you can use the output [virtual-signal=signal-percent] as priority of a train station or as input for a [item=display-panel].\nOn placing this, you get a modal to select:\n\n1. An item → What's being storage in the chests\n2. Number of chests → Because the number is not always 1, right?!\n3. Number of stacks per chest → Especially handy if you restrict the number of slots available, or if you use quality.",
+	"image":
+	{
+		"id": "7GUKRsF",
+		"type": "image/png"
+	},
+	"lastUpdatedDate": 1795188200488,
+	"numberOfFavorites": 1,
+	"tags": [
+		"/version/2,1/",
+		"/mods/vanilla/"
+	],
+	"title": "Items to %",
+	"favorites":
+	{
+		"3KH9t9KJJKNJxTz1VivoNgcbRnw2": true
+	}
+}

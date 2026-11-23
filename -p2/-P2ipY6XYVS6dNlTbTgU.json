@@ -9,7 +9,8 @@
 	"descriptionMarkdown": "Blueprint for factorio V2.1: https://factorioprints.com/view/-P2io_b63k0SYZFa0bhA\n\nA massive platform for collecting Promethium chunks. A notable feature is that it is constructed entirely from components of common rarity.\nIt is fully modular, plus there is the possibility for upgrading with higher rarity items and beacons. A wonderful place for a true engineer's workspace.\n\nSteps to take to start this amazing machine:\n- fusion fuel cell import\n - some startup power\n- load fluoroketone\n- ???\n\nIt is very difficult to boot this platform (need a lot of asteroids to start up and stockpile ammo), therefore, it is better to disconnect the conveyors supplying ammunition to rocket launchers and railguns, build up stockpiles of firearm magazines, and travel between planets to harvest asteroids.\n\nMinimum technology requirements for the platform to function correctly:\n- steel plate productivity >10\n- laser weapon damage >14\n- physical projectile damage >14\n- stronger explosives >14\n- asteroid productivity >11\n- railgun damage > 8\n- railgun shooting speed > 8\n\nThere is some basic speed control:\n- travels between nauvis, gleba, fulgora, vulcanus = 200\n- gleba, fulgora <---> aquillo = 180\n- solar system edge <---> aquillo = 170\n- shattered planet <---> solar system edge = 120\n\nTo exceed a speed of 140, it is necessary to expand fuel and oxidizer production (potentially requiring more powerful modules and rarer chemical plants (I'm already too lazy for any further modifications)).\n\nAmmo production:\n- 9.42/s railgun ammo\n- 80/s explosive rockets\n- 7.5/s firearm magazine\n\nPromethium chunk storage:\n- 702k belt storage\n- 1.2k in asteroid collectors\n\nJourney:\n- one way jouney: 766,000 km\n- return after 351k collected promethium chunks.\n\nFeatures:\n- Oxide and metallic asteroid reprocessing\n- Automated repair packs (the platform can still sometimes be damaged).",
 	"favorites":
 	{
-		"21uqVF1qgGapPOYAWjHe5UajqI92": true
+		"21uqVF1qgGapPOYAWjHe5UajqI92": true,
+		"RiQU2wG40TfTyjAEGBtmKZzn8BU2": true
 	},
 	"image":
 	{
@@ -17,7 +18,7 @@
 		"type": "image/png"
 	},
 	"lastUpdatedDate": 1790713505955,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/version/2,0/",
 		"/mods/vanilla/",
