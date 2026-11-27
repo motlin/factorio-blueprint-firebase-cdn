@@ -1,0 +1,22 @@
+{
+	"author":
+	{
+		"userId": "hmC67R2OdMNGXJYDbPotdihenNy1"
+	},
+	"blueprintString": "0eNqdVk2PpCAU/CsdzrARbNT2uNnr3uY2mWy0JYYEwSDsTGfif5+HPV/pgRn1BNK+qqKoJ/2MWuXFaKV2qH5Gk25G4gzprezC8xOqaYHRBYZsxqhpJ6O8EyS8N0rdo9pZLzCSZ6MnVN8Dgux1o0KtbgaBatTKngxSw8uks1IpBDhSdyJAzzhS4LxtDXG20dNorCOtUO5TEZsfMBLaSSfFlXJ5uPzTfmiFBVScpMZoNBMUGv26OfaLL7uDERg6acX5+usxSLsBZvhbiV/A+Ss4qQA9gpff4HnYoO2tgfEnxHLR6y5jqDbejT5Y9IXhuJsh+0wgdQKf73SExg0pdstl6/wo3wkG0Uk/EKHgwK08k9EokYbP43qrnXDHONxpQ3DfoMrb4FYRYJrtNpauCwLd0nRVqukoi0GzDdBBbtyXWEPTfGN+af7WgIlE0O0d94G5MsSUb4zdB0OWUF1ssThPHV80euV+Q/i66FV7D7FIuHHaL3nld5lle48wcZWwLf1Hi1ST0OVyfYSFcLPel5jjCvMHvMwgd2EKCxj0h2lYuc6hSjoxBPr3vxMYqQbsgrU7qUR3+C37w99F2OFPEDbBG/+FnRZmXrATPzKeZazMaDXPL5xf0Rw=",
+	"createdDate": 1795458150309,
+	"descriptionMarkdown": "This is an arrangement of staggered big mining drills I've been using for a while. It's common to see this pattern but this version has a few improvements:\n1. Tileable and snapped to grid for easy placement.\n2. Minimal size, only 6 drills outputting to 2 belts, so you don't get a bunch of extra belts and power poles way outside your ore patch.\n3. Each line has a straight belt at the output, so you can easily connect it to your next input (balancer, train, etc) without fiddling around trying to line up an underground belt.",
+	"image":
+	{
+		"id": "3XkNFy5",
+		"type": "image/png"
+	},
+	"lastUpdatedDate": 1795458150311,
+	"numberOfFavorites": 0,
+	"tags": [
+		"/version/2,1/",
+		"/mods/space-age/",
+		"/production/mining/"
+	],
+	"title": "Tiled Big Mining Drills"
+}
