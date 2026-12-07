@@ -18,15 +18,17 @@
 		"0lMrrci1afPpd96hZZGk4Hfb4Vj1": true,
 		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true,
 		"6JJEFAaXgEVm7lhO5n0MyOxNolm2": true,
-		"dPjb60YP06bQ1dPHzEaXAaCYkfi1": true
+		"dPjb60YP06bQ1dPHzEaXAaCYkfi1": true,
+		"OyyaO2pJlaSpSoEvm0PIPCNvQ7n2": true,
+		"o7xozik4SvMZJ1qUXjxJ092ytoR2": true
 	},
 	"image":
 	{
 		"id": "v3IedyR",
 		"type": "image/png"
 	},
-	"lastUpdatedDate": 1796135055583,
-	"numberOfFavorites": 10,
+	"lastUpdatedDate": 1796157243488,
+	"numberOfFavorites": 12,
 	"tags": [
 		"/version/2,1/",
 		"/production/science/",
@@ -35,7 +37,13 @@
 		"/mods/vanilla/",
 		"/general/early game/",
 		"/general/mid game/",
-		"/general/late game (megabase)/"
+		"/general/late game (megabase)/",
+		"/planets/nauvis/",
+		"/planets/vulcanus/",
+		"/planets/gleba/",
+		"/planets/fulgora/",
+		"/planets/aquilo/",
+		"/planets/space-platform/"
 	],
 	"title": "[virtual=signal-science-pack] Science Book"
 }

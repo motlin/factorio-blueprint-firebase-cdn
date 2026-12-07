@@ -20,15 +20,16 @@
 		"loAyzhDqUTYD2GzA3qX8p1FzbCJ3": true,
 		"6JJEFAaXgEVm7lhO5n0MyOxNolm2": true,
 		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true,
-		"dPjb60YP06bQ1dPHzEaXAaCYkfi1": true
+		"dPjb60YP06bQ1dPHzEaXAaCYkfi1": true,
+		"o7xozik4SvMZJ1qUXjxJ092ytoR2": true
 	},
 	"image":
 	{
 		"id": "2mIonrJ",
 		"type": "image/png"
 	},
-	"lastUpdatedDate": 1796049611280,
-	"numberOfFavorites": 12,
+	"lastUpdatedDate": 1796157356790,
+	"numberOfFavorites": 13,
 	"tags": [
 		"/version/2,1/",
 		"/power/nuclear/",
@@ -38,7 +39,12 @@
 		"/general/tileable/",
 		"/power/kovarex enrichment/",
 		"/mods/space-age/",
-		"/mods/vanilla/"
+		"/mods/vanilla/",
+		"/planets/nauvis/",
+		"/planets/vulcanus/",
+		"/planets/gleba/",
+		"/planets/fulgora/",
+		"/planets/aquilo/"
 	],
 	"title": "[virtual=signal-lightning] Power Book"
 }
