@@ -1,0 +1,26 @@
+{
+	"author":
+	{
+		"userId": "BxHRdezMMWPbhfOjl3yEXR5ZbBj2"
+	},
+	"blueprintString": "0eNqlW8tupDgU/RWLTc9IVISNbUx617tsW92LURKNKHASq8HU8Ei6FOXfx6QqSXUCwb53Uw+wz7m2zzF+8Rht61HvOmOH6PwxqnRfdmY3mNZG59FPW7dF1RNOpkRkq+uhJ2Nv7C3pd7UZBt31Mfmu/xtNp3tyYXvduWukLHZFaYY92bZ27Ikkf/U7XZobUxZ1vSc5MYNu+q+vt2/NvctevOVrbwhN/j67slf2wpb1WD3f5puh3XDy4yfZFnVhS8d007UN+V7srQuhH770b3e2bfuLGEuGO020rb6Svn3+Xd7p3pWiau2Xgehm59hGq++1rfdn5J92dEFY0rT32gXp8jT64U53DqLu3ZUbYrWudHVGLo4InS7bpnEE7pfLNVWNy1f0p1wPpq7fUcVkf6QqqmpK3hT2udhTtquoaaux1v1VNN2aUj4U9gV1f2R2Laa7mym2BzPcEV2Ud6R197uYFC6cw3+rHeWhEY2LJH0J6VjgKI5M2do+Or98jHpza4t6UsGw32nX/PemG0Z3JY5s0UwXDik2PHpy+Wylf0fn9Ck+zXlMqH/vnCD6zdAVtt+13bCZtHOSjc1mq1tXme3g1HCSNJ1Nuh3rXxtzFNxJav50HUfaDmYw+lCs5z/7f+3YbF3Kc/pamkZXZmw2utbl0Jlys2tr7cq6a3tz0P9j5AA3nNMzEUd7F4ngZ+JpCucdJotXCj6HmrygculQ46hyHioPSfgMR4rjyOYj5zhUNY8qcKj5PKpEoQo6j5rF85L6HCx932QqjhrTda1DHLpRzxCpNxsNWtebZyeu0CzoLQfFLMJjpsmHOn/p+OfJjlTJfNyUwuDYAhzEd2ke5jua4kgWjEc5DnbBeVTgYBesRyUKdsl7NMB8J2gA81Fv953wLLiP5qCoAfZjCaTaVZjAWZgp3+AF+xOcsjl0FlBZCtPELPVuYrX6QOegqCFNDDJsFtjEEkeSeZFkOJKFHo0pHOxCj8ZyFOxSj5YmAcLJMHJPqbfcszW5pwwUNUDuaRrW2WSfDyhSDoNbGFCkIDPKwIG8xJF4mTHNcCQLZkwVDnbBjGmOgl0yIw8xo8SYkfubUa6ZkTNQ1AAzctDQVoTJnXMciZfcuQjrB0TQGIbLgBYRKB1l3joSqzpSoKghOgLZl4fpSCQ4Ei8difDVoTeKpYYQoGlqGlg9KY7Er3o4jkR5kQgcycIzRkgU7NIzRoRMYVNM3yD8p7DpqiRzUNSAvkGGrSBN48PPBnySwuAWBnwSZE0WZk2Z4ki8rCk5jsTLmlLgSJYWdiUKdsmaMsSaDGNN6W9NtmZNmYOiBlgzAz1RaZj4M4oj8RJ/xnAkXuLPAqeuNGiMmYWsOFGMWDPhLdbVja9MgqKGiBU0oQ3cY8sUjsRPrDmOxEusKsGR5F4kFEWy1G+rkAkwbkvOf8l4dU9OcVDUACuowMnuyqackjC4hSGVghiVBW7KKYUj8TKqynEkXkbNExyJl1FziiJZMmoeYFSG2r7LvY3KVrfvcg6KGmDUPMyo7G3jLvNoUwkFzz3AMyC411gnD1iZYqg9wTz31s3qniBNElDYoGMXIMMG7grShIW18slenQ96iitD7lcGHrxix7L1poZMdJkMrf+PFh5tpbvbrnXfPjwfn2Pxy+E9Y3fjdOJuhjbD0ioQrcLVqaceQA/tT/Y01Ow5pgTH4jX+oJTiWJQfC8OxLB0ZomHzZcaDehfQ+SkWuKhOQcepWLp6+At0nop9spA+r9IMx+LnOAryNQttiRzWaTGfvrIdh6Vea+YIViCvgvFSXK36tR0LHAHQkBEqZSkUPfdBB/UAgStCFHQ+iwUuCVHQAS0WuCZEQSe02KeLQtdx9DC9+xGdX17SWMTCfVzHl9NXPI3NxLVLMb3tMQ2aX180iaO6cHzuGiffpjdLvjly8qMrjCWHd050R1yqe931z0RCsly4h06SsCyh6unpf7Vujkc=",
+	"createdDate": 1797139485461,
+	"descriptionMarkdown": "Unloads 4 blue belts using splitters, Requires Inserter capacity bonus 6 (specifically 9 items; bonus 6 gives a capacity of 10).\n\nIncludes a 4-to-4 TU balancer from Raynquist's balancer book in the end; so the chests don't empty unevenly. You can move it somewhere else if needed. I don't recommend removing it as the chests will empty unevenly, you can add as many of the \"modules\" as you want as they don't interfere with each other, and each one unloads its 3 chests evenly. \n\nAny input is welcome as this is one of my first unloaders.",
+	"image":
+	{
+		"id": "zSK2l9ByA5FvtawkvzoL",
+		"type": "image/png"
+	},
+	"lastUpdatedDate": 1797142661826,
+	"numberOfFavorites": 1,
+	"tags": [
+		"/version/2,1/",
+		"/train/unloading station/",
+		"/mods/vanilla/"
+	],
+	"title": "4 Blue Belt Train Unloader",
+	"favorites":
+	{
+		"BxHRdezMMWPbhfOjl3yEXR5ZbBj2": true
+	}
+}
