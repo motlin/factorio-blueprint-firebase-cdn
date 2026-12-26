@@ -8,7 +8,8 @@
 	"descriptionMarkdown": "All-in-one, self-contained **mid-game Nauvis smelting block** for **Factorio 2.1 (Space Age)**. Covers all four core smelted resources with built-in input and output balancing - designed to carry your Nauvis base smoothly until you launch to other planets.\n\n| Version | Stage | Resources | Balancing |\n| :--- | :--- | :--- | :--- |\n| **Factorio 2.1** | Mid-Game (Pre-Planets) | **4** (Iron, Copper, Steel, Brick) | Built-in Input & Output |\n\n> **Target Scale:** Comfortably sustains **75 SPM** (first 6 science packs) on Nauvis, or **60 SPM + 1 Rocket/min** (50 rocket parts/min in Space Age).\n\n---\n\n### ⚙️ Throughput (Per Minute)\n\n| Resource | Input | Output | Balancing |\n| :--- | :--- | :--- | :--- |\n| **Iron Plates** | `9,000` Iron Ore | `9,000` Iron Plates | 5×5 Input & Output |\n| **Copper Plates** | `9,000` Copper Ore | `9,000` Copper Plates | 5×5 Input & Output |\n| **Steel Plates** | `5,400` Iron Ore | `1,080` Steel Plates | Balanced I/O |\n| **Stone Bricks** | `1,800` Stone | `900` Stone Bricks | Balanced I/O |\n\n**Total Raw Ore Required:** `14,400/m Iron Ore` · `9,000/m Copper Ore` · `1,800/m Stone`\n\n---\n\n### 📊 Base Capacity\n- **Pure Research Mode:** Covers **75 SPM** across the first 6 Nauvis science packs with plenty of headroom for your mall and defenses.\n- **Launch Prep Mode:** Sustains **60 SPM + 1 Rocket/min** (`50 rocket parts/min` in *Space Age*) to build space platforms and supply off-world expeditions.\n\n---\n\n### 🛠️ Features & Setup\n- **Balanced I/O:** Dedicated balancers on both ore inputs and plate outputs (including 5×5 balancers on Iron and Copper) ensure even draw across mines/trains and clean Main Bus integration.\n- **Clean Block Footprint:** Drop-in unified layout - connect ore feeds on the input side and pull directly to your Main Bus from the output side.",
 	"favorites":
 	{
-		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true
+		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true,
+		"9vopQzKcOrT9l2SLIwfj2Gsgv3H3": true
 	},
 	"image":
 	{
@@ -16,7 +17,7 @@
 		"type": "image/png"
 	},
 	"lastUpdatedDate": 1797254690637,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/version/2,1/",
 		"/production/smelting/",

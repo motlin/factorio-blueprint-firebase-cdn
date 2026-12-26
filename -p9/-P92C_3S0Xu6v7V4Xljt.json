@@ -8,7 +8,8 @@
 	"descriptionMarkdown": "A non-quality platform for mass producing ship ammo from asteroids at Nauvis. It can also drop excess crushed asteroids and forged supplies to the planet below. Set the constant combinator near the hub to what you want to be put in it. It holds over 10k slots of storage space. A visible display shows the count of each ammo type in storage. \n\n#### Related blueprints:\n[The Sweeper](https://factorioprints.com/view/-P90eUDtGHkQXZ2PkTjo) - A ship for collecting asteroids for The Armory.\\\n[Lil Sprinter](https://factorioprints.com/view/-P8oK6T5aS4AMojIleDj) - A ship for farming promethium chunks and relies on ammo supplied by external sources like The Armory.",
 	"favorites":
 	{
-		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true
+		"QUM9TtUvsnWwqJOc58IiQKxCYER2": true,
+		"EbxTgRLm06TujPHnXQqFk9cwsxI3": true
 	},
 	"image":
 	{
@@ -16,7 +17,7 @@
 		"type": "image/png"
 	},
 	"lastUpdatedDate": 1797589467683,
-	"numberOfFavorites": 1,
+	"numberOfFavorites": 2,
 	"tags": [
 		"/version/2,1/",
 		"/planets/space-platform/",
