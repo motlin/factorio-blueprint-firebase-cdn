@@ -1,0 +1,22 @@
+{
+	"author":
+	{
+		"userId": "zZNmpC8kOXceiqe6akl9W7yPNno2"
+	},
+	"blueprintString": "0eNqlWctu4zYU/RVBa8mxnpYNdNHFZDftYDCLAklg6EHHnFKkSlJpjMAf0A/pj/VLeiU7tiPTCkltbEuW7rnPw3vJN7cgLWo4ptJdvbkVEiXHjcSMuiv3ByYoLwhyNlhsnQ1jFXxw52vO81eBxcz5lRBnu6s4cxqSUykcTB25RY7Ia/hAHCPh1K2QToHO9/9qc4LlDp5tWilmj/SR3oPUmnHkVEjmmIjVI91K2YjV3d0mLyXjmPUqilnJ6jtUYXnnf1uy71+/UfHH9x+L6PffxMuXneu5uGRUuKuHN1fgZ5qTzigKqGBNfVTb76zxO2vcPbxAK/TqroK9N/ZKb6TfG3nxUrh/8lxEJZZgaA/aX+zWtK0LxEGq9y5JtrxgvuQ5FQ3j0i8QkaBuwwQ+OPvNBYF+vJglnruDX2EwSwCpwhyVhyeCsNNxgBDaIwTZECFWAEQTAFIdgPgEUGEBHt75TU4RGZecXDvnEHtV8ErGIap7BXZigb0wgb5INQV8OvBtC2nFnzmD78+9m6r0kLumE8daCbXlKiAX9uFMdKKZGctPDTN+aY+gl/HBfIAAmYGlhL9GZacDyd4xCmtgLiAwCQ+5HD9vlWEJAv1MTE0y8SciZKdMviC0MVPHSoI2aiPNuSQxTI7AgE3OsudjjjyW1AvmEhYu9yT/sFh0NkCJF5iqnZxY6BMsNQILsoTEpV/kXI2c2jtbs04WNrbpJK3IqZowg8yCMZOR9ejEmH0zokza5QQ/XlFmplrCz3xTtORPH1PonG7U4Vl03IveYAJPHnqP907Gu7UAQrPSCrQ+vSN5i1T6BBb6XKVspquc5KzBJVRSt1b2EXjvrrwBienqH9pHrEt8lcgJzLW4ITK2F5neEJnYi9Ra3MPUYMmIz9St08eaNyaxGV2FZ+4QMi/H8zoe7zRHM5vgGgnJKNLP2KWNapmxZuBPTPJnBGKPQxjcpIzX/boGo1UDRQnTFtz9RVv5aK6/DMRWTfSAIVQ6BPbZo5X5UeiNzYQ+egVEv2ZVS5AvCJNCiXnMKSgAF+Bwc2NWeP93fRUllWrm3BQZdlVRPAFirgeRWKzs0aBj+nT6iUwI7Cw9m9LaR4tJlqWXlt3sUqJsEkii6T4TnooGrYpBb2DOoPHcRrND1tSY847zOtG6BKqtVzAlLplW7ONwCsbYNsJtyAmco8W3sTnjhIakFif2EHodR5xOQFjojA7xYgJCqoWQTUDQGn/ipf64EZqMPx8mZNVYcRgzNSs5mVuoaUwwqo1DXQUvaEoiRPxyCyQ6qt6NaScJDcg0/NjSfbQVGjpo3si6QNv8BXf339wS87LFci2QHNqkZ2dkn5GpFjMkE8hHi90Sc+oJDNktSe0h9NgtselrAp29mNsNSHJmowo6ZMDzYWopMO2nljG87KoDUeXmUega/qt6QaLP2IsrKNoN5gLS93RW9MkGIcrLblujkwLV1B2zdVtzH4at//75ty/zg+HD4ytt+c0OFG8plBVn9fqweK82ORGoP6eC7/UZ4Wm/7+7+DT7pLh+APgIP/Bs8eQ9AAP3v6AmewBLVHemdjgk9l+QQ38vzwfvufPD+MLq8QPH2Pk7ScJnEYbxcpkG8iPb7/wFRtWa5",
+	"createdDate": 1798323665017,
+	"descriptionMarkdown": "Tileable fish food for Maraxsis.\n\nThis has to be the most complicated monstrosity to deal with, at least that I have seen in the world of Factorio. How do you mass produce an item that:\n1. Has 5 inputs\n2. Can flush 3 of those inputs, which are spoilable\n3. Can be produced in multiple quality tiers\n4. Outputs multiple quality tiers on each that can be stacked on the same belt\n5. Can be easily placed in a tileable manner\n\nI think this is the answer. I made a screenshot using the map editor with the display screens removed so you can more easily see how to set this up.\n\nAll hydro plants in the same series must be the same quality inputs. In other words, tile away - just make sure that if/when you make different quality fish food then you start a new series line for it.",
+	"image":
+	{
+		"id": "zvRApX7LjEsGRTfpOCsA",
+		"type": "image/png"
+	},
+	"lastUpdatedDate": 1798324289252,
+	"numberOfFavorites": 0,
+	"tags": [
+		"/version/2,1/",
+		"/planets/modded/",
+		"/general/tileable/"
+	],
+	"title": "Tileable Fish Food"
+}

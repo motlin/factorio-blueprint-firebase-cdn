@@ -8,10 +8,10 @@
 	"descriptionMarkdown": "R determines whether additional crude oil processing is necessary.\n\nH = Heavy oil - 10000\nL = Light oil - 10000\nP = Petroleum gas - 10000\nS = Solid fuel - 1800\n\nX = 3H + 4L\nY = 40S\nQ = -2P\nZ = -6P\n\nR = H < 0 or X < 0 or X < Z or X + Y < Q or X + Y < Z",
 	"image":
 	{
-		"id": "5i0Y4jee30S0CQaLnbt0",
+		"id": "LpMvegCdnLqcJQSEjSn8",
 		"type": "image/png"
 	},
-	"lastUpdatedDate": 1798191553319,
+	"lastUpdatedDate": 1798303483685,
 	"numberOfFavorites": 0,
 	"tags": [
 		"/production/oil processing/"

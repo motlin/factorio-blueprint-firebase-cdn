@@ -1,0 +1,21 @@
+{
+	"author":
+	{
+		"userId": "zZNmpC8kOXceiqe6akl9W7yPNno2"
+	},
+	"blueprintString": "0eNrVm01v4zYQhv+KoLMciF8iZaCHHnrosehxsTBkm06IypRKUdk1gvz3Upaz3q7lYDS8yJfdscI877yCSHGY8Vu6rXvdOmN9un5L97rbOdN609h0nf6efKtOiW+SrnE+MV4fE39qdbI9Jf/2VW38KUu2/eGgXfhhYmyye9Gd77Kksvtkb7pd5faJ/r7TXTdQqsS7qntJtrr2T8mfAdclldNJY+vT+CO9Dx92QaDxLxdY4nqbNL1PmkPS1Y3vntIsNbvGdun6y1vamWdb1UPqQ2Yh51fjfMgtDLLVcbgwjlhV9rS6JJ2+B4Ld6+/pmrxnPzMuv+J7t21WXRsGe+1+Gk7fv2aptt54o0f984fTxvbHbRi5Jtn/GcGV7dpw91aD6ZBU23RmvLtvaQCu2JPI0lMIqHwSQWhvnN6NA9SQ2y98iucLCJ/h+QzC53g+gfAFmk9KCL/I7jwjE+RL3sUNN0sPph5+KYz8eCTXqW3c8fzc7ppjW7nKN2FA+tvw9IXHv+39JszSxo2Da33w6UR+cn5+HJhfb0NixzAgLkM1P0MKzNCFxSQyu3J+djkwO92aXWR2JJ+dHlHA9Gr9rO2+cqfYHGcvgfT+EsWnBChegIEEGF6AgAQ4WuB2lZoUEHgBCRIo5gqQH7eoAAlIvMDwFE0hFR7JQTmXeAE2nTPN8UgKyZkSvAC5kzPFI3NQzgwtcJ4+U0iORypQzgIvIO/kfJ2Dna92/6yM7bSbfhnk92cfoVNsiWELGFth2BzGLjFsBmKzHMOmMDbBsAmMTTHsHMZmCPbtO2yazTFsBWMLDFvC2Nd52VZdZ171qnXNq9lrtzqXtLcav07PUN1619SbrX6pXk1z3qk5Xe03+tgGpXMZnK6963WoRq+XNuBi+I9hT7czbtcbvwlq+3M2G22rba336fpQ1Z2eWnSYjDAnlm5ORZjjSzdXRphjCzfH8whzdOnmSIQ5snRzNMJcvnRzDG/u8pZcsDkeYU4t3ZyIMCeXbg5eOZCZhQOXCDSsbuAKgYaVDbxEoGFVg8gRaFjRIAgCDasZBEWgYSWDYPPRwIpBcAQaVjAIgUDD6gXx61lab8Mq8+ya8P+dwwH6yWFa9rFsGNv2kye0QkYICoygihDkGMEyQpAhBIs8QpBiBEmEIMEI0gjBHCPI8IITp+QAQR4hqDCCIkJQYgTh73322Xt/em/zsRP5sf8YtzY3G5Rh7MG4zs/d6TQ2ZD20KeS3f6Ga2uYUEmFXPK5dhbDLH9duibDLHtauzBF26ePaJQi75HHtUoTd/HHtsvl2p2qAR7HLEXbV49oVCLvyce3O7YXg81r+pETzCxBfofmglkJZovkcwlc5mg9qWVQEzacgPkXzQS2RiqH5OYjPsXxYy6USaL4C8dHzl4Dmr0LPXwKav+o6f/ema+vqtGorq+vPwGKiKXDoqQYskuc+7dXW2HRqMVTzT14E5DBr7D+c7NjMIxQFSpFEKHKUIo1QZChFFqFIUYo8QpGgFEWEYo5SLPCKn51pfaIoIxQVSlFFKEqUIrxpu7iuNTc616boj9VUn/eCrj+PWYWV1dozFNmz78zzy5227hzhgC/KAUE4oItyQBEO8kU5YPMdELUoB3O3knJmV3ku0AKwFvC8QAtQmIBEC+QwAYUVmOqE/pql38Ln4btyX1iR0awI/3zNxpjJMZbD9UushlhdY1aOcTlcH2Oeh1jm15iTMSbD9UtMh5heY87GmA3XLzEfYn6NuRhjMVwf4pD98KXHcCuuX5LM0roKNyJc+2t8/JO/m8vhxqt23dm3KGgpOOVlWRAu2fv7f5+RMic=",
+	"createdDate": 1798318739692,
+	"descriptionMarkdown": "A way to sort a single item type by quality, buffer it in chests, and discard overflow to a trash belt. Items are only trashed once both of the provider chests runs out of empty slots.\n\nThis is intended to be used on Maraxsis as a way to provide both belt and bot based access to sorted materials and dump the excess onto a trash belt that is headed to the trench or lava pool. However, this could be useful in any quality based production line.\n\nWhy use two chests for each quality type? For double the throughput. This way, if your belt is saturated then you won't be limited by the speed of a single inserter to empty it.",
+	"image":
+	{
+		"id": "GHA40E8jQIAAdHEskvB2",
+		"type": "image/png"
+	},
+	"lastUpdatedDate": 1798319443789,
+	"numberOfFavorites": 0,
+	"tags": [
+		"/version/2,1/",
+		"/mods/quality/"
+	],
+	"title": "Quality Sorter"
+}
